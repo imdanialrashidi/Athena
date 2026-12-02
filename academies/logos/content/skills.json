@@ -1,0 +1,51 @@
+[
+  {
+    "id": "logos.skill.analysis",
+    "title": "تحلیل استدلال",
+    "description": "بازسازی استدلال، پیدا کردن مقدمه‌های پنهان و تشخیص تحریف یا نقد نابجا.",
+    "conceptIds": [
+      "logos.logic.argument",
+      "logos.logic.burden",
+      "logos.logic.straw-man",
+      "logos.logic.counterexample"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.evidence",
+    "title": "ارزیابی شواهد",
+    "description": "سنجش کیفیت منبع، خواندن آمار در بافت و تفکیک همراهی از ادعای علّی.",
+    "conceptIds": [
+      "logos.evidence.causation",
+      "logos.evidence.source-quality",
+      "logos.evidence.statistics",
+      "logos.evidence.anecdote"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.dialogue",
+    "title": "گفت‌وگوی سازنده",
+    "description": "فهم منصفانهٔ گفتهٔ طرف مقابل، ساختن نسخهٔ قوی دیدگاه و پیش بردن اختلاف به سمت فهم.",
+    "conceptIds": [
+      "logos.logic.steelman",
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement",
+      "logos.dialogue.questions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.transfer",
+    "title": "کاربرد در موقعیت تازه",
+    "description": "بردن مهارت‌های استدلال و ارزیابی شواهد به موقعیت‌های واقعی و تصمیم‌های تازه.",
+    "conceptIds": [
+      "logos.logic.counterexample",
+      "logos.evidence.causation",
+      "logos.evidence.statistics",
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement"
+    ],
+    "status": "published"
+  }
+]

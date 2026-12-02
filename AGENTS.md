@@ -1,55 +1,59 @@
-# dsh-workflow repository instructions
+# Athena project instructions
 
-This repository is a DSH instruction and skill pack. It is not a plugin, daemon, MCP server, or verification framework. Read [README.md](README.md) and [docs/WORKFLOW.md](docs/WORKFLOW.md) before changing behavior.
+Athena is a static-first, local-first learning engine. `docs/ATHENA-SCOPE.md` is the product and acceptance source of truth; this file owns project-local engineering rules and links to the deeper owners.
 
 ## Sources of truth
 
-| Area | Owner |
-| --- | --- |
-| Purpose, installation, usage, troubleshooting | [README.md](README.md) |
-| Execution model and skill selection | [docs/WORKFLOW.md](docs/WORKFLOW.md) |
-| Research evidence and project evaluation | [docs/RESEARCH.md](docs/RESEARCH.md) |
-| Verified DSH behavior and limitations | [docs/DSH-CAPABILITY-MAP.md](docs/DSH-CAPABILITY-MAP.md) |
-| Evidence and test standards | [docs/QUALITY-POLICY.md](docs/QUALITY-POLICY.md) |
-| Review rules and repair limits | [docs/REVIEW-POLICY.md](docs/REVIEW-POLICY.md) |
-| Workflow security boundaries | [docs/SECURITY.md](docs/SECURITY.md) |
-| Agent behavior for this repo | this file |
-| Global installed instructions | [global/AGENTS.md](global/AGENTS.md) |
-| Runtime procedures | `skills/*/SKILL.md` |
-| Project scaffolding | `templates/project/` |
-| Installer and checks | `scripts/` |
+| Area                                                        | Owner                                                    |
+| ----------------------------------------------------------- | -------------------------------------------------------- |
+| Product scope and acceptance criteria                       | [`docs/ATHENA-SCOPE.md`](docs/ATHENA-SCOPE.md)           |
+| Purpose, setup, commands, limitations                       | [`README.md`](README.md)                                 |
+| Academy contract, routes, data ownership, offline, security | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)           |
+| Entity examples, ID strategy, editorial workflow            | [`docs/CONTENT-AUTHORING.md`](docs/CONTENT-AUTHORING.md) |
+| Visual identity, tokens, RTL, states, accessibility         | [`docs/DESIGN.md`](docs/DESIGN.md)                       |
+| Verification policy, commands, risk map                     | [`docs/QUALITY.md`](docs/QUALITY.md)                     |
+| Latest executed evidence and residual gaps                  | [`docs/VERIFICATION.md`](docs/VERIFICATION.md)           |
+| Actual demo inventory and source audit                      | [`docs/CONTENT-INVENTORY.md`](docs/CONTENT-INVENTORY.md) |
+| Domain vocabulary                                           | [`GLOSSARY.md`](GLOSSARY.md)                             |
 
-## Change rules
+Do not create a second source of truth. When a contract changes, update its owner in the same change.
 
-- Keep `global/AGENTS.md` short. Detailed procedure belongs in a skill; rationale and standards belong in `docs/`.
-- Give each rule one home. Link to it instead of restating it across `AGENTS.md`, skills, and policy documents.
-- A skill must be one directory with one `SKILL.md` at `skills/<kebab-case-name>/SKILL.md`. Frontmatter requires `name` and `description`; keep the body actionable and self-contained because installation copies only the skill file.
-- Do not add slash-command files, OMP conventions, plugins, MCP servers, telemetry, or speculative orchestration. DSH already provides skill discovery and invocation.
-- Do not add dependencies unless they solve a demonstrated requirement. The installer and checks must run with Bash, Git, and standard Unix tools.
-- Keep all repository documentation and skill instructions in English.
-- Do not commit, push, publish, or open a pull request unless the user explicitly asks.
-- Preserve unrelated user changes.
+## Non-obvious rules
+
+- One engine, many academies. Academy-specific nouns, routes, labels, colors, and content must come from `academies/<slug>/config.ts` and its content/assets. Do not add `if (academy === 'logos')`-style branches to the engine.
+- Academy discovery is glob-based. v1 ships only `academies/logos/`; do not hard-code that slug in the engine. A `release: 'qa'` academy must stay behind `PUBLIC_INCLUDE_FIXTURE=true`, and a public build must not contain its routes, catalog entries, or offline manifest.
+- One public academy means the root route redirects into it and the multi-academy chrome (hub, switcher, all-academy scopes) is hidden by data, never by per-slug branches.
+- Only published content enters the public output. Draft content is allowed for authoring but must not be referenced by published paths/items.
+- Persistence is local-first: IndexedDB via Dexie for personal data, localStorage only for theme and non-authoritative display mirrors. No backend, account, telemetry, runtime AI, or cloud sync.
+- Review writes are transactional and idempotent. A rating must never be counted twice; a failed transaction must not advance the session or show success.
+- Backups are untrusted input. Validate strictly before writing, replace rather than ambiguous merge, preview before import, and back up the current scope before replacing. Never weaken these paths to make a test pass.
+- Offline readiness is proven by a verified, complete cache. Do not show “ready” after a partial or failed download. Keep the previous complete version until the new one is verified.
+- Updates prompt; they never force a reload in the middle of a session. Preserve session state across activation.
+- Content Markdown must not contain raw executable HTML. Sources must be real and checked; never fabricate citations, DOIs, statistics, or outcomes.
+- Persian UI is native `lang="fa" dir="rtl"`. Use logical CSS properties, local Vazirmatn, Persian digits through `Intl`, and `bdi`/`dir="ltr"` for Latin terms, URLs, IDs, and DOIs. Do not apply letter-spacing to Persian text.
+- Hydrate only real interactions. Keep first-load JS within the documented budget; lazy-load heavy storage/editorial tooling.
+- Dependency and CI changes must keep the lockfile, compatibility notes, and pinned full-SHA GitHub Actions current. Least-privilege workflow permissions are mandatory.
+- Do not commit, push, open a PR, deploy, or publish unless the owner explicitly asks.
 
 ## Commands
 
 ```sh
-bash scripts/check.sh
+pnpm content:validate
+pnpm check
+pnpm lint
+pnpm format:check
+pnpm test
+pnpm test:e2e
+pnpm build
+pnpm audit:bundle
+pnpm audit:perf
 ```
 
-The check validates required files, skill frontmatter and layout, shell syntax, documentation consistency, the CI workflow's pinned action and permissions, and installer/initializer behavior in isolated temporary homes. It must never modify the real `$DSH_HOME` or a real project.
+`pnpm test:e2e` builds and serves the QA site automatically. `pnpm audit:perf` expects a production-style `dist/` (set `AUDIT_BASE`/`BASE_PATH` to match the base path). See the README for the full command table.
 
-To test manually, use a temporary directory and explicit paths. An exported `DSH_HOME` overrides `HOME`, so set it explicitly or unset it; never run an installer test without a temporary `DSH_HOME`.
+## Change discipline
 
-```sh
-tmp="$(mktemp -d)"
-mkdir -p "$tmp/home" "$tmp/project"
-env -u DSH_HOME HOME="$tmp/home" DSH_HOME="$tmp/dsh" bash scripts/install.sh --dry-run
-env -u DSH_HOME HOME="$tmp/home" DSH_HOME="$tmp/dsh" bash scripts/install.sh
-bash scripts/init-project.sh "$tmp/project"
-```
-
-## Compatibility
-
-- Loader and provider paths tested against DSH `0.2.1-rc.2` and `0.2.2-rc.5` on Linux. DSH is a developer preview, so re-check instructions and skill discovery before claiming support for another version.
-- When a DSH capability or path changes, update [docs/DSH-CAPABILITY-MAP.md](docs/DSH-CAPABILITY-MAP.md) with evidence and a confidence status. Do not document an unverified feature as supported.
-- Keep GitHub Actions pinned to full commit SHAs and least-privilege permissions.
+- Keep one primary writer for the working tree. Delegate only independent research, isolated content batches, or fresh-context review.
+- Prefer a tested domain function over component-local policy. Add a realistic negative test for storage, import/reset, offline, and content contracts.
+- Verify each vertical slice before moving on; do not use simulated metrics, placeholders, or dead controls as completion evidence.
+- Preserve unrelated user changes. Update docs and inventories when content or contracts change.

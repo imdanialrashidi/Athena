@@ -1,0 +1,64 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+
+<button
+  type="button"
+  class:list={['theme-toggle', 'icon-btn', { compact }]}
+  data-theme-toggle
+  aria-label="تغییر به حالت تاریک"
+  title="تغییر به حالت تاریک"
+>
+  <span class="icon icon-sun" aria-hidden="true">
+    <Icon name="sun" size={19} />
+  </span>
+  <span class="icon icon-moon" aria-hidden="true">
+    <Icon name="moon" size={18} />
+  </span>
+  {!compact && (
+    <span class="theme-label">
+      <span class="label-dark">حالت تاریک</span>
+      <span class="label-light">حالت روشن</span>
+    </span>
+  )}
+</button>
+
+<style>
+  .theme-toggle {
+    gap: 0.35rem;
+    inline-size: auto;
+    padding-inline: 0.55rem;
+    color: var(--muted);
+  }
+  .theme-toggle.compact {
+    inline-size: 44px;
+    padding: 0;
+  }
+  .icon {
+    display: none;
+  }
+  /* The icon and the label name the mode the button switches to, not the
+     current one: in light mode it offers the dark mode. */
+  :global([data-theme='light']) .icon-moon,
+  :global([data-theme='dark']) .icon-sun {
+    display: inline-flex;
+  }
+  .theme-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .label-dark,
+  .label-light {
+    display: none;
+  }
+  :global([data-theme='light']) .label-dark,
+  :global([data-theme='dark']) .label-light {
+    display: inline;
+  }
+</style>

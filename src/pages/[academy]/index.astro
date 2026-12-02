@@ -1,0 +1,342 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Icon from '../../components/ui/Icon.astro';
+import TodayStatus from '../../islands/TodayStatus';
+import { loadAcademyContent } from '../../engine/content/repository';
+import { buildContentGraph } from '../../engine/content/graph';
+import { getPublicAcademies, requireAcademy } from '../../engine/content/academy-registry';
+import { academyUrl } from '../../lib/url';
+import { progressReflection } from '../../lib/content-url';
+import { fa, minutesFa } from '../../lib/format';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const graph = buildContentGraph(content);
+const featuredPath =
+  graph.get('path', { id: academy.learning.featuredPathId }) ?? graph.list('path')[0];
+const pathConcepts = featuredPath ? graph.conceptsForPath(featuredPath) : [];
+const firstConcept = pathConcepts[0];
+const firstCategory = firstConcept ? graph.categoryOfConcept(firstConcept.data.id) : undefined;
+const plan = [
+  {
+    key: 'review',
+    label: 'مرور',
+    minutes: academy.learning.reviewMinutes,
+    text: 'کارت‌های موعددار را پیش از دیدن پاسخ، از حافظه بازیابی کن.',
+    href: academyUrl(academy.slug, 'review'),
+    cta: 'شروع مرور'
+  },
+  {
+    key: 'lesson',
+    label: 'درس',
+    minutes: academy.learning.lessonMinutes,
+    text: firstConcept
+      ? `یک مفهوم را دقیق بخوان: ${firstConcept.data.title}.`
+      : 'یک مفهوم تازه را از کتابخانه انتخاب کن.',
+    href: firstConcept
+      ? academyUrl(academy.slug, `learn/concept/${firstConcept.data.slug}`)
+      : academyUrl(academy.slug, 'learn'),
+    cta: 'خواندن درس'
+  },
+  {
+    key: 'practice',
+    label: 'کاربرد',
+    minutes: academy.learning.practiceMinutes,
+    text: 'با یک موقعیت واقعی روبه‌رو شو و پاسخت را با معیارها بسنج.',
+    href: academyUrl(academy.slug, 'practice'),
+    cta: 'تمرین کن'
+  },
+  ...(academy.features.journal
+    ? [
+        {
+          key: 'reflection',
+          label: 'بازنگری',
+          minutes: academy.learning.reflectionMinutes,
+          text: 'یک جمله بنویس: دفعهٔ بعد چه کاری را متفاوت انجام می‌دهم؟',
+          href: progressReflection(academy.slug),
+          cta: 'ثبت بازنگری'
+        }
+      ]
+    : [])
+];
+---
+
+<AcademyDocument
+  academy={academy}
+  section="today"
+  title="امروز"
+  description={`${academy.copy.todayLead} ${academy.name}`}
+>
+  <div class="today">
+    <header class="today-head">
+      <p class="eyebrow">امروز · {minutesFa(academy.learning.dailyMinutes)}</p>
+      <h1>{academy.copy.todayHeadline}</h1>
+      <p class="lede">{academy.copy.todayLead}</p>
+      <div class="today-actions">
+        <a class="btn btn-primary btn-lg" href={academyUrl(academy.slug, 'review')}>
+          <Icon name="play" size={17} />
+          شروع مرور امروز
+        </a>
+        <span class="small muted">حدود {fa(academy.learning.reviewMinutes)} دقیقه · قابل توقف</span>
+      </div>
+    </header>
+
+    <section class="daily-plan" aria-labelledby="daily-plan-title">
+      <div class="section-label">
+        <h2 id="daily-plan-title">برنامهٔ امروز</h2>
+        <TodayStatus
+          client:idle
+          academyId={academy.id}
+          cardIds={content.cards.map((card) => card.id)}
+          reviewUrl={academyUrl(academy.slug, 'review')}
+        />
+      </div>
+      <ol class="plan-list">
+        {plan.map((step, index) => (
+          <li>
+            <a class="plan-step" href={step.href}>
+              <span class="plan-index marker-number">{String(index + 1).padStart(2, '0')}</span>
+              <span class="plan-body">
+                <span class="plan-top">
+                  <span class="plan-label">{step.label}</span>
+                  <span class="plan-time">{minutesFa(step.minutes)}</span>
+                </span>
+                <span class="plan-text">{step.text}</span>
+              </span>
+              <span class="plan-cta">
+                {step.cta}
+                <Icon name="arrow-left" size={15} />
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {featuredPath && (
+      <section class="path-continue" aria-labelledby="path-title">
+        <div class="path-head">
+          <div>
+            <p class="eyebrow">ادامهٔ مسیر</p>
+            <h2 id="path-title">{featuredPath.title}</h2>
+            <p class="path-description">{featuredPath.description}</p>
+          </div>
+          <a
+            class="btn btn-secondary"
+            href={academyUrl(academy.slug, `learn/path/${featuredPath.slug}`)}
+          >
+            دیدن مسیر
+            <Icon name="arrow-left" size={16} />
+          </a>
+        </div>
+        <ol class="path-steps">
+          {pathConcepts.slice(0, 4).map((concept, index) => (
+            <li>
+              <a
+                class="path-step"
+                href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}
+              >
+                <span class="path-step-index marker-number">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span class="path-step-title">{concept.data.title}</span>
+                <span class="path-step-meta">{minutesFa(concept.data.estimatedMinutes)}</span>
+                <Icon name="arrow-left" size={15} />
+              </a>
+            </li>
+          ))}
+        </ol>
+        {firstCategory && (
+          <p class="path-footnote">
+            این مسیر از دستهٔ «{firstCategory.title}» شروع می‌شود و با تمرین همین دسته ادامه پیدا
+            می‌کند.
+          </p>
+        )}
+      </section>
+    )}
+  </div>
+</AcademyDocument>
+
+<style>
+  .today {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .today-head {
+    padding-block-end: 1.6rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .today h1 {
+    max-inline-size: 22ch;
+    margin-block: 0.2rem 0.8rem;
+    font-size: clamp(1.75rem, 3vw, 2.2rem);
+  }
+  .today-head .lede {
+    max-inline-size: 58ch;
+  }
+  .today-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-block-start: 1.4rem;
+  }
+
+  .section-label {
+    align-items: center;
+  }
+
+  .plan-list {
+    list-style: none;
+    margin-block-start: 0.25rem;
+  }
+  .plan-list li {
+    border-block-end: 1px solid var(--border);
+  }
+  .plan-step {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    gap: 0.9rem;
+    align-items: start;
+    min-block-size: 82px;
+    padding-block: 0.95rem;
+    color: var(--text);
+    transition: background-color 160ms var(--ease-out);
+  }
+  .plan-step:hover {
+    background: var(--accent-wash);
+  }
+  .plan-step:hover .plan-cta {
+    color: var(--accent);
+  }
+  .plan-index {
+    padding-block-start: 0.2rem;
+  }
+  .plan-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .plan-top {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  .plan-label {
+    font-size: var(--text-dense);
+    font-weight: var(--weight-semibold);
+  }
+  .plan-time {
+    color: var(--faint);
+    font-size: var(--text-small);
+  }
+  .plan-text {
+    color: var(--muted);
+    font-size: var(--text-small);
+    line-height: 1.8;
+  }
+  .plan-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-block-size: 40px;
+    color: var(--faint);
+    font-size: var(--text-small);
+    white-space: nowrap;
+    transition: color 160ms var(--ease-out);
+  }
+
+  .path-continue {
+    padding-block-start: 0.25rem;
+  }
+  .path-head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block-end: 1rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .path-head h2 {
+    margin-block: 0.15rem 0.3rem;
+    font-size: 1.15rem;
+  }
+  .path-description {
+    max-inline-size: 60ch;
+    color: var(--muted);
+    font-size: var(--text-small);
+    line-height: 1.85;
+  }
+  .path-steps {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+  .path-step {
+    display: grid;
+    grid-template-columns: 1.6rem minmax(0, 1fr) auto 1rem;
+    align-items: center;
+    gap: 0.5rem;
+    min-block-size: 48px;
+    border-block-end: 1px solid var(--border);
+    color: var(--text);
+    font-size: var(--text-ui);
+  }
+  .path-step:hover {
+    color: var(--accent);
+  }
+  .path-step-meta {
+    color: var(--faint);
+    font-size: var(--text-small);
+  }
+  .path-footnote {
+    margin-block-start: 0.9rem;
+    color: var(--faint);
+    font-size: var(--text-small);
+    line-height: 1.8;
+  }
+
+  @media (max-width: 900px) {
+    .path-head {
+      flex-direction: column;
+      align-items: start;
+      gap: 0.9rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .today h1 {
+      font-size: 1.6rem;
+    }
+    .plan-step {
+      grid-template-columns: 1.5rem minmax(0, 1fr);
+      min-block-size: 0;
+      padding-block: 0.85rem;
+    }
+    .plan-cta {
+      display: none;
+    }
+    .path-steps {
+      grid-template-columns: 1fr;
+    }
+    .today-actions .btn {
+      inline-size: 100%;
+    }
+  }
+
+  /* Below this width the due-count line no longer fits beside the heading. */
+  @media (max-width: 380px) {
+    .section-label {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.45rem;
+    }
+  }
+</style>

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "broken.exercise.one",
+    "type": "single-choice",
+    "conceptIds": ["broken.concept.two"],
+    "skillIds": ["broken.skill.one"],
+    "difficulty": "beginner",
+    "status": "published",
+    "holdout": false,
+    "prompt": "کدام گزینه درست است؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الف"
+      },
+      {
+        "id": "b",
+        "text": "ب"
+      }
+    ],
+    "correctOptionId": "missing",
+    "explanation": "این توضیح کافی است اما پاسخ صحیح وجود ندارد."
+  },
+  {
+    "id": "broken.exercise.two",
+    "type": "not-a-real-type",
+    "conceptIds": ["broken.concept.one"],
+    "skillIds": ["broken.skill.one"],
+    "difficulty": "beginner",
+    "status": "published",
+    "prompt": "نوع نامعتبر"
+  }
+]

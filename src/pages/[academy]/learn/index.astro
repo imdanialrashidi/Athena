@@ -1,0 +1,467 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import ConceptRow from '@/components/editorial/ConceptRow.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { academyUrl } from '@/lib/url';
+import { fa, minutesFa } from '@/lib/format';
+import { difficultyLabels } from '@/lib/labels';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const graph = buildContentGraph(content);
+const conceptsByCategory = content.categories.map((category) => ({
+  category,
+  concepts: graph.conceptsForCategory(category.id)
+}));
+const totalMinutes = content.concepts.reduce(
+  (sum, concept) => sum + concept.data.estimatedMinutes,
+  0
+);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="library"
+  title={academy.labels.library ?? 'کتابخانه'}
+  description={`${content.concepts.length} مفهوم در ${academy.titleFa}، ${academy.tagline}`}
+>
+  <PageHeader
+    eyebrow="کتابخانهٔ آکادمی"
+    title={academy.labels.library ?? 'کتابخانه'}
+    lead="مفهوم‌ها را به ترتیب مسیر بخوان، یا آزادانه دنبال چیزی برو که الان به آن نیاز داری. هر درس با تمرین و مرور به هم وصل است."
+  >
+    <div slot="actions">
+      <a class="btn btn-primary btn-sm" href={academyUrl(academy.slug, 'practice')}>
+        تمرین آمیخته
+        <Icon name="arrow-left" size={15} />
+      </a>
+    </div>
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.concepts.length)} مفهوم</span>
+      <span class="dot-sep">{fa(content.categories.length)} دسته</span>
+      <span class="dot-sep">{fa(content.paths.length)} مسیر</span>
+      <span class="dot-sep">حدود {minutesFa(totalMinutes)} مطالعهٔ مستقیم</span>
+    </div>
+  </PageHeader>
+
+  {content.paths.length > 0 && (
+    <section class="path-section" aria-labelledby="paths-title">
+      <div class="section-label">
+        <h2 id="paths-title">مسیرهای پیشنهادی</h2>
+      </div>
+      <ul class="path-list">
+        {content.paths.map((path) => {
+          const firstId = path.conceptIds[0];
+          const first = firstId ? graph.get('concept', { id: firstId }) : undefined;
+          const prerequisiteId = path.prerequisitePathIds?.[0];
+          const prerequisite = prerequisiteId
+            ? graph.get('path', { id: prerequisiteId })
+            : undefined;
+          return (
+            <li class="path-row">
+              <div class="path-copy">
+                <p class="path-eyebrow">
+                  {fa(path.conceptIds.length)} گام · حدود {minutesFa(path.estimatedMinutes)}
+                  {prerequisite && <span class="path-prereq">پس از «{prerequisite.title}»</span>}
+                </p>
+                <h3>{path.title}</h3>
+                <p class="path-desc">{path.description}</p>
+                <ul class="path-objectives">
+                  {path.objectives.slice(0, 2).map((objective) => (
+                    <li>{objective}</li>
+                  ))}
+                </ul>
+              </div>
+              <div class="path-actions">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href={academyUrl(academy.slug, `learn/path/${path.slug}`)}
+                >
+                  دیدن مسیر
+                  <Icon name="arrow-left" size={15} />
+                </a>
+                {first && (
+                  <a
+                    class="link-arrow small"
+                    href={academyUrl(academy.slug, `learn/concept/${first.data.slug}`)}
+                  >
+                    شروع از درس اول
+                    <Icon name="arrow-left" size={14} />
+                  </a>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  )}
+
+  <section data-library class="library" aria-labelledby="library-title">
+    <div class="section-label library-heading">
+      <h2 id="library-title">همهٔ مفاهیم</h2>
+    </div>
+
+    <div class="library-toolbar">
+      <div class="search-field">
+        <Icon name="search" size={16} />
+        <input
+          type="search"
+          data-library-search
+          placeholder="جست‌وجو در عنوان یا هدف…"
+          aria-label="جست‌وجو در کتابخانه"
+          autocomplete="off"
+        />
+      </div>
+      <div class="library-tools">
+        <div class="sort-field">
+          <label for="library-sort">ترتیب</label>
+          <select id="library-sort" class="select" data-library-sort>
+            <option value="default">مسیر پیشنهادی</option>
+            <option value="time">کمترین زمان</option>
+            <option value="priority">اولویت</option>
+            <option value="title">عنوان</option>
+          </select>
+        </div>
+        <a class="link-arrow small" href={academyUrl(academy.slug, 'search')}>
+          جست‌وجوی کامل
+          <Icon name="arrow-left" size={14} />
+        </a>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group" role="group" aria-label="سطح">
+        <button type="button" class="chip" data-filter-level="all" aria-pressed="true">
+          همه
+        </button>
+        {Object.entries(difficultyLabels).map(([value, label]) => (
+          <button type="button" class="chip" data-filter-level={value} aria-pressed="false">
+            {label}
+          </button>
+        ))}
+      </div>
+      <div class="filter-summary">
+        <span aria-live="polite">
+          <strong data-visible-count>{fa(content.concepts.length)}</strong> مفهوم
+        </span>
+        <button type="button" class="link-button" data-filter-reset data-reset-inline hidden>
+          پاک کردن فیلترها
+        </button>
+      </div>
+    </div>
+
+    <div class="category-stack">
+      {conceptsByCategory.map(({ category, concepts }) => (
+        <section
+          class="category-section"
+          data-category-section
+          aria-labelledby={`category-${category.id}`}
+        >
+          <div class="category-head">
+            <div>
+              <h3 id={`category-${category.id}`} class="category-title">
+                <a href={academyUrl(academy.slug, `learn/category/${category.slug}`)}>
+                  {category.title}
+                </a>
+              </h3>
+              <p>{category.description}</p>
+            </div>
+            <span class="category-count">{fa(concepts.length)} مفهوم</span>
+          </div>
+          <ul class="concept-list" data-concept-list>
+            {concepts.map((concept, index) => (
+              <ConceptRow
+                concept={concept.data}
+                href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}
+                index={index}
+              />
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <div class="empty-state" data-library-empty hidden>
+      <span class="empty-icon">
+        <Icon name="search" size={18} />
+      </span>
+      <h3>با این فیلترها چیزی پیدا نشد.</h3>
+      <p>
+        سطح یا اولویت را تغییر بده، یا عبارت کوتاه‌تری بنویس. فیلترها فقط نمایش را محدود می‌کنند.
+      </p>
+      <button type="button" class="btn btn-secondary btn-sm" data-filter-reset>
+        نمایش همهٔ مفاهیم
+      </button>
+    </div>
+  </section>
+</AcademyDocument>
+
+<script>
+  import '@/scripts/library-filter';
+</script>
+
+<style>
+  .path-section {
+    margin-block-end: 2.8rem;
+  }
+  .path-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .path-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1.5rem;
+    align-items: center;
+    padding-block: 1.2rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .path-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .path-eyebrow {
+    color: var(--faint);
+    font-size: 0.8125rem;
+  }
+  .path-prereq {
+    margin-inline-start: 0.7rem;
+    color: var(--muted);
+  }
+  .path-row h3 {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+  .path-desc {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.8;
+    max-inline-size: 62ch;
+  }
+  .path-objectives {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.1rem;
+    list-style: none;
+    margin-block-start: 0.25rem;
+  }
+  .path-objectives li {
+    color: var(--faint);
+    font-size: 0.8125rem;
+  }
+  .path-objectives li::before {
+    content: '·';
+    margin-inline-end: 0.4rem;
+    color: var(--accent);
+  }
+  .path-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+  }
+
+  .library-heading {
+    margin-block-end: 0.9rem;
+  }
+  .library-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    padding-block-end: 0.8rem;
+  }
+  .library-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1rem;
+  }
+  .search-field {
+    flex: 1;
+    min-inline-size: 220px;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-block-size: 44px;
+    padding-inline: 0.8rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--muted);
+  }
+  .search-field:focus-within {
+    border-color: var(--accent);
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 1px;
+  }
+  .search-field input {
+    flex: 1;
+    min-inline-size: 0;
+    min-block-size: 40px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 0.9375rem;
+  }
+  .search-field input::placeholder {
+    color: var(--faint);
+  }
+  .sort-field {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+  .sort-field .select {
+    min-inline-size: 140px;
+    min-block-size: 44px;
+    padding-block: 0.3rem;
+    font-size: 0.875rem;
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.4rem;
+    padding-block: 0.55rem;
+    border-block: 1px solid var(--border);
+  }
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .filter-label {
+    color: var(--faint);
+    font-size: 0.75rem;
+    margin-inline-end: 0.15rem;
+  }
+  .filter-group .chip {
+    font-size: 0.8125rem;
+  }
+  .filter-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.9rem;
+    color: var(--faint);
+    font-size: var(--text-small);
+  }
+  .filter-summary strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+  .link-button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--accent);
+    font-size: var(--text-small);
+    min-block-size: 32px;
+  }
+  .link-button[hidden] {
+    display: none;
+  }
+  .link-button:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .category-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+  }
+  .category-section[hidden] {
+    display: none;
+  }
+  .category-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block-end: 0.35rem;
+  }
+  .category-title {
+    font-size: 1.08rem;
+    line-height: 1.6;
+  }
+  .category-title a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+  }
+  .category-title a:hover {
+    color: var(--accent);
+  }
+  .category-head p {
+    margin-block-start: 0.15rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.75;
+    max-inline-size: 62ch;
+  }
+  .category-count {
+    flex: none;
+    color: var(--faint);
+    font-size: 0.75rem;
+    padding-block-start: 0.25rem;
+  }
+  .concept-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .empty-state {
+    margin-block-start: 1.5rem;
+  }
+
+  @media (max-width: 720px) {
+    .path-row {
+      grid-template-columns: 1fr;
+      gap: 0.8rem;
+    }
+    .path-actions {
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+    .path-objectives {
+      display: none;
+    }
+    .library-tools {
+      inline-size: 100%;
+      justify-content: space-between;
+    }
+    .sort-field .select {
+      flex: 1;
+    }
+    .filter-bar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .filter-group {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      padding-block-end: 2px;
+      flex-wrap: nowrap;
+    }
+    .filter-group .chip {
+      flex: none;
+    }
+  }
+</style>

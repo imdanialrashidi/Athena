@@ -1,0 +1,98 @@
+---
+import '../styles/global.css';
+import arabicFont from '../assets/fonts/vazirmatn-arabic-wght-normal.woff2?url';
+import latinFont from '../assets/fonts/vazirmatn-latin-wght-normal.woff2?url';
+import type { AcademyDefinition } from '../schemas/academy';
+import { withBase } from '../lib/url';
+
+interface Props {
+  title: string;
+  description?: string;
+  academy?: AcademyDefinition;
+  accent?: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+}
+
+const {
+  title,
+  description = 'آتنا یک موتور یادگیری محلی و آکادمی‌محور است: مطالعه، مرور فاصله‌دار، تمرین کاربردی و پیشرفت واقعی، بدون حساب کاربری.',
+  academy,
+  accent = academy?.theme.preset ?? 'neutral',
+  noindex = false,
+  ogType = 'website'
+} = Astro.props;
+
+const fullTitle = academy ? `${title} · ${academy.name}` : title;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://example.invalid').toString();
+const brandIcon = withBase('brand/athena.svg');
+const buildStamp = process.env.ATHENA_BUILD_STAMP ?? 'local';
+---
+
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light" data-accent={accent}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="athena-build" content={buildStamp} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f6f2" />
+    <meta name="color-scheme" content="light dark" />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={brandIcon} />
+    <link rel="manifest" href={withBase('manifest.webmanifest')} />
+    <link rel="apple-touch-icon" href={withBase('icons/apple-touch-icon.png')} />
+    <link rel="preload" href={arabicFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:site_name" content="Athena" />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <script is:inline>
+      (() => {
+        try {
+          const stored = localStorage.getItem('athena:theme');
+          const dark =
+            stored === 'dark' ||
+            (stored !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          const meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', dark ? '#0f1013' : '#f7f6f2');
+        } catch {
+          /* Private modes can deny storage; the light theme remains usable. */
+        }
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      پرش به محتوای اصلی
+    </a>
+    <slot />
+    <div class="app-update" data-pwa-update hidden role="status" aria-live="polite">
+      <div class="app-update-copy">
+        <strong>نسخهٔ تازهٔ آتنا آماده است.</strong>
+        <span>پیشرفت جلسه ذخیره شده است؛ هر وقت خواستی به‌روزرسانی کن.</span>
+      </div>
+      <div class="app-update-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-pwa-refresh>
+          به‌روزرسانی
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" data-pwa-dismiss>
+          بعداً
+        </button>
+      </div>
+    </div>
+    <script>
+      import '../scripts/base';
+      import '../scripts/pwa';
+    </script>
+  </body>
+</html>

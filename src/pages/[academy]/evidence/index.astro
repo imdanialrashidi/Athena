@@ -1,0 +1,261 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { academyUrl } from '@/lib/url';
+import { fa, formatDateLong, yearFa } from '@/lib/format';
+import { evidenceTypeLabels } from '@/lib/labels';
+
+export function getStaticPaths() {
+  return getPublicAcademies()
+    .filter((academy) => academy.features.evidence)
+    .map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const types = [...new Set(content.evidence.map((item) => item.data.type))];
+---
+
+<AcademyDocument
+  academy={academy}
+  section="evidence"
+  title={academy.labels.evidence ?? 'منابع'}
+  description={`منابع و شواهد ${academy.name}: ادعا، محدودیت و تاریخ بررسی.`}
+>
+  <PageHeader
+    eyebrow="کتابخانهٔ شواهد"
+    title={academy.labels.evidence ?? 'منابع و شواهد'}
+    lead="هر منبع با ادعایی که پشتیبانی می‌کند، محدودیت‌هایش و تاریخ بررسی آمده است. وجود یک منبع به معنای درست بودن هر استنباط از آن نیست."
+  >
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.evidence.length)} منبع</span>
+      <span class="dot-sep">یادداشت‌های داخلی برای مطالعهٔ آفلاین</span>
+    </div>
+  </PageHeader>
+
+  <div data-list-filter class="evidence-filter">
+    <div class="search-field">
+      <Icon name="search" size={16} />
+      <input
+        type="search"
+        data-filter-search
+        placeholder="جست‌وجو در عنوان، نویسنده یا ادعا…"
+        aria-label="جست‌وجو در منابع"
+        autocomplete="off"
+      />
+    </div>
+    <div class="type-chips" role="group" aria-label="نوع منبع">
+      <button type="button" class="chip" data-filter-value="all" aria-pressed="true">
+        همه
+      </button>
+      {types.map((type) => (
+        <button type="button" class="chip" data-filter-value={type} aria-pressed="false">
+          {evidenceTypeLabels[type]}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  {content.evidence.length === 0 ? (
+    <div class="empty-state">
+      <h3>هنوز منبعی منتشر نشده است.</h3>
+      <p>
+        کتابخانهٔ منابع با بررسی تحریریه تکمیل می‌شود؛ تا آن زمان هیچ منبع ساختگی نمایش داده نمی‌شود.
+      </p>
+    </div>
+  ) : (
+    <ul class="evidence-list">
+      {content.evidence.map((item) => (
+        <li
+          class="evidence-row"
+          data-filter-row
+          data-filter-type={item.data.type}
+          data-search={`${item.data.title} ${item.data.titleEn ?? ''} ${item.data.authors.join(' ')} ${item.data.claim}`}
+        >
+          <a href={academyUrl(academy.slug, `evidence/${item.data.slug}`)} class="evidence-link">
+            <span class="evidence-type">{evidenceTypeLabels[item.data.type]}</span>
+            <span class="evidence-main">
+              <span class="evidence-title">{item.data.title}</span>
+              {item.data.titleEn && (
+                <span class="evidence-title-en en" lang="en">
+                  {item.data.titleEn}
+                </span>
+              )}
+              <span class="evidence-authors">
+                {item.data.authors.join('، ')} · {yearFa(item.data.year)}
+              </span>
+              <span class="evidence-claim">{item.data.claim}</span>
+            </span>
+            <span class="evidence-side">
+              <span class="evidence-checked">بررسی: {formatDateLong(item.data.checkedAt)}</span>
+              <Icon name="arrow-left" size={16} />
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  <div class="empty-state" data-filter-empty hidden>
+    <span class="empty-icon">
+      <Icon name="search" size={18} />
+    </span>
+    <h3>منبعی با این فیلتر پیدا نشد.</h3>
+    <p>نوع منبع را تغییر بده یا عبارت کوتاه‌تری بنویس.</p>
+    <button type="button" class="btn btn-secondary btn-sm" data-filter-reset>
+      نمایش همه
+    </button>
+  </div>
+
+  <p class="evidence-note">
+    منابع خارجی ممکن است بدون اینترنت در دسترس نباشند. خلاصهٔ داخلی هر منبع بخشی از خروجی استاتیک است
+    و آفلاین خوانده می‌شود.
+  </p>
+</AcademyDocument>
+
+<script>
+  import '@/scripts/list-filter';
+</script>
+
+<style>
+  .evidence-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-block-end: 1.2rem;
+  }
+  .search-field {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-block-size: 44px;
+    padding-inline: 0.8rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--muted);
+  }
+  .search-field:focus-within {
+    border-color: var(--accent);
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 1px;
+  }
+  .search-field input {
+    flex: 1;
+    min-inline-size: 0;
+    min-block-size: 40px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 0.9375rem;
+  }
+  .type-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .type-chips .chip {
+    font-size: 0.8125rem;
+  }
+  .evidence-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .evidence-row {
+    border-block-end: 1px solid var(--border);
+  }
+  .evidence-row[hidden] {
+    display: none;
+  }
+  .evidence-link {
+    display: grid;
+    grid-template-columns: 6.4rem minmax(0, 1fr) auto;
+    gap: 1rem;
+    padding-block: 1rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .evidence-link:hover {
+    background: var(--accent-wash);
+  }
+  .evidence-link:hover .evidence-title {
+    color: var(--accent);
+  }
+  .evidence-type {
+    color: var(--faint);
+    font-size: 0.75rem;
+    padding-block-start: 0.2rem;
+  }
+  .evidence-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-inline-size: 0;
+  }
+  .evidence-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.65;
+    transition: color 140ms var(--ease-out);
+  }
+  .evidence-title-en {
+    color: var(--faint);
+    font-family: var(--font-latin);
+    font-size: 0.75rem;
+  }
+  .evidence-authors {
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .evidence-claim {
+    margin-block-start: 0.2rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.8;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .evidence-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.3rem;
+    color: var(--faint);
+  }
+  .evidence-checked {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  .evidence-note {
+    margin-block-start: 1.3rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+    line-height: 1.9;
+    max-inline-size: 72ch;
+  }
+
+  @media (max-width: 760px) {
+    .evidence-link {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.3rem;
+    }
+    .evidence-type {
+      padding-block-start: 0;
+    }
+    .evidence-side {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .evidence-claim {
+      -webkit-line-clamp: 3;
+    }
+  }
+</style>

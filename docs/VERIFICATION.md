@@ -1,0 +1,311 @@
+# Verification evidence
+
+Latest run: **2026-12-02** (Asia/Tehran), mobile and copy pass; the architecture deepening batch and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). No commit, push, PR, deploy, or publish was performed.
+
+This document records what was actually executed and what remains unproven. The policy is in [`QUALITY.md`](QUALITY.md). Sections marked **historical** are retained for the record; where their counts conflict with the 2026-12-02 evidence, the current section above them wins.
+
+## 2026-12-02 mobile and copy pass
+
+A design and copywriting review with a phone-first pass. Nothing was committed,
+pushed, or deployed.
+
+| Area                | Landed change                                                                                                                                                                                                                                                                                                                                                                                                           | Evidence                                                                                       |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Theme control       | The toggle names the mode it switches to (حالت تاریک / حالت روشن) with the matching sun/moon icon, in the sidebar, the mobile More panel, the offline page, and the hub.                                                                                                                                                                                                                                                | Desktop/mobile screenshots; `pnpm test:e2e` theme-persistence test; computed labels inspected. |
+| Settings theme      | The segmented control says روشن / تاریک / سیستم and stays in sync with the header toggle in both directions.                                                                                                                                                                                                                                                                                                            | Header-toggle and settings-toggle interaction check; keyboard/a11y suite.                      |
+| Mobile navigation   | `labels.mobile` shortens long academy labels for the five-column bottom bar (کتابخانه / مرور / تمرین); the More item now marks the current section and its active link.                                                                                                                                                                                                                                                 | 320/390/768 screenshots; no horizontal overflow; active-state inspection.                      |
+| Mobile layout       | Fixed the 320px Today header collision, the clipped concept action row, the narrow mobile page title, and sub-44px targets (chips, TOC links, study tools, source link, review exit, segmented control, breadcrumbs, settings/progress disclosures).                                                                                                                                                                    | 320/390/768 screenshots; target-size audit; 5-width overflow E2E.                              |
+| Copy and formatting | Year labels no longer use a thousands separator; English block titles sit at the RTL start; duplicate breadcrumb crumb removed; due-card wording unified; progress lead no longer claims an IQ score and the concept count uses Persian digits; Today CTA and duration match the review step; library and 404 empty/error copy clarified; command-palette duplicate clear icon removed; keyboard hints hidden on touch. | Page-by-page text review; screenshots; unit/E2E suite.                                         |
+| Command palette     | The close control is a 44px icon button, result badges align in one column, and keyboard hints are desktop-only.                                                                                                                                                                                                                                                                                                        | 390 screenshots; palette Enter/Escape E2E.                                                     |
+
+### Executed commands
+
+| Command                 | Result                                                                                                                                                     |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm content:validate` | passed: 1 academy, 12 concepts, 36 cards, 17 exercises, 3 scenarios, 6 holdout.                                                                            |
+| `pnpm check`            | 126 files, 0 errors, 0 warnings, 8 hints.                                                                                                                  |
+| `pnpm lint`             | clean.                                                                                                                                                     |
+| `pnpm format:check`     | clean.                                                                                                                                                     |
+| `pnpm test`             | 107 tests / 16 files passed.                                                                                                                               |
+| `pnpm test:e2e`         | 65/65 passed (~3.2 min): a11y light/dark across 16 page families, overflow at 320/390/768/1024/1440, journeys, offline, settings, review recovery, update. |
+| `pnpm build:qa`         | 44 pages; 1 offline manifest (142 files, 3.17 MiB); 33 catalog links and 1,745 internal links checked.                                                     |
+| `pnpm audit:visual`     | 140 screenshots at 320/390/768/1024/1440 in light and dark (`artifacts/screenshots/`).                                                                     |
+
+### Residual
+
+- Axe and visual capture ran in emulated Chrome; no real-device or screen-reader pass was repeated in this session.
+- The concept article keeps the wider desktop prose column. The 68ch reading measure documented in `DESIGN.md` was not adopted here; it is a separate editorial decision.
+- Inline text links inside tables and breadcrumbs keep their text box as the target; primary controls and navigation meet 44px.
+- No commit, push, PR, deploy, or publish.
+
+## 2026-12-02 architecture deepening batch
+
+The eight candidates from the architecture review were implemented in the same
+working tree; nothing was committed, pushed, or deployed. The changes are
+contract-level, so `ARCHITECTURE.md` and `GLOSSARY.md` were updated with them.
+
+| Area               | Landed change                                                                                                                                                                                                                                | Evidence                                                                                     |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Session lifecycle  | `advanceSession` and `sessionStage` are pure; storage writers advance inside the transaction; a self-assessed attempt waits for its rating; pending state derives from the attempt, so a reload resumes the rating instead of skipping it.   | `tests/unit/session.test.ts` (15), storage advance-at-rating case, free-response reload E2E. |
+| Content URL        | `src/lib/content-url.ts` owns content paths, query builders, and parsers; catalog JSON emits base-aware URLs; palette/search/bookmarks use the same shape; postbuild verifies 33 catalog URLs.                                               | `tests/unit/content-url.test.ts` (7), palette base-path E2E, build catalog gate.             |
+| Restore plan       | `planRestore` is the only target policy and `applyRestore` the only writer; the Settings island renders the plan and no longer re-derives compatibility.                                                                                     | `tests/integration/backup.test.ts` plan/apply case; settings E2E.                            |
+| Publication policy | `selectPublished` filters published rows, partitions holdout, and reports published rows in disabled features; repository, validator, and inventory counts share it.                                                                         | `tests/unit/publish.test.ts` (4), content validation, inventory.                             |
+| Content graph      | `buildContentGraph` provides by-id/by-slug indexes, relations, and path order; data-only page models drive concept, path, category, evidence, playbook, comparison, and scenario routes; two dead repository helpers were removed.           | `tests/unit/content-graph.test.ts` (6), build, full E2E.                                     |
+| Offline lifecycle  | `src/engine/offline/protocol.ts` owns the record key, cache grammar, marker, and strict manifest reader; `storedDownloadState`/`downloadStatus` derive absent/ready/stale/evicted; the SW and Settings island share it.                      | `tests/unit/offline-manifest.test.ts` (6), 6 offline E2E.                                    |
+| Academy document   | `academyChrome` is the pure nav/label/active/switcher model; `AcademyDocument` replaces the BaseLayout + AppShell pairing on 17 routes; mobile labels now use config labels.                                                                 | Typecheck, build, 17-route migration, mobile-label inspection in `dist/`.                    |
+| Practice runner    | `planPractice`, `needsSelfRating`, and `attemptKey` move selection and attempt policy into `src/engine/practice/session.ts`; review and practice shuffles share `src/engine/seeded.ts`. The eight answer views still own transient UI state. | `tests/unit/practice.test.ts` (6), journey/interactions E2E.                                 |
+
+### Executed commands
+
+| Command         | Result                                                                                                                                          |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm verify`   | **exit 0**; content validation; `astro check` 126 files, 0 errors, 0 warnings, 6 hints; ESLint clean; Prettier clean; **107 tests / 16 files**. |
+| `pnpm build`    | **exit 0**; 43 pages; Pagefind 23 pages; 1 offline manifest (142 files, 3.12 MiB); **33 catalog links** and **1,738 internal links** checked.   |
+| `pnpm test:e2e` | **65/65 passed** (~3.2 min), including the new palette base-path and free-response reload tests.                                                |
+
+### Residual
+
+- The practice-runner renderer protocol is not fully collapsed: the session/selection policy is in the engine, but the eight answer views still carry their own `pending/submitted/error` transients. A follow-up can move that state into one hook without changing storage or session contracts.
+- Lighthouse, visual capture, real-device, and screen-reader runs were not repeated for this batch; the earlier evidence is historical.
+- No commit, push, PR, deploy, or publish was performed.
+
+## 2026-12-02 deferred batch (W1–W15)
+
+All 15 workstreams are **DONE**. W1–W13 and W15 changed source, tests, scripts, or configuration; W14 changed docs only. The commands in the next section were run against the final working tree before the W14 edits. The full E2E suite was run immediately after the final source changes, before this docs-only workstream; it was not re-run during W14. No Lighthouse or visual result is inherited from an earlier build as if it were current.
+
+| ID  | Concrete change                                                                                                                                                                                                                                                                   | Evidence                                                                                                                                         |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| W1  | Offline download verifies each response body against the manifest `bytes` before `cache.put`; a mismatch throws `incomplete` and deletes the staged cache.                                                                                                                        | New `tests/unit/offline-manifest.test.ts` (3 tests); `pnpm test` 70/70.                                                                          |
+| W2  | Service-worker navigation races the network against a 4 s timeout; any HTTP response, including 404/5xx, is returned untouched. Only a rejection/timeout falls back to content caches or the offline page.                                                                        | New offline test “an online 404 passes through instead of showing the offline fallback”; E2E 63/63.                                              |
+| W3  | `cleanupOutdatedCaches()` and `clientsClaim()` are registered at module scope; the `SKIP_WAITING` message listener is retained, so an update still waits for consent.                                                                                                             | Static inspection of `src/sw.ts`; offline/update E2E titles listed below.                                                                        |
+| W4  | `dueNow`/`dueNext24h` count only states whose `cardId` exists in the current academy cards, in both `metrics.ts` and `TodayStatus`; orphan states no longer inflate Today’s due counts.                                                                                           | New orphan-state unit case; “Today reads real due counts from local review states” E2E.                                                          |
+| W5  | `MAX_BACKUP_BYTES` is 20 MiB; preview and import reject an oversized backup before any write; Settings uses the same constant in its copy. Export is not blocked, so the limit is a restore guard.                                                                                | Backup schema/integration boundary tests; 20 MB accepted just under, rejected just over.                                                         |
+| W6  | `?focus=` bypasses `getActiveSession` and starts a free focused session even while a scheduled session is active; no cards for the concept falls back to the scheduled branch.                                                                                                    | “review focus starts a free focused session while a scheduled session is active” E2E.                                                            |
+| W7  | Palette Enter navigates only when the search input has focus; a focused close/result control activates natively. Latin subtitles are wrapped in `bdi`.                                                                                                                            | “palette Enter on the focused close button closes without navigating” E2E; static `bdi` check.                                                   |
+| W8  | Search uses a request-id ref and discards stale responses after every await; a visually hidden `role="status"` line announces loading/result/error, and the library filter count is `aria-live`.                                                                                  | Static inspection of `SearchPage.tsx`/`learn/index.astro`; search E2E still passes; no dedicated race or announcement test.                      |
+| W9  | A failed multistep reflection save renders `role="alert"` next to the continue button and leaves retry enabled.                                                                                                                                                                   | Static inspection of `PracticeRunner.tsx`; multistep E2E happy path; the failed-save path is not separately exercised.                           |
+| W10 | Postbuild fails on zero Pagefind pages or zero offline manifests; public verification derives slugs from manifests; bundle audit covers settings/review/practice and catalog concept/path; perf discovers pages, a free port, and reachability; CI builds at the repository base. | Build, verify 13/13, bundle 6 pages, current Lighthouse medians; CI inspected statically, not executed.                                          |
+| W11 | The activity chart no longer claims `role="img"`; per-day `.sr-only` text remains. Library and category were added to axe and screenshot coverage; a filter test covers count and `aria-pressed`. The capture list is 14 families.                                                | 32 axe tests (16 screens × 2 themes), 5 overflow tests, 1 filter test; screenshots not re-run.                                                   |
+| W12 | `stripBase()` was added to `src/lib/url.ts`; the seven islands use `withBase()`/`academyUrl()` and no longer re-derive `BASE_URL`.                                                                                                                                                | `pnpm check`; E2E runs at the `/athena/` base and covers the changed URLs.                                                                       |
+| W13 | Removed `@fontsource-variable/vazirmatn`, the duplicate `public/fonts` WOFF2 copies (license kept), and the listed dead exports.                                                                                                                                                  | `pnpm install --frozen-lockfile` exit 0; no `/fonts/*.woff2` references in built HTML/CSS; fonts remain hashed under `_astro`; `pnpm build`.     |
+| W14 | README reuse proof; VERIFICATION current counts and workstream record; ATHENA-SCOPE single-academy reconcile; DESIGN typography debt rule; ARCHITECTURE 20 MB limit, empty completed sessions, reconciliation, SW behavior, and first-load budgets; plan status tables.           | This document; targeted Prettier check and consistency grep (below).                                                                             |
+| W15 | Queue tests pin exact due and round-robin order; FSRS tests pin the serialized `dueAt` and rating/preview parity; storage tests cover cursor conflicts and missing sessions; backup tests cover collisions for each guarded key type and a cross-academy attempt.                 | `tests/unit/queue.test.ts` (8), `tests/unit/fsrs.test.ts` (5), `tests/integration/storage.test.ts` (9), `tests/integration/backup.test.ts` (13). |
+
+### Executed commands and results (2026-12-02)
+
+| Command                                            | Result                                                                                                                                                            |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm test`                                        | **exit 0**; **70 tests / 12 files passed** in 3.06 s.                                                                                                             |
+| `pnpm content:validate`                            | **exit 0**; Logos 3/12/36/17+6/3/2/4/2/4/3 (one public academy).                                                                                                  |
+| `pnpm check`                                       | **exit 0**; 113 files, **0 errors, 0 warnings, 6 hints** (deprecation suggestions, not errors).                                                                   |
+| `pnpm lint`                                        | **exit 0**.                                                                                                                                                       |
+| `pnpm format:check`                                | **exit 0**; all matched files use the Prettier style.                                                                                                             |
+| `BASE_PATH=/ pnpm build`                           | **exit 0**; **43 pages**; Pagefind **23 pages**; **1 offline manifest** (142 files, **3.11 MiB**, hash `dd1fed0a44e5c5a0`); **1,736 internal links** checked.     |
+| `BASE_PATH=/ node scripts/verify-public-build.mjs` | **exit 0**; **13/13 checks passed**.                                                                                                                              |
+| `BASE_PATH=/ node scripts/audit-bundle.mjs`        | **exit 0**; 6 pages under budget: Today 15.0 KiB, settings 82.1/90, review 67.0/75, practice 57.4/65, first concept 16.3/40, first path 15.5/40 (KiB gzip).       |
+| `AUDIT_BASE=/ node scripts/audit-performance.mjs`  | **exit 0**; Today **100** / LCP **1.35 s** / CLS **0.000** / TBT **0 ms**; concept **99** / LCP **1.65 s** / CLS **0.000** / TBT **0 ms** (3-run mobile medians). |
+| `pnpm test:e2e`                                    | **63/63 passed** (7 files). Run immediately after the final source changes and before the W14 docs edit; not re-run during W14.                                   |
+| `pnpm exec playwright test --list`                 | 63 tests in 7 files (W14 composition check; no tests executed).                                                                                                   |
+| `pnpm install --frozen-lockfile`                   | **exit 0**; lockfile up to date (supplementary W13 check).                                                                                                        |
+
+**W14 docs checks.** `pnpm exec prettier --write` followed by `pnpm exec prettier --check` on the seven edited files → **exit 0**. The required consistency grep for the superseded counts and the removed academy name has no matches for the removed count strings; the remaining hits are intentional: the historical 170-screenshot record, the historical removed-academy editorial notes, and the labeled future/example mentions in `ATHENA-SCOPE.md`.
+
+`pnpm audit:visual` was **not run** in this batch. `scripts/capture-screenshots.ts` now lists 14 screen families (today, library, category, concept, review, practice, progress, settings, search, evidence index, source detail, playbook index, comparison, path — 140 images at 5 widths × 2 themes); none were captured or inspected in W14.
+
+## Verdict
+
+| Area                                                      | Status                                      | Basis                                                                                                                                                                                                                       |
+| --------------------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A1 Engine reuse + public isolation                        | **passed**                                  | Glob registry; synthetic `beta` academy in the Vitest storage/backup suites; public-build script 13/13 and exactly one public manifest.                                                                                     |
+| A2 Premium RTL/accessibility                              | **passed with recorded visual residual**    | 32 axe tests across 16 screens in both themes with 0 violations; 5 overflow tests (16 pages at 320/390/768/1024/1440); keyboard/focus E2E. Visual audit was not re-run this batch; the 2026-12-01 record is retained below. |
+| A3 Learning engine/journeys                               | **passed**                                  | **70** unit/integration tests (12 files); **63** Playwright tests; real Logos content.                                                                                                                                      |
+| A4 Content/sources/minimums                               | **passed with recorded editorial minors**   | Validator inventory; independent round-1 review + round-2 re-audit (all blockers/majors resolved); source audit not re-run in W14 (content unchanged).                                                                      |
+| A5 Data integrity                                         | **passed**                                  | Transactions, idempotency, migration, backup roundtrip, invalid-input rejection, 20 MB boundary, rollback, synthetic-academy isolation.                                                                                     |
+| A6 Static/offline/update/search                           | **passed**                                  | Public build at `/`; Pagefind 23 pages; E2E builds and serves the QA site at `/athena/`; offline/failed-download/404/old-version/update tests.                                                                              |
+| A7 Release quality/performance/docs                       | **passed with residual environment limits** | Check/lint/format/tests/build; current 3-run Lighthouse medians; 6-page JS budget; pinned CI/Pages workflows inspected statically; docs reconciled. Pages deployment remains unexecuted.                                    |
+| Independent technical review                              | **passed after changes (historical)**       | The 2026-12-01 two-round review found blockers/majors, which were repaired; it predates W1–W15 and does not re-review them.                                                                                                 |
+| Field INP / real device / screen reader / live deployment | **unproven / unexecuted**                   | No field traffic, real-device, screen-reader, or deployment run.                                                                                                                                                            |
+
+A required criterion is not claimed passed unless the evidence above executed successfully. Residual limitations are explicit.
+
+## Content
+
+- `pnpm content:validate` → **exit 0**. Inventory: Logos 3/12/36/17+6/3/2/4/2/4/3 (one public academy; Midas and the Aletheia QA fixture were removed).
+- 12 concepts, 36 cards, 17 regular exercises, 6 holdout items, 3 scenarios, 2 paths, 4 evidence entries, 2 comparisons, 4 playbooks, 3 challenges; 96 unique content IDs; 0 broken references.
+- Public build contains only Logos; `scripts/verify-public-build.mjs` confirms no retired-academy catalog entries, no `design/` route, exactly one offline manifest, base-aware root HTML, and PWA Persian/RTL/scope checks.
+- `pnpm audit:sources` covers the 4 shipped sources (SEP Argument, SEP Fallacies, Bradford Hill 1965, Tversky & Kahneman 1974); DOI records match Crossref metadata, and publisher 403s are recorded as access limitations. It was not re-run for this docs batch; the content is unchanged. Details and metadata are in [`CONTENT-INVENTORY.md`](CONTENT-INVENTORY.md).
+- **Historical editorial review (2026-12-01, before the Midas removal):** read all 191 Logos/Midas entities that existed at the time (190 at round 1). Round 1: 2 blockers, 4 major, 3 minor. Repairs: distinct compliance scenario replacing a duplicate; three comparison/exercise alignments; 56 redundant Midas ZWNJs removed; narrator voice normalized; source labels/provenance made explicit; three holdout items and four cards rewritten; six Persian defects fixed; Socratic exercise added; source metadata fixed. Round 2 re-audit: **all blockers and majors resolved**, validation 191 IDs / 520 refs / 0 broken. Residual minors: some holdout items still easier than ideal; 25/36 Midas cards lacked optional `sourceIds`; some background sources are broader than direct support; no native-human second proof; two publisher full texts not read. The Midas-specific rows are historical; the Logos findings still describe the shipped content.
+- Actual inventory and review record: [`CONTENT-INVENTORY.md`](CONTENT-INVENTORY.md).
+
+## Unit and integration
+
+`pnpm test` → **exit 0**: **70 tests / 12 files passed** (3.06 s).
+
+Covered: deterministic FSRS intervals/rating states and the W15 serialized-date/rating-preview parity; exact queue due order and round-robin order; grading and deterministic option order; normalization (Persian/Arabic/ZWNJ/digits); backup schema rejection, the 20 MB preview/import boundary, and collision checks per guarded key type; Dexie transactional writes, duplicate idempotency, stale cursor conflicts, missing sessions, and cross-academy attempts; migration v1→v2; backup roundtrip/rejection/injected-failure rollback; offline manifest byte mismatch and staged-cache cleanup; orphan due-state filtering; session reconciliation; and negative content-validation fixtures. The integration suite uses a temporary/synthetic invalid content root; no production content is mutated.
+
+## Browser / E2E
+
+`pnpm test:e2e` → **exit 0**: **63 tests passed** in 7 files (one worker, Chrome channel). This run happened immediately after the final source changes, before W14; it was not repeated during the docs edit. `pnpm exec playwright test --list` confirms the same 63-test composition.
+
+Composition: 38 accessibility tests (32 axe + 5 responsive overflow + 1 library filter), 9 interaction tests, 7 journey tests, 6 offline tests, 1 review-recovery test, 1 settings test, and 1 update test.
+
+Included:
+
+- Hub → Today → concept → review reveal → rating → refresh resume; objective and free-response practice; scenario multi-step flow; real progress sample sizes; search normalization + local fallback label.
+- Command palette keyboard/focus return; theme persistence; challenge status/reflection persistence.
+- W4 Today due counts from real review states; W6 focused review with an active scheduled session; W7 palette Enter on the focused close button; W11 library filter count and `aria-pressed`; path progress at an academy-qualified URL.
+- Settings: update learning limits, export, reset, valid restore, note/bookmark restore, invalid import rejection.
+- Reuse isolation is no longer a browser test: the synthetic `beta` academy in the Vitest storage/backup suites proves that reviews, notes, preferences, and crafted backup keys never cross between academies.
+- Offline: successful per-academy download; offline navigation; Persian fallback for an undownloaded academy; failed first download never says ready; failed update retains the previous complete cache/record; W2 online 404 passthrough.
+- Update: new service worker waits; banner appears; active review session survives explicit update/reload; event count remains 1.
+- Axe: 16 key screens × light/dark (32 tests) with zero violations; 5 viewport overflow tests at 320/390/768/1024/1440 covering all 16 pages.
+
+## Accessibility
+
+- Axe via @axe-core/playwright 4.14.1 (WCAG 2.2 A/AA tags) on 16 screens (Today, library, category, concept, review, practice, progress, settings, search, evidence index/detail, playbook index/detail, comparison, challenges, scenario) in both themes: **0 violations** (the suite asserts none, not only serious/critical).
+- The activity chart no longer has a single `role="img"`; each day keeps visible labels and `.sr-only` review/attempt text, so the data is not colour-only.
+- The search page has a visually hidden `role="status"` announcement, and the library filter summary is `aria-live`; the filter test verifies the visible count and `aria-pressed` state, not the spoken announcement.
+- Keyboard/focus tested for theme, command palette (open/Escape/focus return), review rating buttons, and settings. Skip link and focus-visible styles inspected; not a full manual screen-reader audit.
+- Responsive no-page-overflow checks passed at 320, 390, 768, 1024, 1440. The comparison table scrolls inside its labeled region, not the page; mobile table hint is shown.
+- Residual: no NVDA/VoiceOver, browser zoom 200%, forced-colors, or real mobile screen-reader run. Contrast was checked by axe and token inspection, not a separate exhaustive visual review of every state.
+
+## Visual audit
+
+**2026-12-02 status: not re-run.** The capture script now lists 14 screen families × 5 widths × 2 themes = 140 images, but no screenshots were captured or inspected in this batch. Do not treat the list as executed coverage.
+
+**Historical (2026-12-01, pre-cut):** `pnpm build:qa`, then `pnpm audit:visual` under `http://127.0.0.1:4173/athena/` recorded **170 screenshots** across 17 screen variants at five widths and two themes; the round also captured targeted review/practice/progress state shots. Representative final screens were inspected at all five widths and both themes: hub, Today, concept, review, practice, progress, settings, search, evidence, playbook, comparisons, scenario, and both academy variants. Material defects fixed during that audit: search input autofocus ring removed; comparison English subtitles hidden on narrow tables; Latin source title/question-mark bidi isolated; source subtitle aligned to the RTL reading start; long source titles now have Persian display text.
+
+Remaining visual limitation from that round: not every one of the 170 images was individually pixel-reviewed; the audit covered all page families and every target width/theme combination, with full-size inspection of key screens. Full-page screenshots include the fixed mobile nav over content as a capture artifact; viewport checks are covered by the overflow tests. Artifacts are under `artifacts/screenshots/` (gitignored). The historical state shots include revealed review, next-card/rating state, practice feedback, and populated progress.
+
+## Performance
+
+### Current (2026-12-02, public build at base `/`)
+
+Measured with `scripts/audit-performance.mjs` (3 mobile Lighthouse runs per page, median; Today and the first catalog concept discovered automatically):
+
+| Page                    | Performance |        LCP |       CLS |      TBT |
+| ----------------------- | ----------: | ---------: | --------: | -------: |
+| Logos Today (`/logos/`) |     **100** | **1.35 s** | **0.000** | **0 ms** |
+| Logos concept           |      **99** | **1.65 s** | **0.000** | **0 ms** |
+
+- Targets: Performance ≥95, LCP ≤2.5 s, CLS ≤0.1. Both pages pass.
+- First-load JS from the current bundle audit: settings **82.1 KiB** (budget 90), review **67.0** (75), practice **57.4** (65), Today **15.0** (measured, no separate cap), first concept **16.3** (40), first path **15.5** (40). The heavy storage/Dexie chunk stays dynamically imported until study tools are used.
+- Service-worker precache: 59 entries, ~608.83 KiB (shell/assets/offline page), not per-academy content. The single per-academy offline manifest is 142 files, ~3.11 MiB, and is only downloaded on request.
+- LCP is a lab measurement in this environment, not field data. **INP was not measured in the field**; TBT 0 ms is only a lab proxy. No claim is made that field INP ≤200 ms.
+- Lighthouse reports and bundle/performance JSON are in `artifacts/` (gitignored).
+
+### Historical (2026-12-01, base `/Athena-template`, pre-cut)
+
+The earlier public build reported **99/99** Performance, LCP **1.65 s** on both pages, CLS **0.000**, TBT **0 ms**; first-load JS concept **16.2 KiB**, Today **15.3**, path **15.5**, library **14.4**; precache 58 entries ~621 KiB; per-academy manifests ~3.4 MiB each. Those numbers are superseded by the current table above.
+
+## Build and static/base path
+
+- Current public build: `BASE_PATH=/ pnpm build` → **exit 0**, **43 pages**, **Pagefind 23 pages**, single offline manifest (142 files, **3.11 MiB**, hash `dd1fed0a44e5c5a0`), **1,736 internal links** checked.
+- `BASE_PATH=/ node scripts/verify-public-build.mjs` → **13/13 checks passed**: root index, service worker, PWA manifest, Pagefind index, no design gallery, exactly one public offline manifest, Logos Today, no retired catalog entries, no placeholder text, all HTML links inside the base, Persian/RTL manifest, base-aware scope, install icons.
+- `BASE_PATH=/ node scripts/audit-bundle.mjs` → **passed** on 6 discovered pages (sizes above).
+- `scripts/serve-static.mjs` serves the artifact; the E2E suite builds and serves the QA site at `/athena/`, which exercises the non-root base path.
+- `scripts/postbuild.mjs` runs Pagefind, fails on a zero-page index, generates manifests, and checks internal links. The public build excludes the QA design gallery.
+- GitHub Pages workflow exists (manual dispatch, least privilege, pinned actions); it was **not executed**, and nothing was deployed.
+
+**Historical build (2026-12-01, pre-cut):** `BASE_PATH=/Athena-template SITE_URL=https://imdanialrashidi.github.io pnpm build` → 83 pages, 2 offline manifests (169 files each, ~3.40/3.42 MiB), 3,693 internal links. The QA build at that time produced 94 pages and 3 manifests. Superseded by the single-academy build above.
+
+## Static quality gates
+
+| Command                                     | Result                                        |
+| ------------------------------------------- | --------------------------------------------- |
+| `pnpm content:validate`                     | exit 0                                        |
+| `pnpm check` (Astro/TS, 113 files)          | exit 0, 0 errors, 0 warnings, 6 hints         |
+| `pnpm lint`                                 | exit 0, 0 errors/warnings                     |
+| `pnpm format:check`                         | exit 0                                        |
+| `pnpm test`                                 | exit 0, 70/70 (12 files)                      |
+| `pnpm exec playwright test`                 | exit 0, 63/63 (7 files; batch run before W14) |
+| Public build + verify + bundle + Lighthouse | exit 0; measurements above                    |
+
+The 6 `check` hints are TypeScript/editor informational suggestions, not errors. The final check was repeated after the last source edits (the W14 docs edit changes no code).
+
+## Reuse evidence (A1)
+
+- Academy discovery stays glob-based (`academies/*/config.ts`); no engine file names an academy.
+- With one public academy the root route renders an instant redirect into it, and the shell hides the switcher and the all-academy scopes from data (`academies.length`), not from a slug check. The public build confirms the redirect and the single offline manifest.
+- Per-academy isolation is covered by the storage and backup integration suites, which seed a second synthetic academy (`beta`) and prove that reviews, notes, preferences, and crafted backup keys never cross between academies.
+- `pnpm academy:new` scaffold was run against a temporary `scaffold-test` academy during the 2026-12-01 round, validated by the real validator, then removed. It refuses to overwrite and defaults to QA/draft. Not re-run in W14.
+
+## Residual limitations / not claimed
+
+1. **INP and field performance:** no real-user traffic; lab TBT/LCP only.
+2. **Real-device/PWA installation:** tested in Chromium/Playwright, not iOS Safari/Android installed PWA; no push/background-sync features are promised.
+3. **Screen reader:** no NVDA/VoiceOver session; automated axe plus keyboard/focus tests only.
+4. **Visual:** the visual audit was **not re-run in this batch**. The current capture list is 14 families / 140 images and was not executed; the 2026-12-01 evidence is representative rather than exhaustive per-image inspection, and the UI changed afterwards (palette bdi, search/filter live regions, chart semantics, filter coverage). No real-device screenshot comparison was made.
+5. **Source access:** paywalled/403 full texts were not read end-to-end; claims rely on DOI metadata/abstracts/live summaries. The source audit was not re-run in W14.
+6. **Editorial:** no native-Persian human second proof; the independent editorial review is historical and predates the single-academy cut. Some source-concept mappings are background/further reading rather than direct experimental proof; the UI labels them accordingly.
+7. **Deployment:** the GitHub Pages workflow is defined and static-build-ready but unexecuted; no commit/deploy was made.
+8. **Independent technical review:** the fresh-context review is historical (2026-12-01). It found 4 blockers and 9 majors in round 1; all were repaired and re-audited in round 2, which found no functional blocker but one residual CI least-privilege major, which was subsequently reduced. That review does **not** cover W1–W15, which landed afterwards; no fresh independent re-review was run for this batch.
+9. **Backup >20 MB:** export still works when current data exceeds the limit, but the resulting file is not restorable: preview and import enforce 20 MB. The limit is a deliberate restore guard, not truncation or silent data loss.
+10. **Evidence provenance:** W14 is docs-only. The E2E (63/63), source audit, editorial review, and visual audit counts above are from their last runs, not re-executed during this docs edit; the nine build/test/audit commands in the 2026-12-02 table were executed against the final tree.
+
+## Historical: UI and typography round (2026-12-01)
+
+Owner brief: the Persian text weights looked wrong (especially headings and body), the product felt too complex, and only one academy should ship for testing. This round predates W1–W15; its counts are that round’s results, not current claims.
+
+**What changed**
+
+- Six type sizes and three weights replaced 36 ad-hoc `rem` sizes and five weights (including `550`/`650`). Headings are semibold (600), body is 400, controls are 500; nothing renders below 12 px. Legacy screen CSS still contains ad-hoc sizes and display clamps; that migration debt is now documented in `DESIGN.md` instead of being claimed solved.
+- Reading body moved from 17 px / 1.90 to 17 px / 1.85, prose headings from 700 to 600, and `overflow-wrap: anywhere` became `break-word` so Persian words no longer split mid-word.
+- Decorative English section overlines were removed; the Persian heading carries the label alone.
+- Single academy: `academies/midas` and `academies/sample` were deleted. The root route redirects into the only academy through an accessible, `noindex` document with `lang="fa"`, a title, a visible fallback link, and an instant `location.replace`.
+- Multi-academy chrome now hides itself from data: no switcher, no all-academy backup scope, no all-academy import target, no all-academy reset or search scope while only one academy exists.
+- UX simplifications: Today became a single column (the duplicated aside, the long defensive note, and the second CTA were removed); the library lost the priority filter row and its duplicate "full search" header button; the practice page lost the explainer band that repeated its own CTA; the settings and progress explainers became disclosure sections; the sidebar lost the decorative network status and the repeated privacy footnote.
+
+**Executed evidence for that round**
+
+| Command                                                           | Result                                                                                       |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `pnpm content:validate`                                           | exit 0, inventory Logos 3/12/36/17/3/2/4/2/4/3/6                                             |
+| `pnpm check`                                                      | exit 0, 0 errors, 0 warnings, 9 hints                                                        |
+| `pnpm lint`                                                       | exit 0                                                                                       |
+| `pnpm format:check`                                               | exit 0, all matched files use the style                                                      |
+| `pnpm test`                                                       | exit 0, 41/41 unit and integration tests                                                     |
+| `pnpm test:e2e`                                                   | exit 0, 55/55 Playwright tests (30 axe checks, 5 overflow widths, offline, settings, update) |
+| `BASE_PATH=/Athena-template pnpm build`                           | exit 0, 43 pages, 1 offline manifest (141 files, 3.13 MiB)                                   |
+| `BASE_PATH=/Athena-template node scripts/verify-public-build.mjs` | exit 0, every check passed                                                                   |
+| `BASE_PATH=/Athena-template node scripts/audit-bundle.mjs`        | exit 0, 14.3–16.1 KiB gzip first-load JS against a 40 KiB budget                             |
+
+**Known gaps in that round**
+
+- The multi-academy hub, the switcher, and the all-academy scopes are still compiled but unrendered, so only their unit-level data paths are exercised. Re-adding a second academy means re-running the visual audit for the hub.
+- `reuse.spec.ts` was deleted with the fixture; per-academy isolation is now proven in the Vitest storage/backup suites instead of the browser.
+- Lighthouse was not re-run in that round; the earlier medians predate the typography change.
+
+## Reproduction
+
+```sh
+pnpm install --frozen-lockfile
+pnpm content:validate
+pnpm check
+pnpm lint
+pnpm format:check
+pnpm test
+pnpm test:e2e
+BASE_PATH=/ pnpm build
+BASE_PATH=/ node scripts/verify-public-build.mjs
+BASE_PATH=/ node scripts/audit-bundle.mjs
+AUDIT_BASE=/ node scripts/audit-performance.mjs
+pnpm build:qa && pnpm preview:qa   # QA build + design gallery
+pnpm audit:visual                 # requires the preview server; not run for W14
+```
+
+For a non-root deployment base, replace `BASE_PATH=/` with the deployment path (for example `BASE_PATH=/Athena-template`) for the build, verify, bundle, and performance commands.
+
+The exact environment, browser channel, dates, and results are recorded above. Screenshots, Lighthouse JSON, and performance/bundle JSON are local artifacts and intentionally not committed.
+
+## Historical: independent technical review findings and resolution (2026-12-01)
+
+A fresh-context technical reviewer audited the implementation in two rounds before W1–W15.
+
+**Round 1 (changes required):** four blockers — cross-academy backup key collision, content updates re-caching the old version, Pages workflow permissions/quality gate, raw HTML accepted; nine majors — base-path hub link, path CTA URL, bookmark URL, Persian keyboard shortcuts, Today due/offline status, specific-exercise session resume, scenario progress metadata, path-page JS budget, and a bundle gate that could pass without measuring. It also listed accessibility, search, cache, preview, Node-engine, and test-gate minors.
+
+**Repairs:** collision preflight + tests; `athena-download` network bypass + active-SW two-build update test; Pages quality job/`configure-pages` move and least-privilege permissions; reject-all raw HTML scanner + `ontoggle` negative fixture; base-aware hub/path/bookmark URLs with browser tests; Persian/Arabic/Numpad rating handling with test; real Today-status island with a dueAt mutation test; explicit exercise/focus selection starts the requested session; scenario metadata in progress; dynamic storage import and 15.5 KiB path JS; bundle gate root/base assertions; accessibility table caption/focus, language isolation, practice/scenario focus; cache-name delimiter and eviction revalidation; search catalog fallback on zero results; auto-backup test; deterministic Playwright server; Node >=24; reproducible source audit.
+
+**Round 2 (no functional blocker):** B1–B4 and majors 1–9 resolved. One residual major: the Pages build job held unnecessary Pages/OIDC permissions. The build job now has only `contents: read`; deploy retains `pages: write` and `id-token: write`. That round’s final E2E suite was 57/57; the public build, verification, bundle, and Lighthouse runs were repeated after the functional repairs. The CI permission edit was inspected statically, not re-reviewed by the independent agent, and deployment remains unexecuted. This review predates the deferred batch; no fresh independent review was run for W1–W15.
+
+**Residual minors accepted at that time:** some source-to-concept mappings are background/further reading; validator status-reference checks for a few entity types are not exhaustive; imported attempt→session ownership is preflight-checked but repository-level defense-in-depth could be stronger; cache readiness on load is a cache-existence check rather than a full per-file integrity sweep; offline search lacks a dedicated browser test; `?mode=mixed` can still resume an active session; scenario progress now has metadata but no dedicated browser assertion; no real screen reader, real device, field INP, or Pages deployment run. These are recorded, not hidden.

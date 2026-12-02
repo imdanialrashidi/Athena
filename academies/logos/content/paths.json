@@ -1,0 +1,45 @@
+[
+  {
+    "id": "logos.path.reasoning",
+    "slug": "reasoning",
+    "title": "تفکر نقاد در عمل",
+    "description": "از خواندن یک استدلال تا سنجش شواهد و بازسازی منصفانهٔ دیدگاه مقابل؛ مسیر پایه برای فکر کردن دقیق‌تر.",
+    "objectives": [
+      "استدلال را به مقدمه و نتیجه تجزیه کنی و مقدمهٔ پنهان را پیدا کنی",
+      "ادعای علّی را از همراهی آماری جدا کنی و شاهد مناسب بخواهی",
+      "دیدگاه مقابل را منصفانه بازسازی کنی و نقد را به اختلاف واقعی برگردانی"
+    ],
+    "conceptIds": [
+      "logos.logic.argument",
+      "logos.logic.burden",
+      "logos.logic.straw-man",
+      "logos.logic.counterexample",
+      "logos.evidence.causation",
+      "logos.dialogue.charity"
+    ],
+    "estimatedMinutes": 90,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.dialogue",
+    "slug": "dialogue",
+    "title": "گفت‌وگوی منصفانه",
+    "description": "مهارت‌های فهم منصفانه، ساختن نسخهٔ قوی دیدگاه مقابل و پیش بردن اختلاف به سمت فهم و تصمیم مشترک.",
+    "objectives": [
+      "پیش از نقد، دیدگاه مقابل را در قوی‌ترین نسخهٔ معقولش بازسازی کنی",
+      "نوع اختلاف را تشخیص دهی و گفت‌وگو را به پرسش قابل بررسی تبدیل کنی",
+      "با پرسش‌های روشن‌کننده، فرض‌های ناگفته را آشکار کنی بدون تحقیر طرف مقابل"
+    ],
+    "conceptIds": [
+      "logos.logic.straw-man",
+      "logos.logic.steelman",
+      "logos.evidence.anecdote",
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement",
+      "logos.dialogue.questions"
+    ],
+    "prerequisitePathIds": ["logos.path.reasoning"],
+    "estimatedMinutes": 85,
+    "status": "published"
+  }
+]

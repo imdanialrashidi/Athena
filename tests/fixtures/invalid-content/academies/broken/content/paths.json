@@ -1,0 +1,12 @@
+[
+  {
+    "id": "broken.path.bad",
+    "slug": "bad",
+    "title": "مسیر شکسته",
+    "description": "این مسیر به مفهوم ناموجود اشاره می‌کند.",
+    "objectives": ["یک هدف", "هدف دیگر"],
+    "conceptIds": ["broken.concept.missing"],
+    "estimatedMinutes": 20,
+    "status": "published"
+  }
+]

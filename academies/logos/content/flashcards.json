@@ -1,0 +1,362 @@
+[
+  {
+    "id": "logos.card.argument-01",
+    "conceptIds": ["logos.logic.argument"],
+    "kind": "definition",
+    "prompt": "استدلال، در معنای دقیق منطقی، از چه اجزایی ساخته می‌شود و چه تفاوتی با یک ادعای تنها دارد؟",
+    "answer": "از دست‌کم یک مقدمه و یک نتیجه. مقدمه‌ها دلیل یا شاهدند و نتیجه ادعایی است که با آن‌ها حمایت می‌شود؛ یک ادعای تنها هیچ دلیلی برای پذیرش ارائه نمی‌کند.",
+    "explanation": "همین ساختار است که ارزیابی را ممکن می‌کند: می‌توان پرسید آیا مقدمه‌ها درست‌اند و آیا نتیجه را حمایت می‌کنند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.argument-02",
+    "conceptIds": ["logos.logic.argument"],
+    "kind": "discrimination",
+    "prompt": "تفاوت استدلال و توضیح را با یک مثال کوتاه نشان بده.",
+    "answer": "استدلال برای باور به یک ادعا دلیل می‌آورد؛ توضیح، علت رخ دادن یک رویداد را بیان می‌کند. «چون باد شدید بود» توضیح می‌دهد چرا پنجره شکست؛ استدلال برای شکستن پنجره نیست.",
+    "explanation": "اگر هدف، موجه کردن یک باور باشد استدلال داریم؛ اگر هدف، فهم علت یک رویداد باشد توضیح.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.argument-03",
+    "conceptIds": ["logos.logic.argument"],
+    "kind": "application",
+    "prompt": "در جملهٔ «زمان انتظار بیماران دو هفته است و دستگاه دوم ظرفیت را بالا می‌برد؛ پس بیمارستان باید دستگاه دوم را بخرد»، کدام مقدمهٔ پنهان برای نتیجه لازم است؟",
+    "answer": "این فرض که کاهش زمان انتظار بیماران هدفی درست و کافی برای خرید دستگاه است، و اینکه بودجه و فضای لازم هم فراهم است.",
+    "explanation": "مقدمه‌های پنهان معمولاً ارزش‌ها یا شرایط زمینه‌ای‌اند که بدون آن‌ها نتیجه از مقدمه‌ها بیرون نمی‌آید.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.burden-of-proof-01",
+    "conceptIds": ["logos.logic.burden"],
+    "kind": "definition",
+    "prompt": "بار اثبات چیست و اصل کلی آن چه می‌گوید؟",
+    "answer": "وظیفهٔ ارائهٔ دلیل برای یک ادعا. اصل کلی: کسی که ادعا می‌کند یا می‌خواهد وضع موجود را تغییر دهد، ابتدا باید شاهد بیاورد.",
+    "explanation": "بدون این اصل، رد نشدن یک ادعا با درست بودن آن اشتباه گرفته می‌شود.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.burden-of-proof-02",
+    "conceptIds": ["logos.logic.burden"],
+    "kind": "discrimination",
+    "prompt": "«شاهدی علیه این ادعا نداریم» با «شاهدی برای این ادعا نداریم» چه تفاوتی دارد؟",
+    "answer": "اولی فقط می‌گوید تلاش برای رد کردن نتیجه نداده؛ دومی می‌گوید دلیلی برای پذیرفتن وجود ندارد. هیچ‌کدام به‌تنهایی درستی ادعا را ثابت نمی‌کند.",
+    "explanation": "این تفاوت، هستهٔ مغالطهٔ توسل به جهل است: نبود شاهد را نباید شاهدِ نبود گرفت.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.burden-of-proof-03",
+    "conceptIds": ["logos.logic.burden"],
+    "kind": "application",
+    "prompt": "همکارت می‌گوید: «این ابزار امن است؛ تو ثابت کن ناامن است.» پاسخ کوتاه و درست چیست؟",
+    "answer": "«ادعای امن بودن با توست. چه داده‌ای نشان می‌دهد امن است و امنیت را چگونه سنجیده‌اید؟»",
+    "explanation": "این پاسخ بار اثبات را به مدعی برمی‌گرداند، بدون آنکه ادعای او را رد کند یا بار اثبات را بپذیرد.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.straw-man-01",
+    "conceptIds": ["logos.logic.straw-man"],
+    "kind": "definition",
+    "prompt": "مغالطهٔ مرد پوشالی چه کاری با دیدگاه مقابل می‌کند؟",
+    "answer": "آن را تحریف، اغراق یا ساده می‌کند و سپس همان نسخهٔ تحریف‌شده را رد می‌کند، در حالی که آن نسخه را به طرف مقابل نسبت می‌دهد.",
+    "explanation": "دو عنصر لازم است: بازسازی نادرست و انتساب آن به طرف مقابل. نقد جدی دیدگاه، حتی اگر تند باشد، مرد پوشالی نیست.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.straw-man-02",
+    "conceptIds": ["logos.logic.straw-man"],
+    "kind": "discrimination",
+    "prompt": "مرد پوشالی و استیل‌من هر دو بازسازی دیدگاه مقابل‌اند. چه تفاوتی در جهت بازسازی دارند؟",
+    "answer": "مرد پوشالی دیدگاه را ضعیف‌تر از واقعیت می‌سازد تا رد کردنش آسان شود؛ استیل‌من آن را قوی‌تر و منصفانه‌تر می‌سازد تا ارزیابی جدی ممکن شود.",
+    "explanation": "هر دو می‌توانند به تحریف برسند: استیل‌منی که هیچ‌کس آن را نگفته است هم نوعی تحریف است.",
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.straw-man-03",
+    "conceptIds": ["logos.logic.straw-man"],
+    "kind": "production",
+    "prompt": "یک پاسخ کوتاه بساز که به جای پذیرفتن مرد پوشالی، نسخهٔ واقعی دیدگاه را روشن کند. طرف مقابل گفته است: «بهبود حمل‌ونقل عمومی بخشی از کاهش ترافیک است.»",
+    "answer": "«من نگفتم ماشین شخصی باید ممنوع شود. گفتم بهبود حمل‌ونقل عمومی یکی از راه‌های کاهش ترافیک است. اگر با مقدار سرمایه‌گذاری یا اولویت آن مخالفی، همان را بررسی کنیم.»",
+    "explanation": "این پاسخ تحریف را نام می‌برد، نسخهٔ درست را بازگو می‌کند و بحث را به اختلاف واقعی برمی‌گرداند.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.counterexample-01",
+    "conceptIds": ["logos.logic.counterexample"],
+    "kind": "definition",
+    "prompt": "مثال نقض برای یک ادعای کلی چه ویژگی‌ای باید داشته باشد؟",
+    "answer": "باید موردی باشد که مقدمه‌های ادعا در آن درست باشند اما نتیجه نادرست باشد؛ یعنی واقعاً مصداق همان ادعای کلی باشد، نه یک استثنای بی‌ربط.",
+    "explanation": "اگر مورد از نوع ادعا نباشد یا مقدمه‌ها در آن برقرار نباشند، مثال نقض به هدف نمی‌خورد.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.counterexample-02",
+    "conceptIds": ["logos.logic.counterexample"],
+    "kind": "discrimination",
+    "prompt": "یک مثال نقض، ادعای «همهٔ الف‌ها ب هستند» را رد می‌کند. آیا همان مثال ادعای «بیشتر الف‌ها ب هستند» را هم رد می‌کند؟",
+    "answer": "نه. ادعای آماری با یک مورد مخالف رد نمی‌شود؛ برای آن به داده‌ای دربارهٔ توزیع و نسبت‌ها نیاز است.",
+    "explanation": "این تفاوت میان ادعای کلی و ادعای آماری، یکی از رایج‌ترین منابع خطا در استفاده از مثال نقض است.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.counterexample-03",
+    "conceptIds": ["logos.logic.counterexample"],
+    "kind": "application",
+    "prompt": "ادعا: «هر وقت شهرداری پارک می‌سازد، قیمت خانه‌های اطراف بالا می‌رود.» برای آزمودن این ادعا، چه نوع موردی را باید جست‌وجو کنی؟",
+    "answer": "محله‌ای که پارک در آن ساخته شده اما قیمت خانه‌ها بالا نرفته است؛ و باید بررسی کنی که واقعاً پارک ساخته شده و قیمت‌ها در بازهٔ موردنظر تغییر نکرده‌اند.",
+    "explanation": "اگر چنین موردی واقعی باشد، نسخهٔ «همیشه» رد می‌شود؛ اما ممکن است نسخهٔ «معمولاً» همچنان معتبر بماند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.steelman-01",
+    "conceptIds": ["logos.logic.steelman"],
+    "kind": "definition",
+    "prompt": "استیل‌من چیست و چه تفاوتی با موافقت با دیدگاه مقابل دارد؟",
+    "answer": "استیل‌من بازسازی دیدگاه مقابل در قوی‌ترین نسخهٔ معقول آن است. با موافقت تفاوت دارد: هدف، فهم و ارزیابی منصفانه است، نه پذیرفتن نتیجه.",
+    "explanation": "می‌توان دیدگاهی را استیل‌من کرد و بعد با آن مخالفت کرد؛ استیل‌من مقدمهٔ نقد است.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.steelman-02",
+    "conceptIds": ["logos.logic.steelman"],
+    "kind": "discrimination",
+    "prompt": "خیرخواهی تفسیری و استیل‌من چه تفاوتی دارند؟",
+    "answer": "خیرخواهی تفسیری کمک می‌کند گفتهٔ طرف مقابل را معقول بفهمی؛ استیل‌من یک گام جلوتر می‌رود و نسخهٔ قوی‌تر و قابل ارزیابی‌تری برای نقد می‌سازد.",
+    "explanation": "اولی شرط فهم است، دومی ابزار سنجش. هیچ‌کدام به معنای موافقت نیست.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.steelman-03",
+    "conceptIds": ["logos.logic.steelman"],
+    "kind": "application",
+    "prompt": "برای دیدگاه «ساعت کاری باید کاملاً آزاد باشد» یک استیل‌من کوتاه بساز.",
+    "answer": "«در کارهای خروجی‌محور، آزادی انتخاب ساعت می‌تواند تمرکز و نگه‌داشت نیرو را بهتر کند، به شرط تعریف ساعت‌های هم‌پوشانی برای هماهنگی تیمی و پاسخ‌گویی.»",
+    "explanation": "نسخهٔ قوی، بهترین دلیل را با شرایط و هزینه‌ها کنار هم می‌آورد؛ نه اینکه دیدگاه را بی‌قید و شرط کند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.causation-01",
+    "conceptIds": ["logos.evidence.causation"],
+    "kind": "definition",
+    "prompt": "همبستگی و علیت را در یک جمله از هم جدا کن.",
+    "answer": "همبستگی یعنی دو متغیر با هم تغییر می‌کنند؛ علیت یعنی تغییر در یکی، تغییر در دیگری را تولید می‌کند و اگر مداخله کنیم، اثر تغییر می‌کند.",
+    "explanation": "همبستگی می‌تواند از علیت، علیت معکوس، متغیر مخدوش یا تصادف بیاید.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.causation-02",
+    "conceptIds": ["logos.evidence.causation"],
+    "kind": "discrimination",
+    "prompt": "سه توضیح رقیب برای یک همبستگی را نام ببر.",
+    "answer": "متغیر مخدوش (عامل سوم هر دو را توضیح می‌دهد)، علیت معکوس (اثر علت است)، و تصادف یا گزینش نمونه.",
+    "explanation": "پیش از پذیرش ادعای علی، باید این سه توضیح را بررسی و تا حد امکان کنار بگذاری.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.causation-03",
+    "conceptIds": ["logos.evidence.causation"],
+    "kind": "application",
+    "prompt": "در شهری، فروش بستنی و تعداد غرق‌شدگی همبسته‌اند. چه پرسشی پیش از ادعای علی باید بپرسی؟",
+    "answer": "«آیا عامل سومی مانند گرما هم فروش بستنی و هم شنا کردن را افزایش می‌دهد؟» و سپس بررسی جهت زمانی، مداخله و تکرار در شرایط دیگر.",
+    "explanation": "گرما یک متغیر مخدوش کلاسیک است؛ با کنترل آن، همبستگی ممکن است ضعیف شود.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.source-quality-01",
+    "conceptIds": ["logos.evidence.source-quality"],
+    "kind": "definition",
+    "prompt": "کیفیت شواهد به چه چیزهایی بستگی دارد؟",
+    "answer": "به تناسب روش با پرسش، شفافیت روش، استقلال منبع، کیفیت نمونه و اندازه‌گیری، و تکرارپذیری و هم‌خوانی با شواهد دیگر.",
+    "explanation": "کیفیت، ویژگی ثابت یک منبع نیست؛ نسبت میان منبع و پرسش است.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.source-quality-02",
+    "conceptIds": ["logos.evidence.source-quality"],
+    "kind": "reverse",
+    "prompt": "اگر فقط یک مطالعهٔ کوچک و تکرارنشده دربارهٔ یک ادعا وجود دارد، چه چیزی را می‌توانی بگویی و چه چیزی را نه؟",
+    "answer": "می‌توانی بگویی یک شاهد مقدماتی وجود دارد؛ نمی‌توانی بگویی اثر قطعی است. باید به محدودیت نمونه، طراحی و نبود تکرار اشاره کنی.",
+    "explanation": "این تمایز میان «شاهد وجود دارد» و «ادعا ثابت شده» همان چیزی است که ارزیابی کیفیت را ممکن می‌کند.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.source-quality-03",
+    "conceptIds": ["logos.evidence.source-quality"],
+    "kind": "application",
+    "prompt": "برای ادعای «این مکمل قند خون را پایین می‌آورد»، یک خبر منتشرشده توسط فروشنده و یک مرور نظام‌مند مستقل داریم. کدام را مقدم می‌داری و چرا؟",
+    "answer": "مرور نظام‌مند مستقل را، چون روش‌ها را تجمیع و نقد می‌کند و تعارض منافع کمتری دارد؛ اما باید جمعیت، معیار نتیجه و کیفیت مطالعات آن را هم بررسی کرد.",
+    "explanation": "منبع مستقل‌تر و جامع‌تر معمولاً شاهد بهتری است، اما «مستقل» به معنای «بی‌خطا» نیست.",
+    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.statistics-01",
+    "conceptIds": ["logos.evidence.statistics"],
+    "kind": "definition",
+    "prompt": "خطر پایه و مخرج در خواندن یک آمار چه نقشی دارند؟",
+    "answer": "خطر پایه، احتمال رخداد در وضعیت اولیه است و مخرج، جمعیتی است که عدد نسبت به آن ساخته شده. بدون این دو، درصد یا افزایش نسبی معنای عملی روشنی ندارد.",
+    "explanation": "افزایش نسبی یکسان می‌تواند در خطرهای پایهٔ متفاوت، پیامدهای بسیار متفاوتی داشته باشد.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.statistics-02",
+    "conceptIds": ["logos.evidence.statistics"],
+    "kind": "discrimination",
+    "prompt": "افزایش نسبی و افزایش مطلق چه تفاوتی دارند؟",
+    "answer": "افزایش نسبی، تغییر را نسبت به مقدار اولیه می‌سنجد؛ افزایش مطلق، تفاوت خام دو مقدار است. خطر از یک در ده‌هزار به دو در ده‌هزار، افزایش نسبی صد درصد و افزایش مطلق یک در ده‌هزار است.",
+    "explanation": "گزارش فقط یکی از این دو، می‌تواند اهمیت واقعی تغییر را بزرگ یا کوچک جلوه دهد.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.statistics-03",
+    "conceptIds": ["logos.evidence.statistics"],
+    "kind": "production",
+    "prompt": "تیتر «خطر بیماری ۵۰ درصد افزایش یافت» را به یک جملهٔ دقیق‌تر تبدیل کن که خواننده بتواند اهمیت آن را بسنجد.",
+    "answer": "«در مطالعه‌ای فرضی، خطر ده‌سالهٔ بیماری از ۲ به ۳ در هر ۱۰۰۰ نفر رسید؛ یعنی افزایش نسبی ۵۰ درصد و افزایش مطلق ۱ در ۱۰۰۰.»",
+    "explanation": "جملهٔ دقیق، هم خطر پایه و هم افزایش مطلق را کنار عدد نسبی می‌آورد. اعداد این مثال فرضی‌اند.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.anecdote-01",
+    "conceptIds": ["logos.evidence.anecdote"],
+    "kind": "definition",
+    "prompt": "حکایت شخصی در استدلال چه جایگاهی دارد؟",
+    "answer": "می‌تواند تجربه، امکان‌پذیری یا فرضیه بسازد و جنبه‌ای از تجربه را نشان دهد؛ اما برای برآورد اثر عمومی یا اثبات علیت، به‌تنهایی کافی نیست.",
+    "explanation": "ارزش حکایت در کشف و توصیف است، نه در برآورد؛ جایگاه آن را باید روشن نگه داشت.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.anecdote-02",
+    "conceptIds": ["logos.evidence.anecdote"],
+    "kind": "discrimination",
+    "prompt": "چه زمانی حکایت شخصی شاهد مرتبطی است و چه زمانی نه؟",
+    "answer": "برای فهم تجربهٔ یک فرد، عوارض نادر یا ساختن فرضیه مرتبط است؛ برای ادعای «این مداخله به‌طور متوسط اثر دارد» شاهد کافی نیست.",
+    "explanation": "پرسش تعیین می‌کند چه نوع شاهدی مناسب است؛ یک حکایت می‌تواند برای یک پرسش خوب و برای پرسش دیگر ناکافی باشد.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.anecdote-03",
+    "conceptIds": ["logos.evidence.anecdote"],
+    "kind": "application",
+    "prompt": "دوستت می‌گوید با یک رژیم خاص ده کیلوگرم کم کرده است. چه نتیجه‌ای می‌گیری و چه پرسشی می‌پرسی؟",
+    "answer": "نتیجه می‌گیرم که این نتیجه برای او رخ داده است؛ برای تعمیم می‌پرسم در چه مدت، با چه شرایطی، و آیا کسانی با نتیجهٔ متفاوت هم می‌شناسد. سپس به شواهد نظام‌مند نیاز است.",
+    "explanation": "این پاسخ حکایت را رد نمی‌کند؛ آن را به جای درست خود، یعنی سرنخ، برمی‌گرداند.",
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.interpretive-charity-01",
+    "conceptIds": ["logos.dialogue.charity"],
+    "kind": "definition",
+    "prompt": "اصل خیرخواهی تفسیری چه می‌گوید؟",
+    "answer": "هنگام تفسیر گفتهٔ دیگران، تا حد امکان خوانشی را انتخاب کن که گفته را معقول و سازگار نشان دهد، مگر شواهدی خلاف آن وجود داشته باشد.",
+    "explanation": "این اصل از ابهام زبان و وابستگی معنا به بافت برمی‌آید؛ هدفش فهمیدن است، نه موافقت.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.interpretive-charity-02",
+    "conceptIds": ["logos.dialogue.charity"],
+    "kind": "reverse",
+    "prompt": "پس از ساختن یک خوانش خیرخواهانه از گفتهٔ کسی، چه پرسشی باید بپرسی؟",
+    "answer": "«منظورت این بود؟» یا «درست فهمیدم که می‌گویی...؟» و سپس به پاسخ گوش بده و تفسیر را اصلاح کن.",
+    "explanation": "خیرخواهی بدون بازخورد، فقط حدس است؛ پرسش، تفسیر را از حدس به فهم تبدیل می‌کند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.interpretive-charity-03",
+    "conceptIds": ["logos.dialogue.charity"],
+    "kind": "application",
+    "prompt": "جملهٔ «این جلسه‌ها وقت تلف کردن است» را در یک خوانش خیرخواهانه بازگو کن.",
+    "answer": "«به نظر می‌رسد می‌گویی بسیاری از جلسه‌ها به تصمیم روشن نمی‌رسند و می‌شود آن‌ها را هدفمندتر کرد. درست فهمیدم؟»",
+    "explanation": "این خوانش، جمله را از یک حکم کلی به یک نگرانی قابل بررسی تبدیل می‌کند و فضای اصلاح باز می‌گذارد.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.productive-disagreement-01",
+    "conceptIds": ["logos.dialogue.disagreement"],
+    "kind": "definition",
+    "prompt": "اختلاف سازنده چه هدفی دارد و موفقیت آن با چه چیزی سنجیده می‌شود؟",
+    "answer": "هدفش روشن کردن منشأ اختلاف و رسیدن به فهم یا تصمیم بهتر است. موفقیت با درک متقابل و کیفیت تصمیم سنجیده می‌شود، نه با تعداد عقب‌نشینی یک طرف.",
+    "explanation": "اختلاف سازنده لزوماً به توافق نمی‌رسد؛ روشن شدن اختلاف هم نتیجه‌ای معتبر است.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.productive-disagreement-02",
+    "conceptIds": ["logos.dialogue.disagreement"],
+    "kind": "discrimination",
+    "prompt": "اختلاف بر سر واقعیت و اختلاف بر سر ارزش چه تفاوتی در مسیر حل دارند؟",
+    "answer": "اختلاف واقعی با داده و بررسی روش حل می‌شود؛ اختلاف ارزشی معمولاً با داده حل نمی‌شود و به گفت‌وگو دربارهٔ اولویت‌ها و اصول نیاز دارد.",
+    "explanation": "اشتباه گرفتن این دو، باعث می‌شود برای اختلاف ارزشی دنبال آمار بگردیم یا اختلاف واقعی را به سلیقه نسبت دهیم.",
+    "sourceIds": ["logos.source.sep-fallacies"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.productive-disagreement-03",
+    "conceptIds": ["logos.dialogue.disagreement"],
+    "kind": "production",
+    "prompt": "سه گام برای تبدیل یک بحث تکراری به یک اختلاف سازنده نام ببر.",
+    "answer": "صورت‌بندی دقیق اختلاف در یک جمله، تفکیک واقعیت از پیش‌بینی و ارزش، و توافق بر شاهد و معیار تصمیم پیش از ادامهٔ بحث.",
+    "explanation": "این گام‌ها بحث را از تکرار موضع به بررسی چیزی که واقعاً محل اختلاف است منتقل می‌کنند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.socratic-questions-01",
+    "conceptIds": ["logos.dialogue.questions"],
+    "kind": "definition",
+    "prompt": "پرسش سقراطی چه ویژگی‌ای دارد که آن را از پرسش معمولی جدا می‌کند؟",
+    "answer": "فرض‌های ناگفته را آشکار می‌کند، دلیل می‌خواهد و پیامدها را می‌آزماید؛ و پرسشگر خودش آماده است پاسخ را بشنود و نظر خود را اصلاح کند.",
+    "explanation": "پرسش سقراطی ابزار فکر کردن مشترک است، نه ابزاری برای گرفتن اعتراف یا تحقیر.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.socratic-questions-02",
+    "conceptIds": ["logos.dialogue.questions"],
+    "kind": "reverse",
+    "prompt": "چرا جملهٔ «چرا این‌قدر ساده‌لوحی؟» پرسش سقراطی نیست؟",
+    "answer": "چون پاسخ را در خود دارد و ارزیابی منفی را به شخص طرف مقابل نسبت می‌دهد؛ این جمله نقدی در لباس پرسش است، نه دعوت به بررسی.",
+    "explanation": "پرسش سقراطی دربارهٔ ادعا و دلیل می‌پرسد، نه دربارهٔ هوش یا شخصیت گوینده.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.socratic-questions-03",
+    "conceptIds": ["logos.dialogue.questions"],
+    "kind": "production",
+    "prompt": "برای ادعای «همه می‌دانند این روش بهترین است» دو پرسش سقراطی بنویس.",
+    "answer": "«همه یعنی چه کسانی و آیا مخالفی می‌شناسی؟» و «بهترین در چه معیاری و با چه شاهدی؟»",
+    "explanation": "این دو پرسش، ادعای مطلق را به یک ادعای قابل بررسی دربارهٔ جمعیت و معیار تبدیل می‌کنند.",
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "published"
+  }
+]

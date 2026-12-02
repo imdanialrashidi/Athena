@@ -1,0 +1,161 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import ScenarioRunner from '@/islands/ScenarioRunner';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { scenarioPage } from '@/engine/content/page-models';
+import { academyUrl } from '@/lib/url';
+import { fa, minutesFa } from '@/lib/format';
+import { difficultyLabels } from '@/lib/labels';
+import '@/styles/practice.css';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    if (!academy.features.scenarios) continue;
+    const content = await loadAcademyContent(academy.slug);
+    for (const scenario of content.scenarios) {
+      paths.push({ params: { academy: academy.slug, slug: scenario.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = scenarioPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown scenario');
+const { scenario, concepts } = page;
+---
+
+<AcademyDocument
+  academy={academy}
+  section="practice"
+  title={scenario.title}
+  description={scenario.summary}
+>
+  <div class="scenario-page">
+    <Breadcrumbs
+      items={[
+        { label: academy.labels.practice ?? 'تمرین', href: academyUrl(academy.slug, 'practice') },
+        { label: scenario.title }
+      ]}
+    />
+    <PageHeader eyebrow="سناریو" title={scenario.title} lead={scenario.summary} size="large">
+      <div slot="meta" class="meta-row">
+        <span>{fa(scenario.steps.length)} گام</span>
+        <span class="dot-sep">{minutesFa(scenario.estimatedMinutes)}</span>
+        <span class="dot-sep">{difficultyLabels[scenario.difficulty]}</span>
+      </div>
+    </PageHeader>
+
+    <div class="scenario-context page-context" data-pagefind-body>
+      <span class="scenario-label">موقعیت</span>
+      <p>{scenario.context}</p>
+    </div>
+
+    {concepts.length > 0 && (
+      <nav class="scenario-concepts" aria-label="مفاهیم مرتبط">
+        <span>مفاهیم مرتبط:</span>
+        {concepts.map((concept) => (
+          <a href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}>
+            {concept.data.title}
+          </a>
+        ))}
+      </nav>
+    )}
+
+    <ScenarioRunner
+      client:load
+      scenario={scenario}
+      academyId={academy.id}
+      academySlug={academy.slug}
+    />
+
+    <noscript>
+      <div class="empty-state">
+        <h2>سناریو به JavaScript نیاز دارد.</h2>
+        <p>
+          موقعیت و متن سناریو بدون JavaScript خوانده می‌شود؛ برای پاسخ و بازخورد مرحله‌ای،
+          JavaScript لازم است.
+        </p>
+        <a class="btn btn-secondary btn-sm" href={academyUrl(academy.slug, 'practice')}>
+          <Icon name="arrow-right" size={15} />
+          بازگشت به تمرین‌ها
+        </a>
+      </div>
+    </noscript>
+  </div>
+</AcademyDocument>
+
+<style>
+  .scenario-page {
+    max-inline-size: 800px;
+    margin-inline: auto;
+  }
+  .page-context {
+    margin-block-end: 0.9rem;
+  }
+  .scenario-concepts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.7rem;
+    margin-block-end: 1.5rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .scenario-concepts a {
+    color: var(--muted);
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 3px;
+    min-block-size: 30px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .scenario-concepts a:hover {
+    color: var(--accent);
+  }
+  .scenario-runner {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    padding: clamp(1.1rem, 4vw, 2rem);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+  }
+  .scenario-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .scenario-result h3 {
+    margin-block: 0.35rem 0.25rem;
+    font-size: 1.05rem;
+  }
+  .scenario-result p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.9;
+  }
+  .scenario-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-block-start: 0.7rem;
+  }
+  .scenario-summary .textarea {
+    margin-block-start: 0.5rem;
+    min-height: 110px;
+  }
+</style>

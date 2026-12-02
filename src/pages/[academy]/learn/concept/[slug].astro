@@ -1,0 +1,568 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import Icon from '@/components/ui/Icon.astro';
+import StudyTools from '@/islands/StudyTools';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { loadAcademyContent, renderMarkdown } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { conceptPage } from '@/engine/content/page-models';
+import { requireAcademy } from '@/engine/content/academy-registry';
+import { academyUrl } from '@/lib/url';
+import { contentPath, contentUrl, practiceEntry, reviewEntry } from '@/lib/content-url';
+import { fa, formatDateLong, minutesFa, yearFa } from '@/lib/format';
+import { difficultyLabels, priorityLabels } from '@/lib/labels';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    const content = await loadAcademyContent(academy.slug);
+    for (const concept of content.concepts) {
+      paths.push({ params: { academy: academy.slug, slug: concept.data.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = conceptPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown concept');
+const { concept, category, sources, cards, exercises, related: relatedConcepts, paths } = page;
+const { Content, headings } = await renderMarkdown(concept.entry);
+const tocHeadings = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
+const practiceUrl = practiceEntry(academy.slug, { focus: concept.data.id });
+const reviewUrl = reviewEntry(academy.slug, { focus: concept.data.id });
+const bookmarkUrl = contentPath(academy.slug, 'concept', concept.data.slug);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="library"
+  title={concept.data.title}
+  description={`${concept.data.title}، ${concept.data.titleEn ?? ''} در ${academy.titleFa}`}
+  ogType="article"
+>
+  <div slot="toc" class="toc">
+    <p class="toc-label">در این درس</p>
+    <nav aria-label="فهرست مطالب درس">
+      <ol>
+        {tocHeadings.map((heading) => (
+          <li class:list={[{ nested: heading.depth === 3 }]}>
+            <a href={`#${heading.slug}`} data-toc-link={heading.slug}>
+              {heading.text}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+    <a class="toc-foot" href={reviewUrl}>
+      <Icon name="cards" size={15} />
+      مرور آزاد این درس
+    </a>
+  </div>
+
+  <article class="concept-article" data-pagefind-body>
+    <Breadcrumbs
+      items={[
+        { label: 'کتابخانه', href: academyUrl(academy.slug, 'learn') },
+        ...(category
+          ? [
+              {
+                label: category.title,
+                href: academyUrl(academy.slug, `learn/category/${category.slug}`)
+              }
+            ]
+          : []),
+        { label: concept.data.title }
+      ]}
+    />
+
+    <header class="concept-head">
+      <p class="eyebrow">{category?.title ?? 'مفهوم'}</p>
+      <h1>{concept.data.title}</h1>
+      {concept.data.titleEn && (
+        <p class="concept-en en" lang="en">
+          {concept.data.titleEn}
+        </p>
+      )}
+      <div class="meta-row concept-meta">
+        <span class="badge">{difficultyLabels[concept.data.difficulty]}</span>
+        <span class="badge">{priorityLabels[concept.data.priority]}</span>
+        <span>{minutesFa(concept.data.estimatedMinutes)}</span>
+        <span class="dot-sep">آخرین بازبینی: {formatDateLong(concept.data.updatedAt)}</span>
+      </div>
+      <StudyTools
+        client:idle
+        academyId={academy.id}
+        contentId={concept.data.id}
+        title={concept.data.title}
+        url={bookmarkUrl}
+        journalEnabled={academy.features.journal}
+      />
+    </header>
+
+    <section class="objectives-panel" aria-labelledby="objectives-title">
+      <h2 id="objectives-title">اهداف این درس</h2>
+      <ul>
+        {concept.data.objectives.map((objective) => (
+          <li>{objective}</li>
+        ))}
+      </ul>
+    </section>
+
+    <details class="mobile-toc">
+      <summary>
+        <Icon name="menu" size={15} />
+        فهرست این درس
+      </summary>
+      <ol>
+        {tocHeadings.map((heading) => (
+          <li class:list={[{ nested: heading.depth === 3 }]}>
+            <a href={`#${heading.slug}`}>{heading.text}</a>
+          </li>
+        ))}
+      </ol>
+    </details>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {sources.length > 0 && (
+      <section class="sources" aria-labelledby="sources-title">
+        <div class="section-label">
+          <h2 id="sources-title">منابع و خواندنی بیشتر</h2>
+        </div>
+        <ul class="source-list">
+          {sources.map((source) => (
+            <li>
+              <a
+                class="source-internal"
+                href={academyUrl(academy.slug, `evidence/${source.data.slug}`)}
+              >
+                <span class="source-title">{source.data.title}</span>
+                <span class="source-meta">
+                  {source.data.authors.join('، ')} · {yearFa(source.data.year)}
+                </span>
+              </a>
+              <a
+                class="source-external"
+                href={source.data.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`منبع اصلی: ${source.data.title} (در تب تازه)`}
+              >
+                <Icon name="external-link" size={15} />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="source-note">
+          منابع برای بررسی ادعاهای کلیدی و خواندنی بیشترند؛ متن درس خلاصهٔ کامل هیچ‌یک از آن‌ها نیست.
+          دسترسی به منبع بیرونی به اتصال اینترنت نیاز دارد؛ خلاصهٔ داخلی در صفحهٔ منبع باقی می‌ماند.
+        </p>
+      </section>
+    )}
+
+    <section class="related" aria-labelledby="related-title">
+      <div class="related-copy">
+        <p class="eyebrow">از خواندن تا کاربرد</p>
+        <h2 id="related-title">این درس را در عمل امتحان کن.</h2>
+        <p>
+          {cards.length > 0
+            ? `${fa(cards.length)} کارت مرور و ${fa(exercises.length)} تمرین به این مفهوم وصل است.`
+            : 'برای این مفهوم هنوز کارت یا تمرینی منتشر نشده است.'}
+        </p>
+      </div>
+      <div class="related-actions">
+        {exercises.length > 0 && (
+          <a class="btn btn-primary" href={practiceUrl}>
+            تمرین این درس
+            <Icon name="arrow-left" size={16} />
+          </a>
+        )}
+        {cards.length > 0 && (
+          <a class="btn btn-secondary" href={reviewUrl}>
+            مرور آزاد کارت‌ها
+            <Icon name="cards" size={16} />
+          </a>
+        )}
+      </div>
+    </section>
+
+    {relatedConcepts.length > 0 && (
+      <nav class="related-concepts" aria-label="مفاهیم مرتبط">
+        <p class="section-label">
+          <span>همین دسته</span>
+        </p>
+        <ul>
+          {relatedConcepts.slice(0, 4).map((item) => (
+            <li>
+              <a href={contentUrl(academy.slug, 'concept', item.data.slug)}>
+                <span>{item.data.title}</span>
+                <Icon name="arrow-left" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    <div class="article-foot">
+      {paths.length > 0 ? (
+        <nav class="related-concepts" aria-label="مسیرهای این درس">
+          <p class="section-label">
+            <span>در این مسیرها</span>
+          </p>
+          <ul>
+            {paths.map((item) => (
+              <li>
+                <a href={contentUrl(academy.slug, 'path', item.slug)}>
+                  <span>{item.title}</span>
+                  <Icon name="arrow-left" size={14} />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ) : (
+        <a class="next-concept" href={academyUrl(academy.slug, 'learn')}>
+          <span class="next-label">کتابخانه</span>
+          <span class="next-title">بازگشت به همهٔ مفاهیم</span>
+          <Icon name="arrow-left" size={18} />
+        </a>
+      )}
+    </div>
+  </article>
+</AcademyDocument>
+
+<script>
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]')];
+  const headings = links
+    .map((link) => document.getElementById(link.dataset.tocLink ?? ''))
+    .filter((heading): heading is HTMLElement => Boolean(heading));
+  if (headings.length > 0 && 'IntersectionObserver' in window) {
+    const byId = new Map(links.map((link) => [link.dataset.tocLink, link]));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          links.forEach((link) => link.removeAttribute('aria-current'));
+          byId.get(entry.target.id)?.setAttribute('aria-current', 'true');
+        }
+      },
+      { rootMargin: '-20% 0px -70% 0px', threshold: 0 }
+    );
+    headings.forEach((heading) => observer.observe(heading));
+  }
+</script>
+
+<style>
+  .toc {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    padding-block-start: 0.2rem;
+  }
+  .toc-label {
+    color: var(--faint);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  .toc nav ol {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    border-inline-start: 1px solid var(--border);
+  }
+  .toc nav li a {
+    display: block;
+    padding: 0.3rem 0.65rem;
+    border-inline-start: 2px solid transparent;
+    margin-inline-start: -1px;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.7;
+    transition:
+      color 140ms var(--ease-out),
+      border-color 140ms var(--ease-out);
+  }
+  .toc nav li.nested a {
+    padding-inline-start: 1.2rem;
+    font-size: 0.75rem;
+  }
+  .toc nav li a:hover,
+  .toc nav li a[aria-current='true'] {
+    color: var(--accent);
+    border-inline-start-color: var(--accent);
+  }
+  .toc-foot {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-block-size: 36px;
+    color: var(--faint);
+    font-size: 0.8125rem;
+    border-block-start: 1px solid var(--border);
+    padding-block-start: 0.6rem;
+  }
+  .toc-foot:hover {
+    color: var(--accent);
+  }
+
+  .concept-head {
+    padding-block-end: 1.4rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .concept-head h1 {
+    max-inline-size: 22ch;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    line-height: 1.38;
+  }
+  .concept-en {
+    margin-block-start: 0.35rem;
+    color: var(--faint);
+    font-family: var(--font-latin);
+    font-size: 1.05rem;
+  }
+  .concept-meta {
+    margin-block-start: 0.8rem;
+    font-size: 0.8125rem;
+  }
+  .objectives-panel {
+    margin-block: 1.5rem;
+    padding: 1.05rem 1.15rem;
+    border: 1px solid var(--accent-line);
+    border-radius: var(--radius-md);
+    background: var(--accent-wash);
+  }
+  .objectives-panel h2 {
+    font-size: 0.875rem;
+    margin-block-end: 0.4rem;
+  }
+  .objectives-panel ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    list-style: none;
+  }
+  .objectives-panel li {
+    position: relative;
+    padding-inline-start: 1rem;
+    color: var(--text);
+    font-size: 0.875rem;
+    line-height: 1.85;
+  }
+  .objectives-panel li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.72em;
+    inline-size: 5px;
+    block-size: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .mobile-toc {
+    display: none;
+    margin-block: 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+  }
+  .mobile-toc summary {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-block-size: 44px;
+    padding: 0.65rem 0.8rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .mobile-toc summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-toc ol {
+    list-style: none;
+    padding: 0 0.8rem 0.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+  .mobile-toc li.nested {
+    padding-inline-start: 0.8rem;
+  }
+  .mobile-toc a {
+    display: block;
+    min-block-size: 44px;
+    padding-block: 0.35rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .sources {
+    margin-block-start: 2.8rem;
+    padding-block-start: 0.1rem;
+  }
+  .source-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-block-start: 0.8rem;
+  }
+  .source-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .source-internal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding-block: 0.65rem;
+    min-inline-size: 0;
+  }
+  .source-title {
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  .source-internal:hover .source-title {
+    color: var(--accent);
+  }
+  .source-meta {
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .source-external {
+    display: grid;
+    place-items: center;
+    inline-size: 44px;
+    block-size: 44px;
+    color: var(--faint);
+    border-radius: 6px;
+  }
+  .source-external:hover {
+    color: var(--accent);
+    background: var(--surface-2);
+  }
+  .source-note {
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.8;
+    margin-block-start: 0.7rem;
+  }
+  .related {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.2rem;
+    margin-block-start: 2.5rem;
+    padding: 1.3rem 1.35rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+  }
+  .related h2 {
+    font-size: 1.15rem;
+    margin-block: 0.15rem 0.3rem;
+  }
+  .related p {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.8;
+  }
+  .related-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .related-concepts {
+    margin-block-start: 2.2rem;
+  }
+  .related-concepts ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.8rem;
+  }
+  .related-concepts a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    min-block-size: 48px;
+    border-block-end: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .related-concepts a:hover {
+    color: var(--accent);
+  }
+  .article-foot {
+    margin-block-start: 2.4rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .next-concept {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.8rem;
+    padding-block: 1rem;
+    color: var(--text);
+  }
+  .next-label {
+    color: var(--faint);
+    font-size: 0.75rem;
+    inline-size: 100%;
+  }
+  .next-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  .next-concept :global(svg) {
+    color: var(--faint);
+    transition: transform 150ms var(--ease-out);
+  }
+  .next-concept:hover :global(svg) {
+    color: var(--accent);
+    transform: translateX(-3px);
+  }
+
+  @media (max-width: 1180px) {
+    .mobile-toc {
+      display: block;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .related {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .related-actions {
+      flex-direction: column;
+      inline-size: 100%;
+    }
+    .related-actions .btn {
+      inline-size: 100%;
+    }
+    .related-concepts ul {
+      grid-template-columns: 1fr;
+    }
+    .concept-meta .dot-sep::before {
+      display: none;
+    }
+    .concept-meta {
+      gap: 0.35rem;
+    }
+  }
+</style>

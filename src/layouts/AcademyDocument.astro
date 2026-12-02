@@ -1,0 +1,48 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AppShell from '../components/shell/AppShell.astro';
+import type { AcademyDefinition } from '../schemas/academy';
+import type { AcademySection } from '../engine/academy/chrome';
+
+interface Props {
+  academy: AcademyDefinition;
+  section: AcademySection;
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+}
+
+const { academy, section, title, description, noindex = false, ogType = 'website' } = Astro.props;
+const labels: Record<AcademySection, string> = {
+  today: 'امروز',
+  library: academy.labels.library ?? 'کتابخانه',
+  review: academy.labels.review ?? 'مرور',
+  practice: academy.labels.practice ?? 'تمرین',
+  progress: academy.labels.progress ?? 'پیشرفت',
+  evidence: academy.labels.evidence ?? 'منابع',
+  playbook: academy.labels.playbook ?? 'تاکتیک‌ها',
+  challenges: academy.labels.challenges ?? 'چالش‌ها',
+  search: 'جست‌وجو',
+  settings: 'تنظیمات و پشتیبان'
+};
+const pageTitle = title ?? labels[section];
+const hasToc = Astro.slots.has('toc');
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  academy={academy}
+  noindex={noindex}
+  ogType={ogType}
+>
+  <AppShell academy={academy} pageTitle={pageTitle}>
+    <slot />
+    {hasToc && (
+      <Fragment slot="toc">
+        <slot name="toc" />
+      </Fragment>
+    )}
+  </AppShell>
+</BaseLayout>

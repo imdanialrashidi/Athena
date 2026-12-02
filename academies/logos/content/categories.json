@@ -1,0 +1,26 @@
+[
+  {
+    "id": "logos.logic",
+    "slug": "logic",
+    "title": "ساختار استدلال",
+    "description": "ابزارهای پایه برای جدا کردن ادعا از دلیل، سنجش بار اثبات و پرهیز از تحریف دیدگاه مقابل.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "id": "logos.evidence",
+    "slug": "evidence",
+    "title": "شواهد و علیت",
+    "description": "چگونه شاهد را از حکایت و همبستگی را از علیت جدا کنیم و عددها را در بافت خودشان بخوانیم.",
+    "order": 2,
+    "status": "published"
+  },
+  {
+    "id": "logos.dialogue",
+    "slug": "dialogue",
+    "title": "گفت‌وگوی منصفانه",
+    "description": "مهارت‌هایی برای فهم منصفانه، اختلاف سازنده و پرسش‌هایی که فکر کردن را باز می‌کنند.",
+    "order": 3,
+    "status": "published"
+  }
+]

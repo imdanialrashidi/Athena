@@ -1,0 +1,85 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import SettingsPanel from '@/islands/SettingsPanel';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import '@/styles/settings.css';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const academies = getPublicAcademies().map((item) => ({
+  id: item.id,
+  slug: item.slug,
+  name: item.name
+}));
+---
+
+<AcademyDocument
+  academy={academy}
+  section="settings"
+  title="تنظیمات و پشتیبان"
+  description="تنظیم جلسه، تم، دانلود آفلاین، پشتیبان‌گیری، بازیابی و پاک کردن داده در آتنا."
+>
+  <PageHeader
+    eyebrow="کنترل و مالکیت داده"
+    title="تنظیمات و پشتیبان"
+    lead="آتنا حساب کاربری ندارد. اینجا می‌توانی ظرفیت جلسه، دانلود آفلاین و داده‌های محلی را مدیریت کنی. عملیات حساس همیشه با تأیید و پشتیبان انجام می‌شوند."
+  />
+  <SettingsPanel
+    client:load
+    academyId={academy.id}
+    academySlug={academy.slug}
+    academyName={academy.name}
+    defaultDailyMinutes={academy.learning.dailyMinutes}
+    defaultNewCardsPerDay={academy.learning.newCardsPerDay}
+    academies={academies}
+  />
+
+  <details class="settings-note">
+    <summary>دربارهٔ داده و پشتیبان</summary>
+    <p>
+      پیشرفت در IndexedDB مرورگر ذخیره می‌شود. این داده بین دستگاه‌ها همگام نمی‌شود و مرورگر تضمین
+      دائمی بودن آن را نمی‌دهد. پیش از پاک کردن مرورگر یا تغییر دستگاه، از بخش پشتیبان یک فایل JSON
+      بگیر. فایل‌های پشتیبان می‌توانند یادداشت شخصی داشته باشند؛ آن‌ها را عمومی به اشتراک نگذار.
+    </p>
+    <p>
+      دانلود آفلاین و دادهٔ یادگیری از هم جدا هستند: حذف دانلود، پیشرفت را پاک نمی‌کند و پاک کردن
+      پیشرفت، فایل‌های دانلودشده را حذف نمی‌کند. به‌روزرسانی نسخهٔ جدید آتنا هم بدون تأیید تو وسط یک
+      جلسه اجرا نمی‌شود.
+    </p>
+  </details>
+</AcademyDocument>
+
+<style>
+  .settings-note {
+    max-inline-size: 900px;
+    margin-block-start: 2.5rem;
+    padding-block-start: 1.3rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .settings-note summary {
+    cursor: pointer;
+    min-block-size: 44px;
+    padding-block: 0.55rem;
+    color: var(--text);
+    font-size: var(--text-dense);
+    font-weight: var(--weight-medium);
+    list-style-position: inside;
+  }
+  .settings-note summary:hover {
+    color: var(--accent);
+  }
+  .settings-note[open] summary {
+    margin-block-end: 0.7rem;
+  }
+  .settings-note p {
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.95;
+    max-inline-size: 78ch;
+    margin-block-end: 0.5rem;
+  }
+</style>

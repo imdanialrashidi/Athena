@@ -1,0 +1,285 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import PracticeRunner from '@/islands/PracticeRunner';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { academyUrl } from '@/lib/url';
+import { practiceEntry } from '@/lib/content-url';
+import { fa, minutesFa } from '@/lib/format';
+import { difficultyLabels, exerciseTypeLabels } from '@/lib/labels';
+import '@/styles/practice.css';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const graph = buildContentGraph(content);
+function exerciseLabel(exercise: (typeof content.exercises)[number]): string {
+  if (exercise.title) return exercise.title;
+  if ('prompt' in exercise) return exercise.prompt.slice(0, 96);
+  if (exercise.type === 'worked-example') return exercise.workedExample.problem.slice(0, 96);
+  return exerciseTypeLabels[exercise.type];
+}
+
+const groups = (Object.keys(exerciseTypeLabels) as Array<keyof typeof exerciseTypeLabels>)
+  .map((type) => ({
+    type,
+    label: exerciseTypeLabels[type],
+    exercises: content.exercises.filter((exercise) => exercise.type === type)
+  }))
+  .filter((group) => group.exercises.length > 0);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="practice"
+  title={academy.labels.practice ?? 'تمرین'}
+  description={academy.copy.practiceLead}
+>
+  <PageHeader title={academy.labels.practice ?? 'تمرین'} lead={academy.copy.practiceLead}>
+    <div slot="actions">
+      <a class="btn btn-primary" href={practiceEntry(academy.slug, { mode: 'mixed' })}>
+        <Icon name="play" size={16} />
+        تمرین آمیخته
+      </a>
+    </div>
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.exercises.length)} تمرین</span>
+      {content.scenarios.length > 0 && (
+        <span class="dot-sep">{fa(content.scenarios.length)} سناریو</span>
+      )}
+      <span class="dot-sep">{fa(groups.length)} نوع تعامل</span>
+    </div>
+  </PageHeader>
+
+  <PracticeRunner client:load academyId={academy.id} academySlug={academy.slug} />
+
+  {content.scenarios.length > 0 && (
+    <section class="scenario-section" aria-labelledby="scenarios-title">
+      <div class="section-label">
+        <h2 id="scenarios-title">سناریوهای چندمرحله‌ای</h2>
+      </div>
+      <ul class="scenario-list">
+        {content.scenarios.map((scenario, index) => (
+          <li>
+            <a class="scenario-row" href={academyUrl(academy.slug, `practice/${scenario.slug}`)}>
+              <span class="scenario-index marker-number">{String(index + 1).padStart(2, '0')}</span>
+              <span class="scenario-main">
+                <span class="scenario-title">{scenario.title}</span>
+                <span class="scenario-summary">{scenario.summary}</span>
+                <span class="scenario-meta">
+                  {fa(scenario.steps.length)} گام
+                  <span>·</span>
+                  {minutesFa(scenario.estimatedMinutes)}
+                  <span>·</span>
+                  {difficultyLabels[scenario.difficulty]}
+                </span>
+              </span>
+              <span class="scenario-arrow">
+                <Icon name="arrow-left" size={17} />
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="exercise-section" aria-labelledby="exercises-title">
+    <div class="section-label">
+      <h2 id="exercises-title">تمرین‌های موضوعی</h2>
+    </div>
+    <p class="exercise-intro">
+      هر تمرین یک موقعیت مشخص دارد. پاسخ پیش از بازخورد ثبت می‌شود و برای پاسخ‌های آزاد، نمونه و
+      معیار خودارزیابی می‌بینی.
+    </p>
+
+    {groups.length === 0 ? (
+      <div class="empty-state">
+        <h3>هنوز تمرینی منتشر نشده است.</h3>
+        <p>با کامل شدن محتوای آکادمی، تمرین‌ها اینجا ظاهر می‌شوند.</p>
+      </div>
+    ) : (
+      <div class="exercise-groups">
+        {groups.map((group) => (
+          <section class="exercise-group" aria-labelledby={`group-${group.type}`}>
+            <div class="group-head">
+              <h3 id={`group-${group.type}`}>{group.label}</h3>
+              <span>{fa(group.exercises.length)} مورد</span>
+            </div>
+            <ul class="exercise-list">
+              {group.exercises.map((exercise) => (
+                <li>
+                  <a
+                    class="exercise-row"
+                    href={practiceEntry(academy.slug, { exercise: exercise.id })}
+                  >
+                    <span class="exercise-body">
+                      <span class="exercise-name">{exerciseLabel(exercise)}</span>
+                      <span class="exercise-sub">
+                        {graph.skillTitles(exercise.skillIds).join(' · ')}
+                        <span>·</span>
+                        {difficultyLabels[exercise.difficulty]}
+                      </span>
+                    </span>
+                    <Icon name="arrow-left" size={15} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    )}
+  </section>
+</AcademyDocument>
+
+<style>
+  .scenario-section {
+    margin-block-end: 2.8rem;
+  }
+  .scenario-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+    margin-block-start: 0.65rem;
+  }
+  .scenario-list li {
+    border-block-end: 1px solid var(--border);
+  }
+  .scenario-row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-block-size: 92px;
+    padding-block: 0.85rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .scenario-row:hover {
+    background: var(--accent-wash);
+  }
+  .scenario-row:hover .scenario-arrow {
+    color: var(--accent);
+    transform: translateX(-3px);
+  }
+  .scenario-index {
+    flex: none;
+    inline-size: 1.9rem;
+    align-self: flex-start;
+    padding-block-start: 0.2rem;
+  }
+  .scenario-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-inline-size: 0;
+  }
+  .scenario-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  .scenario-summary {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.75;
+  }
+  .scenario-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .scenario-arrow {
+    flex: none;
+    color: var(--faint);
+    transition:
+      transform 150ms var(--ease-out),
+      color 150ms var(--ease-out);
+  }
+
+  .exercise-intro {
+    max-inline-size: 64ch;
+    margin-block: 0.6rem 1rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.85;
+  }
+  .exercise-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 1.7rem;
+  }
+  .group-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block-end: 0.35rem;
+    border-block-end: 1px solid var(--border-strong);
+  }
+  .group-head h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .group-head span {
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .exercise-list {
+    list-style: none;
+  }
+  .exercise-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-block-size: 62px;
+    padding-block: 0.55rem;
+    border-block-end: 1px solid var(--border);
+    color: var(--text);
+  }
+  .exercise-row:hover .exercise-name {
+    color: var(--accent);
+  }
+  .exercise-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-inline-size: 0;
+  }
+  .exercise-name {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    transition: color 140ms var(--ease-out);
+  }
+  .exercise-sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .exercise-row :global(svg) {
+    color: var(--faint);
+    flex: none;
+  }
+
+  @media (max-width: 640px) {
+    .scenario-index {
+      display: none;
+    }
+    .scenario-summary {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
+</style>

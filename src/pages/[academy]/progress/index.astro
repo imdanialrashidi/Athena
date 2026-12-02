@@ -1,0 +1,154 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import ProgressDashboard from '@/islands/ProgressDashboard';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { academyUrl } from '@/lib/url';
+import { fa } from '@/lib/format';
+import '@/styles/progress.css';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="progress"
+  title={academy.labels.progress ?? 'پیشرفت'}
+  description={`پیشرفت واقعی ${academy.name}: مرور، تمرین، خودارزیابی و یادداشت‌های محلی.`}
+>
+  <PageHeader
+    eyebrow="دادهٔ واقعی، بدون آمار تزئینی"
+    title={academy.labels.progress ?? 'پیشرفت'}
+    lead="هر عدد این صفحه از یک اقدام واقعی ساخته شده است: مرور، تمرین یا یادداشت. نمرهٔ تسلط یا امتیاز کلی نمی‌بینی؛ هر سنجه با حجم نمونهٔ خودش می‌آید."
+  >
+    <div slot="actions">
+      <a class="btn btn-secondary btn-sm" href={academyUrl(academy.slug, 'review')}>
+        <Icon name="cards" size={15} />
+        مرور
+      </a>
+      <a class="btn btn-ghost btn-sm" href={academyUrl(academy.slug, 'settings')}>
+        <Icon name="download" size={15} />
+        پشتیبان
+      </a>
+    </div>
+    <div slot="meta" class="meta-row">
+      <span>داده‌ها فقط روی همین دستگاه</span>
+      <span class="dot-sep">{fa(content.concepts.length)} مفهوم در آکادمی</span>
+    </div>
+  </PageHeader>
+
+  <ProgressDashboard
+    client:load
+    academyId={academy.id}
+    academySlug={academy.slug}
+    journalEnabled={academy.features.journal}
+  />
+
+  <details class="definitions">
+    <summary>این سنجه‌ها چه معنایی دارند؟</summary>
+    <dl>
+      <div>
+        <dt>پاسخ عینی درست</dt>
+        <dd>
+          تنها تمرین‌هایی که پاسخ مشخص دارند (انتخاب گزینه، تمایز، مثال حل‌شده، سناریوی گام‌دار) در
+          این درصد حساب می‌شوند. تعداد نمونه همیشه کنار آن می‌آید.
+        </dd>
+      </div>
+      <div>
+        <dt>خودارزیابی پاسخ آزاد</dt>
+        <dd>
+          پاسخ آزاد به‌طور خودکار نمره نمی‌گیرد. عددی که می‌بینی، جمع خودارزیابی‌های تو در برابر
+          معیارهای همان تمرین است و با دقت عینی جمع نمی‌شود.
+        </dd>
+      </div>
+      <div>
+        <dt>کارت موعددار</dt>
+        <dd>
+          کارت‌هایی که FSRS زمان مرورشان را رسیده می‌داند. کارت‌های تازه در این عدد حساب نمی‌شوند.
+        </dd>
+      </div>
+      <div>
+        <dt>مفهوم مرورشده</dt>
+        <dd>
+          مفهومی که دست‌کم یک کارتش در مرور زمان‌بندی‌شده بازیابی شده باشد. خواندن صفحه به‌تنهایی
+          این عدد را بالا نمی‌برد.
+        </dd>
+      </div>
+    </dl>
+    <p class="definitions-note">
+      مرور آزاد، تلاش‌ها و یادداشت‌ها در تاریخچه می‌مانند؛ اما سنجه‌های زمان‌بندی‌شده را بالا
+      نمی‌برند. برای نگهداری بلندمدت داده، از پشتیبان در تنظیمات استفاده کن. مرورگر فضای ذخیره‌سازی
+      را تضمین نمی‌کند.
+    </p>
+  </details>
+
+  <noscript>
+    <div class="empty-state">
+      <h2>نمایش پیشرفت به JavaScript نیاز دارد.</h2>
+      <p>
+        داده‌های تو در IndexedDB همین مرورگر ذخیره می‌شوند و برای خواندن آن‌ها JavaScript لازم است.
+      </p>
+    </div>
+  </noscript>
+</AcademyDocument>
+
+<style>
+  .definitions {
+    max-inline-size: 900px;
+    margin-block-start: 3rem;
+    padding-block-start: 1.4rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .definitions summary {
+    cursor: pointer;
+    min-block-size: 44px;
+    padding-block: 0.55rem;
+    color: var(--text);
+    font-size: var(--text-dense);
+    font-weight: var(--weight-medium);
+    list-style-position: inside;
+  }
+  .definitions summary:hover {
+    color: var(--accent);
+  }
+  .definitions[open] summary {
+    margin-block-end: 0.9rem;
+  }
+  .definitions dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 2rem;
+    margin: 0;
+  }
+  .definitions dt {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-block-end: 0.2rem;
+  }
+  .definitions dd {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.85;
+  }
+  .definitions-note {
+    margin-block-start: 1.2rem;
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.9;
+    max-inline-size: 80ch;
+  }
+
+  @media (max-width: 700px) {
+    .definitions dl {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

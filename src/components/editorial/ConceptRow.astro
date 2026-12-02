@@ -1,0 +1,152 @@
+---
+import Icon from '../ui/Icon.astro';
+import type { ConceptFrontmatter } from '../../schemas/content';
+import { difficultyLabels, priorityLabels } from '../../lib/labels';
+import { minutesFa } from '../../lib/format';
+
+interface Props {
+  concept: ConceptFrontmatter;
+  href: string;
+  index?: number;
+  categoryTitle?: string;
+  showCategory?: boolean;
+}
+
+const { concept, href, index, categoryTitle, showCategory = false } = Astro.props;
+const searchText = [
+  concept.title,
+  concept.titleEn ?? '',
+  categoryTitle ?? '',
+  ...concept.objectives
+].join(' ');
+---
+
+<li
+  class="concept-row"
+  data-concept-row
+  data-concept-id={concept.id}
+  data-level={concept.difficulty}
+  data-priority={concept.priority}
+  data-minutes={concept.estimatedMinutes}
+  data-order={index ?? 0}
+  data-title={concept.title}
+  data-search={searchText}
+>
+  <a href={href} class="concept-link">
+    {typeof index === 'number' && (
+      <span class="concept-index marker-number">{String(index + 1).padStart(2, '0')}</span>
+    )}
+    <span class="concept-main">
+      <span class="concept-title-line">
+        <span class="concept-title">{concept.title}</span>
+        {concept.titleEn && (
+          <span class="concept-title-en en" lang="en">
+            {concept.titleEn}
+          </span>
+        )}
+      </span>
+      <span class="concept-meta">
+        {showCategory && categoryTitle && <span>{categoryTitle}</span>}
+        <span>{difficultyLabels[concept.difficulty]}</span>
+        <span>{priorityLabels[concept.priority]}</span>
+        <span>{minutesFa(concept.estimatedMinutes)}</span>
+      </span>
+    </span>
+    <span class="concept-arrow" aria-hidden="true">
+      <Icon name="arrow-left" size={16} />
+    </span>
+  </a>
+</li>
+
+<style>
+  .concept-row {
+    border-block-end: 1px solid var(--border);
+  }
+  .concept-link {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-block-size: 74px;
+    padding: 0.7rem 0.4rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .concept-link:hover {
+    background: var(--accent-wash);
+  }
+  .concept-link:hover .concept-title {
+    color: var(--accent);
+  }
+  .concept-link:hover .concept-arrow {
+    color: var(--accent);
+    transform: translateX(-3px);
+  }
+  .concept-index {
+    inline-size: 1.8rem;
+    flex: none;
+    padding-block-start: 0.15rem;
+    align-self: flex-start;
+  }
+  .concept-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.22rem;
+    min-inline-size: 0;
+    flex: 1;
+  }
+  .concept-title-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.65rem;
+  }
+  .concept-title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.65;
+    transition: color 140ms var(--ease-out);
+  }
+  .concept-title-en {
+    color: var(--faint);
+    font-family: var(--font-latin);
+    font-size: 0.8125rem;
+    letter-spacing: 0.01em;
+  }
+  .concept-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.2rem 0.85rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+  .concept-meta span + span::before {
+    content: '·';
+    margin-inline-end: 0.65rem;
+    color: var(--border-strong);
+  }
+  .concept-arrow {
+    flex: none;
+    color: var(--faint);
+    transition:
+      transform 150ms var(--ease-out),
+      color 150ms var(--ease-out);
+  }
+  [data-library] [data-concept-row][hidden] {
+    display: none;
+  }
+
+  @media (max-width: 540px) {
+    .concept-index {
+      display: none;
+    }
+    .concept-link {
+      min-block-size: 70px;
+      padding-inline: 0;
+    }
+    .concept-title-en {
+      display: none;
+    }
+  }
+</style>

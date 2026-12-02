@@ -1,0 +1,271 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent, renderMarkdown } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { evidencePage } from '@/engine/content/page-models';
+import { academyUrl } from '@/lib/url';
+import { fa, formatDateLong, yearFa } from '@/lib/format';
+import { evidenceTypeLabels } from '@/lib/labels';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    if (!academy.features.evidence) continue;
+    const content = await loadAcademyContent(academy.slug);
+    for (const item of content.evidence) {
+      paths.push({ params: { academy: academy.slug, slug: item.data.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = evidencePage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown source');
+const { source, relatedConcepts } = page;
+const { Content } = await renderMarkdown(source.entry);
+const citation = `${source.data.authors.join(', ')} (${source.data.year}). ${source.data.titleEn ?? source.data.title}. ${source.data.url}`;
+---
+
+<AcademyDocument
+  academy={academy}
+  section="evidence"
+  title={source.data.title}
+  description={source.data.claim}
+  ogType="article"
+>
+  <article class="source-page" data-pagefind-body>
+    <Breadcrumbs
+      items={[
+        { label: academy.labels.evidence ?? 'منابع', href: academyUrl(academy.slug, 'evidence') },
+        { label: source.data.title }
+      ]}
+    />
+    <header class="source-head">
+      <div class="source-type-row">
+        <span class="badge badge-accent">{evidenceTypeLabels[source.data.type]}</span>
+        <span class="source-checked">آخرین بررسی: {formatDateLong(source.data.checkedAt)}</span>
+      </div>
+      <h1>{source.data.title}</h1>
+      {source.data.titleEn && (
+        <p class="source-title-en en" lang="en">
+          {source.data.titleEn}
+        </p>
+      )}
+      <p class="source-authors">
+        {source.data.authors.join('، ')} · {yearFa(source.data.year)}
+      </p>
+      <div class="source-actions">
+        <a
+          class="btn btn-secondary btn-sm"
+          href={source.data.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          منبع اصلی
+          <Icon name="external-link" size={15} />
+        </a>
+        <button
+          type="button"
+          class="btn btn-ghost btn-sm"
+          data-copy-citation
+          data-citation={citation}
+        >
+          <Icon name="quote" size={15} />
+          کپی استناد
+        </button>
+        <span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <div class="source-grid">
+      <section class="source-box">
+        <h2>ادعای مرتبط</h2>
+        <p>{source.data.claim}</p>
+      </section>
+      <section class="source-box source-limits">
+        <h2>محدودیت‌ها</h2>
+        <p>{source.data.limitations}</p>
+      </section>
+    </div>
+
+    <div class="prose source-prose">
+      <h2>دربارهٔ این منبع</h2>
+      <Content />
+    </div>
+
+    {relatedConcepts.length > 0 && (
+      <section class="source-related" aria-labelledby="source-related-title">
+        <h2 id="source-related-title">درس‌های مرتبط</h2>
+        <ul>
+          {relatedConcepts.map((concept) => (
+            <li>
+              <a href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}>
+                {concept.data.title}
+                <Icon name="arrow-left" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <p class="source-note">
+      این صفحه خلاصه و ارزیابی داخلی است و ادعای مرتبط را در محدودهٔ همان منبع نگه می‌دارد؛ همهٔ
+      جمله‌های درس با این منبع اثبات نشده‌اند و برخی منابع برای خواندنی بیشتر آمده‌اند. دسترسی به
+      منبع بیرونی به اینترنت نیاز دارد و متن اصلی ممکن است با گذشت زمان تغییر کند. برای استناد دقیق،
+      نسخهٔ منتشرشدهٔ منبع را ببین.
+    </p>
+  </article>
+</AcademyDocument>
+
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-copy-citation]')];
+  for (const button of buttons) {
+    button.addEventListener('click', async () => {
+      const text = button.dataset.citation ?? '';
+      const status = document.querySelector<HTMLElement>('[data-copy-status]');
+      try {
+        await navigator.clipboard.writeText(text);
+        if (status) status.textContent = 'استناد کپی شد.';
+      } catch {
+        if (status) status.textContent = 'کپی خودکار ممکن نشد؛ متن استناد را دستی انتخاب کن.';
+      }
+      window.setTimeout(() => {
+        if (status) status.textContent = '';
+      }, 4000);
+    });
+  }
+</script>
+
+<style>
+  .source-page {
+    max-inline-size: 780px;
+  }
+  .source-head {
+    padding-block-end: 1.3rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .source-type-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-block-end: 0.7rem;
+  }
+  .source-checked {
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .source-head h1 {
+    max-inline-size: 26ch;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.4;
+  }
+  .source-title-en {
+    margin-block-start: 0.3rem;
+    color: var(--faint);
+    font-family: var(--font-latin);
+    font-size: 0.9375rem;
+    text-align: right;
+  }
+  .source-authors {
+    margin-block-start: 0.6rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .source-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-block-start: 0.9rem;
+  }
+  .copy-status {
+    color: var(--success);
+    font-size: 0.75rem;
+  }
+  .source-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-block: 1.5rem;
+  }
+  .source-box {
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+  }
+  .source-box h2 {
+    font-size: 0.8125rem;
+    color: var(--faint);
+    margin-block-end: 0.3rem;
+    font-weight: 600;
+  }
+  .source-box p {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.875rem;
+    line-height: 1.9;
+  }
+  .source-limits {
+    background: var(--warning-soft);
+    border-color: color-mix(in oklab, var(--warning) 28%, transparent);
+  }
+  .source-limits h2 {
+    color: var(--warning);
+  }
+  .source-prose {
+    margin-block-start: 1.6rem;
+  }
+  .source-related {
+    margin-block-start: 2rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .source-related h2 {
+    font-size: 0.9375rem;
+    margin-block-end: 0.5rem;
+  }
+  .source-related ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.5rem;
+  }
+  .source-related a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    min-block-size: 44px;
+    border-block-end: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .source-related a:hover {
+    color: var(--accent);
+  }
+  .source-note {
+    margin-block-start: 1.6rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.9;
+  }
+
+  @media (max-width: 640px) {
+    .source-grid {
+      grid-template-columns: 1fr;
+    }
+    .source-related ul {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

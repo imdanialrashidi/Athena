@@ -1,0 +1,44 @@
+---
+import type { AcademyDefinition } from '../../schemas/academy';
+
+interface Props {
+  academy: AcademyDefinition;
+  size?: number;
+  class?: string;
+  label?: string;
+}
+
+const { academy, size = 28, class: className = '', label } = Astro.props;
+const assets = import.meta.glob('/academies/*/assets/*.svg', {
+  eager: true,
+  query: '?raw',
+  import: 'default'
+}) as Record<string, string>;
+const raw = assets[`/academies/${academy.id}/assets/${academy.theme.logo}`];
+const safe = (raw ?? '')
+  .replace(/<script[\s\S]*?<\/script>/gi, '')
+  .replace(/\son\w+="[^"]*"/gi, '')
+  .replace(/\son\w+='[^']*'/gi, '')
+  .replace(/javascript:/gi, '');
+---
+
+<span
+  class:list={['academy-mark', className]}
+  style={`inline-size:${size}px;block-size:${size}px`}
+  role={label ? 'img' : undefined}
+  aria-label={label ?? `${academy.name} mark`}
+  aria-hidden={label ? undefined : 'true'}
+  set:html={safe}
+/>
+<style>
+  .academy-mark {
+    display: inline-grid;
+    place-items: center;
+    color: var(--accent);
+    flex: none;
+  }
+  .academy-mark :global(svg) {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+</style>

@@ -1,0 +1,92 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  lead?: string;
+  size?: 'default' | 'large';
+}
+
+const { eyebrow, title, lead, size = 'default' } = Astro.props;
+---
+
+<header class:list={['page-header', { large: size === 'large' }]}>
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  <div class="header-row">
+    <div class="header-copy">
+      <h1>{title}</h1>
+      {lead && <p class="lede">{lead}</p>}
+    </div>
+    {Astro.slots.has('actions') && (
+      <div class="header-actions">
+        <slot name="actions" />
+      </div>
+    )}
+  </div>
+  {Astro.slots.has('meta') && (
+    <div class="header-meta">
+      <slot name="meta" />
+    </div>
+  )}
+  {Astro.slots.has('below') && (
+    <div class="header-below">
+      <slot name="below" />
+    </div>
+  )}
+</header>
+
+<style>
+  .page-header {
+    padding-block-end: 1.6rem;
+    border-block-end: 1px solid var(--border);
+    margin-block-end: 2rem;
+  }
+  .header-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 1.5rem;
+  }
+  .header-copy h1 {
+    max-inline-size: 24ch;
+    font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+    line-height: 1.45;
+  }
+  .large .header-copy h1 {
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    max-inline-size: 20ch;
+  }
+  .header-copy .lede {
+    margin-block-start: 0.7rem;
+  }
+  .header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding-block-end: 0.15rem;
+  }
+  .header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-block-start: 1.1rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .header-below {
+    margin-block-start: 1rem;
+  }
+
+  @media (max-width: 720px) {
+    .header-row {
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: 0.9rem;
+    }
+    .header-actions {
+      justify-content: flex-start;
+    }
+  }
+</style>

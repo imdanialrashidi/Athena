@@ -1,0 +1,264 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import ChallengeTracker from '@/islands/ChallengeTracker';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { academyUrl } from '@/lib/url';
+import { fa, minutesFa } from '@/lib/format';
+
+export function getStaticPaths() {
+  return getPublicAcademies()
+    .filter((academy) => academy.features.challenges)
+    .map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const graph = buildContentGraph(content);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="challenges"
+  title={academy.labels.challenges ?? 'چالش‌ها'}
+  description={`تمرین‌های دنیای واقعی ${academy.name}.`}
+>
+  <PageHeader
+    eyebrow="تمرین دنیای واقعی"
+    title={academy.labels.challenges ?? 'چالش‌های واقعی'}
+    lead="مهارت در اتاق تمرین ساخته نمی‌شود. این چالش‌ها یک اقدام کوچک و قابل ارزیابی در زندگی واقعی‌اند؛ بدون امتیاز، جریمه یا اجبار."
+  >
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.challenges.length)} چالش</span>
+      <span class="dot-sep">وضعیت‌ها فقط روی همین دستگاه</span>
+    </div>
+  </PageHeader>
+
+  {content.challenges.length === 0 ? (
+    <div class="empty-state">
+      <h3>هنوز چالشی منتشر نشده است.</h3>
+      <p>چالش‌ها فقط از اقدام‌های واقعی و قابل ارزیابی ساخته می‌شوند.</p>
+    </div>
+  ) : (
+    <div class="challenge-stack">
+      {content.challenges.map((challenge, index) => {
+        const related = challenge.conceptIds
+          .map((id) => graph.get('concept', { id }))
+          .filter((concept) => concept !== undefined);
+        return (
+          <section class="challenge" aria-labelledby={`challenge-${challenge.slug}`}>
+            <div class="challenge-head">
+              <span class="challenge-number marker-number">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div class="challenge-copy">
+                <h2 id={`challenge-${challenge.slug}`}>{challenge.title}</h2>
+                <p>{challenge.description}</p>
+                <div class="challenge-meta">
+                  <span>{minutesFa(challenge.estimatedMinutes)}</span>
+                  {related.map((concept) => (
+                    <a href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}>
+                      {concept.data.title}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div class="challenge-details">
+              <div>
+                <h3>دستور عملی</h3>
+                <ol class="challenge-instructions">
+                  {challenge.instructions.map((instruction) => (
+                    <li>{instruction}</li>
+                  ))}
+                </ol>
+              </div>
+              <div>
+                <h3>معیار موفقیت</h3>
+                <ul class="challenge-criteria">
+                  {challenge.successCriteria.map((criterion) => (
+                    <li>{criterion}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {challenge.consentNote && (
+              <p class="consent-note">
+                <Icon name="info" size={15} />
+                {challenge.consentNote}
+              </p>
+            )}
+
+            <ChallengeTracker
+              client:idle
+              academyId={academy.id}
+              challengeId={challenge.id}
+              reflectionPrompts={challenge.reflectionPrompts}
+            />
+          </section>
+        );
+      })}
+    </div>
+  )}
+
+  <p class="challenge-note">
+    وضعیت و بازنگری‌ها فقط در مرورگر تو ذخیره می‌شوند و هیچ‌جا ارسال نمی‌شوند. می‌توانی هر زمان
+    آن‌ها را از تنظیمات پشتیبان بگیری یا پاک کنی.
+  </p>
+</AcademyDocument>
+
+<style>
+  .challenge-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-block-start: 1px solid var(--border);
+  }
+  .challenge {
+    padding-block: 1.6rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .challenge-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+  }
+  .challenge-number {
+    flex: none;
+    inline-size: 1.8rem;
+    padding-block-start: 0.35rem;
+  }
+  .challenge-copy h2 {
+    font-size: 1.15rem;
+    line-height: 1.55;
+  }
+  .challenge-copy p {
+    margin-block-start: 0.25rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.85;
+    max-inline-size: 68ch;
+  }
+  .challenge-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.8rem;
+    margin-block-start: 0.4rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .challenge-meta a {
+    color: var(--muted);
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 3px;
+  }
+  .challenge-meta a:hover {
+    color: var(--accent);
+  }
+  .challenge-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 1.6rem;
+    margin-block: 1.1rem 1rem;
+    padding-inline-start: 2.7rem;
+  }
+  .challenge-details h3 {
+    font-size: 0.8125rem;
+    color: var(--faint);
+    margin-block-end: 0.35rem;
+    font-weight: 600;
+  }
+  .challenge-instructions {
+    list-style: none;
+    counter-reset: step;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .challenge-instructions li {
+    position: relative;
+    padding-inline-start: 1.5rem;
+    color: var(--text);
+    font-size: 0.875rem;
+    line-height: 1.8;
+    counter-increment: step;
+  }
+  .challenge-instructions li::before {
+    content: counter(step);
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.15em;
+    inline-size: 1.1rem;
+    block-size: 1.1rem;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong);
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    display: grid;
+    place-items: center;
+  }
+  .challenge-criteria {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .challenge-criteria li {
+    position: relative;
+    padding-inline-start: 0.9rem;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.8;
+  }
+  .challenge-criteria li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.7em;
+    inline-size: 4px;
+    block-size: 4px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .consent-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.4rem;
+    margin-block: 0.2rem 0.8rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.8;
+  }
+  .consent-note :global(svg) {
+    flex: none;
+    margin-block-start: 0.2rem;
+    color: var(--accent);
+  }
+  .challenge-note {
+    margin-block-start: 1.3rem;
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.9;
+  }
+
+  @media (max-width: 760px) {
+    .challenge-details {
+      grid-template-columns: 1fr;
+      padding-inline-start: 0;
+      gap: 1rem;
+    }
+    .challenge-number {
+      display: none;
+    }
+  }
+</style>

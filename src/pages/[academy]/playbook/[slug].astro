@@ -1,0 +1,264 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent, renderMarkdown } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { playbookPage } from '@/engine/content/page-models';
+import { academyUrl } from '@/lib/url';
+import { practiceEntry } from '@/lib/content-url';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    if (!academy.features.playbook) continue;
+    const content = await loadAcademyContent(academy.slug);
+    for (const item of content.playbooks) {
+      paths.push({ params: { academy: academy.slug, slug: item.data.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = playbookPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown playbook');
+const { playbook, concepts: relatedConcepts, exercises: relatedExercises, sources } = page;
+const { Content } = await renderMarkdown(playbook.entry);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="playbook"
+  title={playbook.data.title}
+  description={playbook.data.summary}
+>
+  <article class="playbook-page" data-pagefind-body>
+    <Breadcrumbs
+      items={[
+        {
+          label: academy.labels.playbook ?? 'تاکتیک‌ها',
+          href: academyUrl(academy.slug, 'playbook')
+        },
+        { label: playbook.data.title }
+      ]}
+    />
+    <header class="playbook-head">
+      <p class="eyebrow">تاکتیک عملی</p>
+      <h1>{playbook.data.title}</h1>
+      <p class="lede">{playbook.data.summary}</p>
+    </header>
+
+    <div class="when-grid">
+      <section class="when-box">
+        <h2>چه زمانی به کار می‌آید</h2>
+        <ul>
+          {playbook.data.useWhen.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </section>
+      <section class="when-box avoid">
+        <h2>چه زمانی مناسب نیست</h2>
+        <ul>
+          {playbook.data.avoidWhen.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <div class="prose playbook-prose">
+      <Content />
+    </div>
+
+    {relatedExercises.length > 0 && (
+      <section class="playbook-practice" aria-labelledby="playbook-practice-title">
+        <div>
+          <p class="eyebrow">تمرین</p>
+          <h2 id="playbook-practice-title">همین حالا امتحانش کن.</h2>
+          <p>یک تمرین کوتاه برای دیدن اینکه تاکتیک در عمل چطور به نظر می‌رسد.</p>
+        </div>
+        <div class="playbook-practice-actions">
+          {relatedExercises.map((exercise) => (
+            <a
+              class="btn btn-secondary btn-sm"
+              href={practiceEntry(academy.slug, { exercise: exercise.id })}
+            >
+              {exercise.title ?? exercise.type}
+              <Icon name="arrow-left" size={14} />
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {relatedConcepts.length > 0 && (
+      <section class="related-concepts" aria-labelledby="related-concepts-title">
+        <h2 id="related-concepts-title">مفاهیم پشت این تاکتیک</h2>
+        <ul>
+          {relatedConcepts.map((concept) => (
+            <li>
+              <a href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}>
+                {concept.data.title}
+                <Icon name="arrow-left" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {sources.length > 0 && (
+      <section class="playbook-sources" aria-labelledby="playbook-sources-title">
+        <h2 id="playbook-sources-title">منابع</h2>
+        <ul>
+          {sources.map((source) => (
+            <li>
+              <a href={academyUrl(academy.slug, `evidence/${source.data.slug}`)}>
+                {source.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </article>
+</AcademyDocument>
+
+<style>
+  .playbook-page {
+    max-inline-size: 760px;
+  }
+  .playbook-head {
+    padding-block-end: 1.3rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .playbook-head h1 {
+    max-inline-size: 22ch;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    line-height: 1.42;
+  }
+  .playbook-head .lede {
+    margin-block-start: 0.6rem;
+  }
+  .when-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-block: 1.4rem;
+  }
+  .when-box {
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--accent-line);
+    border-radius: var(--radius-md);
+    background: var(--accent-wash);
+  }
+  .when-box.avoid {
+    border-color: var(--border);
+    background: var(--surface);
+  }
+  .when-box h2 {
+    font-size: 0.8125rem;
+    margin-block-end: 0.35rem;
+    color: var(--accent);
+  }
+  .when-box.avoid h2 {
+    color: var(--muted);
+  }
+  .when-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .when-box li {
+    position: relative;
+    padding-inline-start: 0.8rem;
+    color: var(--text);
+    font-size: 0.875rem;
+    line-height: 1.8;
+  }
+  .when-box li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.7em;
+    inline-size: 4px;
+    block-size: 4px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .when-box.avoid li::before {
+    background: var(--border-strong);
+  }
+  .playbook-prose {
+    margin-block-start: 1.7rem;
+  }
+  .playbook-practice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-block-start: 2.4rem;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+  }
+  .playbook-practice h2 {
+    font-size: 1rem;
+    margin-block: 0.1rem 0.2rem;
+  }
+  .playbook-practice p:last-child {
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.8;
+  }
+  .playbook-practice-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .related-concepts,
+  .playbook-sources {
+    margin-block-start: 2rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .related-concepts h2,
+  .playbook-sources h2 {
+    font-size: 0.9375rem;
+    margin-block-end: 0.5rem;
+  }
+  .related-concepts ul,
+  .playbook-sources ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .related-concepts a,
+  .playbook-sources a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 44px;
+    border-block-end: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .related-concepts a:hover,
+  .playbook-sources a:hover {
+    color: var(--accent);
+  }
+
+  @media (max-width: 640px) {
+    .when-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,128 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { academyUrl } from '@/lib/url';
+import { fa } from '@/lib/format';
+
+export function getStaticPaths() {
+  return getPublicAcademies()
+    .filter((academy) => academy.features.playbook)
+    .map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="playbook"
+  title={academy.labels.playbook ?? 'تاکتیک‌ها'}
+  description={`دفترچهٔ تاکتیک‌های عملی ${academy.name}.`}
+>
+  <PageHeader
+    eyebrow="دفترچهٔ میدانی"
+    title={academy.labels.playbook ?? 'کتابخانهٔ تاکتیک'}
+    lead="تکنیک‌های کوتاه برای موقعیت‌های واقعی: چه زمانی به کار می‌آیند، چه زمانی نه، و چطور می‌توانی همین امروز تمرینشان کنی."
+  >
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.playbooks.length)} تاکتیک</span>
+      <span class="dot-sep">هر تاکتیک با معیار و محدودیت</span>
+    </div>
+  </PageHeader>
+
+  {content.playbooks.length === 0 ? (
+    <div class="empty-state">
+      <h3>هنوز تاکتیکی منتشر نشده است.</h3>
+      <p>دفترچه با بازبینی تحریریه تکمیل می‌شود؛ هیچ تکنیک ساختگی نمایش داده نمی‌شود.</p>
+    </div>
+  ) : (
+    <ul class="playbook-list">
+      {content.playbooks.map((item, index) => (
+        <li>
+          <a class="playbook-row" href={academyUrl(academy.slug, `playbook/${item.data.slug}`)}>
+            <span class="playbook-index marker-number">{String(index + 1).padStart(2, '0')}</span>
+            <span class="playbook-main">
+              <span class="playbook-title">{item.data.title}</span>
+              <span class="playbook-summary">{item.data.summary}</span>
+              <span class="playbook-use">مناسب برای: {item.data.useWhen[0]}</span>
+            </span>
+            <Icon name="arrow-left" size={17} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  <p class="playbook-note">
+    تاکتیک‌ها جای قضاوت را نمی‌گیرند. در موقعیت‌های حساس، زمینه، رابطه و پیامدهای بلندمدت را هم در
+    نظر بگیر.
+  </p>
+</AcademyDocument>
+
+<style>
+  .playbook-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .playbook-list li {
+    border-block-end: 1px solid var(--border);
+  }
+  .playbook-row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-block-size: 104px;
+    padding-block: 1rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .playbook-row:hover {
+    background: var(--accent-wash);
+  }
+  .playbook-row:hover .playbook-title {
+    color: var(--accent);
+  }
+  .playbook-index {
+    flex: none;
+    inline-size: 1.9rem;
+    align-self: flex-start;
+    padding-block-start: 0.25rem;
+  }
+  .playbook-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-inline-size: 0;
+  }
+  .playbook-title {
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 140ms var(--ease-out);
+  }
+  .playbook-summary {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.8;
+    max-inline-size: 70ch;
+  }
+  .playbook-use {
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .playbook-row :global(svg) {
+    color: var(--faint);
+    flex: none;
+  }
+  .playbook-note {
+    margin-block-start: 1.4rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+    line-height: 1.9;
+    max-inline-size: 68ch;
+  }
+</style>

@@ -1,0 +1,387 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ThemeToggle from '@/components/ui/ThemeToggle.astro';
+import Icon from '@/components/ui/Icon.astro';
+import AthenaMark from '@/components/brand/AthenaMark.astro';
+import AcademyMark from '@/components/brand/AcademyMark.astro';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { withBase } from '@/lib/url';
+import { difficultyLabels } from '@/lib/labels';
+
+export function getStaticPaths() {
+  const enabled = import.meta.env.DEV || import.meta.env.PUBLIC_DESIGN_GALLERY === 'true';
+  return enabled ? [{ params: { slug: undefined } }] : [];
+}
+
+const academies = getPublicAcademies();
+const accents = ['indigo', 'amber', 'rose', 'violet', 'blue', 'green', 'neutral'];
+const longPersian =
+  'این یک پاراگراف آزمایشی برای سنجش خوانایی متن فارسی در عرض‌های باریک است. جمله‌ها کوتاه‌اند، اما واژه‌های تخصصی مانند «استدلال» و «همبستگی» و «BATNA» در آن آمده‌اند تا رفتار ترکیب متن راست‌به‌چپ و اصطلاح لاتین را هم ببینیم. نیم‌فاصله‌ها حفظ می‌شوند و متن نباید از قاب بیرون بزند.';
+---
+
+<BaseLayout title="گالری طراحی" description="گالری داخلی اجزای آتنا برای بررسی بصری." noindex>
+  <div class="design-page">
+    <header class="design-top">
+      <a href={withBase()} class="design-brand">
+        <AthenaMark size={22} />
+        <span>آتنا</span>
+      </a>
+      <span class="badge">گالری داخلی · QA</span>
+      <ThemeToggle />
+    </header>
+
+    <main id="main">
+      <section class="design-hero">
+        <p class="eyebrow">Design foundation</p>
+        <h1>گالری اجزا و حالت‌ها</h1>
+        <p class="lede">
+          این صفحه فقط با dev یا build صریح QA ساخته می‌شود و در ناوبری عمومی نیست.
+        </p>
+      </section>
+
+      <section class="design-section">
+        <h2>تایپوگرافی فارسی و لاتین</h2>
+        <div class="type-demo">
+          <p class="marker-number">Display · ATHENA</p>
+          <p class="type-display">دانش را به مهارت تبدیل کن.</p>
+          <h1>عنوان سطح یک با متن طولانی‌تر برای بررسی شکست خط</h1>
+          <h2>عنوان سطح دو دربارهٔ ساختن استدلال روشن</h2>
+          <h3>عنوان سطح سه: یک تعریف دقیق چه چیزی کم دارد؟</h3>
+          <p class="lede">{longPersian}</p>
+          <p>{longPersian}</p>
+          <p class="small muted">{longPersian}</p>
+          <p class="en" dir="ltr">
+            Straw man fallacy · DOI 10.1126/science.185.4157.1124
+          </p>
+          <p>عدد فارسی: ۱۲۳۴۵۶۷۸۹۰ · درصد: ۸۷٪ · تاریخ: ۱۰ آذر ۱۴۰۵</p>
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>رنگ و کنتراست</h2>
+        <div class="swatches">
+          <div class="swatch canvas">
+            <span>canvas</span>
+          </div>
+          <div class="swatch surface">
+            <span>surface</span>
+          </div>
+          <div class="swatch raised">
+            <span>elevated</span>
+          </div>
+          <div class="swatch accent">
+            <span>accent</span>
+          </div>
+          <div class="swatch soft">
+            <span>accent soft</span>
+          </div>
+          <div class="swatch success">
+            <span>success</span>
+          </div>
+          <div class="swatch danger">
+            <span>danger</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>دکمه‌ها و کنترل‌ها</h2>
+        <div class="demo-row">
+          <button class="btn btn-primary">اقدام اصلی</button>
+          <button class="btn btn-secondary">اقدام دوم</button>
+          <button class="btn btn-ghost">بی‌حاشیه</button>
+          <button class="btn btn-quiet">آرام</button>
+          <button class="btn btn-danger">خطرناک</button>
+          <button class="btn btn-primary" disabled>
+            غیرفعال
+          </button>
+          <button class="btn btn-secondary" aria-busy="true">
+            <span class="spinner"></span> در حال ذخیره
+          </button>
+          <a class="link-arrow" href="#main">
+            پیوند عمل <Icon name="arrow-left" size={15} />
+          </a>
+          <button class="icon-btn" aria-label="نمونهٔ دکمهٔ آیکون">
+            <Icon name="bookmark" size={18} />
+          </button>
+        </div>
+        <div class="demo-row">
+          <span class="badge">پیش‌فرض</span>
+          <span class="badge badge-accent">Academy</span>
+          <span class="badge badge-success">ذخیره شد</span>
+          <span class="badge badge-danger">خطا</span>
+          <span class="chip" aria-pressed="true">
+            فیلتر فعال
+          </span>
+          <span class="kbd">Ctrl</span>
+          <span class="kbd">K</span>
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>فرم‌ها</h2>
+        <div class="form-demo">
+          <div class="field">
+            <label for="demo-input">عنوان فیلد</label>
+            <input id="demo-input" class="input" placeholder="متن نمونهٔ ورودی" />
+            <span class="field-hint">راهنمای کوتاه برای این ورودی.</span>
+          </div>
+          <div class="field">
+            <label for="demo-select">یک انتخاب</label>
+            <select id="demo-select" class="select">
+              <option>گزینهٔ اول</option>
+              <option>گزینهٔ دوم</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="demo-textarea">یادداشت</label>
+            <textarea id="demo-textarea" class="textarea" placeholder="متن بلندتر…"></textarea>
+          </div>
+          <label class="choice">
+            <input type="radio" name="demo-choice" checked />
+            <span class="choice-mark">
+              <Icon name="check" size={13} />
+            </span>
+            <span class="choice-body">
+              <span class="choice-title">گزینهٔ انتخاب‌شده</span>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="demo-choice" />
+            <span class="choice-mark">
+              <Icon name="check" size={13} />
+            </span>
+            <span class="choice-body">
+              <span class="choice-title">گزینهٔ دیگر</span>
+            </span>
+          </label>
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>حالت‌های محتوا</h2>
+        <div class="state-grid">
+          <div class="empty-state">
+            <span class="empty-icon">
+              <Icon name="search" size={18} />
+            </span>
+            <h3>چیزی پیدا نشد</h3>
+            <p>یک حالت خالی با راه خروج روشن.</p>
+            <button class="btn btn-secondary btn-sm">تلاش دوباره</button>
+          </div>
+          <div class="callout callout-warning">
+            <Icon name="alert" size={17} />
+            <span>هشدار دربارهٔ دادهٔ ناقص یا تنظیم نامعتبر.</span>
+          </div>
+          <div class="callout callout-danger">
+            <Icon name="alert" size={17} />
+            <span>خطای بازیابی پشتیبان؛ هیچ داده‌ای تغییر نکرد.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>Accent آکادمی‌ها</h2>
+        <div class="accent-demo">
+          {academies.map((academy) => (
+            <div class="accent-item" data-accent={academy.theme.preset}>
+              <AcademyMark academy={academy} size={30} />
+              <strong>{academy.name}</strong>
+              <button class="btn btn-primary btn-sm">اقدام {academy.name}</button>
+            </div>
+          ))}
+          {accents.map((accent) => (
+            <div class="accent-item" data-accent={accent}>
+              <span class="accent-dot"></span>
+              <strong>{accent}</strong>
+              <button class="btn btn-primary btn-sm">نمونه</button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="design-section">
+        <h2>سطح‌ها و زمان</h2>
+        <div class="demo-row">
+          {Object.entries(difficultyLabels).map(([key, value]) => (
+            <span class="badge" data-level={key}>
+              {value}
+            </span>
+          ))}
+          <span class="meta-row">
+            <span>۳ دقیقه</span>
+            <span class="dot-sep">ضروری</span>
+            <span class="dot-sep">بررسی‌شده</span>
+          </span>
+        </div>
+      </section>
+
+      <p class="design-note">
+        برای بررسی هر دو تم، از کنترل تم در بالای صفحه استفاده کن. حالت‌های focus و hover با کیبورد
+        و اشاره‌گر واقعی بررسی می‌شوند.
+      </p>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .design-page {
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+    padding-block-end: 4rem;
+  }
+  .design-top {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-block-size: 68px;
+    border-block-end: 1px solid var(--border);
+  }
+  .design-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .design-top .badge {
+    margin-inline-start: auto;
+  }
+  .design-hero {
+    padding-block: 2.5rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .design-hero h1 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+  }
+  .design-hero .lede {
+    margin-block-start: 0.5rem;
+  }
+  .design-section {
+    padding-block: 1.8rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .design-section h2 {
+    font-size: 1.05rem;
+    margin-block-end: 0.9rem;
+  }
+  .type-demo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .type-demo .en {
+    text-align: left;
+  }
+  .type-display {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .swatches {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 0.6rem;
+  }
+  .swatch {
+    min-block-size: 70px;
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: flex-end;
+    color: var(--text);
+  }
+  .swatch.canvas {
+    background: var(--canvas);
+  }
+  .swatch.surface {
+    background: var(--surface);
+  }
+  .swatch.raised {
+    background: var(--surface-2);
+  }
+  .swatch.accent {
+    background: var(--accent-fill);
+    color: var(--accent-on-fill);
+  }
+  .swatch.soft {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .swatch.success {
+    background: var(--success-soft);
+    color: var(--success);
+  }
+  .swatch.danger {
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+  .swatch span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    direction: ltr;
+  }
+  .demo-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-block-end: 0.6rem;
+  }
+  .form-demo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    max-inline-size: 760px;
+  }
+  .state-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .state-grid .empty-state {
+    grid-row: span 1;
+  }
+  .accent-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 0.8rem;
+  }
+  .accent-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    flex-wrap: wrap;
+  }
+  .accent-item strong {
+    font-size: 0.875rem;
+    min-inline-size: 70px;
+  }
+  .accent-item .btn {
+    margin-inline-start: auto;
+  }
+  .accent-dot {
+    inline-size: 26px;
+    block-size: 26px;
+    border-radius: 50%;
+    background: var(--accent-fill);
+  }
+  .design-note {
+    margin-block-start: 1.5rem;
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.9;
+  }
+  @media (max-width: 760px) {
+    .form-demo,
+    .state-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

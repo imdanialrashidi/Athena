@@ -1,0 +1,115 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import ConceptRow from '@/components/editorial/ConceptRow.astro';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { categoryPage } from '@/engine/content/page-models';
+import { requireAcademy } from '@/engine/content/academy-registry';
+import { academyUrl } from '@/lib/url';
+import { fa, minutesFa } from '@/lib/format';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    const content = await loadAcademyContent(academy.slug);
+    for (const category of content.categories) {
+      paths.push({ params: { academy: academy.slug, slug: category.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = categoryPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown category');
+const { category, concepts } = page;
+const minutes = concepts.reduce((sum, concept) => sum + concept.data.estimatedMinutes, 0);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="library"
+  title={category.title}
+  description={category.description}
+>
+  <Breadcrumbs
+    items={[
+      { label: 'کتابخانه', href: academyUrl(academy.slug, 'learn') },
+      { label: category.title }
+    ]}
+  />
+  <PageHeader eyebrow="دستهٔ کتابخانه" title={category.title} lead={category.description}>
+    <div slot="meta" class="meta-row">
+      <span>{fa(concepts.length)} مفهوم</span>
+      <span class="dot-sep">{minutesFa(minutes)}</span>
+    </div>
+  </PageHeader>
+
+  <nav class="category-nav" aria-label="دسته‌های دیگر">
+    {content.categories.map((item) => (
+      <a
+        class:list={['chip', { 'is-active': item.id === category.id }]}
+        href={academyUrl(academy.slug, `learn/category/${item.slug}`)}
+        aria-current={item.id === category.id ? 'page' : undefined}
+      >
+        {item.title}
+      </a>
+    ))}
+  </nav>
+
+  {concepts.length > 0 ? (
+    <ul class="concept-list">
+      {concepts.map((concept, index) => (
+        <ConceptRow
+          concept={concept.data}
+          href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}
+          index={index}
+        />
+      ))}
+    </ul>
+  ) : (
+    <div class="empty-state">
+      <h3>این دسته هنوز مفهوم منتشرشده‌ای ندارد.</h3>
+      <p>به کتابخانه برگرد و دستهٔ دیگری را ببین.</p>
+      <a class="btn btn-secondary btn-sm" href={academyUrl(academy.slug, 'learn')}>
+        بازگشت به کتابخانه
+      </a>
+    </div>
+  )}
+
+  <div class="category-foot">
+    <a class="link-arrow" href={academyUrl(academy.slug, 'practice')}>
+      تمرین مفاهیم این دسته
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</AcademyDocument>
+
+<style>
+  .category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-block-end: 1.3rem;
+  }
+  .category-nav .chip {
+    font-size: 0.8125rem;
+  }
+  .concept-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .category-foot {
+    margin-block-start: 1.8rem;
+    padding-block-start: 1.1rem;
+    border-block-start: 1px solid var(--border);
+    font-size: 0.875rem;
+  }
+  .category-foot a {
+    gap: 0.4rem;
+  }
+</style>

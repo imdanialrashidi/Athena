@@ -1,0 +1,240 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { requireAcademy } from '@/engine/content/academy-registry';
+import { buildContentGraph } from '@/engine/content/graph';
+import { pathPage } from '@/engine/content/page-models';
+import { academyUrl } from '@/lib/url';
+import { fa, minutesFa } from '@/lib/format';
+import { difficultyLabels } from '@/lib/labels';
+import PathProgress from '@/islands/PathProgress';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    const content = await loadAcademyContent(academy.slug);
+    for (const path of content.paths) {
+      paths.push({ params: { academy: academy.slug, slug: path.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = pathPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown path');
+const { path, concepts, prerequisite, cardIdsByConcept, conceptMeta } = page;
+---
+
+<AcademyDocument
+  academy={academy}
+  section="library"
+  title={path.title}
+  description={path.description}
+>
+  <Breadcrumbs
+    items={[{ label: 'کتابخانه', href: academyUrl(academy.slug, 'learn') }, { label: path.title }]}
+  />
+  <PageHeader eyebrow="مسیر یادگیری" title={path.title} lead={path.description} size="large">
+    <div slot="meta" class="meta-row">
+      <span>{fa(concepts.length)} گام</span>
+      <span class="dot-sep">حدود {minutesFa(path.estimatedMinutes)}</span>
+      {prerequisite && <span class="dot-sep">پس از «{prerequisite.title}»</span>}
+    </div>
+    <div slot="actions">
+      <a
+        class="btn btn-primary"
+        href={academyUrl(academy.slug, `learn/concept/${concepts[0]?.data.slug ?? ''}`)}
+      >
+        <Icon name="play" size={17} />
+        شروع از درس اول
+      </a>
+    </div>
+  </PageHeader>
+
+  <div class="path-layout">
+    <section class="path-main" aria-labelledby="path-steps-title">
+      <div class="section-label">
+        <h2 id="path-steps-title">گام‌های مسیر</h2>
+      </div>
+      <ol class="steps">
+        {concepts.map((concept, index) => (
+          <li class="step">
+            <a
+              href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}
+              class="step-link"
+            >
+              <span class="step-number marker-number">{String(index + 1).padStart(2, '0')}</span>
+              <span class="step-body">
+                <span class="step-title">{concept.data.title}</span>
+                <span class="step-meta">
+                  {difficultyLabels[concept.data.difficulty]} ·{' '}
+                  {minutesFa(concept.data.estimatedMinutes)}
+                </span>
+              </span>
+              <span class="step-state" data-path-step={concept.data.id} aria-hidden="true"></span>
+              <Icon name="arrow-left" size={16} />
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <aside class="path-aside">
+      <section class="aside-section">
+        <h2>اهداف مسیر</h2>
+        <ul class="objectives">
+          {path.objectives.map((objective) => (
+            <li>{objective}</li>
+          ))}
+        </ul>
+      </section>
+
+      <PathProgress
+        client:idle
+        academyId={academy.id}
+        academySlug={academy.slug}
+        pathId={path.id}
+        conceptMeta={conceptMeta}
+        cardIdsByConcept={cardIdsByConcept}
+        firstConceptSlug={concepts[0]?.data.slug ?? null}
+      />
+
+      {prerequisite && (
+        <section class="aside-section aside-quiet">
+          <p class="aside-label">پیش‌نیاز توصیه‌شده</p>
+          <a class="link" href={academyUrl(academy.slug, `learn/path/${prerequisite.slug}`)}>
+            {prerequisite.title}
+          </a>
+          <p class="small muted">
+            می‌توانی آزادانه این مسیر را هم شروع کنی؛ ترتیب فقط یک پیشنهاد است.
+          </p>
+        </section>
+      )}
+    </aside>
+  </div>
+</AcademyDocument>
+
+<style>
+  .path-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 272px;
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .steps {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+    margin-block-start: 0.7rem;
+  }
+  .step {
+    border-block-end: 1px solid var(--border);
+  }
+  .step-link {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-block-size: 70px;
+    padding-block: 0.7rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .step-link:hover {
+    background: var(--accent-wash);
+  }
+  .step-number {
+    flex: none;
+    inline-size: 1.9rem;
+    padding-block-start: 0.15rem;
+    align-self: flex-start;
+  }
+  .step-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    flex: 1;
+  }
+  .step-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.65;
+  }
+  .step-meta {
+    color: var(--faint);
+    font-size: 0.8125rem;
+  }
+  .step-state {
+    flex: none;
+    inline-size: 7px;
+    block-size: 7px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong);
+  }
+  .step-state.is-done {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .step-link > :global(svg) {
+    color: var(--faint);
+    flex: none;
+  }
+  .path-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    padding-block-start: 1.5rem;
+  }
+  .aside-section {
+    padding-block-start: 0.9rem;
+    border-block-start: 1px solid var(--border-strong);
+  }
+  .aside-section h2 {
+    font-size: 0.9375rem;
+    margin-block-end: 0.5rem;
+  }
+  .objectives {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .objectives li {
+    position: relative;
+    padding-inline-start: 1rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.8;
+  }
+  .objectives li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.65em;
+    inline-size: 5px;
+    block-size: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .aside-label {
+    color: var(--faint);
+    font-size: 0.75rem;
+    margin-block-end: 0.3rem;
+  }
+  .aside-quiet .small {
+    margin-block-start: 0.35rem;
+  }
+
+  @media (max-width: 900px) {
+    .path-layout {
+      grid-template-columns: 1fr;
+    }
+    .path-aside {
+      padding-block-start: 0.5rem;
+    }
+  }
+</style>

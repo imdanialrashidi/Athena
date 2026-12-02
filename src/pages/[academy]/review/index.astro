@@ -1,0 +1,44 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Icon from '@/components/ui/Icon.astro';
+import ReviewSession from '@/islands/ReviewSession';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { academyUrl } from '@/lib/url';
+import '@/styles/review.css';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="review"
+  title="مرور"
+  description={`مرور فاصله‌دار کارت‌های ${academy.titleFa} با زمان‌بندی FSRS.`}
+>
+  <div class="review-page">
+    <h1 class="sr-only">مرور فاصله‌دار</h1>
+    <ReviewSession
+      client:load
+      academyId={academy.id}
+      academySlug={academy.slug}
+      defaultNewCards={academy.learning.newCardsPerDay}
+    />
+    <noscript>
+      <div class="empty-state">
+        <h2>مرور به JavaScript نیاز دارد.</h2>
+        <p>
+          کارت‌های مرور روی همین دستگاه ذخیره می‌شوند و برای نمایش و ثبت رتبه به اجرای سمت مرورگر
+          نیاز دارند. متن درس‌ها و منابع بدون JavaScript قابل خواندن‌اند.
+        </p>
+        <a class="btn btn-secondary btn-sm" href={academyUrl(academy.slug, 'learn')}>
+          <Icon name="book-open" size={15} />
+          رفتن به کتابخانه
+        </a>
+      </div>
+    </noscript>
+  </div>
+</AcademyDocument>

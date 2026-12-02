@@ -1,0 +1,97 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AthenaMark from '@/components/brand/AthenaMark.astro';
+import AcademyMark from '@/components/brand/AcademyMark.astro';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { academyUrl, withBase } from '@/lib/url';
+
+const academies = getPublicAcademies();
+---
+
+<BaseLayout title="صفحه پیدا نشد" description="مسیر مورد نظر در آتنا وجود ندارد." noindex>
+  <div class="notfound-page">
+    <header class="notfound-top">
+      <a class="notfound-brand" href={withBase()}>
+        <AthenaMark size={24} />
+        <span>آتنا</span>
+      </a>
+    </header>
+    <main id="main" class="notfound-main">
+      <p class="marker-number">۴۰۴</p>
+      <h1>این مسیر وجود ندارد.</h1>
+      <p class="lede">
+        ممکن است نشانی تغییر کرده باشد، محتوای آن هنوز منتشر نشده باشد، یا یک قابلیت در این آکادمی
+        خاموش باشد. از کتابخانه یا آکادمی شروع کن.
+      </p>
+      <div class="notfound-links">
+        <a class="btn btn-primary" href={withBase()}>
+          {academies.length > 1 ? 'بازگشت به آکادمی‌ها' : 'بازگشت به آکادمی'}
+        </a>
+      </div>
+      <ul class="notfound-academies">
+        {academies.map((academy) => (
+          <li>
+            <a href={academyUrl(academy.slug)}>
+              <AcademyMark academy={academy} size={20} />
+              <span>
+                {academy.name} · {academy.titleFa}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .notfound-page {
+    min-block-size: 100dvh;
+    max-inline-size: 680px;
+    margin-inline: auto;
+    padding: 1.2rem clamp(1rem, 4vw, 2rem) 3rem;
+  }
+  .notfound-top {
+    display: flex;
+    align-items: center;
+    min-block-size: 60px;
+    border-block-end: 1px solid var(--border);
+  }
+  .notfound-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-block-size: 44px;
+    padding-block: 0.3rem;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .notfound-main {
+    padding-block-start: clamp(3rem, 10vw, 6rem);
+  }
+  .notfound-main h1 {
+    margin-block: 0.25rem 0.8rem;
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.35;
+  }
+  .notfound-links {
+    margin-block-start: 1.4rem;
+  }
+  .notfound-academies {
+    list-style: none;
+    margin-block-start: 2.2rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .notfound-academies a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-block-size: 48px;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .notfound-academies a:hover {
+    color: var(--accent);
+  }
+</style>

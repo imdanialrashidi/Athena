@@ -1,0 +1,18 @@
+[
+  {
+    "id": "broken.category.one",
+    "slug": "one",
+    "title": "دستهٔ یک",
+    "description": "این دسته برای آزمون منفی ساخته شده است.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "id": "broken.category.two",
+    "slug": "two",
+    "title": "دستهٔ دوم",
+    "description": "دستهٔ دوم برای آزمون ترتیب تکراری ساخته شده است.",
+    "order": 1,
+    "status": "published"
+  }
+]

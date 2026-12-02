@@ -1,0 +1,130 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AthenaMark from '@/components/brand/AthenaMark.astro';
+import AcademyMark from '@/components/brand/AcademyMark.astro';
+import ThemeToggle from '@/components/ui/ThemeToggle.astro';
+import { getPublicAcademies } from '@/engine/content/academy-registry';
+import { academyUrl, withBase } from '@/lib/url';
+
+const academies = getPublicAcademies();
+---
+
+<BaseLayout title="آفلاین" description="این صفحه در حافظهٔ آفلاین آتنا نیست.">
+  <div class="offline-page">
+    <header class="offline-top">
+      <a class="offline-brand" href={withBase()}>
+        <AthenaMark size={24} />
+        <span>آتنا</span>
+      </a>
+      <ThemeToggle />
+    </header>
+    <main id="main" class="offline-main">
+      <p class="eyebrow">بدون اتصال</p>
+      <h1>این صفحه در حافظهٔ آفلاین نیست.</h1>
+      <p class="lede">
+        اتصال اینترنت قطع است و این مسیر پیش‌تر دانلود نشده بود. دادهٔ مرور، تمرین و یادداشت‌های تو
+        حذف نشده‌اند؛ فقط این صفحه در دسترس نیست.
+      </p>
+      <div class="offline-actions">
+        <a class="btn btn-primary" href={withBase()}>
+          {academies.length > 1 ? 'بازگشت به آکادمی‌ها' : 'بازگشت به آکادمی'}
+        </a>
+        <button type="button" class="btn btn-secondary" onclick="location.reload()">
+          تلاش دوباره
+        </button>
+      </div>
+      <section class="offline-academies" aria-labelledby="offline-academies-title">
+        <h2 id="offline-academies-title">آکادمی‌ها</h2>
+        <ul>
+          {academies.map((academy) => (
+            <li>
+              <a href={academyUrl(academy.slug)}>
+                <AcademyMark academy={academy} size={22} />
+                <span>{academy.name}</span>
+                <span class="offline-fa">{academy.titleFa}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <p class="offline-note">
+        برای دسترسی آفلاین، پیش از قطع اتصال به تنظیمات آکادمی برو و «دانلود آکادمی» را کامل کن.
+      </p>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .offline-page {
+    min-block-size: 100dvh;
+    max-inline-size: 720px;
+    margin-inline: auto;
+    padding: 1.2rem clamp(1rem, 4vw, 2rem) 3rem;
+  }
+  .offline-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 60px;
+    border-block-end: 1px solid var(--border);
+  }
+  .offline-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-block-size: 44px;
+    padding-block: 0.3rem;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .offline-main {
+    padding-block-start: clamp(2.5rem, 8vw, 5rem);
+  }
+  .offline-main h1 {
+    max-inline-size: 20ch;
+    margin-block: 0.4rem 0.8rem;
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    line-height: 1.4;
+  }
+  .offline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block-start: 1.4rem;
+  }
+  .offline-academies {
+    margin-block-start: 2.5rem;
+    padding-block-start: 1.2rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .offline-academies h2 {
+    font-size: 0.875rem;
+    color: var(--faint);
+    margin-block-end: 0.5rem;
+  }
+  .offline-academies ul {
+    list-style: none;
+  }
+  .offline-academies a {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-block-size: 52px;
+    border-block-end: 1px solid var(--border);
+    color: var(--text);
+    font-size: 0.9375rem;
+  }
+  .offline-academies a:hover {
+    color: var(--accent);
+  }
+  .offline-fa {
+    color: var(--faint);
+    font-size: 0.8125rem;
+  }
+  .offline-note {
+    margin-block-start: 1.5rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+    line-height: 1.9;
+  }
+</style>

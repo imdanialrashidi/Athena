@@ -1,0 +1,38 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import SearchPage from '@/islands/SearchPage';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import '@/styles/search.css';
+
+export function getStaticPaths() {
+  return getPublicAcademies().map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const academies = getPublicAcademies().map((item) => ({
+  id: item.id,
+  slug: item.slug,
+  name: item.name
+}));
+---
+
+<AcademyDocument
+  academy={academy}
+  section="search"
+  title="جست‌وجو"
+  description={`جست‌وجوی استاتیک در کتابخانهٔ ${academy.name}.`}
+>
+  <PageHeader
+    eyebrow="جست‌وجوی آکادمی"
+    title="جست‌وجو"
+    lead="در مفاهیم، منابع، تاکتیک‌ها و تمرین‌های آکادمی دنبال یک عبارت بگرد. جست‌وجوی تمام‌متن از ایندکس استاتیک استفاده می‌کند و در نبود آن، کاتالوگ محلی پاسخ می‌دهد."
+  />
+  <SearchPage
+    client:load
+    academyId={academy.id}
+    academySlug={academy.slug}
+    academyName={academy.name}
+    academies={academies}
+  />
+</AcademyDocument>

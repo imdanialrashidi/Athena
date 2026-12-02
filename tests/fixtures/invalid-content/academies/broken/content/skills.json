@@ -1,0 +1,9 @@
+[
+  {
+    "id": "broken.skill.one",
+    "title": "مهارت",
+    "description": "این مهارت برای آزمون منفی ساخته شده است.",
+    "conceptIds": ["broken.concept.missing"],
+    "status": "published"
+  }
+]

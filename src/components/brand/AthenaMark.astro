@@ -1,0 +1,37 @@
+---
+import mark from '../../assets/brand/athena.svg?raw';
+
+interface Props {
+  size?: number;
+  class?: string;
+  label?: string;
+}
+
+const { size = 24, class: className = '', label } = Astro.props;
+const safeMark = mark
+  .replace(/<script[\s\S]*?<\/script>/gi, '')
+  .replace(/\son\w+="[^"]*"/gi, '')
+  .replace(/\son\w+='[^']*'/gi, '')
+  .replace(/javascript:/gi, '');
+---
+
+<span
+  class:list={['brand-mark', className]}
+  style={`inline-size:${size}px;block-size:${size}px`}
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+  set:html={safeMark}
+/>
+<style>
+  .brand-mark {
+    display: inline-grid;
+    place-items: center;
+    color: var(--text);
+    flex: none;
+  }
+  .brand-mark :global(svg) {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+</style>
