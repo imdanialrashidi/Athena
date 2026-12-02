@@ -1,8 +1,46 @@
 # Verification evidence
 
-Latest run: **2026-12-02** (Asia/Tehran), mobile and copy pass; the architecture deepening batch and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). No commit, push, PR, deploy, or publish was performed.
+Latest run: **2026-12-02** (Asia/Tehran), GitHub Pages deployment pass; the mobile/copy and architecture batches and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). Commit `06a8821` was pushed to `main` and deployed by run `46950684349`.
 
 This document records what was actually executed and what remains unproven. The policy is in [`QUALITY.md`](QUALITY.md). Sections marked **historical** are retained for the record; where their counts conflict with the 2026-12-02 evidence, the current section above them wins.
+
+## 2026-12-02 GitHub Pages deployment pass
+
+Objective: make the default `https://imdanialrashidi.github.io/Athena/` deployment automatic, base-correct, and independent of checks that cannot decide whether the static artifact is deployable. No custom domain or `CNAME` was added.
+
+### Root cause of the previous failures
+
+Runs `46944478398` and `46947485605` failed only at `Lighthouse performance budget`; content validation, type check, lint, formatting, unit/integration tests, Playwright, the production build, public verification, and the bundle budget had already passed. `scripts/audit-performance.mjs` discovered pages from `dist/data/catalog.json`, whose URLs already include the base (`/Athena/logos/...`), and then prepended the base a second time. It requested `http://127.0.0.1:<port>/Athena/Athena/logos/...` (HTTP 404) and exited before auditing the concept page. The audit and public verifier also defaulted to the retired `/Athena-template` base. Separately, the Pages workflow was manual and reused the full CI pipeline, so Chromium and Lighthouse were part of the deploy gate.
+
+### Landed
+
+| Area           | Change                                                                                                                                                                                                                                                                                                           | Evidence                                                                      |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Base detection | `scripts/lib/base.mjs` reads the base recorded in the offline manifest, with the root HTML asset URL as fallback. `postbuild`, `verify:public`, `audit:bundle`, and `audit:perf` use it; `BASE_PATH`/`AUDIT_BASE` still override.                                                                                | No-env verification detected `/Athena`; performance audit reached both pages. |
+| Audit fix      | `pageUrl()` strips the discovered page URL's base exactly once before starting the local server.                                                                                                                                                                                                                 | Both Lighthouse pages returned 200 and passed.                                |
+| Deploy         | `.github/workflows/pages.yml` deploys on pushes to `main` and manual dispatch. It runs the deterministic gate, builds the Pages artifact, uploads it, deploys with only `pages: write`/`id-token: write`, then probes the live home page, manifest, service worker, and `/logos/`. Docs-only pushes are skipped. | Run `46950684349`: build 52s, publish 14s, conclusion success.                |
+| CI             | `.github/workflows/ci.yml` runs the same deterministic checks for pull requests and manual runs, with no Pages permissions and no Playwright/Lighthouse stage. Browser, accessibility, visual, source, and Lighthouse audits remain local release checks.                                                        | Workflow YAML parses; run reproduced the gate.                                |
+| Docs           | README, `ARCHITECTURE.md` §10, and `QUALITY.md` now describe the automatic default-domain deployment, the base detector, and the PR/deploy/local lanes.                                                                                                                                                          | This document; formatting check.                                              |
+
+### Executed commands
+
+| Command                                                                   | Result                                                                                                                                                                 |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `BASE_PATH=/Athena SITE_URL=https://imdanialrashidi.github.io pnpm build` | **exit 0**; 43 pages; Pagefind 23 pages; one offline manifest (142 files, 3.17 MiB, hash `a1c21299bb553eb6`); 33 catalog links and 1,737 internal links checked.       |
+| `node scripts/verify-public-build.mjs` (no `BASE_PATH`)                   | **exit 0**; detected base `/Athena`; 14/14 checks passed, including no escaped root links and PWA scope `/Athena/`.                                                    |
+| `node scripts/audit-bundle.mjs` (no `BASE_PATH`)                          | **exit 0**; 6 pages under budget: Today 15.0 KiB, settings 83.1/90, review 67.3/75, practice 57.6/65, first concept 16.4/40, first path 15.6/40 (KiB gzip).            |
+| `node scripts/audit-performance.mjs` (no `AUDIT_BASE`)                    | **exit 0**; Today median performance 100, LCP 1.50s, CLS 0.000, TBT 0 ms; first concept 99, LCP 1.65s, CLS 0.000, TBT 0 ms.                                            |
+| `pnpm verify`                                                             | **exit 0**; content validation, `astro check`, ESLint, Prettier, 107 unit/integration tests (16 files), and a root-base build.                                         |
+| `pnpm test:e2e`                                                           | **65/65 passed** in ~3.2 min: axe light/dark across 16 screens, five overflow widths, journeys, offline/failed-download/404/update, settings, review recovery.         |
+| GitHub Actions run `46950684349`                                          | **success**; all build steps green; `Deploy to GitHub Pages` reported success; smoke test printed `GitHub Pages is live at https://imdanialrashidi.github.io/Athena/`. |
+
+Live probes after deployment: home, `/manifest.webmanifest`, `/sw.js`, `/logos/`, and `/logos/learn/concept/argument/` all returned HTTP 200 with the expected content types; the academy page title was `امروز · Logos`.
+
+### Residual
+
+- Browser and Lighthouse checks are intentionally not part of the GitHub deploy gate, so a green Pages run is not evidence for A1, A2, or A7 by itself. The local `pnpm test:e2e` and `pnpm audit:perf` results above are the current evidence.
+- The Playwright run used local Chrome, not the GitHub runner. No real-device or screen-reader pass was repeated in this round.
+- The deployment uses the default GitHub Pages domain. No custom domain, `CNAME`, CDN override, or preview environment was configured.
 
 ## 2026-12-02 mobile and copy pass
 
