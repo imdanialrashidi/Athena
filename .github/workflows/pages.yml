@@ -1,8 +1,14 @@
 name: Deploy to GitHub Pages
 
-# Deployment is intentionally manual. The site owner chooses when a verified
-# artifact becomes public; the quality workflow remains the required gate.
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - 'plans/**'
+      - 'AGENTS.md'
+      - 'GLOSSARY.md'
+      - 'README.md'
   workflow_dispatch:
 
 permissions:
@@ -13,17 +19,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  quality:
-    name: Required quality gate
-    uses: ./.github/workflows/ci.yml
-
   build:
-    name: Build static artifact
-    needs: quality
+    name: Build and verify
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    permissions:
-      contents: read
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -47,34 +46,84 @@ jobs:
       - name: Validate content
         run: pnpm content:validate
 
-      - name: Build for the repository Pages base
-        run: BASE_PATH="/${{ github.event.repository.name }}" SITE_URL="https://${{ github.repository_owner }}.github.io" pnpm build
+      - name: Type and template check
+        run: pnpm check
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Formatting check
+        run: pnpm format:check
+
+      - name: Unit and integration tests
+        run: pnpm test
+
+      - name: Resolve the GitHub Pages base path
+        run: |
+          owner="${GITHUB_REPOSITORY%/*}"
+          repo="${GITHUB_REPOSITORY#*/}"
+          if [ "$repo" = "$owner.github.io" ]; then
+            base=""
+          else
+            base="/$repo"
+          fi
+          {
+            echo "BASE_PATH=$base"
+            echo "SITE_URL=https://$owner.github.io"
+          } >> "$GITHUB_ENV"
+          echo "Pages base: ${base:-/}"
+
+      - name: Production build at the Pages base path
+        run: pnpm build
 
       - name: Verify the public artifact
         run: node scripts/verify-public-build.mjs
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}
+
+      - name: Enforce first-load JavaScript budget
+        run: node scripts/audit-bundle.mjs
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: dist
+          retention-days: 1
 
   deploy:
-    name: Publish verified artifact
+    name: Publish
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
-      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
-
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+
+      - name: Confirm the deployed site responds
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          url="${PAGE_URL%/}/"
+          for attempt in $(seq 1 18); do
+            ok=true
+            for path in "" manifest.webmanifest sw.js logos/; do
+              code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 "${url}${path}" || true)"
+              if [ "$code" != "200" ]; then
+                echo "Waiting for ${url}${path} (HTTP ${code:-error}), attempt ${attempt}"
+                ok=false
+                break
+              fi
+            done
+            if [ "$ok" = true ]; then
+              echo "GitHub Pages is live at ${url}"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Deployment did not become reachable at ${url}" >&2
+          exit 1

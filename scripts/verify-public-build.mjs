@@ -1,10 +1,17 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
+import { detectBuiltBase, normalizeBase } from './lib/base.mjs';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
-const base = normalizeBase(process.env.BASE_PATH ?? '/Athena-template');
 const failures = [];
+
+if (!existsSync(path.join(dist, 'index.html'))) {
+  console.error('Public build verification: dist/index.html is missing. Run pnpm build first.');
+  process.exit(1);
+}
+
+const base = normalizeBase(process.env.BASE_PATH ?? detectBuiltBase(dist));
 
 function check(condition, message) {
   if (condition) console.log(`  ok  ${message}`);
@@ -14,12 +21,7 @@ function check(condition, message) {
   }
 }
 
-function normalizeBase(value) {
-  if (!value || value === '/') return '/';
-  return `/${value.replace(/^\/+|\/+$/g, '')}`;
-}
-
-console.log('Public build verification');
+console.log(`Public build verification (base ${base})`);
 check(existsSync(path.join(dist, 'index.html')), 'root index exists');
 check(existsSync(path.join(dist, 'sw.js')), 'service worker exists');
 check(existsSync(path.join(dist, 'manifest.webmanifest')), 'PWA manifest exists');

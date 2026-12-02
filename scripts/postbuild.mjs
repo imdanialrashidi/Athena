@@ -3,10 +3,10 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { detectBuiltBase } from './lib/base.mjs';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
-const base = normalizeBase(process.env.BASE_PATH ?? '/');
 
 function normalizeBase(value) {
   if (!value || value === '/') return '/';
@@ -17,6 +17,8 @@ if (!existsSync(dist)) {
   console.error('postbuild: dist does not exist. Run astro build first.');
   process.exit(1);
 }
+
+const base = normalizeBase(process.env.BASE_PATH ?? detectBuiltBase(dist));
 
 await runPagefind();
 await assertPagefindIndex();

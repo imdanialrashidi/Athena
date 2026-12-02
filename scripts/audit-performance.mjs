@@ -3,9 +3,12 @@ import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import path from 'node:path';
+import { detectBuiltBase, normalizeBase } from './lib/base.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
-const base = normalizeBase(process.env.AUDIT_BASE ?? process.env.BASE_PATH ?? '/Athena-template');
+const base = normalizeBase(
+  process.env.AUDIT_BASE ?? process.env.BASE_PATH ?? detectBuiltBase(dist)
+);
 const pages = discoverPages();
 const runs = 3;
 const results = [];
@@ -129,8 +132,11 @@ function firstManifestSlug() {
 }
 
 function pageUrl(serverPort, serverBase, pagePath) {
-  const root = serverBase === '/' ? '/' : `${serverBase}/`;
-  return `http://127.0.0.1:${serverPort}${root}${String(pagePath).replace(/^\/+/, '')}`;
+  const prefix = serverBase === '/' ? '' : serverBase;
+  let value = String(pagePath);
+  if (serverBase !== '/' && value.startsWith(serverBase)) value = value.slice(serverBase.length);
+  value = value.replace(/^\/+/, '');
+  return `http://127.0.0.1:${serverPort}${prefix}/${value}`;
 }
 
 async function assertReachable(url) {
@@ -165,11 +171,6 @@ function findFreePort() {
       });
     });
   });
-}
-
-function normalizeBase(value) {
-  if (!value || value === '/') return '/';
-  return `/${value.replace(/^\/+|\/+$/g, '')}`;
 }
 
 async function waitForServer(serverPort, serverBase, getServerError) {

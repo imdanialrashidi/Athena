@@ -4,6 +4,8 @@
 
 Athena is a static-first, local-first personal learning engine. It is not a course marketplace, a dashboard, or an LMS: it is a reusable engine for building focused academies and an opinionated learning ritual — read, recall, review, apply, reflect.
 
+**Live:** <https://imdanialrashidi.github.io/Athena/> — deployed to GitHub Pages on the default `github.io` domain.
+
 Version 1.0 ships one complete demo academy on the engine:
 
 - **Logos** — logic, evidence, and fair disagreement
@@ -83,26 +85,26 @@ pnpm preview:qa
 
 ## Commands
 
-| Command                             | What it does                                                                                                      |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`                          | Astro development server                                                                                          |
-| `pnpm build`                        | Content validation + static build + post-build search/offline/link checks                                         |
-| `pnpm preview`                      | Serve `dist/` locally with the small no-framework static server                                                   |
-| `pnpm content:validate`             | Schema, cross-reference, editorial-body, uniqueness, route, and inventory validation                              |
-| `pnpm content:inventory`            | Print the real demo-content inventory                                                                             |
-| `pnpm check`                        | Astro/TypeScript template and type check                                                                          |
-| `pnpm lint`                         | ESLint                                                                                                            |
-| `pnpm format:check` / `pnpm format` | Prettier check / write                                                                                            |
-| `pnpm test`                         | Vitest unit and integration tests                                                                                 |
-| `pnpm test:e2e`                     | Playwright browser, accessibility, offline, and update tests (builds the QA site automatically)                   |
-| `pnpm verify`                       | Content validation, type check, lint, formatting, unit/integration tests, and build                               |
-| `pnpm verify:public`                | Verify the built public artifact (one manifest, no QA/design routes, base paths, PWA scope; requires `BASE_PATH`) |
-| `pnpm audit:a11y`                   | Axe accessibility suite in both themes plus responsive overflow checks                                            |
-| `pnpm audit:bundle`                 | First-load JavaScript gzip measurements from the built HTML                                                       |
-| `pnpm audit:perf`                   | Three-run mobile Lighthouse median for the first academy and its first catalog concept (auto-discovered)          |
-| `pnpm audit:sources`                | URL/DOI/Crossref reachability audit for shipped sources (network required, read-only)                             |
-| `pnpm audit:visual`                 | Capture the responsive screenshot audit (server must be running)                                                  |
-| `pnpm academy:new <id>`             | Scaffold a new QA/draft academy without overwriting anything                                                      |
+| Command                             | What it does                                                                                                       |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `pnpm dev`                          | Astro development server                                                                                           |
+| `pnpm build`                        | Content validation + static build + post-build search/offline/link checks                                          |
+| `pnpm preview`                      | Serve `dist/` locally with the small no-framework static server                                                    |
+| `pnpm content:validate`             | Schema, cross-reference, editorial-body, uniqueness, route, and inventory validation                               |
+| `pnpm content:inventory`            | Print the real demo-content inventory                                                                              |
+| `pnpm check`                        | Astro/TypeScript template and type check                                                                           |
+| `pnpm lint`                         | ESLint                                                                                                             |
+| `pnpm format:check` / `pnpm format` | Prettier check / write                                                                                             |
+| `pnpm test`                         | Vitest unit and integration tests                                                                                  |
+| `pnpm test:e2e`                     | Playwright browser, accessibility, offline, and update tests (builds the QA site automatically)                    |
+| `pnpm verify`                       | Content validation, type check, lint, formatting, unit/integration tests, and build                                |
+| `pnpm verify:public`                | Verify the built public artifact (one manifest, no QA/design routes, base paths, PWA scope; base is auto-detected) |
+| `pnpm audit:a11y`                   | Axe accessibility suite in both themes plus responsive overflow checks                                             |
+| `pnpm audit:bundle`                 | First-load JavaScript gzip measurements from the built HTML                                                        |
+| `pnpm audit:perf`                   | Three-run mobile Lighthouse median for the first academy and its first catalog concept (base auto-detected)        |
+| `pnpm audit:sources`                | URL/DOI/Crossref reachability audit for shipped sources (network required, read-only)                              |
+| `pnpm audit:visual`                 | Capture the responsive screenshot audit (server must be running)                                                   |
+| `pnpm academy:new <id>`             | Scaffold a new QA/draft academy without overwriting anything                                                       |
 
 The latest executed evidence, including statuses and exact outputs, is in [`docs/VERIFICATION.md`](docs/VERIFICATION.md). The verification policy and risk map are in [`docs/QUALITY.md`](docs/QUALITY.md).
 
@@ -159,13 +161,18 @@ Reuse is proven in the test suite: the synthetic `beta` academy in the Vitest st
 
 ## GitHub Pages
 
-The production build is a plain static artifact and works under a non-root base path:
+The live site is <https://imdanialrashidi.github.io/Athena/>, served from the default GitHub Pages domain with no custom domain or `CNAME`. The project site uses the repository name as its base path:
 
 ```sh
-BASE_PATH=/Athena-template pnpm build
+BASE_PATH=/Athena SITE_URL=https://imdanialrashidi.github.io pnpm build
+pnpm preview
 ```
 
-`.github/workflows/pages.yml` contains a manually triggered, least-privilege Pages deployment. It is intentionally not run by this repository. See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md#deployment) for base-path, service-worker scope, cache, and release notes.
+The production build is a plain static artifact. `pnpm build` runs Pagefind, writes per-academy offline manifests, checks every internal link, and records the base path in the artifact. `pnpm verify:public`, `pnpm audit:bundle`, and `pnpm audit:perf` read that base from the built output, so they do not need a hardcoded repository name.
+
+`.github/workflows/pages.yml` deploys automatically on every push to `main` (and by manual dispatch). The build job runs content validation, type checking, linting, formatting, unit/integration tests, the production build, public-artifact verification, and the first-load JavaScript budget before uploading. The deploy job has only `pages: write` and `id-token: write`; after publishing it checks the live home page, PWA manifest, service worker, and academy route. Docs-only pushes skip deployment.
+
+Pull requests run `.github/workflows/ci.yml`, which applies the same checks without deploying. Browser, accessibility, visual, source, and Lighthouse audits remain explicit local release checks (`pnpm test:e2e`, `pnpm audit:a11y`, `pnpm audit:visual`, `pnpm audit:sources`, `pnpm audit:perf`) so the deploy gate stays deterministic and does not depend on shared-runner lab timing. See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md#10-deployment) for base-path, service-worker scope, cache, and release details.
 
 ## Design
 

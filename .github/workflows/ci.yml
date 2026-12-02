@@ -1,10 +1,14 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
   pull_request:
-  workflow_call:
+    paths-ignore:
+      - 'docs/**'
+      - 'plans/**'
+      - 'AGENTS.md'
+      - 'GLOSSARY.md'
+      - 'README.md'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -14,10 +18,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  quality:
-    name: Quality, tests, and release checks
+  verify:
+    name: Content, types, tests, and build
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 20
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -38,7 +42,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Validate content and inventory
+      - name: Validate content
         run: pnpm content:validate
 
       - name: Type and template check
@@ -53,30 +57,26 @@ jobs:
       - name: Unit and integration tests
         run: pnpm test
 
-      - name: Install Playwright Chromium
-        run: pnpm exec playwright install --with-deps chromium
-
-      - name: Point Lighthouse at the installed Chromium
+      - name: Resolve the GitHub Pages base path
         run: |
-          node -e "console.log('CHROME_PATH=' + require('@playwright/test').chromium.executablePath())" >> "$GITHUB_ENV"
+          owner="${GITHUB_REPOSITORY%/*}"
+          repo="${GITHUB_REPOSITORY#*/}"
+          if [ "$repo" = "$owner.github.io" ]; then
+            base=""
+          else
+            base="/$repo"
+          fi
+          {
+            echo "BASE_PATH=$base"
+            echo "SITE_URL=https://$owner.github.io"
+          } >> "$GITHUB_ENV"
+          echo "Pages base: ${base:-/}"
 
-      - name: Browser, accessibility, offline, and update tests
-        run: pnpm exec playwright test
+      - name: Production build at the Pages base path
+        run: pnpm build
 
-      - name: Production build at the GitHub Pages base path
-        run: BASE_PATH="/${{ github.event.repository.name }}" pnpm build
-
-      - name: Verify public build excludes QA content
+      - name: Verify the public artifact
         run: node scripts/verify-public-build.mjs
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}
 
       - name: Enforce first-load JavaScript budget
         run: node scripts/audit-bundle.mjs
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}
-
-      - name: Lighthouse performance budget
-        run: node scripts/audit-performance.mjs
-        env:
-          AUDIT_BASE: /${{ github.event.repository.name }}

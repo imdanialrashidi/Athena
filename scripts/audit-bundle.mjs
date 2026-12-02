@@ -1,24 +1,10 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { gzipSync } from 'node:zlib';
+import { detectBuiltBase, normalizeBase } from './lib/base.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
-const base = normalizeBase(process.env.BASE_PATH ?? detectBase());
-
-function detectBase() {
-  try {
-    const html = readFileSync(path.join(dist, 'index.html'), 'utf8');
-    const match = html.match(/"([^"]*)\/_astro\//);
-    return match?.[1] || '/';
-  } catch {
-    return '/';
-  }
-}
-
-function normalizeBase(value) {
-  if (!value || value === '/') return '/';
-  return `/${value.replace(/^\/+|\/+$/g, '')}`;
-}
+const base = normalizeBase(process.env.BASE_PATH ?? detectBuiltBase(dist));
 
 function assetPath(url) {
   let value = url;

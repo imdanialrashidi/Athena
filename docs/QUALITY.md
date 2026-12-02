@@ -71,7 +71,17 @@ A skipped test is not a pass. A test that cannot fail against a plausible wrong 
 | Performance                                 | `pnpm audit:perf`                                                | 3-run mobile Lighthouse median, LCP/CLS/TBT, Performance score                                                                                                                                                                                                                      |
 | Release                                     | `BASE_PATH=… pnpm build`, `node scripts/verify-public-build.mjs` | Static artifact, no QA content, base path, PWA, search, manifests                                                                                                                                                                                                                   |
 
-`pnpm test:e2e` always builds and serves a fresh QA site on port 4173; stop a running preview first to avoid a port conflict. `pnpm audit:perf` expects a built `dist/` and starts its own static server; set `AUDIT_BASE` to the base used for the build. `pnpm audit:visual` expects a running preview (see README).
+`pnpm test:e2e` always builds and serves a fresh QA site on port 4173; stop a running preview first to avoid a port conflict. `pnpm audit:perf` expects a built `dist/` and starts its own static server; it detects the built base automatically, and `AUDIT_BASE` overrides it. `pnpm audit:visual` expects a running preview (see README).
+
+## Automation lanes
+
+| Lane          | Workflow                                                   | Checks                                                                                                                                                                        |
+| ------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pull request  | `ci.yml`                                                   | Content validation, type/template check, lint, formatting, unit/integration tests, production build at the repository Pages base, public-artifact verification, bundle budget |
+| Main deploy   | `pages.yml` on push to `main` (docs-only pushes skipped)   | The same deterministic gate, then Pages upload, deploy with `pages: write`/`id-token: write`, and a live-URL probe                                                            |
+| Local release | `pnpm test:e2e`, `pnpm audit:a11y`, `pnpm audit:visual`, … | Browser journeys, axe/overflow, visual screenshots, source reachability, and three-run Lighthouse medians                                                                     |
+
+The GitHub gate is deliberately deterministic: browser installs and Lighthouse lab medians are not part of a deploy. They depend on shared-runner timing, so they stay local release evidence instead of turning a correct static build into a red deployment. A release claim still needs the local lanes above; a green Pages run alone is not evidence for A1–A7.
 
 ## Evidence rules for UI
 
