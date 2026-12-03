@@ -1,8 +1,25 @@
 # Content inventory and source audit
 
+Current workspace inventory as of **2026-12-03** (Asia/Tehran). The [Logos checkpoint](LOGOS-CONTENT-REPORT.md) records the release gaps and executed checks. The [claim-to-source ledger](LOGOS-RESEARCH-LEDGER.md) gives passage-level support for the authored slices.
+
+## Current Logos inventory
+
+Measured with `node --import tsx scripts/validate-content.ts --academy logos --no-demo`.
+
+| Categories | Concepts | Cards | Ordinary practice | Holdouts | Scenarios | Paths | Evidence records | Comparisons | Playbook | Challenges |
+| ---------: | -------: | ----: | ----------------: | -------: | --------: | ----: | ---------------: | ----------: | -------: | ---------: |
+|          8 |       90 |   270 |                99 |       12 |         8 |     8 |               77 |           5 |        7 |          8 |
+
+- Card counts by renderer kind are 90 definition, 86 application, 87 discrimination, 4 production and 3 reverse.
+- Ordinary practice features 20 single-choice, 3 multiple-choice, 44 free-response, 7 comparison, 8 scenario, 1 multi-step scenario, 14 worked examples and 2 reflection records. Separate multi-stage scenarios use their own collection.
+- Evidence counts are record counts. Passage checks, reused works and publisher reachability are tracked separately.
+- The [curriculum mapping](LOGOS-CONTENT-MANIFEST.tsv) covers all 520 planned keys and maps all 90 published lessons to their stable runtime IDs.
+
+## Historical demo inventory and review
+
 Inventory date: **2026-12-01** (Asia/Tehran). Generated from the repository with `pnpm content:inventory`; independently recounted by a separate editorial reviewer (see review section). This document owns the actual demo inventory and source-verification record. Authoring rules live in [`CONTENT-AUTHORING.md`](CONTENT-AUTHORING.md).
 
-## Actual inventory
+### Actual demo inventory
 
 `pnpm content:inventory` output (generated, not hand-maintained):
 

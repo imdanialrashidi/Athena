@@ -2,20 +2,25 @@
   {
     "id": "logos.path.reasoning",
     "slug": "reasoning",
-    "title": "تفکر نقاد در عمل",
-    "description": "از خواندن یک استدلال تا سنجش شواهد و بازسازی منصفانهٔ دیدگاه مقابل؛ مسیر پایه برای فکر کردن دقیق‌تر.",
+    "title": "قدرت استدلال پایه",
+    "description": "دلیل و نتیجه را جدا کن، فرض ناگفته را پیدا کن و با مثال نقض یا بررسی مقدمات استدلال را بیازما. در پایان این مهارت را برای مقایسهٔ دو انتخاب به کار ببر.",
     "objectives": [
       "استدلال را به مقدمه و نتیجه تجزیه کنی و مقدمهٔ پنهان را پیدا کنی",
-      "ادعای علّی را از همراهی آماری جدا کنی و شاهد مناسب بخواهی",
-      "دیدگاه مقابل را منصفانه بازسازی کنی و نقد را به اختلاف واقعی برگردانی"
+      "با یک مثال نقض اعتبار قیاس را رد کنی یا صدق یک مقدمه را جداگانه بررسی کنی",
+      "برای دفاع از یک پیشنهاد، بهترین گزینه‌ای را که کنار می‌گذاری مشخص کنی"
     ],
     "conceptIds": [
       "logos.logic.argument",
+      "logos.logic.implicit-premise",
+      "logos.logic.necessary-sufficient",
+      "logos.logic.deductive-validity",
+      "logos.logic.counterexample",
+      "logos.logic.soundness",
       "logos.logic.burden",
       "logos.logic.straw-man",
-      "logos.logic.counterexample",
       "logos.evidence.causation",
-      "logos.dialogue.charity"
+      "logos.dialogue.charity",
+      "logos.economics.opportunity-cost"
     ],
     "estimatedMinutes": 90,
     "status": "published"
@@ -38,8 +43,191 @@
       "logos.dialogue.disagreement",
       "logos.dialogue.questions"
     ],
-    "prerequisitePathIds": ["logos.path.reasoning"],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
     "estimatedMinutes": 85,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.how-we-know",
+    "slug": "how-we-know",
+    "title": "چگونه بدانیم؟",
+    "description": "ادعای عددی را تا سند اصلی دنبال کن، حدود نمونه را بسنج و برای یک فرضیه پیش‌بینی آزمودنی بنویس.",
+    "objectives": [
+      "یک درصد را با واحد، رویداد و مخرج بازگو کنی",
+      "شاهدِ موردی را از برآورد جمعیتی جدا کنی",
+      "فرضیه، پیش‌بینی و فرض‌های کمکی آزمون را مشخص کنی"
+    ],
+    "conceptIds": [
+      "logos.evidence.source-quality",
+      "logos.evidence.primary-source-verification",
+      "logos.evidence.statistics",
+      "logos.evidence.rates-and-percentages",
+      "logos.evidence.mean-median-skewness",
+      "logos.evidence.spread-and-quartiles",
+      "logos.evidence.population-sampling-frame",
+      "logos.evidence.nonresponse-self-selection",
+      "logos.evidence.survivorship-bias",
+      "logos.evidence.conditional-probability",
+      "logos.evidence.base-rate",
+      "logos.evidence.independence-of-events",
+      "logos.evidence.anecdote",
+      "logos.evidence.hypothesis-testable-prediction",
+      "logos.evidence.falsifiability-auxiliary-assumptions"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 90,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.economy-for-life",
+    "slug": "economy-for-life",
+    "title": "اقتصاد برای زندگی و کار",
+    "description": "انتخاب را با بودجه و زمان بسنج، سپس اثر تغییر قیمت‌ها بر مزد، مخارج و پیش‌فاکتور ارزی را محاسبه و توضیح بده.",
+    "objectives": [
+      "هزینهٔ فرصت، هزینهٔ غرق‌شده و هزینهٔ اضافی را از هم جدا کنی",
+      "در تقسیم کار، مزیت نسبی و تغییر مشوق‌ها را با دلیل توضیح دهی",
+      "تغییر قدرت خرید را از تغییر رقم اسمی و از قیمت نسبی جدا کنی"
+    ],
+    "conceptIds": [
+      "logos.economics.opportunity-cost",
+      "logos.economics.marginal-analysis",
+      "logos.economics.sunk-cost",
+      "logos.economics.budget-constraint",
+      "logos.economics.economic-incentives",
+      "logos.economics.comparative-advantage",
+      "logos.economics.labour-productivity",
+      "logos.economics.supply-demand-equilibrium",
+      "logos.economics.price-elasticity-demand",
+      "logos.economics.price-ceilings-floors",
+      "logos.economics.functions-of-money",
+      "logos.economics.inflation-disinflation",
+      "logos.economics.consumer-price-index",
+      "logos.economics.nominal-real-values",
+      "logos.economics.relative-price-change",
+      "logos.economics.nominal-exchange-rate"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 108,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.everyday-ethics",
+    "slug": "everyday-ethics",
+    "title": "اخلاق در زندگی واقعی",
+    "description": "در یک اختلاف اخلاقی از گزارش واقعیت به معیار داوری برس، مسئولیت و اختیار را جدا کن و در تصمیم خود هم به پیامد و هم به تعهد وزن بده.",
+    "objectives": [
+      "اصل واسط میان یک گزارش و حکم اخلاقی را دقیق بیان کنی",
+      "کمک اختیاری را از تعهد اخلاقی بازشناسی کنی",
+      "یک تصمیم را پس از اعتراض جدی بازبینی کنی"
+    ],
+    "conceptIds": [
+      "logos.ethics.ethics-questions",
+      "logos.ethics.is-ought",
+      "logos.ethics.duty-permission",
+      "logos.ethics.reflective-equilibrium",
+      "logos.ethics.consequentialism",
+      "logos.ethics.utilitarianism",
+      "logos.ethics.act-rule-utilitarianism",
+      "logos.ethics.utilitarian-demandingness",
+      "logos.ethics.deontological-ethics",
+      "logos.ethics.kant-universal-law",
+      "logos.ethics.kant-humanity-end"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 75,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.philosophy-of-life",
+    "slug": "philosophy-of-life",
+    "title": "فلسفهٔ زندگی و آزادی فردی",
+    "description": "دو شیوهٔ زندگی را از دید به‌زیستی، معنا و امکان عمل بسنج. در انتخاب یک کار یا طرح زندگی، میان وسیله و هدف، خواسته و دستاورد، و نقش تصمیم و بخت فرق بگذار.",
+    "objectives": [
+      "سه پاسخ به پرسش به‌زیستی را با یک موقعیت تازه مقایسه کنی",
+      "استدلال دربارهٔ معنا یا ارزش دستاورد را همراه یک اعتراض جدی بازسازی کنی",
+      "در تصمیم عملی نقش انتخاب و خیر بیرونی را جدا کنی"
+    ],
+    "conceptIds": [
+      "logos.philosophy.well-being",
+      "logos.philosophy.hedonism-well-being",
+      "logos.philosophy.desire-fulfillment",
+      "logos.philosophy.objective-list-well-being",
+      "logos.philosophy.experience-machine",
+      "logos.philosophy.aristotelian-eudaimonia",
+      "logos.philosophy.final-instrumental-goods",
+      "logos.philosophy.meaning-in-life",
+      "logos.philosophy.external-goods-luck",
+      "logos.philosophy.subjectivism-about-meaning",
+      "logos.philosophy.value-of-achievement",
+      "logos.philosophy.phronesis",
+      "logos.philosophy.aristotelian-habituation",
+      "logos.philosophy.aristotelian-mean",
+      "logos.philosophy.stoic-control"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 105,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.politics-and-institutions",
+    "slug": "politics-and-institutions",
+    "title": "سیاست، آزادی و نهادها",
+    "description": "در یک تصمیم عمومی نقشهٔ قدرت را بکش، صلاحیت رسمی و توجیه تصمیم را جدا بررسی کن و حدود اختیار نهادها را توضیح بده.",
+    "objectives": [
+      "اثرگذاری سیاسی را از داشتن سمت جدا کنی",
+      "تغییر متصدی، قاعدهٔ رژیم و نهاد دولت را از هم بازشناسی کنی",
+      "دربارهٔ مشروعیت، صلاحیت و حاکمیت پرسش‌های متفاوتی طرح کنی"
+    ],
+    "conceptIds": [
+      "logos.politics.political-power",
+      "logos.politics.state-government-regime",
+      "logos.politics.political-legitimacy",
+      "logos.politics.political-authority",
+      "logos.politics.sovereignty",
+      "logos.politics.social-contract",
+      "logos.politics.state-capacity",
+      "logos.politics.negative-liberty",
+      "logos.politics.positive-liberty",
+      "logos.politics.non-domination",
+      "logos.politics.harm-principle"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 70,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.philosophy-of-religion",
+    "slug": "philosophy-of-religion",
+    "title": "فلسفهٔ دین و جهان‌بینی",
+    "description": "پیش‌فرض یک دعوی دینی یا غیردینی را روشن کن و قوی‌ترین دلیل و اعتراض را بازگو کن.",
+    "objectives": [
+      "رد یک برهان را از قبول گزارهٔ مقابل جدا کنی",
+      "دامنهٔ دعوی و شرطی را که نتیجه به آن وابسته است مشخص کنی"
+    ],
+    "conceptIds": [
+      "logos.religion.theism-atheism-agnosticism",
+      "logos.religion.classical-divine-attributes",
+      "logos.religion.omnipotence-logical-possibility",
+      "logos.religion.foreknowledge-free-will",
+      "logos.religion.analogy-religious-language",
+      "logos.religion.methodological-metaphysical-naturalism"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning"
+    ],
+    "estimatedMinutes": 45,
     "status": "published"
   }
 ]

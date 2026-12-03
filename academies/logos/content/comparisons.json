@@ -108,5 +108,172 @@
       "logos.source.tversky-kahneman-1974"
     ],
     "status": "published"
+  },
+  {
+    "id": "logos.compare.validity-soundness",
+    "slug": "validity-soundness",
+    "title": "اعتبار قیاسی و صحت استدلال",
+    "description": "دو پرسش متمایز دربارهٔ پیوند منطقی و صدق مقدمه‌ها را در یک استدلال بررسی کن.",
+    "conceptIds": [
+      "logos.logic.deductive-validity",
+      "logos.logic.soundness"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.logic.deductive-validity": "آیا صدق هم‌زمان مقدمه‌ها و کذب نتیجه ممکن است؟",
+          "logos.logic.soundness": "آیا قیاس معتبر است و هر مقدمه واقعاً صادق است؟"
+        }
+      },
+      {
+        "id": "method",
+        "label": "راه بررسی",
+        "cells": {
+          "logos.logic.deductive-validity": "ساختار را بازسازی کن و به دنبال وضعیت نقض بگرد.",
+          "logos.logic.soundness": "ابتدا اعتبار را بررسی کن و سپس برای هر مقدمه شاهد مناسب بخواه."
+        }
+      },
+      {
+        "id": "example",
+        "label": "مقدمهٔ تأییدنشده",
+        "cells": {
+          "logos.logic.deductive-validity": "تأییدنشده ماندن یک مقدمه به‌خودی‌خود اعتبار را تغییر نمی‌دهد.",
+          "logos.logic.soundness": "با مقدمهٔ تأییدنشده، هنوز نمی‌توان صحت را احراز کرد."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "دامنهٔ کاربرد",
+        "cells": {
+          "logos.logic.deductive-validity": "داوری دربارهٔ قیاسی است که ادعای تضمین نتیجه دارد.",
+          "logos.logic.soundness": "در این خوانش، داوری هم به صورت قیاس و هم به واقعیت مربوط است."
+        }
+      }
+    ],
+    "caveats": [
+      "اگر نتیجه از مقدمه‌ها تنها پشتیبانی احتمالی می‌گیرد، کیفیت استدلال را متناسب با آن نوع پشتیبانی بسنج."
+    ],
+    "practiceExerciseId": "logos.exercise.foundation-delivery",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.nominal-real-values",
+    "slug": "nominal-real-values",
+    "title": "تورم و قدرت خرید درآمد",
+    "description": "رقم دریافتی را کنار قدرت خرید آن بگذار، سپس ببین انتخاب شاخص یا افزایش ساعات کار از کجا وارد مقایسه می‌شود.",
+    "conceptIds": [
+      "logos.economics.inflation-disinflation",
+      "logos.economics.nominal-real-values"
+    ],
+    "dimensions": [
+      {
+        "id": "observable",
+        "label": "مشاهدهٔ اولیه",
+        "cells": {
+          "logos.economics.inflation-disinflation": "شاخص قیمت نماینده و تغییر آن بین دو دوره.",
+          "logos.economics.nominal-real-values": "رقم مزد در هر تاریخ و شاخص مربوط به همان بازه."
+        }
+      },
+      {
+        "id": "operation",
+        "label": "محاسبه",
+        "cells": {
+          "logos.economics.inflation-disinflation": "تغییر شاخص را بر شاخص دورهٔ آغاز تقسیم کن.",
+          "logos.economics.nominal-real-values": "مزد اسمی را بر عامل قیمت تقسیم کن تا به قیمت پایه گزارش شود."
+        }
+      },
+      {
+        "id": "question",
+        "label": "پرسش تصمیم",
+        "cells": {
+          "logos.economics.inflation-disinflation": "قیمت سبد مرجع نسبت به گذشته چقدر تغییر کرده است؟",
+          "logos.economics.nominal-real-values": "رقمِ جدید نسبت به سبد مشخص چقدر خرید ممکن می‌کند؟"
+        }
+      },
+      {
+        "id": "scope",
+        "label": "دامنهٔ نتیجه",
+        "cells": {
+          "logos.economics.inflation-disinflation": "نرخ شاخص دربارهٔ همهٔ اقلام به یک اندازه خبر نمی‌دهد.",
+          "logos.economics.nominal-real-values": "مزد واقعی ماهانه افزایش ساعات و تغییر تعهدهای شغلی را جداگانه اندازه نمی‌گیرد."
+        }
+      }
+    ],
+    "caveats": [
+      "بازهٔ مورد استفاده در شاخص باید با بازهٔ مبلغ‌ها هم‌خوان باشد. درآمد واقعی ساعتی و ماهانه ممکن است در دو جهت حرکت کنند."
+    ],
+    "practiceExerciseId": "logos.exercise.econ-hours-and-pay",
+    "sourceIds": [
+      "logos.source.eurostat-inflation",
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.interference-and-domination",
+    "slug": "interference-and-domination",
+    "title": "آزادی از مداخله و آزادی از سلطه",
+    "description": "در یک اختلاف دربارهٔ شیفت کار، محدودیتِ انتخاب کنونی و وابستگی به اختیارِ مهارنشده را با دو سنجه بررسی کن.",
+    "conceptIds": [
+      "logos.politics.negative-liberty",
+      "logos.politics.non-domination"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش محوری",
+        "cells": {
+          "logos.politics.negative-liberty": "کدام انتخاب بر اثر دخالت دیگران بسته یا دشوار شده است؟",
+          "logos.politics.non-domination": "آیا کسی امکان مداخله دارد و اختیارِ او تحت کنترل مؤثر قرار دارد؟"
+        }
+      },
+      {
+        "id": "conditions",
+        "label": "فرض‌های لازم",
+        "cells": {
+          "logos.politics.negative-liberty": "عامل محدودکننده، گزینهٔ از دست‌رفته و دامنهٔ زمانی باید مشخص باشند.",
+          "logos.politics.non-domination": "دامنهٔ اختیار، افراد وابسته به آن و سازوکارِ کنترل آن باید مشخص باشند."
+        }
+      },
+      {
+        "id": "application",
+        "label": "تغییر ساعتِ کار",
+        "cells": {
+          "logos.politics.negative-liberty": "در نمونهٔ تمرین، شیفتِ تغییرکرده نمونهٔ محدودیتِ رخ‌داده است.",
+          "logos.politics.non-domination": "در همان نمونه، امکان تغییر شیفت بدون نیاز به دلیل و بررسی، حتی پیش از استفاده از آن اهمیت دارد."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد جدی",
+        "cells": {
+          "logos.politics.negative-liberty": "اگر تهدید معتبر یا قواعدِ از پیش محدودکننده را از بررسی کنار بگذاریم، اثر آن‌ها بر انتخاب‌های فعلی گم می‌شود.",
+          "logos.politics.non-domination": "اگر هر امکانِ مداخله را سلطه بدانیم، تفاوتِ اختیارِ مهارنشده با اختیاری که واقعاً زیر کنترل جمعی است گم می‌شود."
+        }
+      },
+      {
+        "id": "action",
+        "label": "پرسش پیش از قرارداد",
+        "cells": {
+          "logos.politics.negative-liberty": "بپرس کدام ساعت یا گزینه واقعاً در دسترس است و کدام تصمیم آن را محدود می‌کند.",
+          "logos.politics.non-domination": "بپرس چه کسی باید دلیل بیاورد و آیا رسیدگی پیش از ایجاد هزینه می‌تواند تصمیم را تغییر دهد."
+        }
+      }
+    ],
+    "caveats": [
+      "آزادی منفی فقط ثبت مداخله‌های گذشته نیست. تهدید معتبر می‌تواند همین حالا انتخاب‌های عملی را محدود کند.",
+      "وجود یک نهاد رسیدگی برای سنجش سلطه کافی نیست. استقلال و توان مؤثر آن تعیین‌کننده‌اند."
+    ],
+    "practiceExerciseId": "logos.exercise.freedom-and-shifts",
+    "sourceIds": [
+      "logos.source.berlin-two-concepts",
+      "logos.source.pettit-republican-basic-income"
+    ],
+    "status": "published"
   }
 ]

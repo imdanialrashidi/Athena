@@ -5,6 +5,10 @@
     "description": "بازسازی استدلال، پیدا کردن مقدمه‌های پنهان و تشخیص تحریف یا نقد نابجا.",
     "conceptIds": [
       "logos.logic.argument",
+      "logos.logic.implicit-premise",
+      "logos.logic.necessary-sufficient",
+      "logos.logic.deductive-validity",
+      "logos.logic.soundness",
       "logos.logic.burden",
       "logos.logic.straw-man",
       "logos.logic.counterexample"
@@ -19,7 +23,14 @@
       "logos.evidence.causation",
       "logos.evidence.source-quality",
       "logos.evidence.statistics",
-      "logos.evidence.anecdote"
+      "logos.evidence.anecdote",
+      "logos.evidence.rates-and-percentages",
+      "logos.evidence.mean-median-skewness",
+      "logos.evidence.spread-and-quartiles",
+      "logos.evidence.population-sampling-frame",
+      "logos.evidence.primary-source-verification",
+      "logos.evidence.hypothesis-testable-prediction",
+      "logos.evidence.falsifiability-auxiliary-assumptions"
     ],
     "status": "published"
   },
@@ -41,10 +52,129 @@
     "description": "بردن مهارت‌های استدلال و ارزیابی شواهد به موقعیت‌های واقعی و تصمیم‌های تازه.",
     "conceptIds": [
       "logos.logic.counterexample",
+      "logos.economics.opportunity-cost",
       "logos.evidence.causation",
       "logos.evidence.statistics",
       "logos.dialogue.charity",
       "logos.dialogue.disagreement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.economic-choice",
+    "title": "سنجش انتخاب اقتصادی",
+    "description": "مقایسهٔ منافع و هزینه‌ها با توجه به ظرفیت، بودجه و گزینه‌های جایگزین.",
+    "conceptIds": [
+      "logos.economics.opportunity-cost",
+      "logos.economics.marginal-analysis",
+      "logos.economics.sunk-cost",
+      "logos.economics.budget-constraint",
+      "logos.economics.economic-incentives",
+      "logos.economics.comparative-advantage",
+      "logos.economics.functions-of-money",
+      "logos.economics.inflation-disinflation",
+      "logos.economics.consumer-price-index",
+      "logos.economics.nominal-real-values",
+      "logos.economics.relative-price-change",
+      "logos.economics.nominal-exchange-rate"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.ethical-reasoning",
+    "title": "داوری اخلاقی",
+    "description": "تفکیک دلیل هنجاری، بازسازی تعهد و ارزیابی گزینه‌های عملی.",
+    "conceptIds": [
+      "logos.ethics.ethics-questions",
+      "logos.ethics.is-ought",
+      "logos.ethics.duty-permission",
+      "logos.ethics.reflective-equilibrium",
+      "logos.ethics.consequentialism",
+      "logos.ethics.utilitarianism",
+      "logos.ethics.act-rule-utilitarianism",
+      "logos.ethics.utilitarian-demandingness",
+      "logos.ethics.deontological-ethics",
+      "logos.ethics.kant-universal-law",
+      "logos.ethics.kant-humanity-end"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.practical-philosophy",
+    "title": "داوری دربارهٔ زندگی خوب",
+    "description": "مقایسهٔ دلیل‌ها دربارهٔ به‌زیستی و به کار بردن آن‌ها در تصمیم‌های زندگی.",
+    "conceptIds": [
+      "logos.philosophy.well-being",
+      "logos.philosophy.hedonism-well-being",
+      "logos.philosophy.desire-fulfillment",
+      "logos.philosophy.objective-list-well-being",
+      "logos.philosophy.experience-machine",
+      "logos.philosophy.aristotelian-eudaimonia",
+      "logos.philosophy.final-instrumental-goods",
+      "logos.philosophy.meaning-in-life",
+      "logos.philosophy.external-goods-luck",
+      "logos.philosophy.subjectivism-about-meaning",
+      "logos.philosophy.value-of-achievement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.political-analysis",
+    "title": "تحلیل نهادهای سیاسی",
+    "description": "تفکیک قدرت از صلاحیت و ارزیابی توجیه و دامنهٔ یک تصمیم عمومی.",
+    "conceptIds": [
+      "logos.politics.political-power",
+      "logos.politics.state-government-regime",
+      "logos.politics.political-legitimacy",
+      "logos.politics.political-authority",
+      "logos.politics.sovereignty",
+      "logos.politics.social-contract",
+      "logos.politics.state-capacity",
+      "logos.politics.negative-liberty",
+      "logos.politics.positive-liberty",
+      "logos.politics.non-domination",
+      "logos.politics.harm-principle"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.worldview-reasoning",
+    "title": "سنجش استدلال جهان‌بینی",
+    "description": "بازسازی دقیق ادعا و آزمودن قوت دلیل و دامنهٔ نتیجه.",
+    "conceptIds": [
+      "logos.religion.theism-atheism-agnosticism",
+      "logos.religion.classical-divine-attributes",
+      "logos.religion.omnipotence-logical-possibility",
+      "logos.religion.foreknowledge-free-will",
+      "logos.religion.analogy-religious-language",
+      "logos.religion.methodological-metaphysical-naturalism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.market-analysis",
+    "title": "تحلیل بازار و تولید",
+    "description": "خواندن تغییر قیمت و مقدار، سنجش واکنش خریدار و فروشنده و توضیح اثر قواعد بازار.",
+    "conceptIds": [
+      "logos.economics.labour-productivity",
+      "logos.economics.economies-of-scale",
+      "logos.economics.supply-demand-equilibrium",
+      "logos.economics.price-elasticity-demand",
+      "logos.economics.substitutes-and-complements",
+      "logos.economics.consumer-producer-surplus",
+      "logos.economics.price-ceilings-floors"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.practical-judgment",
+    "title": "داوری عملی و پرورش منش",
+    "description": "تمرین داوری متناسب با موقعیت، پرورش منش و تشخیص حد اختیار در تصمیم فردی.",
+    "conceptIds": [
+      "logos.philosophy.phronesis",
+      "logos.philosophy.aristotelian-habituation",
+      "logos.philosophy.aristotelian-mean",
+      "logos.philosophy.stoic-control"
     ],
     "status": "published"
   }

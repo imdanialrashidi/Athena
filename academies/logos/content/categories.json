@@ -22,5 +22,45 @@
     "description": "مهارت‌هایی برای فهم منصفانه، اختلاف سازنده و پرسش‌هایی که فکر کردن را باز می‌کنند.",
     "order": 3,
     "status": "published"
+  },
+  {
+    "id": "logos.economics",
+    "slug": "economics",
+    "title": "اقتصاد انتخاب و زندگی",
+    "description": "محدودیت منابع، هزینهٔ فرصت و سنجش گزینه‌های شدنی در تصمیم‌های روزمره.",
+    "order": 4,
+    "status": "published"
+  },
+  {
+    "id": "logos.ethics",
+    "slug": "ethics",
+    "title": "اخلاق و مسئولیت",
+    "description": "درستی عمل، تعهد و داوری دربارهٔ پیامدها در انتخاب‌های مشترک.",
+    "order": 5,
+    "status": "published"
+  },
+  {
+    "id": "logos.philosophy",
+    "slug": "philosophy",
+    "title": "فلسفهٔ زندگی",
+    "description": "به‌زیستی، طرح زندگی و شیوه‌های مختلف سنجش ارزش یک انتخاب.",
+    "order": 6,
+    "status": "published"
+  },
+  {
+    "id": "logos.politics",
+    "slug": "politics",
+    "title": "سیاست و نهادها",
+    "description": "قدرت، مشروعیت و حدود اختیار عمومی در تصمیم‌های سیاسی.",
+    "order": 7,
+    "status": "published"
+  },
+  {
+    "id": "logos.religion",
+    "slug": "religion",
+    "title": "فلسفهٔ دین",
+    "description": "بررسیِ استدلال‌ها و مفاهیم خداباوری، اختیار و تبیین طبیعی.",
+    "order": 8,
+    "status": "published"
   }
 ]

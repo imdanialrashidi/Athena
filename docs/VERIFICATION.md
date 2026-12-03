@@ -1,8 +1,12 @@
 # Verification evidence
 
-Latest run: **2026-12-02** (Asia/Tehran), GitHub Pages deployment pass; the mobile/copy and architecture batches and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). Commit `06a8821` was pushed to `main` and deployed by run `46950684349`.
+Latest deployment run: **2026-12-02** (Asia/Tehran), GitHub Pages deployment pass; the mobile/copy and architecture batches and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). Commit `06a8821` was pushed to `main` and deployed by run `46950684349`.
 
 This document records what was actually executed and what remains unproven. The policy is in [`QUALITY.md`](QUALITY.md). Sections marked **historical** are retained for the record; where their counts conflict with the 2026-12-02 evidence, the current section above them wins.
+
+## 2026-12-03 Logos curriculum checkpoint
+
+The local Logos library contains 90 of 520 planned concepts. The non-root production build emitted 216 pages and indexed 182. The verified complete offline manifest contains 482 files and 12.27 MiB. The 90-lesson QA build passed all 65 Playwright tests. The unit suite had 106 passes and one failure on the fixed 12-lesson demo inventory assertion. The change remains in the workspace. See the [Logos checkpoint](LOGOS-CONTENT-REPORT.md) for precise command evidence, editorial scope and remaining release gaps.
 
 ## 2026-12-02 GitHub Pages deployment pass
 

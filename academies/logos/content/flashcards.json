@@ -1,362 +1,3717 @@
 [
   {
     "id": "logos.card.argument-01",
-    "conceptIds": ["logos.logic.argument"],
+    "conceptIds": [
+      "logos.logic.argument"
+    ],
     "kind": "definition",
     "prompt": "استدلال، در معنای دقیق منطقی، از چه اجزایی ساخته می‌شود و چه تفاوتی با یک ادعای تنها دارد؟",
     "answer": "از دست‌کم یک مقدمه و یک نتیجه. مقدمه‌ها دلیل یا شاهدند و نتیجه ادعایی است که با آن‌ها حمایت می‌شود؛ یک ادعای تنها هیچ دلیلی برای پذیرش ارائه نمی‌کند.",
     "explanation": "همین ساختار است که ارزیابی را ممکن می‌کند: می‌توان پرسید آیا مقدمه‌ها درست‌اند و آیا نتیجه را حمایت می‌کنند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.argument-02",
-    "conceptIds": ["logos.logic.argument"],
+    "conceptIds": [
+      "logos.logic.argument"
+    ],
     "kind": "discrimination",
     "prompt": "تفاوت استدلال و توضیح را با یک مثال کوتاه نشان بده.",
     "answer": "استدلال برای باور به یک ادعا دلیل می‌آورد؛ توضیح، علت رخ دادن یک رویداد را بیان می‌کند. «چون باد شدید بود» توضیح می‌دهد چرا پنجره شکست؛ استدلال برای شکستن پنجره نیست.",
     "explanation": "اگر هدف، موجه کردن یک باور باشد استدلال داریم؛ اگر هدف، فهم علت یک رویداد باشد توضیح.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.argument-03",
-    "conceptIds": ["logos.logic.argument"],
+    "conceptIds": [
+      "logos.logic.argument"
+    ],
     "kind": "application",
     "prompt": "در جملهٔ «زمان انتظار بیماران دو هفته است و دستگاه دوم ظرفیت را بالا می‌برد؛ پس بیمارستان باید دستگاه دوم را بخرد»، کدام مقدمهٔ پنهان برای نتیجه لازم است؟",
     "answer": "این فرض که کاهش زمان انتظار بیماران هدفی درست و کافی برای خرید دستگاه است، و اینکه بودجه و فضای لازم هم فراهم است.",
     "explanation": "مقدمه‌های پنهان معمولاً ارزش‌ها یا شرایط زمینه‌ای‌اند که بدون آن‌ها نتیجه از مقدمه‌ها بیرون نمی‌آید.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.burden-of-proof-01",
-    "conceptIds": ["logos.logic.burden"],
+    "conceptIds": [
+      "logos.logic.burden"
+    ],
     "kind": "definition",
     "prompt": "بار اثبات چیست و اصل کلی آن چه می‌گوید؟",
     "answer": "وظیفهٔ ارائهٔ دلیل برای یک ادعا. اصل کلی: کسی که ادعا می‌کند یا می‌خواهد وضع موجود را تغییر دهد، ابتدا باید شاهد بیاورد.",
     "explanation": "بدون این اصل، رد نشدن یک ادعا با درست بودن آن اشتباه گرفته می‌شود.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.burden-of-proof-02",
-    "conceptIds": ["logos.logic.burden"],
+    "conceptIds": [
+      "logos.logic.burden"
+    ],
     "kind": "discrimination",
     "prompt": "«شاهدی علیه این ادعا نداریم» با «شاهدی برای این ادعا نداریم» چه تفاوتی دارد؟",
     "answer": "اولی فقط می‌گوید تلاش برای رد کردن نتیجه نداده؛ دومی می‌گوید دلیلی برای پذیرفتن وجود ندارد. هیچ‌کدام به‌تنهایی درستی ادعا را ثابت نمی‌کند.",
     "explanation": "این تفاوت، هستهٔ مغالطهٔ توسل به جهل است: نبود شاهد را نباید شاهدِ نبود گرفت.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.burden-of-proof-03",
-    "conceptIds": ["logos.logic.burden"],
+    "conceptIds": [
+      "logos.logic.burden"
+    ],
     "kind": "application",
     "prompt": "همکارت می‌گوید: «این ابزار امن است؛ تو ثابت کن ناامن است.» پاسخ کوتاه و درست چیست؟",
     "answer": "«ادعای امن بودن با توست. چه داده‌ای نشان می‌دهد امن است و امنیت را چگونه سنجیده‌اید؟»",
     "explanation": "این پاسخ بار اثبات را به مدعی برمی‌گرداند، بدون آنکه ادعای او را رد کند یا بار اثبات را بپذیرد.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.straw-man-01",
-    "conceptIds": ["logos.logic.straw-man"],
+    "conceptIds": [
+      "logos.logic.straw-man"
+    ],
     "kind": "definition",
     "prompt": "مغالطهٔ مرد پوشالی چه کاری با دیدگاه مقابل می‌کند؟",
     "answer": "آن را تحریف، اغراق یا ساده می‌کند و سپس همان نسخهٔ تحریف‌شده را رد می‌کند، در حالی که آن نسخه را به طرف مقابل نسبت می‌دهد.",
     "explanation": "دو عنصر لازم است: بازسازی نادرست و انتساب آن به طرف مقابل. نقد جدی دیدگاه، حتی اگر تند باشد، مرد پوشالی نیست.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.straw-man-02",
-    "conceptIds": ["logos.logic.straw-man"],
+    "conceptIds": [
+      "logos.logic.straw-man"
+    ],
     "kind": "discrimination",
     "prompt": "مرد پوشالی و استیل‌من هر دو بازسازی دیدگاه مقابل‌اند. چه تفاوتی در جهت بازسازی دارند؟",
     "answer": "مرد پوشالی دیدگاه را ضعیف‌تر از واقعیت می‌سازد تا رد کردنش آسان شود؛ استیل‌من آن را قوی‌تر و منصفانه‌تر می‌سازد تا ارزیابی جدی ممکن شود.",
     "explanation": "هر دو می‌توانند به تحریف برسند: استیل‌منی که هیچ‌کس آن را نگفته است هم نوعی تحریف است.",
-    "sourceIds": ["logos.source.sep-fallacies", "logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-fallacies",
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.straw-man-03",
-    "conceptIds": ["logos.logic.straw-man"],
+    "conceptIds": [
+      "logos.logic.straw-man"
+    ],
     "kind": "production",
     "prompt": "یک پاسخ کوتاه بساز که به جای پذیرفتن مرد پوشالی، نسخهٔ واقعی دیدگاه را روشن کند. طرف مقابل گفته است: «بهبود حمل‌ونقل عمومی بخشی از کاهش ترافیک است.»",
     "answer": "«من نگفتم ماشین شخصی باید ممنوع شود. گفتم بهبود حمل‌ونقل عمومی یکی از راه‌های کاهش ترافیک است. اگر با مقدار سرمایه‌گذاری یا اولویت آن مخالفی، همان را بررسی کنیم.»",
     "explanation": "این پاسخ تحریف را نام می‌برد، نسخهٔ درست را بازگو می‌کند و بحث را به اختلاف واقعی برمی‌گرداند.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.counterexample-01",
-    "conceptIds": ["logos.logic.counterexample"],
+    "conceptIds": [
+      "logos.logic.counterexample"
+    ],
     "kind": "definition",
     "prompt": "مثال نقض برای یک ادعای کلی چه ویژگی‌ای باید داشته باشد؟",
     "answer": "باید موردی باشد که مقدمه‌های ادعا در آن درست باشند اما نتیجه نادرست باشد؛ یعنی واقعاً مصداق همان ادعای کلی باشد، نه یک استثنای بی‌ربط.",
     "explanation": "اگر مورد از نوع ادعا نباشد یا مقدمه‌ها در آن برقرار نباشند، مثال نقض به هدف نمی‌خورد.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.counterexample-02",
-    "conceptIds": ["logos.logic.counterexample"],
+    "conceptIds": [
+      "logos.logic.counterexample"
+    ],
     "kind": "discrimination",
     "prompt": "یک مثال نقض، ادعای «همهٔ الف‌ها ب هستند» را رد می‌کند. آیا همان مثال ادعای «بیشتر الف‌ها ب هستند» را هم رد می‌کند؟",
     "answer": "نه. ادعای آماری با یک مورد مخالف رد نمی‌شود؛ برای آن به داده‌ای دربارهٔ توزیع و نسبت‌ها نیاز است.",
     "explanation": "این تفاوت میان ادعای کلی و ادعای آماری، یکی از رایج‌ترین منابع خطا در استفاده از مثال نقض است.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.counterexample-03",
-    "conceptIds": ["logos.logic.counterexample"],
+    "conceptIds": [
+      "logos.logic.counterexample"
+    ],
     "kind": "application",
     "prompt": "ادعا: «هر وقت شهرداری پارک می‌سازد، قیمت خانه‌های اطراف بالا می‌رود.» برای آزمودن این ادعا، چه نوع موردی را باید جست‌وجو کنی؟",
     "answer": "محله‌ای که پارک در آن ساخته شده اما قیمت خانه‌ها بالا نرفته است؛ و باید بررسی کنی که واقعاً پارک ساخته شده و قیمت‌ها در بازهٔ موردنظر تغییر نکرده‌اند.",
     "explanation": "اگر چنین موردی واقعی باشد، نسخهٔ «همیشه» رد می‌شود؛ اما ممکن است نسخهٔ «معمولاً» همچنان معتبر بماند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.steelman-01",
-    "conceptIds": ["logos.logic.steelman"],
+    "conceptIds": [
+      "logos.logic.steelman"
+    ],
     "kind": "definition",
     "prompt": "استیل‌من چیست و چه تفاوتی با موافقت با دیدگاه مقابل دارد؟",
     "answer": "استیل‌من بازسازی دیدگاه مقابل در قوی‌ترین نسخهٔ معقول آن است. با موافقت تفاوت دارد: هدف، فهم و ارزیابی منصفانه است، نه پذیرفتن نتیجه.",
     "explanation": "می‌توان دیدگاهی را استیل‌من کرد و بعد با آن مخالفت کرد؛ استیل‌من مقدمهٔ نقد است.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.steelman-02",
-    "conceptIds": ["logos.logic.steelman"],
+    "conceptIds": [
+      "logos.logic.steelman"
+    ],
     "kind": "discrimination",
     "prompt": "خیرخواهی تفسیری و استیل‌من چه تفاوتی دارند؟",
     "answer": "خیرخواهی تفسیری کمک می‌کند گفتهٔ طرف مقابل را معقول بفهمی؛ استیل‌من یک گام جلوتر می‌رود و نسخهٔ قوی‌تر و قابل ارزیابی‌تری برای نقد می‌سازد.",
     "explanation": "اولی شرط فهم است، دومی ابزار سنجش. هیچ‌کدام به معنای موافقت نیست.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.steelman-03",
-    "conceptIds": ["logos.logic.steelman"],
+    "conceptIds": [
+      "logos.logic.steelman"
+    ],
     "kind": "application",
     "prompt": "برای دیدگاه «ساعت کاری باید کاملاً آزاد باشد» یک استیل‌من کوتاه بساز.",
     "answer": "«در کارهای خروجی‌محور، آزادی انتخاب ساعت می‌تواند تمرکز و نگه‌داشت نیرو را بهتر کند، به شرط تعریف ساعت‌های هم‌پوشانی برای هماهنگی تیمی و پاسخ‌گویی.»",
     "explanation": "نسخهٔ قوی، بهترین دلیل را با شرایط و هزینه‌ها کنار هم می‌آورد؛ نه اینکه دیدگاه را بی‌قید و شرط کند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.causation-01",
-    "conceptIds": ["logos.evidence.causation"],
+    "conceptIds": [
+      "logos.evidence.causation"
+    ],
     "kind": "definition",
     "prompt": "همبستگی و علیت را در یک جمله از هم جدا کن.",
     "answer": "همبستگی یعنی دو متغیر با هم تغییر می‌کنند؛ علیت یعنی تغییر در یکی، تغییر در دیگری را تولید می‌کند و اگر مداخله کنیم، اثر تغییر می‌کند.",
     "explanation": "همبستگی می‌تواند از علیت، علیت معکوس، متغیر مخدوش یا تصادف بیاید.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "sourceIds": [
+      "logos.source.bradford-hill-1965"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.causation-02",
-    "conceptIds": ["logos.evidence.causation"],
+    "conceptIds": [
+      "logos.evidence.causation"
+    ],
     "kind": "discrimination",
     "prompt": "سه توضیح رقیب برای یک همبستگی را نام ببر.",
     "answer": "متغیر مخدوش (عامل سوم هر دو را توضیح می‌دهد)، علیت معکوس (اثر علت است)، و تصادف یا گزینش نمونه.",
     "explanation": "پیش از پذیرش ادعای علی، باید این سه توضیح را بررسی و تا حد امکان کنار بگذاری.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "sourceIds": [
+      "logos.source.bradford-hill-1965"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.causation-03",
-    "conceptIds": ["logos.evidence.causation"],
+    "conceptIds": [
+      "logos.evidence.causation"
+    ],
     "kind": "application",
     "prompt": "در شهری، فروش بستنی و تعداد غرق‌شدگی همبسته‌اند. چه پرسشی پیش از ادعای علی باید بپرسی؟",
     "answer": "«آیا عامل سومی مانند گرما هم فروش بستنی و هم شنا کردن را افزایش می‌دهد؟» و سپس بررسی جهت زمانی، مداخله و تکرار در شرایط دیگر.",
     "explanation": "گرما یک متغیر مخدوش کلاسیک است؛ با کنترل آن، همبستگی ممکن است ضعیف شود.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "sourceIds": [
+      "logos.source.bradford-hill-1965"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.source-quality-01",
-    "conceptIds": ["logos.evidence.source-quality"],
+    "conceptIds": [
+      "logos.evidence.source-quality"
+    ],
     "kind": "definition",
     "prompt": "کیفیت شواهد به چه چیزهایی بستگی دارد؟",
-    "answer": "به تناسب روش با پرسش، شفافیت روش، استقلال منبع، کیفیت نمونه و اندازه‌گیری، و تکرارپذیری و هم‌خوانی با شواهد دیگر.",
-    "explanation": "کیفیت، ویژگی ثابت یک منبع نیست؛ نسبت میان منبع و پرسش است.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "answer": "به تناسب روش و سنجه با پرسش، شیوهٔ انتخاب موارد، خطر سوگیری و میزان پشتیبانی شواهد دیگر.",
+    "explanation": "تعداد گزارش‌ها را با تعداد بررسی‌های مستقل یکی نگیر. هر شاهد را برای همان نتیجه‌ای که قرار است از آن پشتیبانی کند بسنج.",
+    "sourceIds": [
+      "logos.source.openstax-research-methods",
+      "logos.source.cochrane-certainty"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.source-quality-02",
-    "conceptIds": ["logos.evidence.source-quality"],
+    "conceptIds": [
+      "logos.evidence.source-quality"
+    ],
     "kind": "reverse",
     "prompt": "اگر فقط یک مطالعهٔ کوچک و تکرارنشده دربارهٔ یک ادعا وجود دارد، چه چیزی را می‌توانی بگویی و چه چیزی را نه؟",
-    "answer": "می‌توانی بگویی یک شاهد مقدماتی وجود دارد؛ نمی‌توانی بگویی اثر قطعی است. باید به محدودیت نمونه، طراحی و نبود تکرار اشاره کنی.",
-    "explanation": "این تمایز میان «شاهد وجود دارد» و «ادعا ثابت شده» همان چیزی است که ارزیابی کیفیت را ممکن می‌کند.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "answer": "اگر طرح با پرسش تناسب داشته باشد، می‌توانی نتیجه را شاهدی مقدماتی بدانی. دربارهٔ اندازهٔ اثر، دقت و تعمیم باید محدودیت‌ها را بگویی.",
+    "explanation": "وجود یک مطالعهٔ کوچک به‌خودیِ خود قطعیتِ نتیجه یا بی‌ارزش بودن شاهد را نشان نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.cochrane-certainty"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.source-quality-03",
-    "conceptIds": ["logos.evidence.source-quality"],
+    "conceptIds": [
+      "logos.evidence.source-quality"
+    ],
     "kind": "application",
     "prompt": "برای ادعای «این مکمل قند خون را پایین می‌آورد»، یک خبر منتشرشده توسط فروشنده و یک مرور نظام‌مند مستقل داریم. کدام را مقدم می‌داری و چرا؟",
-    "answer": "مرور نظام‌مند مستقل را، چون روش‌ها را تجمیع و نقد می‌کند و تعارض منافع کمتری دارد؛ اما باید جمعیت، معیار نتیجه و کیفیت مطالعات آن را هم بررسی کرد.",
-    "explanation": "منبع مستقل‌تر و جامع‌تر معمولاً شاهد بهتری است، اما «مستقل» به معنای «بی‌خطا» نیست.",
-    "sourceIds": ["logos.source.bradford-hill-1965"],
+    "answer": "برای بررسی ادعا ابتدا مرور مستقل را می‌خوانم، چون می‌توانم روش، مطالعاتِ واردشده و قطعیت نتیجه را بررسی کنم. باید ببینم مرور واقعاً همان مکمل، جمعیت و پیامد را بررسی کرده است.",
+    "explanation": "شناسهٔ «مرور نظام‌مند» خودش میزان قطعیت را تعیین نمی‌کند. این پرسش دربارهٔ سنجیدن منبع است و برای توصیهٔ درمانی اطلاعات نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.cochrane-certainty"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.statistics-01",
-    "conceptIds": ["logos.evidence.statistics"],
+    "conceptIds": [
+      "logos.evidence.statistics"
+    ],
     "kind": "definition",
     "prompt": "خطر پایه و مخرج در خواندن یک آمار چه نقشی دارند؟",
     "answer": "خطر پایه، احتمال رخداد در وضعیت اولیه است و مخرج، جمعیتی است که عدد نسبت به آن ساخته شده. بدون این دو، درصد یا افزایش نسبی معنای عملی روشنی ندارد.",
     "explanation": "افزایش نسبی یکسان می‌تواند در خطرهای پایهٔ متفاوت، پیامدهای بسیار متفاوتی داشته باشد.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.statistics-02",
-    "conceptIds": ["logos.evidence.statistics"],
+    "conceptIds": [
+      "logos.evidence.statistics"
+    ],
     "kind": "discrimination",
     "prompt": "افزایش نسبی و افزایش مطلق چه تفاوتی دارند؟",
     "answer": "افزایش نسبی، تغییر را نسبت به مقدار اولیه می‌سنجد؛ افزایش مطلق، تفاوت خام دو مقدار است. خطر از یک در ده‌هزار به دو در ده‌هزار، افزایش نسبی صد درصد و افزایش مطلق یک در ده‌هزار است.",
     "explanation": "گزارش فقط یکی از این دو، می‌تواند اهمیت واقعی تغییر را بزرگ یا کوچک جلوه دهد.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "sourceIds": [
+      "logos.source.eurostat-percentage-points"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.statistics-03",
-    "conceptIds": ["logos.evidence.statistics"],
+    "conceptIds": [
+      "logos.evidence.statistics"
+    ],
     "kind": "production",
     "prompt": "تیتر «خطر بیماری ۵۰ درصد افزایش یافت» را به یک جملهٔ دقیق‌تر تبدیل کن که خواننده بتواند اهمیت آن را بسنجد.",
     "answer": "«در مطالعه‌ای فرضی، خطر ده‌سالهٔ بیماری از ۲ به ۳ در هر ۱۰۰۰ نفر رسید؛ یعنی افزایش نسبی ۵۰ درصد و افزایش مطلق ۱ در ۱۰۰۰.»",
     "explanation": "جملهٔ دقیق، هم خطر پایه و هم افزایش مطلق را کنار عدد نسبی می‌آورد. اعداد این مثال فرضی‌اند.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "sourceIds": [
+      "logos.source.eurostat-percentage-points"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.anecdote-01",
-    "conceptIds": ["logos.evidence.anecdote"],
+    "conceptIds": [
+      "logos.evidence.anecdote"
+    ],
     "kind": "definition",
     "prompt": "حکایت شخصی در استدلال چه جایگاهی دارد؟",
-    "answer": "می‌تواند تجربه، امکان‌پذیری یا فرضیه بسازد و جنبه‌ای از تجربه را نشان دهد؛ اما برای برآورد اثر عمومی یا اثبات علیت، به‌تنهایی کافی نیست.",
-    "explanation": "ارزش حکایت در کشف و توصیف است، نه در برآورد؛ جایگاه آن را باید روشن نگه داشت.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "answer": "دربارهٔ تجربهٔ گزارش‌شده سرنخ می‌دهد و می‌تواند سؤال یا فرضیه بسازد. برای برآورد فراوانی یا اثر علّی در گروه، به داده و مقایسهٔ مناسب نیاز داریم.",
+    "explanation": "نقش یک روایت را بر اساس پرسشی که مطرح شده بسنج.",
+    "sourceIds": [
+      "logos.source.openstax-research-methods"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.anecdote-02",
-    "conceptIds": ["logos.evidence.anecdote"],
+    "conceptIds": [
+      "logos.evidence.anecdote"
+    ],
     "kind": "discrimination",
     "prompt": "چه زمانی حکایت شخصی شاهد مرتبطی است و چه زمانی نه؟",
-    "answer": "برای فهم تجربهٔ یک فرد، عوارض نادر یا ساختن فرضیه مرتبط است؛ برای ادعای «این مداخله به‌طور متوسط اثر دارد» شاهد کافی نیست.",
-    "explanation": "پرسش تعیین می‌کند چه نوع شاهدی مناسب است؛ یک حکایت می‌تواند برای یک پرسش خوب و برای پرسش دیگر ناکافی باشد.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "answer": "برای پرسش دربارهٔ یک تجربه یا امکان وقوع یک رویداد، گزارشِ قابل بررسی مرتبط است. برای برآورد اثر متوسطِ یک مداخله، همان گزارش به‌تنهایی کافی نیست.",
+    "explanation": "مورد مخالفِ مستند می‌تواند یک ادعای کلیِ بی‌استثنا را نقض کند. ادعای متوسط پرسش دیگری دارد.",
+    "sourceIds": [
+      "logos.source.flyvbjerg-case-study-2006"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.anecdote-03",
-    "conceptIds": ["logos.evidence.anecdote"],
+    "conceptIds": [
+      "logos.evidence.anecdote"
+    ],
     "kind": "application",
     "prompt": "دوستت می‌گوید با یک رژیم خاص ده کیلوگرم کم کرده است. چه نتیجه‌ای می‌گیری و چه پرسشی می‌پرسی؟",
-    "answer": "نتیجه می‌گیرم که این نتیجه برای او رخ داده است؛ برای تعمیم می‌پرسم در چه مدت، با چه شرایطی، و آیا کسانی با نتیجهٔ متفاوت هم می‌شناسد. سپس به شواهد نظام‌مند نیاز است.",
-    "explanation": "این پاسخ حکایت را رد نمی‌کند؛ آن را به جای درست خود، یعنی سرنخ، برمی‌گرداند.",
-    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "answer": "او کاهش وزن را گزارش می‌کند. می‌پرسم در چه مدتی و با چه سنجه‌ای، چه چیز دیگری هم‌زمان عوض شده و آیا موارد متفاوتی هم خبر دارد.",
+    "explanation": "گزارشِ یک نفر قدم اول برای پرسیدن دربارهٔ تجربه است. برای برآورد اثر روش باید گروه، مقایسه و سنجهٔ مناسب تعریف کرد.",
+    "sourceIds": [
+      "logos.source.openstax-research-methods"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.interpretive-charity-01",
-    "conceptIds": ["logos.dialogue.charity"],
+    "conceptIds": [
+      "logos.dialogue.charity"
+    ],
     "kind": "definition",
     "prompt": "اصل خیرخواهی تفسیری چه می‌گوید؟",
     "answer": "هنگام تفسیر گفتهٔ دیگران، تا حد امکان خوانشی را انتخاب کن که گفته را معقول و سازگار نشان دهد، مگر شواهدی خلاف آن وجود داشته باشد.",
     "explanation": "این اصل از ابهام زبان و وابستگی معنا به بافت برمی‌آید؛ هدفش فهمیدن است، نه موافقت.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.interpretive-charity-02",
-    "conceptIds": ["logos.dialogue.charity"],
+    "conceptIds": [
+      "logos.dialogue.charity"
+    ],
     "kind": "reverse",
     "prompt": "پس از ساختن یک خوانش خیرخواهانه از گفتهٔ کسی، چه پرسشی باید بپرسی؟",
     "answer": "«منظورت این بود؟» یا «درست فهمیدم که می‌گویی...؟» و سپس به پاسخ گوش بده و تفسیر را اصلاح کن.",
     "explanation": "خیرخواهی بدون بازخورد، فقط حدس است؛ پرسش، تفسیر را از حدس به فهم تبدیل می‌کند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.interpretive-charity-03",
-    "conceptIds": ["logos.dialogue.charity"],
+    "conceptIds": [
+      "logos.dialogue.charity"
+    ],
     "kind": "application",
     "prompt": "جملهٔ «این جلسه‌ها وقت تلف کردن است» را در یک خوانش خیرخواهانه بازگو کن.",
     "answer": "«به نظر می‌رسد می‌گویی بسیاری از جلسه‌ها به تصمیم روشن نمی‌رسند و می‌شود آن‌ها را هدفمندتر کرد. درست فهمیدم؟»",
     "explanation": "این خوانش، جمله را از یک حکم کلی به یک نگرانی قابل بررسی تبدیل می‌کند و فضای اصلاح باز می‌گذارد.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.productive-disagreement-01",
-    "conceptIds": ["logos.dialogue.disagreement"],
+    "conceptIds": [
+      "logos.dialogue.disagreement"
+    ],
     "kind": "definition",
     "prompt": "اختلاف سازنده چه هدفی دارد و موفقیت آن با چه چیزی سنجیده می‌شود؟",
     "answer": "هدفش روشن کردن منشأ اختلاف و رسیدن به فهم یا تصمیم بهتر است. موفقیت با درک متقابل و کیفیت تصمیم سنجیده می‌شود، نه با تعداد عقب‌نشینی یک طرف.",
     "explanation": "اختلاف سازنده لزوماً به توافق نمی‌رسد؛ روشن شدن اختلاف هم نتیجه‌ای معتبر است.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.productive-disagreement-02",
-    "conceptIds": ["logos.dialogue.disagreement"],
+    "conceptIds": [
+      "logos.dialogue.disagreement"
+    ],
     "kind": "discrimination",
     "prompt": "اختلاف بر سر واقعیت و اختلاف بر سر ارزش چه تفاوتی در مسیر حل دارند؟",
     "answer": "اختلاف واقعی با داده و بررسی روش حل می‌شود؛ اختلاف ارزشی معمولاً با داده حل نمی‌شود و به گفت‌وگو دربارهٔ اولویت‌ها و اصول نیاز دارد.",
     "explanation": "اشتباه گرفتن این دو، باعث می‌شود برای اختلاف ارزشی دنبال آمار بگردیم یا اختلاف واقعی را به سلیقه نسبت دهیم.",
-    "sourceIds": ["logos.source.sep-fallacies"],
+    "sourceIds": [
+      "logos.source.sep-fallacies"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.productive-disagreement-03",
-    "conceptIds": ["logos.dialogue.disagreement"],
+    "conceptIds": [
+      "logos.dialogue.disagreement"
+    ],
     "kind": "production",
     "prompt": "سه گام برای تبدیل یک بحث تکراری به یک اختلاف سازنده نام ببر.",
     "answer": "صورت‌بندی دقیق اختلاف در یک جمله، تفکیک واقعیت از پیش‌بینی و ارزش، و توافق بر شاهد و معیار تصمیم پیش از ادامهٔ بحث.",
     "explanation": "این گام‌ها بحث را از تکرار موضع به بررسی چیزی که واقعاً محل اختلاف است منتقل می‌کنند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.socratic-questions-01",
-    "conceptIds": ["logos.dialogue.questions"],
+    "conceptIds": [
+      "logos.dialogue.questions"
+    ],
     "kind": "definition",
     "prompt": "پرسش سقراطی چه ویژگی‌ای دارد که آن را از پرسش معمولی جدا می‌کند؟",
     "answer": "فرض‌های ناگفته را آشکار می‌کند، دلیل می‌خواهد و پیامدها را می‌آزماید؛ و پرسشگر خودش آماده است پاسخ را بشنود و نظر خود را اصلاح کند.",
     "explanation": "پرسش سقراطی ابزار فکر کردن مشترک است، نه ابزاری برای گرفتن اعتراف یا تحقیر.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.socratic-questions-02",
-    "conceptIds": ["logos.dialogue.questions"],
+    "conceptIds": [
+      "logos.dialogue.questions"
+    ],
     "kind": "reverse",
     "prompt": "چرا جملهٔ «چرا این‌قدر ساده‌لوحی؟» پرسش سقراطی نیست؟",
     "answer": "چون پاسخ را در خود دارد و ارزیابی منفی را به شخص طرف مقابل نسبت می‌دهد؛ این جمله نقدی در لباس پرسش است، نه دعوت به بررسی.",
     "explanation": "پرسش سقراطی دربارهٔ ادعا و دلیل می‌پرسد، نه دربارهٔ هوش یا شخصیت گوینده.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
     "status": "published"
   },
   {
     "id": "logos.card.socratic-questions-03",
-    "conceptIds": ["logos.dialogue.questions"],
+    "conceptIds": [
+      "logos.dialogue.questions"
+    ],
     "kind": "production",
     "prompt": "برای ادعای «همه می‌دانند این روش بهترین است» دو پرسش سقراطی بنویس.",
     "answer": "«همه یعنی چه کسانی و آیا مخالفی می‌شناسی؟» و «بهترین در چه معیاری و با چه شاهدی؟»",
     "explanation": "این دو پرسش، ادعای مطلق را به یک ادعای قابل بررسی دربارهٔ جمعیت و معیار تبدیل می‌کنند.",
-    "sourceIds": ["logos.source.sep-argument"],
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.implicit-premise-01",
+    "conceptIds": [
+      "logos.logic.implicit-premise"
+    ],
+    "kind": "definition",
+    "prompt": "در بازسازی یک استدلال، مقدمهٔ ناگفته چه کاری انجام می‌دهد؟",
+    "answer": "فرضی را روشن می‌کند که گوینده برای گذار از دلیلِ بیان‌شده به نتیجه به آن تکیه دارد.",
+    "sourceIds": [
+      "logos.source.van-eemeren-garssen-2023"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.implicit-premise-02",
+    "conceptIds": [
+      "logos.logic.implicit-premise"
+    ],
+    "kind": "application",
+    "prompt": "«این تعمیرگاه را انتخاب کنیم؛ تا شب باز است.» یک فرض ناگفته و قابل بررسی پیشنهاد کن.",
+    "answer": "فرض پیشنهادی این است که زمان مراجعهٔ ما به ساعت عادی تعمیرگاه‌های دیگر نمی‌خورد و این تعمیرگاه در ساعت مورد نظر خدمت می‌دهد.",
+    "sourceIds": [
+      "logos.source.van-eemeren-garssen-2023"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.implicit-premise-03",
+    "conceptIds": [
+      "logos.logic.implicit-premise"
+    ],
+    "kind": "discrimination",
+    "prompt": "در پاسخ به «مسیر کنار رودخانه را برویم، تابلو دارد»، چرا «گوینده از تمام مسیرهای دیگر می‌ترسد» بازسازی مناسبی نیست؟",
+    "answer": "گفتهٔ او برای انتساب ترس دلیلی به دست نمی‌دهد. می‌توان پرسید آیا تابلوها احتمال گم کردن راه را کاهش می‌دهند.",
+    "sourceIds": [
+      "logos.source.van-eemeren-garssen-2023"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.necessary-sufficient-01",
+    "conceptIds": [
+      "logos.logic.necessary-sufficient"
+    ],
+    "kind": "definition",
+    "prompt": "در گزارهٔ «اگر الف، آن‌گاه ب»، کدام شرط برای دیگری لازم است؟",
+    "answer": "ب برای الف لازم است؛ وقتی ب برقرار نباشد، الف هم برقرار نیست.",
+    "sourceIds": [
+      "logos.source.openstax-logic"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.necessary-sufficient-02",
+    "conceptIds": [
+      "logos.logic.necessary-sufficient"
+    ],
+    "kind": "application",
+    "prompt": "دریافت کلید آزمایشگاه فقط با تأیید مسئول ممکن است. رعنا تأیید دارد. دربارهٔ دریافت کلید چه می‌دانی؟",
+    "answer": "یکی از شرط‌های لازم برقرار است. هنوز معلوم نیست رعنا کلید را می‌گیرد؛ ممکن است کارت شناسایی هم لازم باشد.",
+    "sourceIds": [
+      "logos.source.openstax-logic"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.necessary-sufficient-03",
+    "conceptIds": [
+      "logos.logic.necessary-sufficient"
+    ],
+    "kind": "discrimination",
+    "prompt": "«کد معتبر و ثبت‌نام هر دو برای ورود لازم‌اند.» آیا ترکیب این دو ورود را تضمین می‌کند؟",
+    "answer": "از این جمله چنین تضمینی به دست نمی‌آید. ممکن است ورود به داشتن وقت قبلی هم مشروط باشد.",
+    "sourceIds": [
+      "logos.source.openstax-logic"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deductive-validity-01",
+    "conceptIds": [
+      "logos.logic.deductive-validity"
+    ],
+    "kind": "definition",
+    "prompt": "چه وضعی برای رد اعتبار یک استدلال قیاسی کافی است؟",
+    "answer": "وضعی که در آن همهٔ مقدمه‌ها با هم درست و نتیجه نادرست باشد.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deductive-validity-02",
+    "conceptIds": [
+      "logos.logic.deductive-validity"
+    ],
+    "kind": "application",
+    "prompt": "«هر عضو گروه کارت آبی دارد. سپهر کارت آبی دارد. پس عضو گروه است.» وضعیت نقض را بنویس.",
+    "answer": "همهٔ اعضا کارت آبی دارند و سپهر هم کارت آبی دارد، اما سپهر مهمان است و مهمانان هم کارت هم‌رنگ می‌گیرند.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deductive-validity-03",
+    "conceptIds": [
+      "logos.logic.deductive-validity"
+    ],
+    "kind": "discrimination",
+    "prompt": "«این قطار در بیشتر روزها سر وقت رسیده است. پس به احتمال زیاد فردا هم سر وقت می‌رسد.» آیا برای ارزیابی، اول باید اعتبار قیاسی را بسنجی؟",
+    "answer": "این پیش‌بینی ادعای تضمین ندارد. باید ببینی سابقهٔ قطار تا چه اندازه به شرایط فردا مربوط است.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.soundness-01",
+    "conceptIds": [
+      "logos.logic.soundness"
+    ],
+    "kind": "definition",
+    "prompt": "برای صحیح بودن یک استدلال قیاسی چه دو شرطی لازم است؟",
+    "answer": "اعتبار استنتاج و صدقِ همهٔ مقدمه‌ها، هر دو با هم.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.soundness-02",
+    "conceptIds": [
+      "logos.logic.soundness"
+    ],
+    "kind": "application",
+    "prompt": "«همهٔ مجله‌های سال پیش روی قفسه‌اند. این شماره از سال پیش است. پس روی قفسه است.» سال انتشار از روی فهرست تأیید شده، اما قاعدهٔ قفسه هنوز بررسی نشده. دربارهٔ صحت چه می‌گویی؟",
+    "answer": "قیاس معتبر است. صحت را تا بررسی قاعدهٔ قفسه احراز نکرده‌ای.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.soundness-03",
+    "conceptIds": [
+      "logos.logic.soundness"
+    ],
+    "kind": "discrimination",
+    "prompt": "صورت قیاس معتبر است، نتیجه به‌طور مستقل درست از آب درآمده، و یک مقدمه کاذب است. این قیاس صحیح است؟",
+    "answer": "خیر. صحت به صدق همهٔ مقدمه‌ها نیاز دارد و صدق مستقل نتیجه جای آن را نمی‌گیرد.",
+    "sourceIds": [
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.opportunity-cost-01",
+    "conceptIds": [
+      "logos.economics.opportunity-cost"
+    ],
+    "kind": "definition",
+    "prompt": "برای محاسبهٔ هزینهٔ فرصت یک انتخاب، کدام گزینهٔ کنارگذاشته‌شده را مبنا می‌گیری؟",
+    "answer": "بهترین گزینهٔ شدنی‌ای که با همان انتخاب از دست می‌رود.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.opportunity-cost-02",
+    "conceptIds": [
+      "logos.economics.opportunity-cost"
+    ],
+    "kind": "application",
+    "prompt": "یک فروشگاه با استفاده از اتاقش برای انبار، اجاره دادن آن را کنار می‌گذارد. اجارهٔ ماهانهٔ شدنی ۵ میلیون تومان و هزینهٔ ماهانهٔ اجاره‌دادن ۱ میلیون است. اگر اجاره بهترین گزینه باشد، چه درآمدی از دست می‌رود؟",
+    "answer": "چهار میلیون تومان در ماه؛ پنج میلیون درآمد منهای یک میلیون هزینهٔ مربوط به اجاره دادن.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.opportunity-cost-03",
+    "conceptIds": [
+      "logos.economics.opportunity-cost"
+    ],
+    "kind": "discrimination",
+    "prompt": "با رفتن به جلسه، دو کار دیگر را کنار می‌گذاری، ولی هیچ‌گاه نمی‌توانستی هر دو را در همان ساعت انجام دهی. آیا ارزش هر دو را جمع می‌زنی؟",
+    "answer": "خیر. ارزش بهترین گزینهٔ شدنی را حساب کن. اگر ترکیبی شدنی بود، آن ترکیب خودش یک گزینه برای مقایسه می‌شد.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.rates-and-percentages-01",
+    "conceptIds": [
+      "logos.evidence.rates-and-percentages"
+    ],
+    "kind": "definition",
+    "prompt": "تغییر نسبیِ یک عدد را نسبت به کدام مقدار حساب می‌کنی؟",
+    "answer": "تفاضل مقدار نهایی و اولیه را بر مقدار اولیهٔ غیرصفر تقسیم و برای گزارش درصد در صد ضرب می‌کنی.",
+    "explanation": "هنگام مقایسهٔ دو درصد، تفاضلشان به‌تنهایی «تغییر به واحد درصد» است.",
+    "sourceIds": [
+      "logos.source.eurostat-percentage-points"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.rates-and-percentages-02",
+    "conceptIds": [
+      "logos.evidence.rates-and-percentages"
+    ],
+    "kind": "application",
+    "prompt": "نرخ بازگشایی پرونده از ۸ درصد به ۱۰ درصد رسیده. تغییر را با دو واحد گزارش کن.",
+    "answer": "افزایش ۲ واحد درصد است. تغییر نسبی ۲ تقسیم بر ۸، یعنی ۲۵ درصد است.",
+    "explanation": "برای تغییر نسبی، مخرج مقدار اولیهٔ ۸ درصد است.",
+    "sourceIds": [
+      "logos.source.eurostat-percentage-points"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.rates-and-percentages-03",
+    "conceptIds": [
+      "logos.evidence.rates-and-percentages"
+    ],
+    "kind": "discrimination",
+    "prompt": "از ۴۰۰ پیام، ۲۴ پیام پاسخ گرفتند. در گروه دوم، از ۲۵۰ پیام، ۲۰ پیام پاسخ گرفتند. کدام گروه سهم پاسخ بیشتری دارد؟",
+    "answer": "گروه دوم. سهم پاسخ ۸ درصد است و در گروه اول ۶ درصد، با اینکه شمار پاسخ در گروه اول بیشتر است.",
+    "explanation": "برای مقایسهٔ سهم، ۲۴ را بر ۴۰۰ و ۲۰ را بر ۲۵۰ تقسیم کن.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.mean-median-skewness-01",
+    "conceptIds": [
+      "logos.evidence.mean-median-skewness"
+    ],
+    "kind": "definition",
+    "prompt": "میانهٔ یک فهرست عددی با چهار مقدار را چگونه به دست می‌آوری؟",
+    "answer": "مقادیر را مرتب کن و میانگین دو مقدار میانی، یعنی دوم و سوم، را بگیر.",
+    "explanation": "ابتدا مرتب‌سازی لازم است. جایگاه جفتِ میانی پیش از مرتب‌سازی معنای آماری ندارد.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.mean-median-skewness-02",
+    "conceptIds": [
+      "logos.evidence.mean-median-skewness"
+    ],
+    "kind": "application",
+    "prompt": "زمان رسیدگی به پنج پرونده ۹، ۴، ۶، ۵ و ۲۶ دقیقه است. میانگین و میانه چقدر است؟",
+    "answer": "مجموع ۵۰ و میانگین ۱۰ دقیقه است. با مرتب‌سازی ۴، ۵، ۶، ۹ و ۲۶، میانه ۶ دقیقه است.",
+    "explanation": "میانگین همهٔ زمان‌ها را در بر می‌گیرد. میانه جایگاه سوم بعد از مرتب‌سازی است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.mean-median-skewness-03",
+    "conceptIds": [
+      "logos.evidence.mean-median-skewness"
+    ],
+    "kind": "discrimination",
+    "prompt": "برای بازسازی مجموع اندازهٔ ۱۰۰ فایل، میانه را در صد ضرب می‌کنی یا میانگین حسابی را؟",
+    "answer": "میانگین حسابی را. مجموع اندازه‌ها برابر با میانگین ضرب‌در تعداد فایل‌هاست.",
+    "explanation": "میانه برای جایگاهِ میانی مناسب است. ضرب آن در تعداد لزوماً جمع واقعی را نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.spread-and-quartiles-01",
+    "conceptIds": [
+      "logos.evidence.spread-and-quartiles"
+    ],
+    "kind": "definition",
+    "prompt": "دامنهٔ میان‌چارکی را از کدام دو مقدار می‌سازی؟",
+    "answer": "چارک اول را از چارک سوم کم می‌کنی. حاصل با واحد اصلی داده گزارش می‌شود.",
+    "explanation": "این فاصله پهنای بخش میانی داده‌ها را نشان می‌دهد.",
+    "sourceIds": [
+      "logos.source.nist-interquartile-range"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.spread-and-quartiles-02",
+    "conceptIds": [
+      "logos.evidence.spread-and-quartiles"
+    ],
+    "kind": "application",
+    "prompt": "در دو صف هم‌میانه، چارک‌های صف اول ۶ و ۱۰ دقیقه و صف دوم ۴ و ۱۲ دقیقه‌اند. کدام پراکندگی میانی بیشتری دارد؟",
+    "answer": "صف دوم. فاصلهٔ ۱۲ تا ۴، هشت دقیقه و فاصلهٔ ۱۰ تا ۶، چهار دقیقه است.",
+    "explanation": "میانهٔ یکسان تفاوت پراکندگی را از بین نمی‌برد.",
+    "sourceIds": [
+      "logos.source.nist-interquartile-range"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.spread-and-quartiles-03",
+    "conceptIds": [
+      "logos.evidence.spread-and-quartiles"
+    ],
+    "kind": "discrimination",
+    "prompt": "از دامنهٔ میان‌چارکیِ ۶ دقیقه برای زمان ارسال، می‌توان طولانی‌ترین زمان ارسال را پیدا کرد؟",
+    "answer": "خیر. دامنهٔ میان‌چارکی از چارک اول تا سوم است. برای طولانی‌ترین زمان، بیشینه یا مشاهده‌های انتهایی را لازم داری.",
+    "explanation": "یک زمان استثنائاً بزرگ می‌تواند از پهنای بخش میانی مستقل باشد.",
+    "sourceIds": [
+      "logos.source.nist-interquartile-range"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.population-sampling-frame-01",
+    "conceptIds": [
+      "logos.evidence.population-sampling-frame"
+    ],
+    "kind": "definition",
+    "prompt": "جامعهٔ هدف و چارچوب نمونه‌گیری چه تفاوتی دارند؟",
+    "answer": "جامعه گروهی است که می‌خواهی درباره‌اش نتیجه بگیری. چارچوب می‌گوید انتخاب واقعاً از کدام واحدها ممکن است.",
+    "explanation": "چارچوب می‌تواند برخی اعضای جامعه را از دست بدهد یا واحدهای خارج از آن را شامل شود.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.population-sampling-frame-02",
+    "conceptIds": [
+      "logos.evidence.population-sampling-frame"
+    ],
+    "kind": "application",
+    "prompt": "برای نظر همهٔ کاربران یک خدمت، فقط از فهرست پرداخت‌کنندگان نمونه می‌گیری. کدام گروه با این طرح جا می‌ماند؟",
+    "answer": "کاربرانی که پرداخت نکرده‌اند، اگر طبق تعریف کاربرِ خدمت باشند. از میان این فهرست هیچ‌یک به نمونه راه ندارند.",
+    "explanation": "از فهرست همهٔ حساب‌های واجد شرایط یا راهی برای پوشش کاربران فاقد حساب استفاده کن.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.population-sampling-frame-03",
+    "conceptIds": [
+      "logos.evidence.population-sampling-frame"
+    ],
+    "kind": "discrimination",
+    "prompt": "دانشجویی در فهرست دعوت‌شده‌ها هست ولی پاسخ نمی‌دهد. دانشجوی دیگری اصلاً در فهرست در دسترس نیست. مشکل دوم را چه می‌نامی؟",
+    "answer": "کاستیِ پوششِ چارچوب. نفر اول انتخاب شده ولی پاسخ نداده است.",
+    "explanation": "افزایش پاسخ‌دهیِ دعوت‌شده‌ها مشکل نبودن دانشجوی دوم در چارچوب را حل نمی‌کند.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.marginal-analysis-01",
+    "conceptIds": [
+      "logos.economics.marginal-analysis"
+    ],
+    "kind": "definition",
+    "prompt": "برای تصمیم دربارهٔ افزودن یک ساعت به کاری، چه دو تغییر را نسبت به برنامهٔ فعلی مقایسه می‌کنی؟",
+    "answer": "منفعتی که فقط با ساعت اضافه به دست می‌آید و هزینه‌هایی که فقط با همان ساعت اضافه ایجاد می‌شوند.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.marginal-analysis-02",
+    "conceptIds": [
+      "logos.economics.marginal-analysis"
+    ],
+    "kind": "application",
+    "prompt": "نصب یک طبقهٔ اضافه ۷۰ هزار تومان خرج دارد و ارزش فضای اضافه ۹۰ هزار تومان برآورد شده است. اگر هزینهٔ دیگری در کار نباشد، منفعت خالصِ طبقهٔ اضافه چقدر است؟",
+    "answer": "۲۰ هزار تومان. از ارزش افزودهٔ ۹۰ هزار تومان، هزینهٔ افزودهٔ ۷۰ هزار تومان را کم می‌کنیم.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.marginal-analysis-03",
+    "conceptIds": [
+      "logos.economics.marginal-analysis"
+    ],
+    "kind": "discrimination",
+    "prompt": "چرا از هزینهٔ متوسط دو شب اقامت نمی‌توان هزینهٔ ماندن یک شب دیگر را به دست آورد؟",
+    "answer": "نرخ و تعهد شب سوم ممکن است با دو شب قبلی فرق داشته باشد. اختلاف هزینهٔ برنامهٔ سه‌شبه و دوشبه را بگیر.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sunk-cost-01",
+    "conceptIds": [
+      "logos.economics.sunk-cost"
+    ],
+    "kind": "definition",
+    "prompt": "چه زمانی مبلغی که قبلاً پرداخت کرده‌ای در مقایسهٔ گزینه‌های فعلی هزینهٔ غرق‌شده است؟",
+    "answer": "وقتی با هیچ‌یک از گزینه‌های فعلی نتوانی آن را بازیابی کنی.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sunk-cost-02",
+    "conceptIds": [
+      "logos.economics.sunk-cost"
+    ],
+    "kind": "application",
+    "prompt": "۵۰۰ هزار تومان به دوره‌ای پرداخت کرده‌ای. اگر امروز انصراف بدهی ۲۰۰ هزار تومان به تو برمی‌گردد. آن ۲۰۰ هزار تومان در مقایسهٔ امروز کجا قرار می‌گیرد؟",
+    "answer": "در سمت منفعت آتی انصراف قرار می‌گیرد. بخش غیرقابل‌استرداد ۳۰۰ هزار تومان است.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sunk-cost-03",
+    "conceptIds": [
+      "logos.economics.sunk-cost"
+    ],
+    "kind": "discrimination",
+    "prompt": "برای خرید ابزاری پول داده‌ای و دیگر قابل فروش نیست، ولی استفاده از آن کار بعدی را سریع‌تر می‌کند. کدام بخش را در برنامهٔ بعدی حساب می‌کنی؟",
+    "answer": "صرفه‌جوییِ احتمالی در کار بعدی را می‌سنجی. قیمت بازیافت‌ناپذیر قدیمی تفاوتی بین گزینه‌های فعلی ایجاد نمی‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.budget-constraint-01",
+    "conceptIds": [
+      "logos.economics.budget-constraint"
+    ],
+    "kind": "definition",
+    "prompt": "با بودجه و قیمت ثابت، سبدی که تمام مبلغ را خرج نمی‌کند چه رابطه‌ای با قید بودجه دارد؟",
+    "answer": "اگر محدودیت دیگری را نقض نکند، سبد شدنی است. لزومی ندارد تمام بودجه مصرف شود.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.budget-constraint-02",
+    "conceptIds": [
+      "logos.economics.budget-constraint"
+    ],
+    "kind": "application",
+    "prompt": "۱۲۰ هزار تومان داری. هر پوشه ۴۰ هزار و هر برچسب ۲۰ هزار تومان است. با خرید دو پوشه حداکثر چند برچسب می‌توانی بگیری؟",
+    "answer": "دو برچسب. پس از پرداخت ۸۰ هزار تومان برای پوشه، ۴۰ هزار تومان باقی می‌ماند.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.budget-constraint-03",
+    "conceptIds": [
+      "logos.economics.budget-constraint"
+    ],
+    "kind": "discrimination",
+    "prompt": "قیمت دفتر بالا می‌رود و قیمت مداد و بودجه تغییر نمی‌کنند. آیا حداکثر تعداد مداد، وقتی هیچ دفتری نمی‌خری، تغییر می‌کند؟",
+    "answer": "خیر. حداکثر مداد به بودجه و قیمت مداد بستگی دارد. سبدهای شامل دفتر ممکن است تغییر کنند.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economic-incentives-01",
+    "conceptIds": [
+      "logos.economics.economic-incentives"
+    ],
+    "kind": "definition",
+    "prompt": "برای توضیح یک انگیزهٔ اقتصادی چه چیزی را دربارهٔ گزینه‌های فرد باید مشخص کنی؟",
+    "answer": "تغییر هزینه یا منفعتِ هر گزینه برای خود فرد را باید مشخص کنی.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.holmstrom-milgrom-1991"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economic-incentives-02",
+    "conceptIds": [
+      "logos.economics.economic-incentives"
+    ],
+    "kind": "application",
+    "prompt": "پاداشِ کارگاه فقط به تعداد بسته‌های ارسال‌شده بستگی دارد و بازرسی دقیق سرعت را کم می‌کند. چه پیامدی را باید در کنار تعداد ارسال بسنجی؟",
+    "answer": "نرخ بسته‌های معیوب را در یک دورهٔ معین بسنج. قاعده ممکن است بازرسی را کم کند، حتی اگر تعداد ارسال بالا برود.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.holmstrom-milgrom-1991"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economic-incentives-03",
+    "conceptIds": [
+      "logos.economics.economic-incentives"
+    ],
+    "kind": "discrimination",
+    "prompt": "مراجعهٔ دوباره کمتر شده است. چه مشاهده‌ای این برداشت را تضعیف می‌کند که کیفیت پاسخ بهتر شده؟",
+    "answer": "اگر فرم پیگیری سخت‌تر شده یا مشتریان ناراضی بدون پیگیری رفته‌اند، کاهش مراجعه لزوماً به معنای حل مسئله نیست.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.holmstrom-milgrom-1991"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.comparative-advantage-01",
+    "conceptIds": [
+      "logos.economics.comparative-advantage"
+    ],
+    "kind": "definition",
+    "prompt": "برای مقایسهٔ مزیت نسبیِ دو نفر در انجام یک کار، چه مقداری را برای هر دو حساب می‌کنی؟",
+    "answer": "مقدارِ کار دیگر که هر نفر برای انجام یک واحد از این کار کنار می‌گذارد.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.openstax-comparative-advantage"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.comparative-advantage-02",
+    "conceptIds": [
+      "logos.economics.comparative-advantage"
+    ],
+    "kind": "application",
+    "prompt": "هانیه در یک ساعت ۴ قطعه برش می‌زند یا ۸ قطعه بسته‌بندی می‌کند. ایمان ۲ برش یا ۶ بسته‌بندی انجام می‌دهد. برای یک برش هزینهٔ فرصت کدام نفر کمتر است؟",
+    "answer": "هانیه. او به‌ازای یک برش از ۲ بسته‌بندی می‌گذرد و ایمان از ۳ بسته‌بندی.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.openstax-comparative-advantage"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.comparative-advantage-03",
+    "conceptIds": [
+      "logos.economics.comparative-advantage"
+    ],
+    "kind": "discrimination",
+    "prompt": "یک همکار در هر دو کار سریع‌تر است. چه وضعی هنوز مزیت نسبیِ کار دوم را برای همکار دیگر ایجاد می‌کند؟",
+    "answer": "اگر همکار دیگر برای هر واحد از کار دوم مقدار کمتری از کار اول را کنار بگذارد، در کار دوم مزیت نسبی دارد.",
+    "sourceIds": [
+      "logos.source.openstax-opportunity",
+      "logos.source.openstax-comparative-advantage"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.ethics-questions-01",
+    "conceptIds": [
+      "logos.ethics.ethics-questions"
+    ],
+    "kind": "definition",
+    "prompt": "فرااخلاق دربارهٔ یک داوری اخلاقی چه می‌پرسد؟",
+    "answer": "دربارهٔ معنا، امکان صدق، مبنا یا راه شناختِ آن داوری می‌پرسد.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.ethics-questions-02",
+    "conceptIds": [
+      "logos.ethics.ethics-questions"
+    ],
+    "kind": "application",
+    "prompt": "«آیا تقسیم نوبت‌های نامطلوب بر اساس نیازِ مراقبتی در این فروشگاه منصفانه است؟» این پرسش در کدام سطح است؟",
+    "answer": "اخلاق کاربردی. دربارهٔ منصفانه بودن یک رویهٔ مشخص در یک موقعیت خاص سؤال می‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.ethics-questions-03",
+    "conceptIds": [
+      "logos.ethics.ethics-questions"
+    ],
+    "kind": "discrimination",
+    "prompt": "در بحث صف خرید، از «آیا نیاز معیار مناسبی است؟» به «آیا داوری دربارهٔ انصاف می‌تواند مستقل از سلیقهٔ ما صادق باشد؟» می‌رویم. چه چیز تغییر کرده است؟",
+    "answer": "از دفاع هنجاری از یک معیار، به پرسش فرااخلاقی دربارهٔ جایگاه و صدق داوری رفته‌ایم.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.is-ought-01",
+    "conceptIds": [
+      "logos.ethics.is-ought"
+    ],
+    "kind": "definition",
+    "prompt": "هنگام گذار از یک گزارشِ صرفاً توصیفی به یک توصیهٔ اخلاقی چه چیزی را باید روشن کنی؟",
+    "answer": "باید نشان دهی چه دلیل یا اصل هنجاری این واقعیت را به توصیه مربوط می‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.is-ought-02",
+    "conceptIds": [
+      "logos.ethics.is-ought"
+    ],
+    "kind": "application",
+    "prompt": "«در بیشتر آپارتمان‌های این خیابان جمع‌آوری زباله پس از ده شب انجام می‌شود، پس ساختمان ما هم باید همین ساعت را بپذیرد.» یک فرض واسط را بنویس.",
+    "answer": "مثلاً اینکه هم‌زمانی با برنامهٔ جاری برای هماهنگی لازم و هزینه‌اش قابل پذیرش است. رواج ساعت به‌خودی‌خود لزوم آن را مشخص نمی‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.is-ought-03",
+    "conceptIds": [
+      "logos.ethics.is-ought"
+    ],
+    "kind": "discrimination",
+    "prompt": "همکار به واقعیتِ «خروجی بیشتر شده» اعتراض ندارد، اما می‌پرسد «زیاد شدن خروجی چرا باید معیار اصلی باشد؟» او کدام بخش استدلال را می‌سنجد؟",
+    "answer": "دلیل هنجاری برای مقدم بودنِ خروجی را می‌سنجد و دربارهٔ اندازهٔ خروجی مناقشه نکرده است.",
+    "sourceIds": [
+      "logos.source.openstax-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.duty-permission-01",
+    "conceptIds": [
+      "logos.ethics.duty-permission"
+    ],
+    "kind": "definition",
+    "prompt": "در یک خوانش رایج، چرا یک کار فراتر از وظیفه می‌تواند ستودنی و در عین حال اختیاری باشد؟",
+    "answer": "ارزش اخلاقی دارد و شخص از نظر اخلاقی مجاز است آن کار خاص را انجام ندهد.",
+    "sourceIds": [
+      "logos.source.sep-supererogation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.duty-permission-02",
+    "conceptIds": [
+      "logos.ethics.duty-permission"
+    ],
+    "kind": "application",
+    "prompt": "کسی برای پایان برنامه وظیفه‌ای نپذیرفته و کارکنان وسایل خود را جمع می‌کنند. او می‌ماند و داوطلبانه کمک می‌کند. چه چیز ممکن است این کمک را به ایفای وظیفه تبدیل کند؟",
+    "answer": "مثلاً پیش‌تر متعهد شده باشد در پایان برنامه جمع‌آوری را انجام دهد و این تعهد همچنان معتبر باشد.",
+    "sourceIds": [
+      "logos.source.sep-supererogation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.duty-permission-03",
+    "conceptIds": [
+      "logos.ethics.duty-permission"
+    ],
+    "kind": "discrimination",
+    "prompt": "کسی وظیفه‌اش را با دقت کم‌نظیر انجام داده است. آیا ستودن دقت او برای داوری دربارهٔ فراتر رفتن از وظیفه کافی است؟",
+    "answer": "خیر. باید روشن شود کدام بخش عمل بیش از الزام بوده و ترک همان بخش مجاز بوده است.",
+    "sourceIds": [
+      "logos.source.sep-supererogation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.reflective-equilibrium-01",
+    "conceptIds": [
+      "logos.ethics.reflective-equilibrium"
+    ],
+    "kind": "definition",
+    "prompt": "در تعادل تأملی، اصل کلی و داوری موردی چه نسبتی دارند؟",
+    "answer": "هریک می‌تواند دیگری را به چالش بکشد. هر دو در پرتو اصول و دلایل بدیل قابل بازنگری‌اند.",
+    "sourceIds": [
+      "logos.source.sep-reflective-equilibrium"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.reflective-equilibrium-02",
+    "conceptIds": [
+      "logos.ethics.reflective-equilibrium"
+    ],
+    "kind": "application",
+    "prompt": "قاعدهٔ گروه «سهم برابر در همهٔ شیفت‌ها»ست. یکی از شیفت‌ها کاری تخصصی دارد که همه برای آن آموزش ندیده‌اند. یک اصلاح قابل بررسی پیشنهاد کن.",
+    "answer": "سهم کارِ عادی را برابر بگیر و شیفت تخصصی را فعلاً میان افراد آموزش‌دیده تقسیم کن. بررسی کن آیا آموزش برای افراد دیگر در دسترس است و بار اضافی چگونه جبران می‌شود.",
+    "sourceIds": [
+      "logos.source.sep-reflective-equilibrium"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.reflective-equilibrium-03",
+    "conceptIds": [
+      "logos.ethics.reflective-equilibrium"
+    ],
+    "kind": "discrimination",
+    "prompt": "چند عضو گروه داوری‌هایی کاملاً سازگار دارند اما همگی به گزارش نادرستی دربارهٔ توزیع کار تکیه کرده‌اند. چه چیز تعادل فعلی را به بازنگری نیازمند می‌کند؟",
+    "answer": "دلیل مشترک نادرست است. سازگاری باورها جای بررسی دادهٔ اصلی و توضیح‌های رقیب را نمی‌گیرد.",
+    "sourceIds": [
+      "logos.source.sep-reflective-equilibrium"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consequentialism-01",
+    "conceptIds": [
+      "logos.ethics.consequentialism"
+    ],
+    "kind": "definition",
+    "prompt": "چه چیزی پیامدگرایی را از صرف توجه به نتایج متمایز می‌کند؟",
+    "answer": "در نظریهٔ پیامدگرا، پیامدها تمام مبنای داوریِ مورد بحث‌اند. دیدگاهی دیگر هم ممکن است پیامد را در کنار حق یا تعهد مستقل در نظر بگیرد.",
+    "sourceIds": [
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consequentialism-02",
+    "conceptIds": [
+      "logos.ethics.consequentialism"
+    ],
+    "kind": "application",
+    "prompt": "انجمنی می‌خواهد بدون اطلاع قبلی قرارداد کوتاهی را لغو کند تا هزینهٔ کمی ندهد. یک اثر فراتر از صرفه‌جویی فوری را نام ببر که برای پیامدگرایی اهمیت داشته باشد.",
+    "answer": "لغو بی‌خبر ممکن است اعتماد طرف قرارداد و تمایل دیگران به همکاری را کم کند. شدت و احتمال آن باید جدا بررسی شود.",
+    "sourceIds": [
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consequentialism-03",
+    "conceptIds": [
+      "logos.ethics.consequentialism"
+    ],
+    "kind": "discrimination",
+    "prompt": "دو سیاست خروجی مشابهی دارند. منتقد می‌گوید یکی از آن‌ها وعدهٔ معتبر نسبت به گروه کوچکی را زیر پا می‌گذارد و به همین دلیل نارواست. این دلیل چگونه می‌تواند غیرپیامدگرایانه باشد؟",
+    "answer": "اگر نفسِ نقض وعده مستقلاً جهت داوری را تعیین کند، حتی زمانی که پیامدهای مرتبط برابرند، دلیل از نوع حق یا تعهدِ مستقل است.",
+    "sourceIds": [
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.well-being-prudential-value",
+    "conceptIds": [
+      "logos.philosophy.well-being"
+    ],
+    "kind": "definition",
+    "prompt": "وقتی دو انتخاب را فقط از حیث به‌زیستیِ یک شخص می‌سنجی، دقیقاً چه پرسشی می‌پرسی؟",
+    "answer": "کدام انتخاب زندگی را برای خودِ آن شخص بهتر می‌کند و از چه جهت؟",
+    "explanation": "این پرسش از داوری دربارهٔ وظیفهٔ شخص یا اعتبار اجتماعیِ گزینه متمایز است.",
+    "sourceIds": [
+      "logos.source.crisp-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.well-being-rent-and-status",
+    "conceptIds": [
+      "logos.philosophy.well-being"
+    ],
+    "kind": "application",
+    "prompt": "همهٔ همکارانِ فرهاد از انتقالش به شعبهٔ معروف استقبال کرده‌اند. چه اطلاعاتی لازم داری تا بفهمی انتقال زندگیِ خود فرهاد را بهتر می‌کند؟",
+    "answer": "دست‌کم یک تغییر در زندگیِ فرهاد و علت اهمیتش برای او را بررسی می‌کنم، مانند اینکه امنیت مالیِ تازه نگرانی او را کم می‌کند.",
+    "explanation": "تبریک همکاران نشان می‌دهد انتقال نزد بعضی افراد معتبر است. هنوز معلوم نیست چه خیری در زندگی فرد به دست می‌آید.",
+    "sourceIds": [
+      "logos.source.crisp-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.well-being-instrument-or-good",
+    "conceptIds": [
+      "logos.philosophy.well-being"
+    ],
+    "kind": "discrimination",
+    "prompt": "جلال دوچرخه می‌خرد تا بتواند منظم به خانهٔ دوستانش برود. چطور تشخیص می‌دهی دوچرخه وسیله است یا خودِ آن در زندگی‌اش ارزش دارد؟",
+    "answer": "می‌پرسم اگر راه رسیدن به دوستان را عوض کنیم، خرید دوچرخه چه ارزش جداگانه‌ای برای جلال دارد.",
+    "explanation": "شاید دوچرخه وسیلهٔ دیدار دوستان باشد و دوچرخه‌سواری هم برای خودِ فعالیت ارزش داشته باشد. نقش‌ها می‌توانند هم‌زمان برقرار باشند.",
+    "sourceIds": [
+      "logos.source.crisp-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hedonism-well-being-intrinsic-outcomes",
+    "conceptIds": [
+      "logos.philosophy.hedonism-well-being"
+    ],
+    "kind": "definition",
+    "prompt": "در لذت‌گرایی دربارهٔ به‌زیستی، چه چیزهایی مستقیماً زندگی را برای صاحبش بهتر یا بدتر می‌کنند؟",
+    "answer": "لذتِ تجربه‌شده زندگی را بهتر و رنجِ تجربه‌شده آن را بدتر می‌کند.",
+    "explanation": "پول و منزلت هم می‌توانند به‌واسطهٔ اثر بر تجربهٔ فرد اهمیت پیدا کنند.",
+    "sourceIds": [
+      "logos.source.crisp-well-being",
+      "logos.source.kagan-value-of-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hedonism-well-being-difficult-hobby",
+    "conceptIds": [
+      "logos.philosophy.hedonism-well-being"
+    ],
+    "kind": "application",
+    "prompt": "نامدار هنگام تمرین باغبانی خسته می‌شود، اما بعداً از رسیدگی به باغچه با همسایه‌ها لذت می‌برد. چرا خستگیِ آغاز به تنهایی دلیل کافی برای رد انتخاب نیست؟",
+    "answer": "در این نگاه باید هم خستگی نخستین و هم لذت‌های بعدی را در بازهٔ مناسب سنجید.",
+    "explanation": "نظریه نمی‌گوید گزینهٔ نخست الزاماً بهتر است. نتیجه به مقایسهٔ مجموعهٔ تجربه‌ها بستگی دارد.",
+    "sourceIds": [
+      "logos.source.kagan-value-of-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hedonism-well-being-motive-and-value",
+    "conceptIds": [
+      "logos.philosophy.hedonism-well-being"
+    ],
+    "kind": "discrimination",
+    "prompt": "کسی کاری سخت برای نجات دست‌نوشته‌ای قدیمی می‌کند و می‌گوید سرگرمی برایش مهم نیست. این مثال کدام ادعا را مستقیم‌تر هدف می‌گیرد؟",
+    "answer": "این ادعا که همه همواره با انگیزهٔ لذت کنش می‌کنند.",
+    "explanation": "برای رد نظریهٔ به‌زیستی باید جداگانه نشان دهیم حفظ دست‌نوشته با فرض یکسان بودن تجربه‌ها، زندگیِ خود فرد را بهتر می‌کند.",
+    "sourceIds": [
+      "logos.source.crisp-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.desire-fulfillment-world-versus-feeling",
+    "conceptIds": [
+      "logos.philosophy.desire-fulfillment"
+    ],
+    "kind": "definition",
+    "prompt": "چه فرقی میان ارضای یک خواسته و احساسِ برآورده شدنش هست؟",
+    "answer": "در ارضای خواسته همان چیزی که فرد می‌خواست رخ می‌دهد. احساسِ برآورده شدن ممکن است حتی در غیاب آن رخداد پدید آید.",
+    "explanation": "متعلَّق خواسته را صریح کن. اگر شخص صرفاً می‌خواست حس رضایت پیدا کند، همین حس می‌تواند محقق‌کنندهٔ خواسته باشد.",
+    "sourceIds": [
+      "logos.source.parfit-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.desire-fulfillment-credited-translation",
+    "conceptIds": [
+      "logos.philosophy.desire-fulfillment"
+    ],
+    "kind": "application",
+    "prompt": "مینا می‌خواهد در ویرایش نهاییِ ترجمه‌اش نام همیار گمنام ذکر شود. ناشر بی‌اطلاع مینا این کار را می‌کند. در مورد خودِ خواسته چه می‌توان گفت؟",
+    "answer": "خواسته محقق شده است، زیرا نام همیار در نسخهٔ نهایی آمده است.",
+    "explanation": "از این فرض نمی‌دانیم مینا احساس رضایت دارد. نظریه‌ای که تنها تجربه را می‌سنجد، به همین تفاوت توجه می‌کند.",
+    "sourceIds": [
+      "logos.source.parfit-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.desire-fulfillment-stranger-vs-project",
+    "conceptIds": [
+      "logos.philosophy.desire-fulfillment"
+    ],
+    "kind": "discrimination",
+    "prompt": "آرش می‌خواهد تیمی که فقط نامش را در خبر شنیده موفق شود. می‌خواهد ابزار ساختهٔ خودش هم در کارگاه کار کند. اگر از هیچ نتیجه‌ای خبردار نشود، کدام خواسته در تقریر کامیابیِ پرفیت روشن‌تر به به‌زیستی‌اش مربوط می‌شود؟",
+    "answer": "کار کردن ابزار ساختهٔ خودش، چون به کامیابیِ طرحی در زندگی و کنش خود او مربوط است.",
+    "explanation": "در تقریر نامحدود، هر دو خواسته از ابتدا به حساب می‌آیند. مثال بررسی می‌کند آیا واقعاً هر دو باید برای آرش هم خیر شخصی باشند.",
+    "sourceIds": [
+      "logos.source.parfit-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.objective-list-well-being-why-several",
+    "conceptIds": [
+      "logos.philosophy.objective-list-well-being"
+    ],
+    "kind": "definition",
+    "prompt": "در یک نظریهٔ فهرست عینی، چرا وجودِ لذت توضیح همهٔ مصداق‌های به‌زیستی نیست؟",
+    "answer": "برخی چیزها مانند دوستی می‌توانند به خودی خود جزو خیرهای زندگی باشند، حتی اگر با هیچ مقدار لذتی هم‌معنا نباشند.",
+    "explanation": "این موضع با وجود لذت در فهرست سازگار است. اختلاف بر سر انحصاری بودن معیار لذت است.",
+    "sourceIds": [
+      "logos.source.crisp-well-being",
+      "logos.source.fletcher-objective-list"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.objective-list-well-being-list-and-schedule",
+    "conceptIds": [
+      "logos.philosophy.objective-list-well-being"
+    ],
+    "kind": "application",
+    "prompt": "یک برنامهٔ فرهنگی به شرکت‌کننده دو چیز می‌دهد: دوست نزدیک و پیامکِ یادآوریِ دیدار. برای تحلیلِ فهرست عینی چه تفاوتی در نقش این دو محتمل است؟",
+    "answer": "دوستی می‌تواند جزو خیرهای زندگی باشد. پیامک احتمالاً وسیلهٔ نگه داشتن فرصت دیدار است.",
+    "explanation": "برای شمارشِ پیامک به‌عنوان خیر مستقل باید دلیلی بیش از کمک به دیدار دوستان آورد.",
+    "sourceIds": [
+      "logos.source.fletcher-objective-list"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.objective-list-well-being-respect-included",
+    "conceptIds": [
+      "logos.philosophy.objective-list-well-being"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر نظریه‌ای عزت‌نفس را در فهرست خود بگذارد، آیا می‌تواند هم‌زمان نگرشِ خودِ شخص را در تعریف این خیر مهم بداند؟ چرا؟",
+    "answer": "بله. خودِ عزت‌نفس به نگرش شخص به خودش وابسته است، هرچند اهمیتش صرفاً از خواستنِ آن یا مقدار لذتِ بعدی نمی‌آید.",
+    "explanation": "در تقریر فلچر چند خیر از این نوع‌اند. این نکته پاسخِ کامل به اختلافِ تعیین فهرست یا وزن خیرها نیست.",
+    "sourceIds": [
+      "logos.source.fletcher-objective-list"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.experience-machine-fixed-experience",
+    "conceptIds": [
+      "logos.philosophy.experience-machine"
+    ],
+    "kind": "definition",
+    "prompt": "برای اینکه آزمایش ماشین تجربه مستقیماً معیارِ صرفاً تجربی را بسنجد، چه چیز را باید ثابت نگه داریم؟",
+    "answer": "کیفیت تجربه‌ها در دو مسیر باید یکسان بماند. تفاوتی مانند انجام واقعی یک عمل را جداگانه تغییر می‌دهیم.",
+    "explanation": "اگر یکی از مسیرها تجربهٔ بهتری داشته باشد، از ترجیح آن به تنهایی نمی‌توانیم ارزش مستقل واقعیت را نتیجه بگیریم.",
+    "sourceIds": [
+      "logos.source.nozick-experience-machine",
+      "logos.source.kagan-value-of-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.experience-machine-unreliable-simulator",
+    "conceptIds": [
+      "logos.philosophy.experience-machine"
+    ],
+    "kind": "application",
+    "prompt": "شرکت‌کننده‌ای نسخهٔ شبیه‌سازی را رد می‌کند چون احتمال می‌دهد با قطع برق حس ناخوشایندی پیدا کند. این دلیل چه خللی در آزمون به وجود می‌آورد؟",
+    "answer": "دلیل او به اختلاف پیش‌بینی‌شدهٔ تجربه‌ها مربوط است. فرض برابری تجربه در دو مسیر حفظ نشده است.",
+    "explanation": "این نگرانی در خرید دستگاه واقعی بجاست، ولی به ما نمی‌گوید که شخص به خود واقعیت مستقلاً چه ارزشی می‌دهد.",
+    "sourceIds": [
+      "logos.source.nozick-experience-machine",
+      "logos.source.de-brigard-experience-machine"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.experience-machine-preference-vs-good",
+    "conceptIds": [
+      "logos.philosophy.experience-machine"
+    ],
+    "kind": "discrimination",
+    "prompt": "در شکل وارونه فرد ترجیح می‌دهد در وضعِ آشنای شبیه‌سازی‌شده بماند. آیا این پاسخ کافی است تا بگوییم شبیه‌سازی زندگی‌اش را بهتر می‌کند؟",
+    "answer": "خیر. ترجیح اظهارشده یک واکنش به مسئله است. ممکن است آشنایی، نگرانی از تغییر یا چیز دیگری آن را شکل داده باشد.",
+    "explanation": "برای داوری دربارهٔ به‌زیستی هنوز به استدلالی دربارهٔ خوبیِ خودِ آن گزینه نیاز داریم.",
+    "sourceIds": [
+      "logos.source.de-brigard-experience-machine"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-eudaimonia-activity-in-life",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-eudaimonia"
+    ],
+    "kind": "definition",
+    "prompt": "ارسطو برای شکوفاییِ یک فرد بیشتر به داشتنِ فضیلت توجه دارد یا عمل کردن به آن؟",
+    "answer": "به فعالیتِ مطابقِ فضیلت در یک زندگی کامل. داشتن توان و منش برای عمل مهم است، اما جای فعالیت را نمی‌گیرد.",
+    "explanation": "یک کار خوب می‌تواند نشانه‌ای باشد، ولی برای توصیف یک زندگی به استمرار عمل نگاه می‌کنیم.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-eudaimonia-circumstances-of-action",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-eudaimonia"
+    ],
+    "kind": "application",
+    "prompt": "کیوان می‌خواهد هر هفته داوطلبانه مربی ورزش باشد؛ مدیریت سالن ساعت تمرین را با شیفت کار او هم‌زمان کرده است. در این مثال چه چیزی ضعف منش نیست اما به شکوفایی مربوط می‌شود؟",
+    "answer": "نداشتن زمان قابل استفاده، شرط بیرونی‌ای است که ادامهٔ فعالیت را دشوار می‌کند.",
+    "explanation": "تغییر ساعت سالن یا پیدا کردن امکان دیگری برای عمل، پیش‌شرط فعالیت را تغییر می‌دهد بی‌آنکه به کیوان منش تازه‌ای بدهد.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-eudaimonia-one-afternoon",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-eudaimonia"
+    ],
+    "kind": "discrimination",
+    "prompt": "ناهید روزی ناخوشایند داشته اما به مسئولیت دشواری که برعهده گرفته با دقت عمل کرده است. چرا ناراحتیِ همان روز در نگاه ارسطویی همهٔ داوری را تعیین نمی‌کند؟",
+    "answer": "ارسطو فعالیتِ خوب و تداوم آن را در زندگی می‌سنجد. احساس یک روز فقط اطلاعاتی محدود دربارهٔ زندگی و عملِ ناهید می‌دهد.",
+    "explanation": "تجربهٔ ناخوشایند همچنان بخشی از زندگی است. اختلاف بر سر کافی بودنِ آن برای تعیین کیفیتِ کل زندگی است.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-power-01",
+    "conceptIds": [
+      "logos.politics.political-power"
+    ],
+    "kind": "definition",
+    "prompt": "در برداشت رابطه‌ای از قدرت، چرا گفتن «این فرد قدرتمند است» برای تحلیل کافی نیست؟",
+    "answer": "باید مشخص کنیم بر چه کسی، در کدام انتخاب و به کمک چه ابزاری می‌تواند اثر بگذارد.",
+    "sourceIds": [
+      "logos.source.dahl-power-1957",
+      "logos.source.bachrach-baratz-1962"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-power-02",
+    "conceptIds": [
+      "logos.politics.political-power"
+    ],
+    "kind": "application",
+    "prompt": "تاجری گفت اگر بازار به محل دیگری منتقل شود کمک مالی خود را قطع می‌کند. شورا محل قبلی را حفظ کرد. کدام اطلاع ادعای اثرگذاری تاجر را تقویت می‌کند؟",
+    "answer": "مثلاً تغییر موضع اعضای تعیین‌کننده پس از شنیدن شرط تاجر، همراه با یادداشتی که تأمین مالی را علت تغییر نشان دهد. هم‌خوانی نتیجه با ترجیح او به‌تنهایی کافی نیست.",
+    "sourceIds": [
+      "logos.source.dahl-power-1957",
+      "logos.source.bachrach-baratz-1962"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-power-03",
+    "conceptIds": [
+      "logos.politics.political-power"
+    ],
+    "kind": "discrimination",
+    "prompt": "مسئول جلسه رأی نمی‌دهد ولی تعیین می‌کند کدام گزینه‌ها روی برگهٔ رأی بیایند. نفوذ احتمالی او به کدام مرحله مربوط است؟",
+    "answer": "به تعیین دستور کار و دامنهٔ گزینه‌ها. این نفوذ از اثر بر رأی اعضا پس از تعیین گزینه‌ها جداست.",
+    "sourceIds": [
+      "logos.source.dahl-power-1957",
+      "logos.source.bachrach-baratz-1962"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-government-regime-01",
+    "conceptIds": [
+      "logos.politics.state-government-regime"
+    ],
+    "kind": "definition",
+    "prompt": "تغییر رژیم سیاسی به تغییر در چه نوع قواعدی اشاره دارد؟",
+    "answer": "به تغییر قواعدی که دسترسی به قدرت و نحوهٔ اعمال آن را تنظیم می‌کنند.",
+    "sourceIds": [
+      "logos.source.mit-the-state-2022",
+      "logos.source.openstax-political-regimes"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-government-regime-02",
+    "conceptIds": [
+      "logos.politics.state-government-regime"
+    ],
+    "kind": "application",
+    "prompt": "با همان رویهٔ قبلی، مجلس کابینهٔ دیگری برمی‌گزیند و دادگاه‌ها همان کار را ادامه می‌دهند. دربارهٔ سطح تغییر چه می‌دانی؟",
+    "answer": "متصدیان حکومت عوض شده‌اند. این اطلاعات به‌تنهایی تغییر رژیم یا گسست نهادهای دولت را نشان نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.mit-the-state-2022",
+      "logos.source.openstax-political-regimes"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-government-regime-03",
+    "conceptIds": [
+      "logos.politics.state-government-regime"
+    ],
+    "kind": "discrimination",
+    "prompt": "پس از چند انتخابات کابینه ثابت مانده است. برای اینکه بفهمی رژیم عوض شده، به جای نام اعضای کابینه چه چیزی را بررسی می‌کنی؟",
+    "answer": "قواعد و شیوهٔ اجرای دسترسی به رقابت و قدرت، و حدود عملی اختیار حاکمان را مقایسه می‌کنم.",
+    "sourceIds": [
+      "logos.source.mit-the-state-2022",
+      "logos.source.openstax-political-regimes"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-legitimacy-01",
+    "conceptIds": [
+      "logos.politics.political-legitimacy"
+    ],
+    "kind": "definition",
+    "prompt": "فرق میان مشروعیت توصیفی و توجیه هنجاریِ اقتدار چیست؟",
+    "answer": "اولی می‌پرسد چه کسانی اقتدار را به‌حق می‌دانند. دومی می‌پرسد اعمال آن اقتدار تحت چه شرایطی موجه است.",
+    "sourceIds": [
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-legitimacy-02",
+    "conceptIds": [
+      "logos.politics.political-legitimacy"
+    ],
+    "kind": "application",
+    "prompt": "در محله‌ای بیشتر افراد از جریمهٔ توقف تبعیت می‌کنند. چه مشاهده‌ای این برداشت را تضعیف می‌کند که بیشتر آن‌ها حق وضع جریمه را پذیرفته‌اند؟",
+    "answer": "اگر بسیاری بگویند تصمیم‌گیر را صاحب حق نمی‌دانند و فقط برای پرهیز از هزینه پیروی می‌کنند، پیروی شاهد کافی برای پذیرش نیست.",
+    "sourceIds": [
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-legitimacy-03",
+    "conceptIds": [
+      "logos.politics.political-legitimacy"
+    ],
+    "kind": "discrimination",
+    "prompt": "متن آیین‌نامه نشان می‌دهد شورا اجازهٔ تعیین ساعت کار بازار را دارد. کدام پرسشِ مشروعیت هنوز باز است؟",
+    "answer": "اینکه ساعتِ تعیین‌شده در آن موقعیت، در برابر افرادِ متأثر از آن با چه دلایلی قابل توجیه است.",
+    "sourceIds": [
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-authority-01",
+    "conceptIds": [
+      "logos.politics.political-authority"
+    ],
+    "kind": "definition",
+    "prompt": "در بحث اقتدار چه فرقی بین «اجازهٔ فرمان دادن» و «توان ساختن تکلیف با فرمان» هست؟",
+    "answer": "اولی می‌پرسد آیا مقام مجاز به صدور دستور است. دومی می‌پرسد آیا صدور آن دستور موقعیت اخلاقیِ مخاطب را عوض می‌کند.",
+    "sourceIds": [
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-authority-02",
+    "conceptIds": [
+      "logos.politics.political-authority"
+    ],
+    "kind": "application",
+    "prompt": "شخصی اداره‌کنندهٔ رمز ورود سالن است، اما مقررات تعطیلی را به هیئت دیگری واگذار کرده است. دسترسی او به رمز چه چیز را نشان می‌دهد؟",
+    "answer": "توان عملی محدودکردن ورود را نشان می‌دهد. برای صلاحیت اعلام تعطیلی باید به قاعدهٔ دیگری استناد کند.",
+    "sourceIds": [
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.political-authority-03",
+    "conceptIds": [
+      "logos.politics.political-authority"
+    ],
+    "kind": "discrimination",
+    "prompt": "هدایت ترافیکِ یک رهگذر را برای جلوگیری از خطر می‌پذیری. این پذیرش به‌خودی‌خود چه چیزی دربارهٔ حق او برای وضع مقررات آینده می‌گوید؟",
+    "answer": "برای جلوگیری از خطر دلیل مستقل داری. عمل به راهنماییِ موردی حق کلی وضع قاعده را برای او ثابت نمی‌کند.",
+    "sourceIds": [
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sovereignty-01",
+    "conceptIds": [
+      "logos.politics.sovereignty"
+    ],
+    "kind": "definition",
+    "prompt": "پرسش حاکمیت داخلی و پرسش حاکمیت خارجی به ترتیب دربارهٔ چیست؟",
+    "answer": "اولی دربارهٔ مرجع برتر اختیار در یک قلمرو است. دومی دربارهٔ استقلال سیاسی آن واحد در برابر واحدهای دیگر است.",
+    "sourceIds": [
+      "logos.source.sep-sovereignty",
+      "logos.source.un-charter-1945"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sovereignty-02",
+    "conceptIds": [
+      "logos.politics.sovereignty"
+    ],
+    "kind": "application",
+    "prompt": "دو کشور متعهد می‌شوند جدول تعرفهٔ خود را علنی کنند. قرارداد به طرف مقابل اختیار تغییر تعرفه نمی‌دهد. کدام نوع محدودیت پذیرفته شده؟",
+    "answer": "تعهد مشخصِ انتشار اطلاعات پذیرفته شده است. متن مثال اختیار تعیین تعرفهٔ داخلی را منتقل نمی‌کند.",
+    "sourceIds": [
+      "logos.source.sep-sovereignty",
+      "logos.source.un-charter-1945"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.sovereignty-03",
+    "conceptIds": [
+      "logos.politics.sovereignty"
+    ],
+    "kind": "discrimination",
+    "prompt": "اصل برابری حاکمیتی اعضای ملل متحد چه چیزی دربارهٔ قدرت چانه‌زنی همهٔ اعضا می‌گوید؟",
+    "answer": "این اصل به جایگاه اعضا مربوط است. قدرت عملیِ چانه‌زنی را باید با شواهد جداگانه ارزیابی کرد.",
+    "sourceIds": [
+      "logos.source.sep-sovereignty",
+      "logos.source.un-charter-1945"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.functions-of-money-01",
+    "conceptIds": [
+      "logos.economics.functions-of-money"
+    ],
+    "kind": "definition",
+    "prompt": "وقتی مبلغ کالاها را با یک واحد مشترک می‌نویسیم، از کدام کارکرد پول استفاده می‌کنیم؟",
+    "answer": "واحد حساب. مبلغ کالاها و بدهی‌ها را می‌توانیم در مقیاسی مشترک ثبت و مقایسه کنیم.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.functions-of-money-02",
+    "conceptIds": [
+      "logos.economics.functions-of-money"
+    ],
+    "kind": "application",
+    "prompt": "فروشندهٔ باربری امروز بسته را می‌فرستد و قرار است ماه بعد یک میلیون تومان بگیرد. پول در تعیین مبلغ آینده چه کارکردی دارد؟",
+    "answer": "معیار پرداختِ سررسیددار. تعهد امروز به مبلغی نوشته شده که موعد پرداختش در آینده است.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.functions-of-money-03",
+    "conceptIds": [
+      "logos.economics.functions-of-money"
+    ],
+    "kind": "discrimination",
+    "prompt": "در یک مثال، سکه‌ای به‌ندرت برای خرید روزانه پذیرفته می‌شود و در طول چند ماه کالاهای تقریباً ثابتی می‌توان با فروش آن خرید. کدام کارکرد پررنگ‌تر است؟",
+    "answer": "ذخیرهٔ ارزش. باید سکه را ابتدا فروخت؛ در خود معاملهٔ روزانه به‌عنوان واسطهٔ مبادله پذیرفته نشده است.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.inflation-disinflation-01",
+    "conceptIds": [
+      "logos.economics.inflation-disinflation"
+    ],
+    "kind": "definition",
+    "prompt": "وقتی آهنگ رشد سطح عمومی قیمت کمتر می‌شود، چه زمانی می‌توان گفت قیمت‌ها همچنان بالا رفته‌اند؟",
+    "answer": "وقتی نرخ جدید هنوز مثبت باشد. سطح قیمت رشد کرده و اندازهٔ درصدیِ رشد کمتر شده است.",
+    "sourceIds": [
+      "logos.source.eurostat-inflation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.inflation-disinflation-02",
+    "conceptIds": [
+      "logos.economics.inflation-disinflation"
+    ],
+    "kind": "application",
+    "prompt": "شاخص دو دوره از ۱۵۰ به ۱۵۶ می‌رسد. عدد رشد نسبت به دورهٔ اول چند درصد است؟",
+    "answer": "۴ درصد. اختلاف ۶ واحد شاخص است و نسبت ۶ به ۱۵۰ برابر ۰٫۰۴ است.",
+    "sourceIds": [
+      "logos.source.eurostat-inflation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.inflation-disinflation-03",
+    "conceptIds": [
+      "logos.economics.inflation-disinflation"
+    ],
+    "kind": "discrimination",
+    "prompt": "شاخص دی پارسال ۱۱۵، آذر امسال ۱۳۰ و دی امسال ۱۲۶ است. روند ماهانه و سالانه هم‌جهت‌اند؟",
+    "answer": "خیر. دی نسبت به آذر ۴ واحد کمتر و نسبت به دی پارسال ۱۱ واحد بیشتر است؛ مخرج‌های دو نرخ متفاوت‌اند.",
+    "sourceIds": [
+      "logos.source.eurostat-inflation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-price-index-01",
+    "conceptIds": [
+      "logos.economics.consumer-price-index"
+    ],
+    "kind": "definition",
+    "prompt": "در محاسبهٔ شاخص سبد ثابت، نسبت کدام هزینه‌ها را در ۱۰۰ ضرب می‌کنی؟",
+    "answer": "هزینهٔ خرید همان مقدارها با قیمتِ دورهٔ جدید، تقسیم بر هزینهٔ خریدشان با قیمت دورهٔ پایه.",
+    "sourceIds": [
+      "logos.source.consumer-price-measurement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-price-index-02",
+    "conceptIds": [
+      "logos.economics.consumer-price-index"
+    ],
+    "kind": "application",
+    "prompt": "یک سبد شامل سه کالا با قیمت واحد ۲۰ و یک خدمت به قیمت ۴۰ است. دورهٔ بعد فقط قیمت واحد کالا به ۳۰ می‌رسد. شاخص سبد با پایهٔ ۱۰۰ چند است؟",
+    "answer": "۱۳۰. هزینهٔ پایه ۱۰۰ و هزینهٔ جدید ۱۳۰ واحد پول است.",
+    "sourceIds": [
+      "logos.source.consumer-price-measurement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-price-index-03",
+    "conceptIds": [
+      "logos.economics.consumer-price-index"
+    ],
+    "kind": "discrimination",
+    "prompt": "در خرید ماه دوم، هزینهٔ رفت‌وآمدِ یک خانوار بیشتر شده چون روزهای بیشتری سفر کرده است. جهش هزینه چه وقت شاهد افزایش قیمت است؟",
+    "answer": "وقتی قیمت هر سفر همسان را در دو ماه مقایسه کنی. تغییر تعداد سفر به‌تنهایی تغییر قیمت نیست.",
+    "sourceIds": [
+      "logos.source.consumer-price-measurement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-real-values-01",
+    "conceptIds": [
+      "logos.economics.nominal-real-values"
+    ],
+    "kind": "definition",
+    "prompt": "برای تبدیل مبلغِ جاری به قیمت دورهٔ پایه، اگر شاخص دورهٔ جاری را به شکل عامل قیمت داری، چه می‌کنی؟",
+    "answer": "مبلغ جاری را بر عامل قیمت تقسیم می‌کنی. شاخص ۱۲۵ با پایهٔ ۱۰۰، عاملِ ۱٫۲۵ دارد.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-real-values-02",
+    "conceptIds": [
+      "logos.economics.nominal-real-values"
+    ],
+    "kind": "application",
+    "prompt": "حق‌الزحمهٔ ثابت یک قرارداد فرضی از ۱۲ به ۱۵ میلیون و هزینهٔ سبد از ۱۰۰ به ۱۲۵ می‌رسد. قدرت خرید نسبت به سبد چه تغییری می‌کند؟",
+    "answer": "ثابت می‌ماند؛ ۱۵ میلیون تقسیم بر ۱٫۲۵ همان ۱۲ میلیون به قیمت دورهٔ پایه است.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-real-values-03",
+    "conceptIds": [
+      "logos.economics.nominal-real-values"
+    ],
+    "kind": "discrimination",
+    "prompt": "برای مقایسهٔ مصرف خانوار و هزینهٔ تولید یک کارخانه، آیا لزوماً از یک شاخص برای تعدیل هر دو استفاده می‌کنی؟",
+    "answer": "خیر. برای هر پرسش شاخصی می‌خواهی که کالاها، خدمات یا قیمت‌های مرتبط با همان تصمیم را نمایندگی کند.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.relative-price-change-01",
+    "conceptIds": [
+      "logos.economics.relative-price-change"
+    ],
+    "kind": "definition",
+    "prompt": "قیمت نسبی یک کیلو برنج را بر حسب یک کیلو لوبیا از چه نسبتی می‌گیری؟",
+    "answer": "قیمت پولی یک کیلو برنج تقسیم بر قیمت پولی یک کیلو لوبیا. واحد پاسخ کیلو لوبیا به ازای یک کیلو برنج است.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.relative-price-change-02",
+    "conceptIds": [
+      "logos.economics.relative-price-change"
+    ],
+    "kind": "application",
+    "prompt": "قیمت هر واحد از دو جایگزین از ۴۰ و ۶۰ به ۴۸ و ۷۲ می‌رسد. کدام از نظر قیمت نسبی گران‌تر شده است؟",
+    "answer": "هیچ‌کدام. هر دو ۲۰ درصد بالا رفته‌اند و نسبت ۴۰ به ۶۰ با ۴۸ به ۷۲ برابر است.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.relative-price-change-03",
+    "conceptIds": [
+      "logos.economics.relative-price-change"
+    ],
+    "kind": "discrimination",
+    "prompt": "قیمت یک سرویس از ۸۰ به ۸۸ هزار و شاخص سبد از ۱۰۰ به ۱۲۰ رسیده. دربارهٔ قیمت سرویس در مقایسه با سبد چه می‌گویی؟",
+    "answer": "قیمت پولی ۱۰ درصد بالا رفته، ولی عامل نسبی ۱٫۱۰ تقسیم بر ۱٫۲۰ است. سرویس در مقایسه با سبد حدود ۸٫۳ درصد ارزان‌تر شده است.",
+    "sourceIds": [
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-exchange-rate-01",
+    "conceptIds": [
+      "logos.economics.nominal-exchange-rate"
+    ],
+    "kind": "definition",
+    "prompt": "وقتی نرخ ارز «پول داخلی به ازای یک واحد خارجی» داده می‌شود، مبلغ خارجی را چگونه تبدیل می‌کنی؟",
+    "answer": "مبلغ خارجی را در نرخ ضرب می‌کنی. حاصل به واحد پول داخلی است.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-exchange-rate-02",
+    "conceptIds": [
+      "logos.economics.nominal-exchange-rate"
+    ],
+    "kind": "application",
+    "prompt": "برای یک فاکتور فرضی ۱۵ واحد خارجی، نرخ ۸۰ واحد داخلی به ازای یک واحد خارجی است و هزینهٔ انتقال ۱۰۰ واحد داخلی. پرداخت کل به پول داخلی چند است؟",
+    "answer": "۱٬۳۰۰ واحد داخلی. حاصل تبدیل ۱٬۲۰۰ است و ۱۰۰ واحد کارمزد هم اضافه می‌شود.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nominal-exchange-rate-03",
+    "conceptIds": [
+      "logos.economics.nominal-exchange-rate"
+    ],
+    "kind": "discrimination",
+    "prompt": "نرخ از ۲۰ به ۲۵ واحد داخلی برای هر واحد خارجی می‌رسد. جهت نرخ معکوس چطور عوض می‌شود؟",
+    "answer": "قیمت خارجیِ یک واحد داخلی از یک‌بیستم به یک‌بیست‌وپنجم کاهش می‌یابد. بالا رفتن یک نسبت با افت نسبت معکوس سازگار است.",
+    "sourceIds": [
+      "logos.source.openstax-money"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.final-instrumental-goods-basis",
+    "conceptIds": [
+      "logos.philosophy.final-instrumental-goods"
+    ],
+    "kind": "definition",
+    "prompt": "برای یک شخص، تفاوتِ ارزشِ غایی و ابزاریِ یک کار را چگونه توضیح می‌دهی؟",
+    "answer": "داشتن ارزشِ غایی یعنی کار به خاطر خودش ارزش دارد. ارزشِ ابزاری از کمکی می‌آید که آن کار به خیرِ دیگری می‌کند.",
+    "explanation": "یک کار می‌تواند به هر دو دلیل ارزش داشته باشد.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.final-instrumental-goods-room",
+    "conceptIds": [
+      "logos.philosophy.final-instrumental-goods"
+    ],
+    "kind": "application",
+    "prompt": "نرگس اتاق بزرگ‌تری می‌گیرد تا بتواند با مادربزرگش زندگی کند. اگر دسترسی به اتاق از راهی ارزان‌تر ممکن شود، کدام بخش دلیل نرگس همان می‌ماند؟",
+    "answer": "دلیلِ زندگی کردن کنار مادربزرگ همان می‌ماند. عوض شدن راهِ گرفتن اتاق، ارزش این هدف را تغییر نمی‌دهد.",
+    "explanation": "ممکن است اتاق مستقل از آن هدف هم ارزشی داشته باشد. برای برتریِ همان اتاق باید دلیلش را جدا بنویسیم.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.final-instrumental-goods-two-roles",
+    "conceptIds": [
+      "logos.philosophy.final-instrumental-goods"
+    ],
+    "kind": "discrimination",
+    "prompt": "آرش عکاسی را به خاطر خودِ ثبتِ لحظه‌ها دوست دارد و از عکس‌هایش برای تبلیغ فروشگاه هم استفاده می‌کند. کدام دو دلیل هم‌زمان برقرارند؟",
+    "answer": "ثبت لحظه‌ها برایش ارزشِ غایی دارد. کمک به تبلیغ فروشگاهْ ارزشِ ابزاریِ همان فعالیت است.",
+    "explanation": "هنگام حذف فروشگاه باید دید دلیل نخست همچنان برای آرش برقرار است یا نه.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.meaning-in-life-connected-engagement",
+    "conceptIds": [
+      "logos.philosophy.meaning-in-life"
+    ],
+    "kind": "definition",
+    "prompt": "سوزان ولف می‌گوید برای معناداری باید چه رابطه‌ای میان شخص و فعالیتش برقرار باشد؟",
+    "answer": "فرد باید در خودِ فعالیت ارزشمند درگیر باشد، به‌گونه‌ای که دلبستگی‌اش با ارزشِ همان کار پیوند داشته باشد.",
+    "explanation": "به‌تصادف انجام دادن کاری مفید همراه با لذتی بی‌ارتباط، ارتباطِ مورد نظر ولف را فراهم نمی‌کند.",
+    "sourceIds": [
+      "logos.source.wolf-meaning-in-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.meaning-in-life-flood-photos",
+    "conceptIds": [
+      "logos.philosophy.meaning-in-life"
+    ],
+    "kind": "application",
+    "prompt": "پرهام از طبقه‌بندی عکس‌های قدیمی خوشش نمی‌آید و هیچ دلبستگی‌ای به آنها ندارد. عکس‌ها برای مستندسازی سیل مهم‌اند. این اهمیت، طبق تقریر ولف، دربارهٔ معناداریِ کار در زندگی پرهام چه چیزی را هنوز نشان نمی‌دهد؟",
+    "answer": "اهمیتِ کار برای مستندسازی هنوز نشان نمی‌دهد که خود پرهام با همان ارزش درگیر است.",
+    "explanation": "ممکن است پرهام از سرِ وظیفه کار درستی انجام دهد. در تقریر ولف، نقشِ فعال یا دلبستگی او به ارزش کار باید جداگانه بررسی شود.",
+    "sourceIds": [
+      "logos.source.wolf-meaning-in-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.meaning-in-life-duty-and-meaning",
+    "conceptIds": [
+      "logos.philosophy.meaning-in-life"
+    ],
+    "kind": "discrimination",
+    "prompt": "کدام پرسش برای تمایز وظیفه و معنا در مراقبت از همسایه مفید است؟",
+    "answer": "بپرسم «آیا این کار را به او بدهکارم؟» و جداگانه «این رابطه و توجه به آن در زندگی‌ام چه اهمیتی دارد؟».",
+    "explanation": "ممکن است جواب هر دو پرسش مثبت باشد. برای هر کدام باید دلیل مرتبط با خودش را آورد.",
+    "sourceIds": [
+      "logos.source.wolf-meaning-in-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.external-goods-luck-opportunity",
+    "conceptIds": [
+      "logos.philosophy.external-goods-luck"
+    ],
+    "kind": "definition",
+    "prompt": "چرا در تقریر ارسطوییِ شکوفایی، داشتن منشِ مناسب به تنهایی همیشه کفایت نمی‌کند؟",
+    "answer": "چون بعضی اعمال برای تحقق به فرصت و امکانات بیرونی نیاز دارند. منش به چگونگیِ عمل کمک می‌کند ولی شرط بیرونی را تضمین نمی‌کند.",
+    "explanation": "در سختی هم ممکن است به‌خوبی کنش کنیم، در حالی که امکان انجام بخشی از یک زندگی ارزشمند را از دست داده‌ایم.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one",
+      "logos.source.hirji-external-goods"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.external-goods-luck-flooded-workshop",
+    "conceptIds": [
+      "logos.philosophy.external-goods-luck"
+    ],
+    "kind": "application",
+    "prompt": "استاد خیاطی پس از از دست رفتنِ ابزارش به آموزش شفاهی ادامه می‌دهد. کدام فرصت ممکن است از دست رفته باشد، هرچند او خوب از شرایط استفاده می‌کند؟",
+    "answer": "امکان انجامِ مداومِ تمرین عملیِ هنرجوها تا وقتی چرخ و میز برنگردد.",
+    "explanation": "توان استاد در یافتن راهی دیگر، فرصتی را که تنها با ابزار فراهم می‌شد فوراً بازنمی‌گرداند.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one",
+      "logos.source.hirji-external-goods"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.external-goods-luck-response-and-resource",
+    "conceptIds": [
+      "logos.philosophy.external-goods-luck"
+    ],
+    "kind": "discrimination",
+    "prompt": "آیین‌نامهٔ کارآموزی عوض شده است. آرش می‌تواند اعتراضی سنجیده بنویسد، اما نتیجه به تصمیم مدیران بستگی دارد. یک پرسش رواقی و یک پرسش ارسطوییِ متمایز بیان کن.",
+    "answer": "رواقی می‌پرسد در نحوهٔ واکنش چه چیز در اختیار آرش است. ارسطویی همچنین می‌پرسد بدون دسترسی به دوره، کدام فعالیتِ مهم دیگر شدنی نیست.",
+    "explanation": "می‌توان دربارهٔ واکنش مسئولانه و نقصانِ فرصت دو داوری جداگانه کرد.",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one",
+      "logos.source.epictetus-enchiridion-control"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.subjectivism-about-meaning-shift",
+    "conceptIds": [
+      "logos.philosophy.subjectivism-about-meaning"
+    ],
+    "kind": "definition",
+    "prompt": "تیلور وقتی به سیزیف کششی برای سنگ بالا بردن می‌دهد، چه چیزی را عوض می‌کند و چه چیزی را ثابت می‌گذارد؟",
+    "answer": "نسبت سیزیف با کار و میلش به تکرار آن تغییر می‌کند. سنگ‌ها همچنان پایین می‌غلتند و حاصل بیرونی به دست نمی‌آید.",
+    "explanation": "آزمایش در فکر انجام می‌شود تا نقشِ کشش خودِ عامل را از نتیجهٔ بیرونی جدا کند.",
+    "sourceIds": [
+      "logos.source.taylor-meaning-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.subjectivism-about-meaning-same-remark",
+    "conceptIds": [
+      "logos.philosophy.subjectivism-about-meaning"
+    ],
+    "kind": "application",
+    "prompt": "مخاطبت از حل کردن جدول لذت می‌برد و دیگران برای آن اهمیت چندانی قائل نیستند. چه سؤالی اختلاف دیدگاه تیلور و ولف را دقیق می‌کند؟",
+    "answer": "اگر جدول در زندگی فرد جایگاه و کششِ واقعی داشته باشد، آیا باید برای خودِ فعالیت هم ارزشی مستقل از دلبستگیِ او پیدا کنیم؟",
+    "explanation": "امکان دارد کار ارزش مستقلی داشته باشد که جمع نمی‌بیند. محبوبیت فعالیت، موضوعِ اختلافِ دو دیدگاه نیست.",
+    "sourceIds": [
+      "logos.source.taylor-meaning-life",
+      "logos.source.wolf-meaning-in-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.subjectivism-about-meaning-endorsement",
+    "conceptIds": [
+      "logos.philosophy.subjectivism-about-meaning"
+    ],
+    "kind": "discrimination",
+    "prompt": "چگونه می‌توان میان کششِ تکرارشونده و علاقهٔ تأییدشدهٔ شخص در بحث معنا مرز گذاشت؟",
+    "answer": "بپرس آیا اگر فرصت بازاندیشی و امکان توقف داشت، باز هم آن فعالیت را با دلایل خودش برمی‌گزید.",
+    "explanation": "این آزمون پیشنهادی صورت دقیق‌تری از نقشِ ذهن و انتخاب می‌دهد، اما ارزشِ مستقلِ فعالیت را ثابت نمی‌کند.",
+    "sourceIds": [
+      "logos.source.taylor-meaning-life",
+      "logos.source.wolf-meaning-in-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.value-of-achievement-product-and-skill",
+    "conceptIds": [
+      "logos.philosophy.value-of-achievement"
+    ],
+    "kind": "definition",
+    "prompt": "در تقریر بردفورد، چه چیزی کامیابیِ ناشی از تصادف را از دستاوردِ عامل جدا می‌کند؟",
+    "answer": "برای دستاورد، عامل باید در پدید آمدنِ نتیجهٔ موفق نقشی ماهرانه داشته باشد. تصادف می‌تواند همان محصول را بی‌آن نقش فراهم کند.",
+    "explanation": "در تقریر بردفورد دشواری هم اهمیت دارد. این پرسش شرطِ مربوط به نسبتِ عامل و نتیجه را می‌سنجد.",
+    "sourceIds": [
+      "logos.source.forsberg-skelton-achievement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.value-of-achievement-tool-support",
+    "conceptIds": [
+      "logos.philosophy.value-of-achievement"
+    ],
+    "kind": "application",
+    "prompt": "بهار با نرم‌افزاری نقصِ یک فایل را پیدا می‌کند و خودش علت را می‌فهمد و اصلاح را آزمایش می‌کند. چرا استفاده از ابزار داوری دربارهٔ سهم او را یکسره تعیین نمی‌کند؟",
+    "answer": "باید دید ابزار چه کاری کرده و چه بخش‌هایی از تشخیص، اصلاح و آزمون را بهار آگاهانه انجام داده است.",
+    "explanation": "ابزار می‌تواند به یک کوششِ ماهرانه کمک کند. نتیجه‌ای که بی‌خبر از فرد تولید شده وضعیت متفاوتی دارد.",
+    "sourceIds": [
+      "logos.source.forsberg-skelton-achievement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.value-of-achievement-fluency",
+    "conceptIds": [
+      "logos.philosophy.value-of-achievement"
+    ],
+    "kind": "discrimination",
+    "prompt": "اساتید سفالگری ممکن است در ساخت قطعه‌ای بسیار دشوار تقلا نکنند. این نمونه کدام شرطِ دستاورد را به چالش می‌کشد؟",
+    "answer": "شرطِ ضرورتِ کوششِ شدید در زمان انجام کار را به چالش می‌کشد، چون اجرای روان می‌تواند خودِ به‌کارگیری مهارتِ سطح‌بالا باشد.",
+    "explanation": "با ثابت نگه داشتن کیفیت و سهم شخص، می‌توان نقش خودِ زحمت را جداگانه سنجید.",
+    "sourceIds": [
+      "logos.source.bradford-achievement-meaning",
+      "logos.source.forsberg-skelton-achievement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.primary-source-verification-01",
+    "conceptIds": [
+      "logos.evidence.primary-source-verification"
+    ],
+    "kind": "definition",
+    "prompt": "برای اینکه فرد دیگری بتواند عددی را در سند اصلی بازبینی کند، کدام اطلاعات را ثبت می‌کنی؟",
+    "answer": "هویت و نسخهٔ سند، محل دقیقِ عدد، مخرج یا واحد و قیدی که معنی آن را تعیین می‌کند.",
+    "explanation": "عنوان سازمان معمولاً کافی نیست. شمارهٔ جدول، عنوان بخش یا تعریف شاخص مسیر بازبینی را کوتاه می‌کند.",
+    "sourceIds": [
+      "logos.source.un-sdg-monitoring-2026"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.primary-source-verification-02",
+    "conceptIds": [
+      "logos.evidence.primary-source-verification"
+    ],
+    "kind": "application",
+    "prompt": "دو گزارش خبری برای یک عدد به مقاله‌ای واحد پیوند داده‌اند. در مقاله چه چیزی را بررسی می‌کنی؟",
+    "answer": "جدول یا جملهٔ دقیق، تعریف عدد و دامنهٔ اندازه‌گیری را با هر بازنشر تطبیق می‌دهم.",
+    "explanation": "دو منبعِ بازنشر ممکن است دو برداشت ارائه کنند، ولی شاهد عددی‌شان مشترک است.",
+    "sourceIds": [
+      "logos.source.un-sdg-monitoring-2026"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.primary-source-verification-03",
+    "conceptIds": [
+      "logos.evidence.primary-source-verification"
+    ],
+    "kind": "discrimination",
+    "prompt": "وبگاه ناشر معتبر است، ولی پیوند خبر به صفحهٔ عمومی سازمان می‌رود. برای بررسی همان ادعا چه گامی مانده؟",
+    "answer": "باید سند مربوط و بخش دقیق آن را پیدا کنی و ببینی آیا همان ادعا با همان دامنه و تاریخ در آن آمده است.",
+    "explanation": "شناخت ناشر و بررسی محتوای سند، دو داوری جدا هستند.",
+    "sourceIds": [
+      "logos.source.wineburg-mcgrew-2019",
+      "logos.source.un-sdg-monitoring-2026"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hypothesis-testable-prediction-01",
+    "conceptIds": [
+      "logos.evidence.hypothesis-testable-prediction"
+    ],
+    "kind": "definition",
+    "prompt": "در یک پیش‌بینی آزمون‌پذیر چه اجزایی از عبارت «بهتر می‌شود» باید روشن شوند؟",
+    "answer": "مورد یا گروه، مقایسه، سنجهٔ نتیجه، زمان سنجش و جهت تفاوت مورد انتظار.",
+    "explanation": "پیش‌بینی را طوری بنویس که بعداً بتوانی داده را در کنار همان جمله بگذاری.",
+    "sourceIds": [
+      "logos.source.openstax-research-methods",
+      "logos.source.nosek-preregistration-2018"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hypothesis-testable-prediction-02",
+    "conceptIds": [
+      "logos.evidence.hypothesis-testable-prediction"
+    ],
+    "kind": "application",
+    "prompt": "«علامت رنگی، انتخاب قطعه از قفسه را آسان‌تر می‌کند.» این ایده را به یک پیش‌بینی آزمون‌پذیر تبدیل کن.",
+    "answer": "در یک نوبت کاری، نرخ برداشتن قطعهٔ اشتباه به‌ازای هر صد برداشت برای کارکنان تازه در قفسهٔ رنگ‌گذاری‌شده کمتر از قفسهٔ مشابهِ بدون علامت است.",
+    "explanation": "همان نوع قطعه و معیار خطا را در دو وضعیت حفظ کن. یک پیش‌بینی دربارهٔ زمان هم به سنجهٔ جدا نیاز دارد.",
+    "sourceIds": [
+      "logos.source.openstax-research-methods"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.hypothesis-testable-prediction-03",
+    "conceptIds": [
+      "logos.evidence.hypothesis-testable-prediction"
+    ],
+    "kind": "discrimination",
+    "prompt": "بعد از دیدن داده، متوجه می‌شوی تفاوت فقط در شیفت شب دیده شده است. این یافته را چگونه گزارش می‌کنی؟",
+    "answer": "به‌عنوان الگوی اکتشافیِ پیدا‌شده پس از مشاهده. برای آزمون آن می‌توانی بررسی شیفت شب را در طرح دادهٔ تازه از پیش تعیین کنی.",
+    "explanation": "همان داده می‌تواند سرنخِ ساخت فرضیه باشد. زمان طرح فرضیه را در گزارش حفظ کن.",
+    "sourceIds": [
+      "logos.source.nosek-preregistration-2018"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.falsifiability-auxiliary-assumptions-01",
+    "conceptIds": [
+      "logos.evidence.falsifiability-auxiliary-assumptions"
+    ],
+    "kind": "definition",
+    "prompt": "برای سنجش ابطال‌پذیری یک ادعا چه پرسشی می‌پرسی؟",
+    "answer": "چه مشاهده‌ای، اگر به شیوهٔ معتبر و در شرایطی که ادعا پوشش می‌دهد ثبت شود، با این ادعا ناسازگار است؟",
+    "explanation": "داشتن مشاهدهٔ ممکنِ مخالف با مشاهده کردنِ آن فرق دارد.",
+    "sourceIds": [
+      "logos.source.popper-falsifiability"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.falsifiability-auxiliary-assumptions-02",
+    "conceptIds": [
+      "logos.evidence.falsifiability-auxiliary-assumptions"
+    ],
+    "kind": "application",
+    "prompt": "آزمون باتری با اندازه‌گیری مدت‌کار، نتیجه‌ای برخلاف پیش‌بینی دارد. یک فرض کمکی دربارهٔ سنجش و راه بررسی آن بگو.",
+    "answer": "فرض کرده‌ایم ساعتِ ثبت از آغاز تا خاموشی پیوسته کار کرده است. زمان‌ها را با ساعت یا رخدادنگار مستقل تطبیق بده.",
+    "explanation": "خود فرضیه دربارهٔ باتری است. پیوستگی زمان‌سنج شرط اعتبار داده است.",
+    "sourceIds": [
+      "logos.source.duhem-theory-experiment"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.falsifiability-auxiliary-assumptions-03",
+    "conceptIds": [
+      "logos.evidence.falsifiability-auxiliary-assumptions"
+    ],
+    "kind": "discrimination",
+    "prompt": "پس از نتیجهٔ مخالف گفته می‌شود «هر بار که کاهش دیده نشد، حتماً ابزار خراب بوده». برای جدی گرفتن این پاسخ چه می‌خواهی؟",
+    "answer": "شاخصی مستقل از همان نتیجه برای خرابی، مانند مقایسه با ورودیِ معلوم یا دستگاه دوم.",
+    "explanation": "اگر خرابی را فقط از نتیجهٔ مخالف استنباط کنی، هیچ نتیجه‌ای نمی‌تواند علیه فرضیه به حساب آید.",
+    "sourceIds": [
+      "logos.source.popper-falsifiability",
+      "logos.source.duhem-theory-experiment"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.theism-atheism-agnosticism-01",
+    "conceptIds": [
+      "logos.religion.theism-atheism-agnosticism"
+    ],
+    "kind": "definition",
+    "prompt": "نداشتن باور به یک ادعا چه فرقی با باور به نفی آن دارد؟",
+    "answer": "می‌توان دربارهٔ ادعا داوری را معلق گذاشت. باور به نفی موضع معینی دربارهٔ کذب ادعاست.",
+    "sourceIds": [
+      "logos.source.religion-draper"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.theism-atheism-agnosticism-02",
+    "conceptIds": [
+      "logos.religion.theism-atheism-agnosticism"
+    ],
+    "kind": "application",
+    "prompt": "کسی دلیل امروز را نپذیرفته و می‌گوید هنوز نمی‌داند نتیجه درست است یا غلط. کدام موضع بیان شده است؟",
+    "answer": "تعلیق داوری دربارهٔ همان گزاره. از رد دلیل خاص نمی‌توان نتیجهٔ منفی را به شخص نسبت داد.",
+    "sourceIds": [
+      "logos.source.religion-draper"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.theism-atheism-agnosticism-03",
+    "conceptIds": [
+      "logos.religion.theism-atheism-agnosticism"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر استدلالی تنها ناسازگاری یک تعریف از خدا را نشان دهد، برای نفی همهٔ تعریف‌ها چه لازم است؟",
+    "answer": "دلیلی که به تعریف‌های دیگر هم برسد. نتیجهٔ نقد اولیه به همان تعریف وابسته است.",
+    "sourceIds": [
+      "logos.source.religion-draper"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.classical-divine-attributes-01",
+    "conceptIds": [
+      "logos.religion.classical-divine-attributes"
+    ],
+    "kind": "definition",
+    "prompt": "سازگاری دو صفت دربارهٔ یک موجود چه چیزی را می‌سنجد؟",
+    "answer": "امکان برخورداری هم‌زمان از آن دو صفت با تعریف‌های مورد بحث.",
+    "sourceIds": [
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.classical-divine-attributes-02",
+    "conceptIds": [
+      "logos.religion.classical-divine-attributes"
+    ],
+    "kind": "application",
+    "prompt": "استدلالی وجود علت نخستین را نشان می‌دهد. برای نسبت دادن خیر کامل چه قدم دیگری لازم است؟",
+    "answer": "مقدمه‌ای که اول بودن علت را به خیر کامل پیوند دهد و مستقلاً موجه باشد.",
+    "sourceIds": [
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.classical-divine-attributes-03",
+    "conceptIds": [
+      "logos.religion.classical-divine-attributes"
+    ],
+    "kind": "discrimination",
+    "prompt": "توضیح دادن اینکه یک موجود می‌تواند هم دانا و هم توانا باشد، چه چیزی دربارهٔ وجودش می‌گوید؟",
+    "answer": "سازگاری را نشان می‌دهد. برای وجود بالفعل هنوز به دلیل دیگری نیاز داریم.",
+    "sourceIds": [
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.omnipotence-logical-possibility-01",
+    "conceptIds": [
+      "logos.religion.omnipotence-logical-possibility"
+    ],
+    "kind": "definition",
+    "prompt": "در تعریف آکویناس، چرا توصیف متناقض مصداق کاری بیرون از قدرت نیست؟",
+    "answer": "شروط آن وضع منسجمی را معین نمی‌کنند که فاعل بتواند آن را محقق کند.",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-hoffman"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.omnipotence-logical-possibility-02",
+    "conceptIds": [
+      "logos.religion.omnipotence-logical-possibility"
+    ],
+    "kind": "application",
+    "prompt": "شخص قفلی می‌سازد و پس از گم شدن کلید دیگر آن را باز نمی‌کند. کدام فرض نسخهٔ ذاتی معمای سنگ در اینجا برقرار نیست؟",
+    "answer": "توان باز کردن در همهٔ زمان‌ها یا وضعیت‌ها برای همین فاعل شرط نشده است.",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-hoffman"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.omnipotence-logical-possibility-03",
+    "conceptIds": [
+      "logos.religion.omnipotence-logical-possibility"
+    ],
+    "kind": "discrimination",
+    "prompt": "چرا ناتوانی من در بلند کردن یک یخچال نمونهٔ محال منطقی نیست؟",
+    "answer": "ناتوانی به نیروی من مربوط است. بلند شدن یخچال به‌خودی‌خود توصیفی ناسازگار نیست.",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-hoffman"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.foreknowledge-free-will-01",
+    "conceptIds": [
+      "logos.religion.foreknowledge-free-will"
+    ],
+    "kind": "definition",
+    "prompt": "کدام فرض در تقدیرگرایی الهیاتی از ثابت بودن باور گذشته به کنش آینده راه می‌دهد؟",
+    "answer": "اصل انتقال ضرورت، همراه با خطاناپذیری همان باور.",
+    "sourceIds": [
+      "logos.source.religion-hunt"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.foreknowledge-free-will-02",
+    "conceptIds": [
+      "logos.religion.foreknowledge-free-will"
+    ],
+    "kind": "application",
+    "prompt": "در داستانی ثبت دیروز همیشه درست است و باعث رفتار امروز نمی‌شود. چه پرسشی باقی است؟",
+    "answer": "اگر ثبت گذشته ثابت باشد و اشتباه هم ممکن نباشد، چگونه می‌توان عمل دیگری را انتخاب کرد؟",
+    "sourceIds": [
+      "logos.source.religion-hunt"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.foreknowledge-free-will-03",
+    "conceptIds": [
+      "logos.religion.foreknowledge-free-will"
+    ],
+    "kind": "discrimination",
+    "prompt": "«اگر باور خطاناپذیر برقرار باشد، عمل رخ می‌دهد» چرا با «عمل در هر وضع ممکن رخ می‌دهد» متفاوت است؟",
+    "answer": "ضرورتِ این پیوند شرطی، ضرورتِ وقوع خودِ عمل را ثابت نمی‌کند. ممکن است فرض باور به همین عمل در وضع دیگری برقرار نباشد.",
+    "sourceIds": [
+      "logos.source.religion-hunt"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.analogy-religious-language-01",
+    "conceptIds": [
+      "logos.religion.analogy-religious-language"
+    ],
+    "kind": "definition",
+    "prompt": "چه چیزی دو کاربرد تمثیلی را از همنامی محض جدا می‌کند؟",
+    "answer": "میان معناهای دو کاربرد نسبت یا پیوندی قابل توضیح باقی است.",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.analogy-religious-language-02",
+    "conceptIds": [
+      "logos.religion.analogy-religious-language"
+    ],
+    "kind": "application",
+    "prompt": "متن می‌گوید خدا دعایی را «می‌شنود» و گوش یا صدا را منظور ندارد. چه می‌پرسی؟",
+    "answer": "آیا تعبیر تنها دانستنِ درخواست است، توجه هم هست یا پذیرفتن درخواست را هم می‌رساند؟",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.analogy-religious-language-03",
+    "conceptIds": [
+      "logos.religion.analogy-religious-language"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر دو کاربرد یک صفت معنای کاملاً یکسان ولی روش وقوع متفاوت داشته باشند، آیا این تمثیل آکویناسی است؟",
+    "answer": "به‌خودی‌خود خیر. تفاوت نحوهٔ وقوع می‌تواند با هم‌معنایی سازگار باشد؛ آکویناس استدلال دیگری برای رابطهٔ دو معنا دارد.",
+    "sourceIds": [
+      "logos.source.religion-aquinas",
+      "logos.source.religion-taliaferro"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.methodological-metaphysical-naturalism-01",
+    "conceptIds": [
+      "logos.religion.methodological-metaphysical-naturalism"
+    ],
+    "kind": "definition",
+    "prompt": "دو معنای روش‌شناختی و متافیزیکیِ طبیعت‌گرایی در درس به چه پرسش‌هایی مربوط‌اند؟",
+    "answer": "یکی به روش پژوهش دربارهٔ طبیعت و دیگری به اینکه چه چیزهایی واقعاً وجود دارند.",
+    "sourceIds": [
+      "logos.source.religion-papineau"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.methodological-metaphysical-naturalism-02",
+    "conceptIds": [
+      "logos.religion.methodological-metaphysical-naturalism"
+    ],
+    "kind": "application",
+    "prompt": "پژوهشگری رنگ کاشی را با نوع نور بررسی می‌کند. از روش او دربارهٔ جهان‌بینی‌اش چه می‌فهمی؟",
+    "answer": "روش آزمون روشن است. از انجام آن به‌تنهایی موضع پژوهشگر دربارهٔ کل واقعیت معلوم نمی‌شود.",
+    "sourceIds": [
+      "logos.source.religion-papineau"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.methodological-metaphysical-naturalism-03",
+    "conceptIds": [
+      "logos.religion.methodological-metaphysical-naturalism"
+    ],
+    "kind": "discrimination",
+    "prompt": "چرا ناکامی یک توضیح طبیعی به تنهایی درستی یک علتِ پیشنهادی دیگر را ثابت نمی‌کند؟",
+    "answer": "ناکامیِ یک توضیح صرفاً همان توضیح را تضعیف می‌کند. علت پیشنهادی به شاهد مرتبط با خودش نیاز دارد.",
+    "sourceIds": [
+      "logos.source.religion-papineau"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.social-contract-01",
+    "kind": "definition",
+    "prompt": "در استدلال قراردادی، رضایت فرضی چه ادعایی دربارهٔ قبول یک قاعده دارد؟",
+    "answer": "می‌گوید افراد تحت شرایط توصیف‌شده قاعده را می‌پذیرفتند.",
+    "explanation": "حتی اگر قاعده این آزمون را بگذراند، موافقت بالفعل هیچ شخصی از آن به‌تنهایی نتیجه نمی‌شود.",
+    "conceptIds": [
+      "logos.politics.social-contract"
+    ],
+    "sourceIds": [
+      "logos.source.locke-second-treatise",
+      "logos.source.hobbes-leviathan-1909",
+      "logos.source.hume-original-contract",
+      "logos.source.sep-authority",
+      "logos.source.sep-contractarianism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.social-contract-02",
+    "kind": "discrimination",
+    "prompt": "هابز و لاک به اختیار سیاسی از چه دو زاویه‌ای نگاه می‌کنند؟",
+    "answer": "هابز در بحث تشکیل حکومت بر تفویض اختیار به مرجعی برای صلح و دفاع تکیه دارد. لاک اختیار حکومت را امانتی برای حفاظت از جان، آزادی و دارایی می‌داند.",
+    "explanation": "در طرح هابز پیمان میان افراد بسته می‌شود. در طرح لاک می‌توان از چشم‌انداز وظایف امانی حدود قدرت قانون‌گذار را سنجید.",
+    "conceptIds": [
+      "logos.politics.social-contract"
+    ],
+    "sourceIds": [
+      "logos.source.locke-second-treatise",
+      "logos.source.hobbes-leviathan-1909",
+      "logos.source.hume-original-contract",
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.social-contract-03",
+    "kind": "application",
+    "prompt": "چرا استفادهٔ منظم از تنها گذرگاه شهر شاهد ضعیفی برای رضایت به عوارض تازه است؟",
+    "answer": "ممکن است استفاده‌کننده هیچ راه عملیِ دیگری برای رفت‌وآمد نداشته باشد و از شرط تازه آگاه نباشد.",
+    "explanation": "امکان خروج و اطلاع قبلی تعیین می‌کنند تا چه حد می‌توان استفاده را به معنای قبول شرط گرفت.",
+    "conceptIds": [
+      "logos.politics.social-contract"
+    ],
+    "sourceIds": [
+      "logos.source.locke-second-treatise",
+      "logos.source.hobbes-leviathan-1909",
+      "logos.source.hume-original-contract",
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-capacity-01",
+    "kind": "definition",
+    "prompt": "وقتی از ظرفیت دولت برای اجرای یک سیاست حرف می‌زنیم توانِ انجام چه کاری را می‌سنجیم؟",
+    "answer": "توانِ واحدهای مسئول برای انجام وظایف مشخص از جمله ثبت اطلاعات، تصمیم‌گیری و رساندن خدمت.",
+    "explanation": "واحد و وظیفه را روشن کن. یک اداره ممکن است بخشی از زنجیره را خوب انجام دهد و در مرحلهٔ دیگری به منابع یا اختیار بیشتری نیاز داشته باشد.",
+    "conceptIds": [
+      "logos.politics.state-capacity"
+    ],
+    "sourceIds": [
+      "logos.source.fukuyama-governance-2013"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-capacity-02",
+    "kind": "discrimination",
+    "prompt": "چرا شمار پرداخت‌های سریع به‌تنهایی برای سنجش توان اداره در پوشش همهٔ واجدان شرایط بسنده نیست؟",
+    "answer": "شمار پرداخت‌ها عملکرد پرونده‌های رسیده را بهتر نشان می‌دهد و ممکن است دربارهٔ ثبت‌نشدنِ گروهی از واجدان شرایط خاموش باشد.",
+    "explanation": "برای سنجش پوشش باید راهی برای شناسایی افراد جا‌مانده و بررسی علت حذف آن‌ها داشته باشیم.",
+    "conceptIds": [
+      "logos.politics.state-capacity"
+    ],
+    "sourceIds": [
+      "logos.source.fukuyama-governance-2013"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.state-capacity-03",
+    "kind": "application",
+    "prompt": "سامانه تقاضا را به‌موقع ثبت می‌کند. تأیید مدرک جایگزین ممنوع است. نخست کدام مانع اجرایی را بررسی می‌کنی؟",
+    "answer": "بررسی می‌کنم کدام مرجع اختیار دارد پذیرش مدرک جایگزین را مجاز کند و چگونه به اعتراض رسیدگی می‌شود.",
+    "explanation": "افزایش سرعت ثبت احتمالاً این بن‌بست را برطرف نمی‌کند، چون مانع در متن اختیار و قاعدهٔ احراز است.",
+    "conceptIds": [
+      "logos.politics.state-capacity"
+    ],
+    "sourceIds": [
+      "logos.source.fukuyama-governance-2013"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.negative-liberty-01",
+    "kind": "definition",
+    "prompt": "در یک تحلیلِ آزادی منفی، دربارهٔ کدام سه مورد باید مشخص حرف بزنیم؟",
+    "answer": "شخصی که درباره‌اش حرف می‌زنیم، عملی که می‌خواهد انجام دهد و مداخلهٔ انسانی که دامنهٔ عملش را محدود می‌کند.",
+    "explanation": "با تعیین این سه مورد، اختلاف را می‌توان از داوری کلی دربارهٔ آزاد یا ناآزاد بودن یک وضعیت به تصمیمی مشخص برگرداند.",
+    "conceptIds": [
+      "logos.politics.negative-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.negative-liberty-02",
+    "kind": "discrimination",
+    "prompt": "قطع راه بر اثر ریزش طبیعی کوه و منع قانونی تردد از چه جهت با هم فرق دارند؟",
+    "answer": "هر دو عبور را دشوار یا ناممکن می‌کنند. در منع تردد، نهاد وضع‌کنندهٔ قانون در امکان عبور مداخله کرده است.",
+    "explanation": "دربارهٔ ریزش باید نقش انسان را جداگانه بررسی کرد. موجه‌بودن منع قانونی نیز پرسشی جدا از وجود مداخله است.",
+    "conceptIds": [
+      "logos.politics.negative-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.negative-liberty-03",
+    "kind": "application",
+    "prompt": "اگر اداره در اغلب موارد با نشر گزارش موافقت کند، چه گزینه‌ای همچنان محدود شده است؟",
+    "answer": "انتشار گزارش مشمول قاعده، بدون اجازهٔ قبلی اداره.",
+    "explanation": "میزان تأییدها برای برآورد برخی آثار مفید است. همچنان می‌توان جداگانه پرسید آیا نویسنده مجاز است بدون کسب تأیید منتشر کند.",
+    "conceptIds": [
+      "logos.politics.negative-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.positive-liberty-01",
+    "kind": "definition",
+    "prompt": "پرسش آزادی مثبت در صورت‌بندیِ برلین دربارهٔ چیست؟",
+    "answer": "دربارهٔ اینکه چه کسی سرچشمهٔ هدایتِ عمل و زندگیِ شخص است.",
+    "explanation": "در یک طرح حمایتی بپرس فرد فقط وسیلهٔ تازه‌ای برای پیگیری هدفش گرفته یا اکنون مقام دیگری هدف را برای او تعیین می‌کند.",
+    "conceptIds": [
+      "logos.politics.positive-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.positive-liberty-02",
+    "kind": "discrimination",
+    "prompt": "افزودن یک کمک مشروط و ممنوع کردن گزینه‌های پیشین چگونه از هم متمایز می‌شوند؟",
+    "answer": "اگر راه‌های قبلی پابرجا بماند، کمک یک گزینهٔ مشروط می‌افزاید. ممنوعیت، راه‌هایی را که فرد پیش‌تر می‌توانست انتخاب کند می‌بندد.",
+    "explanation": "برای مقایسه دلیل وضع شرط و هزینهٔ واقعیِ رد کردن کمک را نیز بررسی کن.",
+    "conceptIds": [
+      "logos.politics.positive-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.positive-liberty-03",
+    "kind": "application",
+    "prompt": "اگر برنامهٔ مشاوره‌ای انگیزه‌ها را با فرد مرور کند و اجازهٔ تغییر تصمیم را بدهد، چرا ممکن است به خودفرمانی کمک کند؟",
+    "answer": "فرد می‌تواند دلایل خود را روشن کند، اطلاعات بگیرد و بر پایهٔ داوری خودش تصمیم را بازبینی کند.",
+    "explanation": "درس از اختیار تصمیم‌گیر برای بازنگری حرف می‌زند. جهت دادن قهری به اهداف به شاهد و دفاعی جداگانه نیاز دارد.",
+    "conceptIds": [
+      "logos.politics.positive-liberty"
+    ],
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.non-domination-01",
+    "kind": "definition",
+    "prompt": "در نظریهٔ پتیت چه نوع قدرتی حتی بدون مداخلهٔ بالفعل می‌تواند آزادی را محدود کند؟",
+    "answer": "قدرت مداخله‌ای که افراد متأثر امکان مؤثر کنترل و به چالش کشیدن آن را ندارند.",
+    "explanation": "این مسئله به موقعیت وابسته مربوط است. رضایت امروزِ صاحب اختیار از تصمیم‌های ما بی‌نیازی از رضایت فردای او را تضمین نمی‌کند.",
+    "conceptIds": [
+      "logos.politics.non-domination"
+    ],
+    "sourceIds": [
+      "logos.source.pettit-republican-basic-income"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.non-domination-02",
+    "kind": "discrimination",
+    "prompt": "آیا یک دستور که واقعاً رفتار افراد را محدود کرده می‌تواند با رهایی از سلطه سازگار باشد؟",
+    "answer": "بله، اگر اعمال اختیار زیر کنترل مؤثر و پاسخ‌گویانه باشد. این کنترل می‌تواند جمعی و از راه نهادهای مشترک باشد.",
+    "explanation": "برای بررسی کنترل، از متن قاعده، ثبت دلایل و امکان تغییر تصمیم در رسیدگی مستقل سراغ بگیر.",
+    "conceptIds": [
+      "logos.politics.non-domination"
+    ],
+    "sourceIds": [
+      "logos.source.pettit-republican-basic-income"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.non-domination-03",
+    "kind": "application",
+    "prompt": "مدیر برنامهٔ شیفت اجازه دارد بدون دلیل یا اعتراض شیفت را تغییر دهد. همهٔ شیفت‌ها در ماه گذشته ثابت مانده‌اند. چه چیزی باید بررسی شود؟",
+    "answer": "کنترل کارگران بر اختیار تغییر شیفت، حتی وقتی مدیر آن را اعمال نکرده است.",
+    "explanation": "ثباتِ ماه گذشته نشانی از رفتار مدیر است. برای پرسش پتیت به حدود اختیار، زمان و امکان واقعیِ اعتراض نگاه کن.",
+    "conceptIds": [
+      "logos.politics.non-domination"
+    ],
+    "sourceIds": [
+      "logos.source.pettit-republican-basic-income"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.harm-principle-01",
+    "kind": "definition",
+    "prompt": "اصل آسیب میل دربارهٔ اجبار به سودِ خود بزرگسال صاحب توان تصمیم چه می‌گوید؟",
+    "answer": "خیر خود شخص برای اجبار کافی نیست. در چارچوب اصل، اجبار علیه بزرگسالِ واجد توان تصمیم به دلیل پیشگیری از آسیب به دیگران می‌تواند موجه باشد.",
+    "explanation": "بدون اجبار هنوز می‌توان دربارهٔ خطر هشدار داد و برای تغییر نظر شخص استدلال کرد.",
+    "conceptIds": [
+      "logos.politics.harm-principle"
+    ],
+    "sourceIds": [
+      "logos.source.mill-on-liberty"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.harm-principle-02",
+    "kind": "discrimination",
+    "prompt": "چرا کاهش درآمد یک فروشگاه در اثر رقابت، خودبه‌خود مجوز بستن رقیب نیست؟",
+    "answer": "زیان ممکن است پیامد رقابت عادی باشد. باید برای منع، رفتار ناموجهی مانند فریب یا آسیب دیگری را جداگانه نشان داد.",
+    "explanation": "میل مثال رقابت را برای نشان دادنِ فاصلهٔ میان زیان دیدن و حق منع به کار می‌گیرد.",
+    "conceptIds": [
+      "logos.politics.harm-principle"
+    ],
+    "sourceIds": [
+      "logos.source.mill-on-liberty"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.harm-principle-03",
+    "kind": "application",
+    "prompt": "در مثال پلِ میل، اگر خطر معلوم باشد و برای هشدار وقت نباشد، چه اقدام محدودی قابل دفاع است؟",
+    "answer": "بازداشتن لحظه‌ایِ عابر، چون شواهدی وجود ندارد که عابر خطرِ معلوم را آگاهانه پذیرفته باشد.",
+    "explanation": "برای خطر نامطمئن و فردِ قادر به سنجش آن، میل هشدار را مناسب می‌داند. از مثالِ اضطراری حکم عام برای اجبارِ فردِ مطلع بیرون نکش.",
+    "conceptIds": [
+      "logos.politics.harm-principle"
+    ],
+    "sourceIds": [
+      "logos.source.mill-on-liberty"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarianism-01",
+    "conceptIds": [
+      "logos.ethics.utilitarianism"
+    ],
+    "kind": "definition",
+    "prompt": "در سودگرایی کلاسیک، رفاه چه کسانی در مقایسهٔ گزینه‌ها وزن دارد؟",
+    "answer": "رفاه همهٔ افراد متأثر با وزن برابر برای سود و زیان هم‌اندازه حساب می‌شود. در شکل کلاسیک، جمع رفاه خالص مبنای مقایسه است.",
+    "explanation": "تعداد موافقان به‌تنهایی شدت سود یا زیان آنان و مخالفان را نشان نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.mill-utilitarianism-welfare",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarianism-02",
+    "conceptIds": [
+      "logos.ethics.utilitarianism"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر دو سیاست رفاه کل برابری بسازند ولی توزیع متفاوتی داشته باشند، تفاوت توزیع چه وقت در مقایسهٔ سودگرای کلاسیک ظاهر می‌شود؟",
+    "answer": "وقتی تفاوت توزیع، رفاه خالصِ برآوردشده را عوض کند؛ برای مثال اگر کمکِ هم‌اندازه برای دریافت‌کنندهٔ کم‌برخوردار ارزش رفاهی بیشتری داشته باشد.",
+    "explanation": "می‌توان جداگانه استدلال کرد توزیع حتی با جمع برابر اهمیت مستقل دارد. این ادعا از تعریف سودگرایی کلاسیک نتیجه نمی‌شود.",
+    "sourceIds": [
+      "logos.source.mill-utilitarianism-welfare",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarianism-03",
+    "conceptIds": [
+      "logos.ethics.utilitarianism"
+    ],
+    "kind": "application",
+    "prompt": "در نمونه‌ای فرضی، طرح الف هفت نفر را هرکدام سه واحد منتفع و دو نفر را هرکدام پنج واحد متضرر می‌کند. طرح ب پنج نفر را هرکدام سه واحد منتفع می‌کند و زیان دیگری ندارد. با این فرض‌ها کدام رفاه خالص بیشتری دارد؟",
+    "answer": "ب با ۱۵ واحد. رفاه خالص الف ۲۱ منهای ۱۰، یعنی ۱۱ واحد است.",
+    "explanation": "این اعداد فقط برای تمرین‌اند. در تصمیم واقعی امکان مقایسهٔ مقدارهای رفاهی باید توضیح داده شود.",
+    "sourceIds": [
+      "logos.source.mill-utilitarianism-welfare",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.act-rule-utilitarianism-01",
+    "conceptIds": [
+      "logos.ethics.act-rule-utilitarianism"
+    ],
+    "kind": "definition",
+    "prompt": "در سودگراییِ عمل و قاعده، آزمون پیامدها در کدام مرحله انجام می‌شود؟",
+    "answer": "در نوع عمل، رفاه ناشی از گزینه‌های همان عمل مقایسه می‌شود. در نوع قاعده، پیامدهای پذیرش یا پیروی از نظام قواعد در انتخاب قواعد نقش دارد و سپس عمل با آن نظام سنجیده می‌شود.",
+    "explanation": "داشتن یک دستورالعمل روزمره به‌تنهایی عمل‌محوری را به قاعده‌محوری تبدیل نمی‌کند.",
+    "sourceIds": [
+      "logos.source.sep-rule-consequentialism",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.act-rule-utilitarianism-02",
+    "conceptIds": [
+      "logos.ethics.act-rule-utilitarianism"
+    ],
+    "kind": "discrimination",
+    "prompt": "کسی برای سرعت کار به قاعدهٔ راست‌گویی عمل می‌کند، ولی به محض اطمینان از اینکه پنهان‌کاری در یک مورد رفاه بیشتری دارد قاعده را کنار می‌گذارد. چه چیزی معیار نهایی اوست؟",
+    "answer": "برآورد پیامد همان عمل. قاعده برای او میان‌بری است که می‌تواند کنار برود.",
+    "explanation": "برای تشخیص نظریه باید دلیل نهایی را پرسید. رفتار معمولی این دو دیدگاه می‌تواند یکسان باشد.",
+    "sourceIds": [
+      "logos.source.sep-rule-consequentialism",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.act-rule-utilitarianism-03",
+    "conceptIds": [
+      "logos.ethics.act-rule-utilitarianism"
+    ],
+    "kind": "application",
+    "prompt": "چرا افزودن ده‌ها استثنا به قاعدهٔ بازپرداخت ممکن است در آزمون قاعده‌محور زیان داشته باشد؟",
+    "answer": "یادگیری یا اجرای قاعده ممکن است دشوار شود و پیش‌بینی رفتار فروشنده یا مشتری دشوارتر شود. این هزینه‌ها از منافع حل آن موارد کم می‌کنند.",
+    "explanation": "مسئله مقایسهٔ نظام‌های قابل‌پذیرش است. دربارهٔ نتیجهٔ واقعی باید شاهد گرد آورد.",
+    "sourceIds": [
+      "logos.source.sep-rule-consequentialism",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarian-demandingness-01",
+    "conceptIds": [
+      "logos.ethics.utilitarian-demandingness"
+    ],
+    "kind": "definition",
+    "prompt": "اعتراض مطالبه‌گری به بیشینه‌سازی رفاه کدام مرز اخلاقی را زیر سؤال می‌برد؟",
+    "answer": "مرز میان کاری که موظفیم انجام دهیم و کاری که انجامش ستودنی است ولی ترک آن مجاز است.",
+    "explanation": "تکرار فرصت کمک می‌تواند تعهدی بسیار بزرگ‌تر از هزینهٔ هر نوبت بسازد.",
+    "sourceIds": [
+      "logos.source.singer-famine-morality",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarian-demandingness-02",
+    "conceptIds": [
+      "logos.ethics.utilitarian-demandingness"
+    ],
+    "kind": "discrimination",
+    "prompt": "چه وقت اشاره به فرسودگی، پاسخ مستقیمی به قوی‌ترین صورت اعتراض مطالبه‌گری نیست؟",
+    "answer": "وقتی زیان فرسودگی را شمرده‌ایم و کمک بیشتر هنوز رفاه بیشتری ایجاد می‌کند. در آن صورت منتقد می‌پرسد چرا با وجود منفعت بیشتر، فرد حق دارد زمان یا منابعی برای هدف خود حفظ کند.",
+    "explanation": "یک پاسخ دربارهٔ آثار عمل است و پاسخ دیگر دربارهٔ حدود الزام.",
+    "sourceIds": [
+      "logos.source.singer-famine-morality",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.utilitarian-demandingness-03",
+    "conceptIds": [
+      "logos.ethics.utilitarian-demandingness"
+    ],
+    "kind": "application",
+    "prompt": "در اصل پیشگیری سینگر، چه پرسشی باید پیش از نتیجه گرفتن دربارهٔ یک کمک تکرارشونده مطرح شود؟",
+    "answer": "آیا زیان مهمی واقعاً قابل پیشگیری است و آیا مجموع بهای پیشگیری برای فرد یا دیگران از نظر اخلاقی قابل‌قیاس است؟",
+    "explanation": "اصل هنجاری به‌تنهایی پاسخ تجربی دربارهٔ کارآمدی روش کمک یا مقدار هزینه را تعیین نمی‌کند.",
+    "sourceIds": [
+      "logos.source.singer-famine-morality",
+      "logos.source.sep-consequentialism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deontological-ethics-01",
+    "conceptIds": [
+      "logos.ethics.deontological-ethics"
+    ],
+    "kind": "definition",
+    "prompt": "یک دلیل وظیفه‌گرایانه چگونه می‌تواند انتخابی با پیامد مجموع بهتر را محدود کند؟",
+    "answer": "اگر انتخاب حق کسی را پایمال کند یا تعهدی را بشکند، همان ویژگی می‌تواند علیه آن دلیل مستقل بسازد. میزانِ تقدم دلیل به نظریه و مورد بستگی دارد.",
+    "explanation": "وظیفه‌گرایی خانواده‌ای از نظریه‌هاست و صورت‌بندیِ دقیق قیود در اعضای آن متفاوت است.",
+    "sourceIds": [
+      "logos.source.sep-deontological-ethics",
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deontological-ethics-02",
+    "conceptIds": [
+      "logos.ethics.deontological-ethics"
+    ],
+    "kind": "discrimination",
+    "prompt": "دو نفر با افشای پیام محرمانه مخالف‌اند. یکی به کاهش اعتماد عمومی و دیگری به تعهد مشخصِ رازداری استناد می‌کند. چه چیزی در استدلال دوم باید روشن شود؟",
+    "answer": "چرا رازداری حتی اگر اعتماد عمومی در این مورد تغییری نکند، برای صاحب پیام ادعای اخلاقی ایجاد می‌کند.",
+    "explanation": "یک رفتار می‌تواند دلیل‌های مختلف داشته باشد و ممکن است هر دو دلیل در یک مورد صادق باشند.",
+    "sourceIds": [
+      "logos.source.sep-deontological-ethics",
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.deontological-ethics-03",
+    "conceptIds": [
+      "logos.ethics.deontological-ethics"
+    ],
+    "kind": "application",
+    "prompt": "اگر حفظ تعهدی به زیانی بسیار شدید بینجامد، وظیفه‌گرایی آستانه‌ای چه پرسشی می‌افزاید؟",
+    "answer": "آیا شدت زیان از حدی گذشته است که در این صورت‌بندی اجازهٔ کنار گذاشتن قید را بدهد؟ خودِ حد و روش تشخیص آن به دفاع نیاز دارند.",
+    "explanation": "این الگو یک پاسخ ممکن به وضعیت استثنایی در میان نظریه‌های وظیفه‌گراست.",
+    "sourceIds": [
+      "logos.source.sep-deontological-ethics",
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-universal-law-01",
+    "conceptIds": [
+      "logos.ethics.kant-universal-law"
+    ],
+    "kind": "definition",
+    "prompt": "برای نوشتن قاعدهٔ عمل در آزمون جهان‌شمولی، چه سه جزئی را روشن می‌کنی؟",
+    "answer": "موقعیت مربوط، کنشی که انتخاب می‌کنم و هدفی که از آن دنبال می‌کنم.",
+    "explanation": "شرح یک رفتار بدون ذکر دلیل انجام دادنِ آن می‌تواند قاعدهٔ نادرستی بسازد.",
+    "sourceIds": [
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-universal-law-02",
+    "conceptIds": [
+      "logos.ethics.kant-universal-law"
+    ],
+    "kind": "discrimination",
+    "prompt": "ممنوعیت هرگونه کمک به دیگران چه نوع مشکلی در مثال کانت دارد؟",
+    "answer": "جهانِ بدون کمک متقابل قابل تصور است، اما کانت می‌گوید فاعل عاقل نمی‌تواند آن را به‌عنوان قانون همگانی بخواهد و همچنان امکان کمکِ لازم برای غایاتش را بخواهد.",
+    "explanation": "در مثالِ وعدهٔ دروغین، دشواری پیش‌تر در تصور قانون همگانی و حفظِ امکان همان شیوهٔ عمل ظاهر می‌شود.",
+    "sourceIds": [
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-universal-law-03",
+    "conceptIds": [
+      "logos.ethics.kant-universal-law"
+    ],
+    "kind": "application",
+    "prompt": "عضوی برای رزرو صندلی مطالعه، در فرم ادعا می‌کند نیازِ ویژه‌ای دارد، با اینکه ندارد. قاعده و مشکل جهان‌شمولی را بنویس.",
+    "answer": "وقتی می‌خواهم اولویت بگیرم، به‌دروغ نیاز ویژه اعلام می‌کنم تا ادعایم پذیرفته شود. اگر همان قاعده همگانی و معلوم باشد، اعلام نیاز به‌خودی‌خود امارهٔ اطمینان‌بخشی برای اولویت نخواهد بود.",
+    "explanation": "تمرین به اعتماد به اعلام نیاز وابسته است. وجودِ سازوکار راستی‌آزمایی، موقعیت و قاعدهٔ مربوط را تغییر می‌دهد.",
+    "sourceIds": [
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-humanity-end-01",
+    "conceptIds": [
+      "logos.ethics.kant-humanity-end"
+    ],
+    "kind": "definition",
+    "prompt": "در صورت‌بندی انسانیت، چرا کمک گرفتن از توان فرد به‌خودی‌خود استفادهٔ صرفاً ابزاری نیست؟",
+    "answer": "در همکاری آگاهانه، فرد می‌تواند مقصود را بشناسد و به‌عنوان صاحب هدف و تصمیم دربارهٔ همراهی انتخاب کند.",
+    "explanation": "رفتار می‌تواند هم از توان شخص بهره بگیرد و هم برای اختیار او جا بگذارد.",
+    "sourceIds": [
+      "logos.source.kant-groundwork",
+      "logos.source.sep-deontological-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-humanity-end-02",
+    "conceptIds": [
+      "logos.ethics.kant-humanity-end"
+    ],
+    "kind": "discrimination",
+    "prompt": "آیا اینکه کسی بعداً بگوید از نتیجه خوشحال بوده، مسئلهٔ پنهان کردن هدف هنگام جلب همکاری را حل می‌کند؟",
+    "answer": "رضایتِ بعدی نشان نمی‌دهد که او هنگام همکاری توانسته بود دربارهٔ طرح واقعی تصمیم بگیرد.",
+    "explanation": "موضوع نقد، نحوهٔ وارد کردنِ شخص به طرح است. ارزش نتیجه هنوز می‌تواند در تحلیل جداگانه‌ای مطرح باشد.",
+    "sourceIds": [
+      "logos.source.kant-groundwork",
+      "logos.source.sep-deontological-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.kant-humanity-end-03",
+    "conceptIds": [
+      "logos.ethics.kant-humanity-end"
+    ],
+    "kind": "application",
+    "prompt": "اگر کتابخانه بخواهد نمونه‌نوشته‌های کارگاه را در تبلیغ دورهٔ بعد منتشر کند، چه چیزی باید پیش از جمع‌آوری نمونه‌ها روشن شود؟",
+    "answer": "تفاوتِ استفاده در خود کارگاه و انتشار تبلیغی، دامنهٔ انتشار، هویت آشکار یا پنهان نویسنده، و امکان رد استفادهٔ تبلیغی در چارچوب پیشنهاد واقعی.",
+    "explanation": "پاسخ به این پرسش‌ها کمک می‌کند فرد هدف استفاده را بشناسد و دربارهٔ آن تصمیم بگیرد.",
+    "sourceIds": [
+      "logos.source.kant-groundwork",
+      "logos.source.sep-deontological-ethics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nonresponse-self-selection-definition",
+    "conceptIds": [
+      "logos.evidence.nonresponse-self-selection"
+    ],
+    "kind": "definition",
+    "prompt": "در نظرسنجی چه زمانی از ناپاسخ‌گویی حرف می‌زنیم؟",
+    "answer": "وقتی از واحد انتخاب‌شده پاسخ لازم به دست نیاید. واحدی که در چارچوب دسترسی حضور نداشته، پیش از مرحلهٔ دعوت جا افتاده است.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nonresponse-self-selection-discrimination",
+    "conceptIds": [
+      "logos.evidence.nonresponse-self-selection"
+    ],
+    "kind": "discrimination",
+    "prompt": "فرمی با پیوند عمومی در شبکهٔ اجتماعی ۹۰۰ پاسخ گرفته است. برای گزارش نرخ پاسخ چه چیز را باید روشن کنی؟",
+    "answer": "باید معلوم باشد چه واحدهای واجد شرایطی فرصت پاسخ داشته‌اند و مخرج مطابق طرح چگونه تعریف می‌شود. از شمار پاسخ‌ها به‌تنهایی نمی‌توان نرخ پاسخ را به دست آورد.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.nonresponse-self-selection-application",
+    "conceptIds": [
+      "logos.evidence.nonresponse-self-selection"
+    ],
+    "kind": "application",
+    "prompt": "از ۵۰ دعوت‌شده، ۳۵ نفر پاسخ دادند و ۲۰ نفر موافق بودند. سهم موافقان در میان همان ۵۰ نفر بین چه دو حدی است؟",
+    "answer": "بین ۲۰ از ۵۰ و ۳۵ از ۵۰، یعنی ۴۰ تا ۷۰ درصد. در حد نخست هیچ پاسخ‌نداده‌ای موافق نیست و در حد دوم همهٔ آن‌ها موافق‌اند.",
+    "sourceIds": [
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.survivorship-bias-definition",
+    "conceptIds": [
+      "logos.evidence.survivorship-bias"
+    ],
+    "kind": "definition",
+    "prompt": "برای تشخیص سوگیری بقا در گزارشی از موفقیت، چه گروهی را باید پیدا کنی؟",
+    "answer": "گروه واجد شرایط در ابتدای بازه را پیدا کن و ببین چه اعضایی تا پایان از داده کنار رفته‌اند. اگر این گزینش پاسخ پرسش اصلی را عوض کند، سوگیری بقا داریم.",
+    "sourceIds": [
+      "logos.source.brown-survivorship-1992"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.survivorship-bias-discrimination",
+    "conceptIds": [
+      "logos.evidence.survivorship-bias"
+    ],
+    "kind": "discrimination",
+    "prompt": "آمار فروشِ امسالِ مغازه‌های فعال برای چه پرسشی می‌تواند کافی باشد؟",
+    "answer": "برای توصیف فروش همین مغازه‌های فعال، اگر رکوردهای فروششان کامل باشد. برای برآورد نتیجهٔ همهٔ مغازه‌هایی که چند سال پیش افتتاح شدند، وضعیت مغازه‌های تعطیل یا غایب هم اهمیت دارد.",
+    "sourceIds": [
+      "logos.source.brown-survivorship-1992"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.survivorship-bias-application",
+    "conceptIds": [
+      "logos.evidence.survivorship-bias"
+    ],
+    "kind": "application",
+    "prompt": "یک دوره با ۲۵۰ نفر شروع شده و گزارش موفقیت فقط ۱۰۰ نفرِ حاضر در آزمون نهایی را می‌بیند. برای ارزیابی نتیجهٔ همهٔ ثبت‌نام‌کنندگان چه داده‌ای می‌خواهی؟",
+    "answer": "فهرست ثبت‌نام اولیه، دلیل یا زمان خروج، و پیامدِ قابل مقایسه برای ۱۵۰ نفر غایب را بخواه. اگر پیامدشان نامعلوم ماند، نتیجه برای همه را مشروط به فرض دربارهٔ غایبان گزارش کن.",
+    "sourceIds": [
+      "logos.source.brown-survivorship-1992"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.conditional-probability-definition",
+    "conceptIds": [
+      "logos.evidence.conditional-probability"
+    ],
+    "kind": "definition",
+    "prompt": "در احتمال وقوع الف به‌شرط ب، مخرجِ نسبتِ احتمال‌ها چیست و چه محدودیتی دارد؟",
+    "answer": "احتمال رویداد ب مخرج است و برای تعریف نسبت باید مثبت باشد. در صورت، احتمال وقوع هر دو رویداد قرار می‌گیرد.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.conditional-probability-discrimination",
+    "conceptIds": [
+      "logos.evidence.conditional-probability"
+    ],
+    "kind": "discrimination",
+    "prompt": "۳۰ مراجعه حضوری، ۲۰ مراجعه بدون نوبت و ۱۰ مراجعهٔ هم حضوری و هم بدون نوبت ثبت شده است. چه سهمی از مراجعه‌های حضوری بدون نوبت بوده؟",
+    "answer": "۱۰ از ۳۰، یعنی یک‌سوم. ۱۰ از ۲۰ سهم مراجعه‌های حضوری در میان مراجعه‌های بدون نوبت است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.conditional-probability-application",
+    "conceptIds": [
+      "logos.evidence.conditional-probability"
+    ],
+    "kind": "application",
+    "prompt": "در یک گزارش فرضی هیچ سفارشِ شبانه‌ای ثبت نشده است. چه درصدی از سفارش‌های شبانه در موعد تحویل رسیده‌اند؟",
+    "answer": "این درصد از گزارش تعریف‌پذیر نیست. شمار سفارش‌های شبانه، یعنی مخرج، صفر است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.base-rate-definition",
+    "conceptIds": [
+      "logos.evidence.base-rate"
+    ],
+    "kind": "definition",
+    "prompt": "نرخ پایه برای هشدار «ثبت اشتباه فاکتور» به کدام گروه مربوط است؟",
+    "answer": "به همهٔ فاکتورهای گروه مرجع، پیش از بررسی اینکه ابزار دربارهٔ فاکتور خاصی هشدار داده است. صورت کسر، تعداد فاکتورهای واقعاً اشتباه در همان گروه است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.base-rate-discrimination",
+    "conceptIds": [
+      "logos.evidence.base-rate"
+    ],
+    "kind": "discrimination",
+    "prompt": "ابزار با بررسی ۹۰ فاکتور سالم، ۹ بار هشدار اشتباه داده است. با این داده چه چیزی می‌توان حساب کرد؟",
+    "answer": "۱۰ درصد فاکتورهای سالم هشدار گرفته‌اند. برای محاسبهٔ سهم هشدارهای اشتباه از همهٔ هشدارها، تعداد هشدارهای درست را هم لازم داریم.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.base-rate-application",
+    "conceptIds": [
+      "logos.evidence.base-rate"
+    ],
+    "kind": "application",
+    "prompt": "از ۵۰۰ قطعه، ۱۰ قطعه معیوب است. ابزار ۸ قطعهٔ معیوب و ۴۹ قطعهٔ سالم را علامت می‌زند. چند درصد علامت‌ها درست‌اند؟",
+    "answer": "۸ از ۵۷، حدود ۱۴ درصد. شمار علامت‌ها مجموع ۸ علامت درست و ۴۹ علامت اشتباه است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.independence-of-events-definition",
+    "conceptIds": [
+      "logos.evidence.independence-of-events"
+    ],
+    "kind": "definition",
+    "prompt": "آزمون حاصل‌ضرب برای استقلال دو رویداد چیست؟",
+    "answer": "احتمال وقوع هم‌زمان دو رویداد را با حاصل‌ضرب احتمال‌های جداگانهٔ آن‌ها مقایسه کن. در همان مدل، برابر بودن این دو معادل استقلال است.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.independence-of-events-discrimination",
+    "conceptIds": [
+      "logos.evidence.independence-of-events"
+    ],
+    "kind": "discrimination",
+    "prompt": "دو رویداد هر یک شانس مثبت دارند و هیچ‌گاه هم‌زمان رخ نمی‌دهند. آیا مستقل‌اند؟",
+    "answer": "خیر. احتمال مشترک صفر و حاصل‌ضرب احتمال‌های جداگانه مثبت است. ناسازگاری در این وضعیت وابستگی می‌آورد.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.independence-of-events-application",
+    "conceptIds": [
+      "logos.evidence.independence-of-events"
+    ],
+    "kind": "application",
+    "prompt": "هر یک از دو خدمت در ۲۵ درصد ساعات مختل بود و هر دو در ۱۲٫۵ درصد ساعات مختل بودند. چه چیزی دربارهٔ همان ساعات می‌توان گفت؟",
+    "answer": "در انتخاب یکنواخت از این ساعت‌ها مستقل نیستند. حاصل‌ضرب احتمال‌های جداگانه ۶٫۲۵ درصد است و با ۱۲٫۵ درصد فرق دارد. از مقایسه به‌تنهایی علت را نمی‌دانیم.",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.labour-productivity-definition",
+    "conceptIds": [
+      "logos.economics.labour-productivity"
+    ],
+    "kind": "definition",
+    "prompt": "بهره‌وری ساعتی نیروی کار را با کدام دو مقدار محاسبه می‌کنی؟",
+    "answer": "تولید واقعی را بر کل نفرساعت کار در همان دوره و محدوده تقسیم می‌کنم.",
+    "sourceIds": [
+      "logos.source.bls-labour-productivity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.labour-productivity-discrimination",
+    "conceptIds": [
+      "logos.economics.labour-productivity"
+    ],
+    "kind": "discrimination",
+    "prompt": "درآمد کارگاه ۱۰ درصد بالا رفته و ساعت‌ها ثابت‌اند. برای نتیجه‌گیری دربارهٔ بهره‌وری چه چیزی کم است؟",
+    "answer": "باید مقدار و کیفیت تولید یا یک سنجهٔ تولید واقعی را بدانیم. افزایش قیمت به‌تنهایی هم می‌تواند درآمد اسمی را بالا ببرد.",
+    "sourceIds": [
+      "logos.source.bls-labour-productivity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.labour-productivity-application",
+    "conceptIds": [
+      "logos.economics.labour-productivity"
+    ],
+    "kind": "application",
+    "prompt": "در هفتهٔ اول با ۳۰ نفرساعت ۱۵۰ سفارش و در هفتهٔ دوم با ۴۵ نفرساعت ۱۸۰ سفارش هم‌کیفیت کامل شده است. هر ساعت چه تغییری کرده؟",
+    "answer": "از ۵ به ۴ سفارش در هر نفرساعت رسیده است. تولید کل ۲۰ درصد بالا رفته و تولید ساعتی ۲۰ درصد پایین آمده است.",
+    "sourceIds": [
+      "logos.source.bls-labour-productivity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economies-of-scale-definition",
+    "conceptIds": [
+      "logos.economics.economies-of-scale"
+    ],
+    "kind": "definition",
+    "prompt": "در کدام بخشِ منحنی هزینهٔ بلندمدت صرفه‌های مقیاس داریم؟",
+    "answer": "وقتی در مقادیر بالاتر تولید، کم‌ترین هزینهٔ متوسطی که با انتخاب اندازه و امکانات شدنی به دست می‌آید کم‌تر شود.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economies-of-scale-discrimination",
+    "conceptIds": [
+      "logos.economics.economies-of-scale"
+    ],
+    "kind": "discrimination",
+    "prompt": "سفارش هزار نسخه به‌ازای هر نسخه ارزان‌تر از سفارش پانصد نسخه است. چرا هنوز نمی‌توان دربارهٔ هزینهٔ تولید کارخانه حکم داد؟",
+    "answer": "اطلاعات دربارهٔ قیمت فروش است. تخفیف می‌تواند به شیوهٔ قیمت‌گذاری مربوط باشد، حتی اگر هزینهٔ متوسط تولید به همان نسبت کاهش نیابد.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.economies-of-scale-application",
+    "conceptIds": [
+      "logos.economics.economies-of-scale"
+    ],
+    "kind": "application",
+    "prompt": "کم‌ترین هزینهٔ تولید ۱۰۰ واحد برابر ۵۰۰، ۲۰۰ واحد برابر ۸۰۰ و ۴۰۰ واحد برابر ۲٬۰۰۰ است. میان کدام مقادیر مشاهده‌شده صرفه دیده می‌شود؟",
+    "answer": "میان ۱۰۰ و ۲۰۰ واحد از هزینهٔ متوسط ۵ به ۴ می‌رسیم. در ۴۰۰ واحد هزینهٔ متوسط دوباره ۵ است. از نقاطِ بین این تیراژها داده نداریم.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.supply-demand-equilibrium-definition",
+    "conceptIds": [
+      "logos.economics.supply-demand-equilibrium"
+    ],
+    "kind": "definition",
+    "prompt": "در مدل عرضه و تقاضا کدام قیمت تعادلی است؟",
+    "answer": "قیمتی که در آن مقدار قابل عرضه و مقدار مورد تقاضا برابر باشند، با شرایط بازارِ تعریف‌شده در مدل.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.supply-demand-equilibrium-discrimination",
+    "conceptIds": [
+      "logos.economics.supply-demand-equilibrium"
+    ],
+    "kind": "discrimination",
+    "prompt": "هزینهٔ نهادهٔ تولید بالا رفته است. آیا عرضه روی منحنیِ قبلی حرکت می‌کند؟",
+    "answer": "اگر تولیدکنندگان در هر قیمتِ فروش، مقدار کم‌تری عرضه کنند، منحنی عرضه به چپ جابه‌جا می‌شود. حرکت روی منحنی با تغییر قیمت خودِ کالا و ثبات بقیهٔ شرایط رخ می‌دهد.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.supply-demand-equilibrium-application",
+    "conceptIds": [
+      "logos.economics.supply-demand-equilibrium"
+    ],
+    "kind": "application",
+    "prompt": "در بازار رقابتی ساده، با عرضهٔ معمول و بدون تغییر آن، عمومی شدن دوچرخه‌سواری تقاضا را بیشتر می‌کند. قیمت و مقدار تعادلی چه می‌شوند؟",
+    "answer": "هر دو بالا می‌روند. تقاضا به راست جابه‌جا می‌شود و عرضه‌کنندگان روی منحنی عرضهٔ ثابت به قیمت و مقدار بالاتر می‌رسند.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-elasticity-demand-definition",
+    "conceptIds": [
+      "logos.economics.price-elasticity-demand"
+    ],
+    "kind": "definition",
+    "prompt": "در روش نقطهٔ میانی، درصد تغییر مقدار را نسبت به چه چیزی می‌سنجیم؟",
+    "answer": "تفاضل دو مقدار را بر میانگین همان دو مقدار تقسیم می‌کنیم. برای درصد تغییر قیمت نیز میانگین دو قیمت را به کار می‌بریم.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-elasticity-demand-discrimination",
+    "conceptIds": [
+      "logos.economics.price-elasticity-demand"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر کشش تقاضا در بازهٔ آزمایشی بیشتر از یک باشد، چرا افزایش قیمت می‌تواند درآمد را پایین بیاورد؟",
+    "answer": "در همان بازه، قدر مطلق تغییر نسبیِ مقدارِ خرید بزرگ‌تر از تغییر نسبی قیمت است و قیمت بالاتر، افت شمار فروش را جبران نمی‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-elasticity-demand-application",
+    "conceptIds": [
+      "logos.economics.price-elasticity-demand"
+    ],
+    "kind": "application",
+    "prompt": "قیمت از ۲۰ به ۳۰ و مقدار از ۹۰ به ۶۰ می‌رسد. کشش نقطهٔ میانی و تغییر درآمد چه می‌شوند؟",
+    "answer": "در قدر مطلق، ۳۰ تقسیم بر ۷۵ و ۱۰ تقسیم بر ۲۵ هر دو ۰٫۴ هستند، پس کشش واحد است. حاصل‌ضرب قیمت و مقدار در هر دو حالت ۱٬۸۰۰ است.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.substitutes-and-complements-definition",
+    "conceptIds": [
+      "logos.economics.substitutes-and-complements"
+    ],
+    "kind": "definition",
+    "prompt": "چطور با تغییر قیمت یک کالا جانشین یا مکمل بودن کالای دیگر را بررسی می‌کنی؟",
+    "answer": "در همان گروه و با ثابت گرفتن بقیهٔ عوامل می‌پرسم گران شدن یک کالا تقاضای کالای دیگر را بالا می‌برد یا پایین. حالت اول نشانهٔ جانشینی و دومی نشانهٔ مکمل بودن است.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.substitutes-and-complements-discrimination",
+    "conceptIds": [
+      "logos.economics.substitutes-and-complements"
+    ],
+    "kind": "discrimination",
+    "prompt": "فروش آب‌خنک و کلاه در روزهای گرم با هم زیاد می‌شود. دلیل کافی برای مکمل بودن داریم؟",
+    "answer": "خیر. گرما می‌تواند هر دو تقاضا را بالا ببرد. اثر تغییر قیمت یکی را باید بر تقاضای دیگری بررسی کرد.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.substitutes-and-complements-application",
+    "conceptIds": [
+      "logos.economics.substitutes-and-complements"
+    ],
+    "kind": "application",
+    "prompt": "با بالا رفتن اجارهٔ پیانو، فروش دفتر تمرین کم می‌شود و قیمت دفتر تغییر نکرده است. با ثابت گرفتن عوامل دیگر چه رابطه‌ای محتمل است؟",
+    "answer": "برای همین خریداران این دو خدمت مکمل‌اند. قیمت پیانو بالا رفته و تقاضای دفتر به چپ رفته است.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-producer-surplus-definition",
+    "conceptIds": [
+      "logos.economics.consumer-producer-surplus"
+    ],
+    "kind": "definition",
+    "prompt": "مازاد خریدار و فروشنده در یک معاملهٔ تک‌واحدی چطور به دست می‌آید؟",
+    "answer": "از حداکثر تمایل خریدار، قیمت پرداختی را کم می‌کنیم. از قیمت دریافتی فروشنده، حداقل مبلغ پذیرفتنی او را کم می‌کنیم.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-producer-surplus-discrimination",
+    "conceptIds": [
+      "logos.economics.consumer-producer-surplus"
+    ],
+    "kind": "discrimination",
+    "prompt": "اگر فقط قیمت همان معامله بالا برود و حدهای دو طرف و هزینه‌ها ثابت باشند، مجموع مازاد چه می‌شود؟",
+    "answer": "در صورت انجام معامله، مجموع ثابت است. به اندازهٔ افزایش قیمت، از مازاد خریدار کم و به مازاد فروشنده اضافه می‌شود.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.consumer-producer-surplus-application",
+    "conceptIds": [
+      "logos.economics.consumer-producer-surplus"
+    ],
+    "kind": "application",
+    "prompt": "خریدار حداکثر ۹۰ واحد حاضر است بپردازد و فروشنده حداقل ۵۵ واحد می‌پذیرد. اگر در ۷۰ واحد معامله کنند، مازاد هر طرف چیست؟",
+    "answer": "مازاد خریدار ۲۰ و فروشنده ۱۵ واحد است. بدون مخارج جانبی، مجموع ۳۵ واحد است.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-ceilings-floors-definition",
+    "conceptIds": [
+      "logos.economics.price-ceilings-floors"
+    ],
+    "kind": "definition",
+    "prompt": "سقف یا کف قیمت چه زمانی در مدل رقابتیِ ساده محدودکننده است؟",
+    "answer": "سقف زیر قیمت تعادل و کف بالای قیمت تعادل مانع معامله در قیمت تعادلِ بدون کنترل می‌شوند.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-ceilings-floors-discrimination",
+    "conceptIds": [
+      "logos.economics.price-ceilings-floors"
+    ],
+    "kind": "discrimination",
+    "prompt": "در قیمت سقف ۱۴۰ واحد تقاضا و ۹۰ واحد عرضه می‌شود. ۵۰ واحد اختلاف به چه معناست؟",
+    "answer": "۵۰ واحد کمبودِ مدل در همان قیمت است. برای دانستن اینکه چه کسانی محصول می‌گیرند یا در صف می‌مانند، روش تخصیص را هم باید بدانیم.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.price-ceilings-floors-application",
+    "conceptIds": [
+      "logos.economics.price-ceilings-floors"
+    ],
+    "kind": "application",
+    "prompt": "قیمت تعادل ۸۰ است. در قیمت ۹۰، ۱۳۰ واحد عرضه و ۱۰۰ واحد تقاضا می‌شود. در مدل ساده، کفِ ۹۰ چه نتیجه‌ای دارد و کفِ ۶۰ چطور؟",
+    "answer": "کفِ ۹۰ الزام‌آور است و در آن قیمت ۳۰ واحد مازاد عرضه داریم. کفِ ۶۰ قیمت ۸۰ را مجاز می‌گذارد و به‌تنهایی تعادل را تغییر نمی‌دهد.",
+    "sourceIds": [
+      "logos.source.openstax-markets"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.phronesis-01",
+    "kind": "definition",
+    "prompt": "ارسطو چرا تشخیصِ وضع خاص را برای خرد عملی لازم می‌داند؟",
+    "answer": "عمل در موقعیتی جزئی رخ می‌دهد. برای انتخاب باید فهمید آیا وضعِ حاضر مصداقِ قاعده است و چه عملِ شدنی‌ای خیر مورد نظر را حفظ می‌کند.",
+    "explanation": "اصلِ عامِ نگفتن سخن نادرست، به‌تنهایی تعیین نمی‌کند خبر درست را چه وقت به چه کسی بگویی.",
+    "conceptIds": [
+      "logos.philosophy.phronesis"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-six"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.phronesis-02",
+    "kind": "discrimination",
+    "prompt": "اگر کسی با هوشمندی راهی برای پوشاندن خطا پیدا کند، چرا این نشانهٔ کافیِ خرد عملی نیست؟",
+    "answer": "توان رسیدن به یک هدف، ارزش و درستی آن هدف را ثابت نمی‌کند.",
+    "explanation": "ارسطو همین توانِ چاره‌یابی را در خدمت هدف‌های خوب یا بد ممکن می‌داند.",
+    "conceptIds": [
+      "logos.philosophy.phronesis"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-six"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.phronesis-03",
+    "kind": "application",
+    "prompt": "دوستی از تو می‌خواهد در یک نشست دربارهٔ ضعف یک گزارش نظر بدهی. اگر تصمیم بر اساس آن گزارش همین حالا گرفته شود، کدام ویژگیِ تصمیم تو تغییر می‌کند؟",
+    "answer": "زمان و دایرهٔ مخاطب. باید پیش از تصمیم، ایرادِ مرتبط را به کسانی که به آن استناد می‌کنند بگویی.",
+    "explanation": "معلوم کردنِ مسئول خطا شاید بتواند تا بررسی بعدی صبر کند. مطرح کردنِ ایرادِ مؤثر بر تصمیم ممکن است فوری باشد.",
+    "conceptIds": [
+      "logos.philosophy.phronesis"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-six"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-habituation-01",
+    "kind": "definition",
+    "prompt": "از نظر ارسطو چه چیزی عملِ فرد بافضیلت را از یک رفتارِ اتفاقاً درست متمایز می‌کند؟",
+    "answer": "فرد می‌داند چه می‌کند، کار را به‌خاطر خودش انتخاب می‌کند و از منشی پایدار عمل می‌کند.",
+    "explanation": "کسی ممکن است همان رفتار ظاهری را تقلید کند. برای داوری دربارهٔ منش به دلیلِ انتخاب و پایداری آن نیاز داریم.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-habituation"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-habituation-02",
+    "kind": "discrimination",
+    "prompt": "کارآموزان با یادآوری سرپرست نوبت را رعایت می‌کنند. آیا این تمرین برای پرورش انصاف بی‌فایده است؟",
+    "answer": "خیر. هدایت می‌تواند به تمرین رفتار عادلانه کمک کند. برای نسبت دادن منشِ عادلانه باید رفتار خودخواسته و آگاهانهٔ آن‌ها را هم دید.",
+    "explanation": "میان نخستین قدم در تمرین و رفتار برخاسته از فضیلت جاافتاده فاصله‌ای هست.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-habituation"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-habituation-03",
+    "kind": "application",
+    "prompt": "اگر می‌خواهی دریابی نظم جلسه به انصاف هم کمک کرده، بیرون از جلسهٔ رسمی چه چیزی را می‌سنجی؟",
+    "answer": "می‌سنجم افراد در نبودِ ناظر و هنگام حرف زدنِ مخالفان هم به آن‌ها امکان بیان دلیل می‌دهند و می‌توانند دلیل این انتخاب را توضیح دهند.",
+    "explanation": "تغییرِ ناظر و مخاطب نشان می‌دهد آیا رفتار به علامتِ بیرونی وابسته است یا به ملاحظه‌ای که در موقعیت تازه هم اهمیت دارد.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-habituation"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-mean-01",
+    "kind": "definition",
+    "prompt": "در اخلاق ارسطو، میانهٔ «نسبت به ما» چگونه تعیین می‌شود؟",
+    "answer": "با توجه به موقعیت، شخص، انگیزه، زمان و شیوهٔ عمل و از راه داوریِ سنجیده دربارهٔ زیاده‌روی و کم‌کاری.",
+    "explanation": "این میانه جای هر فرد روی یک خط عددیِ یکسان نیست. فوریت خطر می‌تواند واکنش سریع و قاطع را متناسب کند.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-mean"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-mean-02",
+    "kind": "discrimination",
+    "prompt": "چرا ارسطو توصیه به مقدار کمی دزدی را توصیه به میانه نمی‌داند؟",
+    "answer": "دزدی در شمار کارهایی است که ارسطو در توصیف خودِ آن‌ها خطا می‌بیند. کم کردن مقدارشان مصداقی درست از همان کار نمی‌سازد.",
+    "explanation": "قبل از جست‌وجوی میانه باید بفهمیم عمل از نظر او اصلاً در قلمرو کاربرد این الگو قرار می‌گیرد یا خیر.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-mean"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.aristotelian-mean-03",
+    "kind": "application",
+    "prompt": "دو نفر برای کمک به دیگران می‌توانند روزی یک یا هفت ساعت کار داوطلبانه بکنند. از کجا می‌فهمی چهار ساعت انتخاب متناسبی است؟",
+    "answer": "باید نیاز واقعی، مسئولیت‌های دیگر فرد و امکان پیگیری را دید. عدد چهار تنها میانگین دو مقدار است.",
+    "explanation": "یک ساعت در روز می‌تواند نیاز را برآورد و هفت ساعت ممکن است فرد را از تعهد مهم دیگری بازدارد. صرفِ برابریِ فاصله‌ها دلیلی برای کفایت عمل نیست.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-mean"
+    ],
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-two"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.stoic-control-01",
+    "kind": "definition",
+    "prompt": "اپیکتتوس انتخاب و شهرت را در دو سوی کدام تمایز قرار می‌دهد؟",
+    "answer": "شیوهٔ داوری و به‌کارگیریِ قوهٔ انتخاب را وابسته به ما می‌داند. شهرت به داوری دیگران هم وابسته است.",
+    "explanation": "این فرق دربارهٔ وابستگیِ نتیجه است. ممکن است با رفتار سنجیده بر برداشت دیگران اثر بگذاری.",
+    "conceptIds": [
+      "logos.philosophy.stoic-control"
+    ],
+    "sourceIds": [
+      "logos.source.epictetus-enchiridion-control",
+      "logos.source.sep-epictetus",
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.stoic-control-02",
+    "kind": "discrimination",
+    "prompt": "بعد از شنیدن یک خبر بد، فرقِ شکل گرفتنِ برداشتِ نخست و قبول کردنِ آن چیست؟",
+    "answer": "برداشت ممکن است به‌سرعت سر برسد. می‌توان مکث کرد و بررسی کرد آیا ادعای همراهِ آن با آنچه می‌دانیم سازگار است.",
+    "explanation": "تمرینِ خودداری از قبول فوری با تلاش برای حذف آنیِ هر واکنش فرق دارد.",
+    "conceptIds": [
+      "logos.philosophy.stoic-control"
+    ],
+    "sourceIds": [
+      "logos.source.epictetus-enchiridion-control",
+      "logos.source.sep-epictetus",
+      "logos.source.aristotle-ethics-book-one"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.card.stoic-control-03",
+    "kind": "application",
+    "prompt": "وقتی پاسخ درخواست تجدیدنظر را نمی‌توانی تضمین کنی، چگونه هنوز برای اثر گذاشتن بر آن تلاش می‌کنی؟",
+    "answer": "مدرک مربوط را بفرستم و درخواست را از مسیرِ مقرر پیگیری کنم. تاریخ پیگیری و تصمیم بعدی را تعیین کنم.",
+    "explanation": "کوشش قابل پیگیری با تصمیمی که در نهایت به مرجع رسیدگی وابسته است یکی نیست.",
+    "conceptIds": [
+      "logos.philosophy.stoic-control"
+    ],
+    "sourceIds": [
+      "logos.source.epictetus-enchiridion-control",
+      "logos.source.sep-epictetus",
+      "logos.source.aristotle-ethics-book-one"
+    ],
     "status": "published"
   }
 ]
