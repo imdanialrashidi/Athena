@@ -1,0 +1,272 @@
+[
+  {
+    "id": "logos.card.political-paternalism-01",
+    "kind": "definition",
+    "prompt": "چه دلیلی یک مداخلهٔ دولتی را قیم‌مآبانه می‌کند؟",
+    "answer": "مداخله دست‌کم با این دلیل دفاع شود که خود شخصِ متأثر بهتر زندگی خواهد کرد یا از زیان محافظت می‌شود.",
+    "explanation": "حفاظت از دیگران دلیلِ جداگانه‌ای است و گاهی هر دو برای یک قاعده طرح می‌شوند.",
+    "conceptIds": ["logos.politics.political-paternalism"],
+    "sourceIds": ["logos.source.sep-paternalism", "logos.source.mill-on-liberty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-paternalism-02",
+    "kind": "discrimination",
+    "prompt": "توقفِ موقتی برای مطمئن شدن از آگاه بودنِ شخص با منعِ تصمیمِ آگاهانه چه فرقی دارد؟",
+    "answer": "در اولی، مداخله به بررسیِ داوطلبانه و آگاهانه بودن محدود می‌شود. در دومی، حتی تصمیمی که این شرایط را دارد ممکن است به سودِ خود فرد ممنوع شود.",
+    "explanation": "این فرقِ نرم و سخت به دلیل و دامنهٔ اقدام مربوط است، نه به شدت ظاهریِ برخورد.",
+    "conceptIds": ["logos.politics.political-paternalism"],
+    "sourceIds": ["logos.source.sep-paternalism", "logos.source.mill-on-liberty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-paternalism-03",
+    "kind": "application",
+    "prompt": "اگر پیش‌فرضی را فقط با حضورِ فیزیکی و انتظارِ طولانی بتوان تغییر داد، برای ارزیابی انتخاب چه داده‌ای می‌خواهی؟",
+    "answer": "مدت و هزینهٔ تغییر، اطلاعِ افراد از آن، و امکانِ عملیِ انتخاب گزینهٔ دیگر را بررسی می‌کنم.",
+    "explanation": "وجود حقِ تغییر روی کاغذ برای اثباتِ امکان استفاده کافی نیست.",
+    "conceptIds": ["logos.politics.political-paternalism"],
+    "sourceIds": ["logos.source.sep-paternalism", "logos.source.mill-on-liberty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-justification-01",
+    "kind": "definition",
+    "prompt": "توجیه عمومی در صورت‌بندیِ راولز برای چه مسائل و خطاب به چه کسانی است؟",
+    "answer": "در مسائلِ اصول اساسی قانون اساسی و عدالت پایه، دلیلِ سیاسی خطاب به شهروندانی آزاد و برابر با باورهای گوناگون عرضه می‌شود.",
+    "explanation": "مقصود اقناعِ بالفعلِ همه نیست؛ دلیل باید در چهارچوبِ سیاسی قابل بررسی و پذیرشِ معقول باشد.",
+    "conceptIds": ["logos.politics.public-justification"],
+    "sourceIds": [
+      "logos.source.rawls-public-reason-revisited",
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-justification-02",
+    "kind": "discrimination",
+    "prompt": "چرا رأی فراوان به یک مصوبه جای توجیه عمومی را نمی‌گیرد؟",
+    "answer": "رأی نشان می‌دهد تصمیم چه اندازه حمایت دارد. توجیه عمومی باید روشن کند اعمالِ اجبار بر مخالفان با کدام دلیلِ سیاسیِ قابل عرضه به آن‌ها موجه است.",
+    "explanation": "هر دو می‌توانند در یک تصمیم اهمیت داشته باشند و پاسخِ دو سؤال متفاوت‌اند.",
+    "conceptIds": ["logos.politics.public-justification"],
+    "sourceIds": [
+      "logos.source.rawls-public-reason-revisited",
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-justification-03",
+    "kind": "application",
+    "prompt": "در دیدگاه گستردهٔ راولز، آیا شخص می‌تواند برای حمایت از یک قاعده به سنت دینی‌اش اشاره کند؟",
+    "answer": "بله، مشروط به اینکه در زمان مناسب دلایل سیاسیِ مستقل و کافی هم برای قاعده ارائه شود.",
+    "explanation": "این شرط هم برای دلایل جامعِ دینی و هم برای دلایل جامعِ غیردینی مطرح است.",
+    "conceptIds": ["logos.politics.public-justification"],
+    "sourceIds": [
+      "logos.source.rawls-public-reason-revisited",
+      "logos.source.sep-political-legitimacy"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-secularism-01",
+    "kind": "definition",
+    "prompt": "جداییِ نهادی کدام سؤال را پاسخ می‌دهد؟",
+    "answer": "پاسخ می‌دهد اختیارِ رسمیِ تصمیم با کدام نهاد است و نهاد دینی چه نقشی در آن دارد.",
+    "explanation": "پوشش یا مراسمِ شخصی و دسترسیِ برابر به خدمت پرسش‌های بیشتری پیش می‌آورند.",
+    "conceptIds": ["logos.politics.political-secularism"],
+    "sourceIds": [
+      "logos.source.taylor-redefining-secularism",
+      "logos.source.rawls-public-reason-revisited"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-secularism-02",
+    "kind": "discrimination",
+    "prompt": "آیا خودداریِ اداره از برگزاری یک مراسم، به معنی منعِ نماد شخصیِ مراجعه‌کننده در اداره است؟",
+    "answer": "خیر. اولی دربارهٔ رفتار و نمایندگیِ نهاد است. دومی دسترسی یا رفتارِ شخص را تغییر می‌دهد و دلیلِ جداگانه‌ای می‌خواهد.",
+    "explanation": "می‌توان دربارهٔ نقشِ تصمیم‌گیر یا مراجعه‌کننده جداگانه استدلال کرد.",
+    "conceptIds": ["logos.politics.political-secularism"],
+    "sourceIds": [
+      "logos.source.taylor-redefining-secularism",
+      "logos.source.rawls-public-reason-revisited"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-secularism-03",
+    "kind": "application",
+    "prompt": "دو دفتر از مراجعه‌کننده نمی‌پرسند چه باوری دارد. برای داوری دربارهٔ بی‌طرفی چه چیز دیگری را بررسی می‌کنی؟",
+    "answer": "شرط‌های استخدام، دریافتِ خدمت، یا امکان استفاده از فضا را مقایسه کن و ببین هیچ‌یک به عمل یا باور مشخص وابسته است یا خیر.",
+    "explanation": "هر شرط را به صاحب اختیار، گروه متأثر و هدفِ عملیِ آن پیوند بزن.",
+    "conceptIds": ["logos.politics.political-secularism"],
+    "sourceIds": [
+      "logos.source.taylor-redefining-secularism",
+      "logos.source.rawls-public-reason-revisited"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-conscience-religion-01",
+    "kind": "definition",
+    "prompt": "کدام دو قلمرو در مادهٔ ۱۸ میثاق از هم جدا می‌شوند؟",
+    "answer": "آزادی داشتن یا اختیار کردن دین یا باور و آزادی ابرازِ آن به صورت فردی یا جمعی و در خلوت یا اجتماع.",
+    "explanation": "شرط‌های محدودیت در بند ۳ مربوط به ابراز است، نه داشتن یا اختیار کردن باور.",
+    "conceptIds": ["logos.politics.freedom-of-conscience-religion"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-22"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-conscience-religion-02",
+    "kind": "discrimination",
+    "prompt": "اگر مؤسسه‌ای برای استفاده از خدمت عمومی از همه بخواهد دینشان را تغییر دهند، کدام بُعدِ مادهٔ ۱۸ مطرح است؟",
+    "answer": "اجبار می‌تواند آزادیِ داشتن یا اختیار کردن باور را مختل کند. این پرسش با تنظیم زمانِ یک مراسم تفاوت دارد.",
+    "explanation": "در تفسیر کمیته، محروم کردن از حق یا خدمت می‌تواند وسیلهٔ چنین فشاری باشد.",
+    "conceptIds": ["logos.politics.freedom-of-conscience-religion"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-22"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-conscience-religion-03",
+    "kind": "application",
+    "prompt": "در اختلافی دربارهٔ تغییر شیفت برای انجام آیین، دربارهٔ حقوق شخصِ ثالث چه بررسی‌ای لازم است؟",
+    "answer": "ببین آیا تغییر شیفت گیرندگانِ خدمت یا همکارانِ مشخصی را از حق یا امکانشان محروم می‌کند و آیا جایگزین می‌تواند این اثر را کم کند.",
+    "explanation": "شناساییِ اثرِ مشخص با مخالفتِ کلی با اصلِ درخواست فرق دارد.",
+    "conceptIds": ["logos.politics.freedom-of-conscience-religion"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-22"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-expression-01",
+    "kind": "definition",
+    "prompt": "در مادهٔ ۱۹ میثاق، آزادی بیان علاوه بر انتقالِ عقیده چه چیز را در بر می‌گیرد؟",
+    "answer": "جست‌وجو و دریافت اطلاعات و اندیشه‌ها را هم شامل می‌شود. داشتنِ عقیده بدون مداخله در بند ۱ آمده است.",
+    "explanation": "محدودیتِ مقرر در بند ۳ به اعمالِ حق بیان در بند ۲ مربوط می‌شود.",
+    "conceptIds": ["logos.politics.freedom-of-expression"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-34"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-expression-02",
+    "kind": "discrimination",
+    "prompt": "چرا نامهٔ دانشجویان علیه سخنران با لغوِ برنامه از سوی مقام دانشگاه یکسان نیست؟",
+    "answer": "نامه، پاسخ به گفتار است. لغو با اختیار عمومی فرصتِ برگزاری برنامه را می‌بندد و به توجیهِ مخصوصِ همان اقدام نیاز دارد.",
+    "explanation": "اگر نامه تهدیدِ مشخصی هم داشته باشد، وجود و اثر آن را جداگانه بررسی کن.",
+    "conceptIds": ["logos.politics.freedom-of-expression"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-34"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-expression-03",
+    "kind": "application",
+    "prompt": "مقام برای لغوِ برنامه فقط از «نظم عمومی» نام می‌برد. چه چیزی باید روشن شود؟",
+    "answer": "نوعِ خطر، رابطه‌اش با همین برنامه و دلیلِ کفایت نکردنِ راه‌های کم‌محدودیت‌تر را روشن کند.",
+    "explanation": "عنوانِ یک هدفِ مجاز فقط شروع بررسی دربارهٔ ضرورت است.",
+    "conceptIds": ["logos.politics.freedom-of-expression"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-34"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-association-assembly-01",
+    "kind": "definition",
+    "prompt": "مواد ۲۱ و ۲۲ میثاق دربارهٔ کدام دو حق‌اند؟",
+    "answer": "مادهٔ ۲۱ دربارهٔ تجمع مسالمت‌آمیز و مادهٔ ۲۲ دربارهٔ آزادی تشکل، از جمله تشکیل یا عضویت در اتحادیه است.",
+    "explanation": "یک تشکل می‌تواند برگزارکنندهٔ تجمع باشد، ولی گردهمایی نیازمند عضویتِ پایدار نیست.",
+    "conceptIds": ["logos.politics.freedom-of-association-assembly"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-37"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-association-assembly-02",
+    "kind": "discrimination",
+    "prompt": "اگر فقط اعضا حق رأی در جلسهٔ داخلی دارند، از همین قاعده دربارهٔ حق شرکتِ مردم در گردهماییِ عمومیِ انجمن چه می‌فهمیم؟",
+    "answer": "چیزی دربارهٔ حق شرکت در گردهمایی معلوم نمی‌شود. رأی داخلی و حضور در رویداد عمومی دو اقدام متفاوت‌اند.",
+    "explanation": "فاعل، مخاطب و اثرِ هر قاعده را جدا بررسی کن.",
+    "conceptIds": ["logos.politics.freedom-of-association-assembly"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-37"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-of-association-assembly-03",
+    "kind": "application",
+    "prompt": "در ارزیابی پیشنهادِ انتقالِ تجمع به جای دیگری چه چیزهایی لازم است؟",
+    "answer": "باید دید محل تازه خطرِ مورد ادعا را برطرف می‌کند و آیا شرکت‌کنندگان همچنان به مخاطب و امکان رساندن پیام دسترسی دارند.",
+    "explanation": "بدیل صرفاً با آزاد بودنِ یک محل سنجیده نمی‌شود. کیفیتِ امکان جایگزین مهم است.",
+    "conceptIds": ["logos.politics.freedom-of-association-assembly"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-37"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.privacy-state-power-01",
+    "kind": "definition",
+    "prompt": "به خوانش کمیتهٔ حقوق بشر، چرا در مادهٔ ۱۷ هم «خودسرانه» آمده و هم «غیرقانونی»؟",
+    "answer": "چون مداخله‌ای که در قانون آمده هم ممکن است در شرایطِ مشخص نامعقول یا ناسازگار با اهداف میثاق باشد.",
+    "explanation": "وجود مجوز یک بخشِ بررسی است و دامنه، ضرورت و تناسب بخش‌های دیگرند.",
+    "conceptIds": ["logos.politics.privacy-state-power"],
+    "sourceIds": [
+      "logos.source.un-iccpr-1966",
+      "logos.source.hrc-general-comment-16",
+      "logos.source.ohchr-privacy-digital-age-2022"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.privacy-state-power-02",
+    "kind": "discrimination",
+    "prompt": "چرا دیدنِ گذرای فرد با نگهداریِ سابقهٔ عبورش یکسان نیست؟",
+    "answer": "نگهداری به اشخاص مجاز امکان بازبینی در آینده را می‌دهد و اگر سوابق تجمیع شوند، برداشت‌های دیگری از الگوی رفت‌وآمد ممکن می‌شود.",
+    "explanation": "برای هر دو عمل باید دامنه و هدف را جداگانه توضیح داد.",
+    "conceptIds": ["logos.politics.privacy-state-power"],
+    "sourceIds": [
+      "logos.source.un-iccpr-1966",
+      "logos.source.hrc-general-comment-16",
+      "logos.source.ohchr-privacy-digital-age-2022"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.privacy-state-power-03",
+    "kind": "application",
+    "prompt": "اداره‌ای تصویری را به فردِ اشتباه نسبت داده است. دربارهٔ جبران چه سؤال مشخصی می‌پرسی؟",
+    "answer": "آیا شخص می‌تواند از وجود ادعا باخبر شود، نزد مرجعی بی‌طرف اصلاح بخواهد و بداند دستور اصلاح واقعاً اجرا شده است؟",
+    "explanation": "تصحیح یک اشتباه با بررسیِ مجاز بودنِ جمع‌آوری یا انتقال داده مسئله‌ای جدا دارد.",
+    "conceptIds": ["logos.politics.privacy-state-power"],
+    "sourceIds": [
+      "logos.source.un-iccpr-1966",
+      "logos.source.hrc-general-comment-16",
+      "logos.source.ohchr-privacy-digital-age-2022"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.equality-before-law-01",
+    "kind": "definition",
+    "prompt": "در تحلیل برابری در برابر قانون، کدام دو چیز را جدا بررسی می‌کنیم؟",
+    "answer": "محتوا و اثرِ خودِ قاعده، و رویه‌ای که همان قاعده با آن دربارهٔ افراد اجرا می‌شود.",
+    "explanation": "اجرای یکسان لزوماً خودِ قاعده را عادلانه نمی‌کند.",
+    "conceptIds": ["logos.politics.equality-before-law"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-18"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.equality-before-law-02",
+    "kind": "discrimination",
+    "prompt": "آیا فراهم کردنِ شیوهٔ خوانای دیگر برای یک آزمون، همواره امتیازِ تبعیض‌آمیز است؟",
+    "answer": "خیر. اگر روشِ تازه همان مهارتِ مربوط را بسنجد و فقط مانع نامربوطِ دسترسی را کم کند، می‌تواند به فرصت برابر کمک کند.",
+    "explanation": "در ارزیابی، موضوعِ سنجش و دلیلِ تغییر را روشن کن.",
+    "conceptIds": ["logos.politics.equality-before-law"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-18"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.equality-before-law-03",
+    "kind": "application",
+    "prompt": "قاعده به همه مهلتِ یکسان می‌دهد اما چند کارمند پرونده‌های مشابه را بعد از مهلت می‌پذیرند. چه چیزی را وارسی می‌کنی؟",
+    "answer": "بررسی می‌کنم معیارِ اعلام‌شده برای تمدید چیست، چه کسانی واقعاً به آن دسترسی داشته‌اند و تأییدِ هر پرونده چه دلیل ثبت‌شده‌ای دارد.",
+    "explanation": "تفاوت می‌تواند از استثنایی مرتبط یا از روالِ نابرابر آمده باشد. پرونده‌های قابل مقایسه را کنار هم بگذار.",
+    "conceptIds": ["logos.politics.equality-before-law"],
+    "sourceIds": ["logos.source.un-iccpr-1966", "logos.source.hrc-general-comment-18"],
+    "status": "draft"
+  }
+]

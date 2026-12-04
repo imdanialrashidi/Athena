@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.jamesian-commitment-under-uncertainty-definition",
+    "kind": "definition",
+    "prompt": "«گزینهٔ واقعی» نزد جیمز چه شرایطی دارد و چرا با هر تصمیم دشواری یکی نیست؟",
+    "answer": "گزینه باید برای شخص زنده، ناگزیر و خطیر باشد و شواهد موجود آن را فیصله ندهند. هر تصمیم دشواری این شرایط را ندارد؛ اگر یکی از دو طرف برای شخص مرده باشد، راه سومی برای تعلیق بماند، یا شاهد روشنی یک طرف را برتری دهد، سخن جیمز به آن مورد نمی‌خورد.",
+    "explanation": "این شرایط، دامنهٔ استدلال جیمز را محدود می‌کند و از تبدیل «حق باور» به مجوز کلی باور بی‌شاهد جلوگیری می‌کند.",
+    "conceptIds": ["logos.philosophy.jamesian-commitment-under-uncertainty"],
+    "sourceIds": ["logos.source.sep-james", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.jamesian-commitment-under-uncertainty-discrimination",
+    "kind": "discrimination",
+    "prompt": "در مثال پژوهشگر، چه چیزی گزینه را ناگزیر می‌کند و اگر بتواند دو هفته مهلت بگیرد چه تغییری می‌کند؟",
+    "answer": "مهلت پایان هفته و از دست رفتن پیشنهاد، گزینه را ناگزیر می‌کند؛ چون تصمیم‌نگرفتن هم به معنای از دست دادن است. اگر بتواند دو هفته مهلت بگیرد و در این مدت شاهد تازه جمع کند، تعلیق ممکن می‌شود و دیگر نمی‌تواند به ناچاری برای توجیه تعهد بی‌شاهد تکیه کند.",
+    "explanation": "ناگزیربودن به ساختار گزینه بستگی دارد، نه به احساس فشار؛ امکان مهلت یا آزمایش، شرایط را عوض می‌کند.",
+    "conceptIds": ["logos.philosophy.jamesian-commitment-under-uncertainty"],
+    "sourceIds": ["logos.source.sep-james", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.jamesian-commitment-under-uncertainty-application",
+    "kind": "application",
+    "prompt": "برای یک تعهد خطیر با شواهد ناکافی، چه شرط بازنگری را در تصمیم خود می‌گذاری تا تعهد به تعصب تبدیل نشود؟",
+    "answer": "یک شاهد روشن و قابل مشاهده و یک بازهٔ زمانی مشخص می‌گذارم که اگر رخ دهد، تصمیم را بازبینی می‌کنم؛ مثلاً «اگر در سه ماه نخست فلان نشانه دیده نشد، مسیر را عوض می‌کنم». همچنین جملهٔ تعهد را به عمل محدود می‌کنم، نه به ادعای صدق مطلق.",
+    "explanation": "شرط بازنگری، تعهد را به تصمیم قابل اصلاح تبدیل می‌کند و آن را از باور جزمی جدا می‌سازد.",
+    "conceptIds": ["logos.philosophy.jamesian-commitment-under-uncertainty"],
+    "sourceIds": ["logos.source.sep-james", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  }
+]

@@ -11,7 +11,8 @@ export const PUBLISH_KEYS = [
   'paths',
   'evidence',
   'playbooks',
-  'challenges'
+  'challenges',
+  'dossiers'
 ] as const;
 
 export type PublishKey = (typeof PUBLISH_KEYS)[number];
@@ -22,7 +23,7 @@ export type StatusEntry = { status: string } | { data: { status: string } };
 export interface PublishConfig {
   features: Pick<
     AcademyDefinition['features'],
-    'evidence' | 'playbook' | 'comparisons' | 'scenarios' | 'challenges'
+    'evidence' | 'playbook' | 'comparisons' | 'scenarios' | 'challenges' | 'dossiers'
   >;
 }
 
@@ -43,7 +44,8 @@ const FEATURE_FOR: Partial<Record<PublishKey, keyof PublishConfig['features']>> 
   comparisons: 'comparisons',
   evidence: 'evidence',
   playbooks: 'playbook',
-  challenges: 'challenges'
+  challenges: 'challenges',
+  dossiers: 'dossiers'
 };
 
 const KIND_LABELS: Partial<Record<PublishKey, string>> = {
@@ -51,7 +53,8 @@ const KIND_LABELS: Partial<Record<PublishKey, string>> = {
   comparisons: 'مقایسه',
   evidence: 'منبع',
   playbooks: 'تاکتیک',
-  challenges: 'چالش'
+  challenges: 'چالش',
+  dossiers: 'پروندهٔ مناظره'
 };
 
 export function statusOf(entry: StatusEntry): string {

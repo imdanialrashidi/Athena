@@ -29,6 +29,7 @@ export default {
     comparisons: true,
     scenarios: true,
     challenges: true,
+    dossiers: true,
     journal: true,
     holdout: true
   },
@@ -40,6 +41,7 @@ export default {
     evidence: 'منابع و شواهد',
     playbook: 'کتابخانه تاکتیک',
     challenges: 'چالش‌های واقعی',
+    dossiers: 'پرونده‌های مناظره',
     mobile: {
       library: 'کتابخانه',
       review: 'مرور',

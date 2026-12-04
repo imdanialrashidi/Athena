@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.productivity-and-living-standards-definition",
+    "kind": "definition",
+    "prompt": "بهره‌وری کار چه نسبتی است و چرا با سطح زندگی یکی نیست؟",
+    "answer": "بهره‌وری کار خروجی اقتصادی تقسیم بر ساعت کار است، معمولاً تولید ناخالص داخلی تقسیم بر کل ساعت‌ها، با تعدیل تورم و هزینهٔ زندگی. سطح زندگی مجموعه‌ای گسترده‌تر است: دسترسی به کالا و خدمات، کیفیت آن‌ها، توزیع درآمد، وقت آزاد، بهداشت و آموزش. بهره‌وری فقط ظرفیت تولید به‌ازای ساعت را می‌سنجد و نمی‌گوید آن تولید چگونه تقسیم می‌شود یا چه بخشی به وقت آزاد و خدمات عمومی می‌رسد.",
+    "explanation": "یکی‌گرفتن این دو، متوسط تولید را با تجربهٔ خانوار معمولی اشتباه می‌گیرد.",
+    "conceptIds": ["logos.progress.productivity-and-living-standards"],
+    "sourceIds": [
+      "logos.source.owid-labor-productivity",
+      "logos.source.owid-what-is-economic-growth"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.productivity-and-living-standards-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو اقتصاد تولید سرانهٔ یکسان دارند اما ساعت کار یکی بیشتر است. چه چیزی متفاوت است و چه چیزی یکسان؟",
+    "answer": "تولید سرانه یکسان است، اما بهره‌وری و وقت آزاد متفاوت است. اقتصادی که با ساعت کار کمتر همان تولید را ساخته، بهره‌وری بالاتری دارد و ساکنانش وقت آزاد بیشتری دارند. اگر فقط تولید سرانه را ببینی، این تفاوت پنهان می‌ماند؛ اگر فقط بهره‌وری را ببینی، ممکن است توزیع درآمد را نادیده بگیری.",
+    "explanation": "تولید سرانه، بهره‌وری و ساعت کار سه عدد متفاوت‌اند و از یک نسبت واحد به دست نمی‌آیند.",
+    "conceptIds": ["logos.progress.productivity-and-living-standards"],
+    "sourceIds": ["logos.source.owid-labor-productivity", "logos.source.owid-working-hours"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.productivity-and-living-standards-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «بهره‌وری ۵ درصد رشد کرده، پس سطح زندگی همه بهتر شده است». چه پرسش‌هایی می‌پرسی؟",
+    "answer": "می‌پرسم رشد بهره‌وری با کدام صورت و مخرج محاسبه شده؛ ساعت کار چه کرده؛ درآمد میانه چه کرده و شکاف توزیعی باز یا بسته شده؛ کار خانگی و بدون دستمزد در سنجه هست یا نه؛ تعدیل برابری قدرت خرید چگونه است؛ و چه بخشی از افزایش تولید به کالاهای عمومی رسیده. سپس می‌گویم رشد متوسط بهره‌وری، به‌تنهایی دربارهٔ تجربهٔ همهٔ خانوارها چیزی نمی‌گوید.",
+    "explanation": "بهره‌وری یک نسبت است؛ ترجمهٔ آن به سطح زندگی به توزیع، ساعت کار و ترکیب مصرف وابسته است.",
+    "conceptIds": ["logos.progress.productivity-and-living-standards"],
+    "sourceIds": [
+      "logos.source.owid-labor-productivity",
+      "logos.source.owid-what-is-economic-growth"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.total-emissions-per-capita-emissions-and-emissions-intensity-definition",
+    "kind": "definition",
+    "prompt": "سه سنجهٔ انتشار کل، سرانه و شدت هر کدام چه مخرجی دارند و به چه پرسشی پاسخ می‌دهند؟",
+    "answer": "انتشار کل مقدار مطلق سالانه است و به سهم کشور از انتشار جهانی پاسخ می‌دهد. انتشار سرانه کل تقسیم بر جمعیت است و به تجربهٔ فرد متوسط پاسخ می‌دهد. شدت، کل تقسیم بر تولید ناخالص داخلی است و به کربن‌بری اقتصاد به‌ازای هر واحد تولید پاسخ می‌دهد.",
+    "explanation": "یک داده می‌تواند سه سنجه بسازد، اما هر سنجه پرسش و مخرج خودش را دارد.",
+    "conceptIds": ["logos.progress.total-emissions-per-capita-emissions-and-emissions-intensity"],
+    "sourceIds": ["logos.source.owid-co2-emissions", "logos.source.owid-co2-intensity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.total-emissions-per-capita-emissions-and-emissions-intensity-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو کشور سرانهٔ انتشار یکسان دارند اما جمعیتشان متفاوت است. دربارهٔ مسئولیت اقلیمی، کدام جمله درست است و کدام ناقص؟",
+    "answer": "جملهٔ «سرانهٔ این دو یکی است» درست است، اما جملهٔ «پس مسئولیتشان یکی است» ناقص است، چون انتشار کل و سهم تاریخی می‌توانند بسیار متفاوت باشند. کشور پرجمعیت‌تر با همان سرانه، انتشار کل بیشتری دارد. برای حکم مسئولیت باید گفت کدام سنجه و کدام بازهٔ زمانی مد نظر است: کل، سرانه یا تجمعی.",
+    "explanation": "سرانه و کل دو پرسش متفاوت‌اند؛ یکی دربارهٔ فرد متوسط و دیگری دربارهٔ سهم مطلق است.",
+    "conceptIds": ["logos.progress.total-emissions-per-capita-emissions-and-emissions-intensity"],
+    "sourceIds": ["logos.source.owid-co2-emissions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.total-emissions-per-capita-emissions-and-emissions-intensity-application",
+    "kind": "application",
+    "prompt": "کشوری فرضی ۵۰ میلیون نفر، ۲۰۰ میلیون تن انتشار و ۵۰۰ میلیارد دلار تولید دارد. سرانه و شدت را حساب کن و بگو برای پرسش «اقتصادش چقدر کربن‌بر است؟» کدام را می‌دهی.",
+    "answer": "سرانه: ۲۰۰ میلیون تن ÷ ۵۰ میلیون نفر = ۴ تن بر نفر. شدت: ۲۰۰ میلیون تن برابر ۲۰۰ میلیارد کیلوگرم است؛ ۲۰۰ میلیارد ÷ ۵۰۰ میلیارد دلار = ۰٫۴ کیلوگرم بر دلار. برای پرسش کربن‌بری اقتصاد، شدت را می‌دهم، چون مخرج آن تولید است؛ برای پرسش تجربهٔ فرد متوسط، سرانه. باید بگویم انتشار تولیدی است یا مصرفی و فقط دی‌اکسید کربن است یا همهٔ گازها.",
+    "explanation": "انتخاب سنجه به پرسش وابسته است؛ شدت برای کارایی اقتصاد و سرانه برای تجربهٔ فرد مناسب‌تر است.",
+    "conceptIds": ["logos.progress.total-emissions-per-capita-emissions-and-emissions-intensity"],
+    "sourceIds": ["logos.source.owid-co2-emissions", "logos.source.owid-co2-intensity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relative-and-absolute-emissions-decoupling-definition",
+    "kind": "definition",
+    "prompt": "جدایی نسبی و جدایی مطلق چه تفاوتی دارند و چه شرطی جدایی نسبی را به مطلق تبدیل می‌کند؟",
+    "answer": "در جدایی نسبی، شدت انتشار (انتشار به‌ازای تولید) کاهش می‌یابد اما انتشار کل بالا می‌رود. در جدایی مطلق، انتشار کل کاهش می‌یابد در حالی که تولید رشد می‌کند. شرط تبدیل، این است که شدت سریع‌تر از رشد تولید پایین بیاید؛ با رشد ۳ درصدی تولید، کاهش شدت باید بیش از حدود ۲٫۹۱ درصد باشد تا انتشار کل بالا نرود.",
+    "explanation": "تفاوت این دو، تفاوت میان «کارآمدترشدن» و «کم‌ترشدن» است؛ اولی دومی را تضمین نمی‌کند.",
+    "conceptIds": ["logos.progress.relative-and-absolute-emissions-decoupling"],
+    "sourceIds": ["logos.source.owid-co2-gdp-decoupling", "logos.source.owid-co2-intensity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relative-and-absolute-emissions-decoupling-discrimination",
+    "kind": "discrimination",
+    "prompt": "در دو سال فرضی، تولید ۳ درصد رشد می‌کند. در سال اول شدت ۲ درصد و در سال دوم ۵ درصد کاهش می‌یابد. کدام سال جدایی مطلق است و چرا؟",
+    "answer": "سال اول جدایی نسبی است: ۱٫۰۳ × ۰٫۹۸ = ۱٫۰۰۹۴، پس انتشار کل حدود ۰٫۹۴ درصد بالا می‌رود. سال دوم جدایی مطلق است: ۱٫۰۳ × ۰٫۹۵ = ۰٫۹۷۸۵، پس انتشار کل حدود ۲٫۱۵ درصد پایین می‌آید. تنها تفاوت، سرعت کاهش شدت نسبت به رشد تولید است.",
+    "explanation": "با رشد تولید، کاهش شدت باید از آستانهٔ مشخصی سریع‌تر باشد تا انتشار کل کاهش یابد.",
+    "conceptIds": ["logos.progress.relative-and-absolute-emissions-decoupling"],
+    "sourceIds": ["logos.source.owid-co2-gdp-decoupling"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relative-and-absolute-emissions-decoupling-application",
+    "kind": "application",
+    "prompt": "خبری می‌گوید «کشور X رشد اقتصادی را از انتشار جدا کرد». چه پرسش‌هایی می‌پرسی تا بدانی این ادعا چه چیزی را ثابت می‌کند؟",
+    "answer": "می‌پرسم کدام سنجه کاهش یافته (شدت، سرانه یا کل)؛ بازه چند سال است؛ انتشار تولیدی است یا مصرفی؛ رشد تولید چقدر بوده؛ و سرعت کاهش با هدف اقلیمی چه نسبتی دارد. سپس می‌گویم جدایی نشان می‌دهد رشد و انتشار در آن دوره خلاف جهت حرکت کرده‌اند، اما دربارهٔ علت، پایداری بلندمدت یا کافی‌بودن سرعت چیزی ثابت نمی‌کند.",
+    "explanation": "واژهٔ «جدایی» می‌تواند به سه سنجهٔ متفاوت اشاره کند؛ بدون مشخص‌کردن آن، خبر قابل ارزیابی نیست.",
+    "conceptIds": ["logos.progress.relative-and-absolute-emissions-decoupling"],
+    "sourceIds": ["logos.source.owid-co2-gdp-decoupling", "logos.source.owid-co2-intensity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.energy-transition-and-electricity-mix-definition",
+    "kind": "definition",
+    "prompt": "ترکیب برق چه چیزی را می‌سنجد و چرا با ترکیب کل انرژی یکی نیست؟",
+    "answer": "ترکیب برق سهم منابع مختلف در تولید برق را می‌سنجد. برق فقط بخشی از مصرف نهایی انرژی است و گرمایش، حمل‌ونقل و صنعت می‌توانند سوخت فسیلی مستقیم بسوزانند. به همین دلیل سهم منابع کم‌کربن در برق معمولاً بیشتر از سهم آن‌ها در کل سبد انرژی است و دو عدد بدون مخرج مشترک قابل مقایسه نیستند.",
+    "explanation": "برق زیرمجموعهٔ انرژی است؛ موفقیت در برق فقط بخشی از گذار انرژی را می‌سازد.",
+    "conceptIds": ["logos.progress.energy-transition-and-electricity-mix"],
+    "sourceIds": ["logos.source.owid-electricity-mix", "logos.source.owid-energy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.energy-transition-and-electricity-mix-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو جمله را مقایسه کن: «برق کشور ما ۱۰۰ درصد تجدیدپذیر است» و «انرژی کشور ما ۱۰۰ درصد تجدیدپذیر است». چه تفاوتی دارند و کدام می‌تواند درست باشد بی‌آنکه دیگری درست باشد؟",
+    "answer": "جملهٔ اول دربارهٔ تولید برق است و می‌تواند درست باشد، حتی اگر گرمایش و حمل‌ونقل همچنان سوخت فسیلی بسوزانند. جملهٔ دوم دربارهٔ کل مصرف نهایی انرژی است و شرط بسیار قوی‌تری دارد. اولی می‌تواند درست باشد و دومی نادرست، چون برق فقط بخشی از انرژی است و سهم آن بسته به کشور متفاوت است.",
+    "explanation": "یک عدد درصدی بدون مخرج، جمله را ناقص می‌کند؛ «۱۰۰ درصد برق» با «۱۰۰ درصد انرژی» یکی نیست.",
+    "conceptIds": ["logos.progress.energy-transition-and-electricity-mix"],
+    "sourceIds": ["logos.source.owid-electricity-mix", "logos.source.owid-energy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.energy-transition-and-electricity-mix-application",
+    "kind": "application",
+    "prompt": "کشوری فرضی ۴۰ درصد برق تجدیدپذیر دارد و برق ۲۰ درصد مصرف نهایی انرژی است. سهم تجدیدپذیر در مصرف نهایی چقدر است و چه فرض‌هایی را باید بنویسی؟",
+    "answer": "اگر همهٔ تجدیدپذیرها در بخش برق باشند و گرمایش و حمل‌ونقل سهم تجدیدپذیر مستقیم نداشته باشند، سهم مصرف نهایی ۰٫۴۰ × ۰٫۲۰ = ۰٫۰۸، یعنی ۸ درصد است. باید بنویسم که برق وارداتی و تلفات شبکه لحاظ نشده، تجدیدپذیر مستقیم گرمایش صفر فرض شده، و سهم برق از مصرف نهایی بر پایهٔ همان سال است. اگر ۵ درصد گرمایش تجدیدپذیر مستقیم اضافه شود، جمع به ۱۳ درصد می‌رسد.",
+    "explanation": "تبدیل سهم برق به سهم انرژی، به فرض‌های مخرج و مرزهای سیستم وابسته است و باید صریح نوشته شود.",
+    "conceptIds": ["logos.progress.energy-transition-and-electricity-mix"],
+    "sourceIds": ["logos.source.owid-electricity-mix", "logos.source.owid-energy"],
+    "status": "draft"
+  }
+]

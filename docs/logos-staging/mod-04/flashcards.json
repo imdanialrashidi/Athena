@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.reference-class-forecasting-definition",
+    "kind": "definition",
+    "prompt": "پیش‌بینی با طبقهٔ مرجع چه تفاوتی با نمای درونی دارد و سه گام آن چیست؟",
+    "answer": "نمای درونی از جزئیات همین پروژه شروع می‌کند؛ نمای بیرونی از توزیع نتایج پروژه‌های مشابه. سه گام: انتخاب طبقهٔ مرجع قابل‌مقایسه، ساختن توزیع از دادهٔ تجربی، و جای‌گذاری پروژه در توزیع برای برآورد نتیجهٔ محتمل.",
+    "explanation": "هستهٔ روش، جای‌گزینی جزئیات پروژه با توزیع طبقهٔ مشابه است، نه پیش‌بینی بهتر جزئیات.",
+    "conceptIds": ["logos.models.reference-class-forecasting"],
+    "sourceIds": ["logos.source.flyvbjerg-reference-class-2006"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reference-class-forecasting-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو تیم طبقهٔ مرجع انتخاب می‌کنند: یکی همهٔ پروژه‌های سازمان و دیگری پروژه‌های مشابه از نظر اندازه و فناوری. کدام انتخاب بهتر است و چه خطری دارد؟",
+    "answer": "طبقهٔ دوم معمولاً بهتر است، چون قابل‌مقایسه‌تر است؛ اما اگر تعداد موارد کم باشد توزیع شکننده می‌شود. طبقهٔ اول ممکن است بیش از حد گسترده باشد و تفاوت‌های مهم را پنهان کند.",
+    "explanation": "انتخاب طبقه دو خطای متقابل دارد: گستردگی زیاد در برابر دادهٔ کم؛ باید هر دو را سنجید.",
+    "conceptIds": ["logos.models.reference-class-forecasting"],
+    "sourceIds": ["logos.source.flyvbjerg-reference-class-2006"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reference-class-forecasting-application",
+    "kind": "application",
+    "prompt": "برآورد درونی شش هفته است و طبقهٔ مرجع میانهٔ یازده هفته با هشتاد درصد میانی هشت تا هجده هفته دارد. چه می‌کنی؟",
+    "answer": "برآورد درونی را با توزیع مقایسه می‌کنم. اگر عامل متمایز مستندی ندارم، بازهٔ هشت تا هجده هفته را مبنای برنامه می‌گذارم و اختلاف را توضیح می‌دهم؛ اگر عامل متمایزی دارم، آن را مستند و طبقهٔ باریک‌تری انتخاب می‌کنم.",
+    "explanation": "برآورد درونی بدون شاهد ممیز بر توزیع طبقه ترجیح داده نمی‌شود.",
+    "conceptIds": ["logos.models.reference-class-forecasting"],
+    "sourceIds": ["logos.source.flyvbjerg-reference-class-2006"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.belief-updating-in-a-decision-journal-definition",
+    "kind": "definition",
+    "prompt": "یک ثبت تصمیم خوب چه چیزهایی را باید پیش از نتیجه ثبت کند؟",
+    "answer": "پرسش تصمیم، گزینه‌ها، اطلاعات موجود، پیش‌بینی احتمال، دلیل انتخاب، شاهدی که نظر را عوض می‌کند، و تاریخ بازبینی. ثبت باید پیش از دیدن نتیجه نوشته شود.",
+    "explanation": "ارزش ثبت به پیش‌بینی و دلیلِ قبل از نتیجه است؛ ثبت بعد از نتیجه در برابر سوگیری پس‌نگر محافظت نمی‌کند.",
+    "conceptIds": ["logos.models.belief-updating-in-a-decision-journal"],
+    "sourceIds": [
+      "logos.source.sep-bayes-theorem",
+      "logos.source.openstax-psychology-decision-biases"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.belief-updating-in-a-decision-journal-discrimination",
+    "kind": "discrimination",
+    "prompt": "به‌روزرسانی باور چه تفاوتی با توجیه تصمیم دارد؟",
+    "answer": "به‌روزرسانی، احتمال را با شاهد تازه و درست‌نمایی آن تغییر می‌دهد و می‌تواند به اقدام تازه برسد. توجیه فقط از تصمیم قبلی دفاع می‌کند، شاهد مخالف را وارد نمی‌کند و احتمال را ثابت نگه می‌دارد.",
+    "explanation": "معیار، ورود شاهد و امکان تغییر اقدام است، نه دفاع از انتخاب قبلی.",
+    "conceptIds": ["logos.models.belief-updating-in-a-decision-journal"],
+    "sourceIds": ["logos.source.sep-bayes-theorem"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.belief-updating-in-a-decision-journal-application",
+    "kind": "application",
+    "prompt": "پیش‌بینی شصت درصدی ثبت شده و خبر تأخیر تأمین‌کننده می‌رسد. ورودی تازه چه باید داشته باشد؟",
+    "answer": "شاهد تازه، دلیل تغییر احتمال بر پایهٔ درست‌نمایی، احتمال تازه، اقدام بعدی و تاریخ. ورودی قبلی پاک نمی‌شود و هر دو با تاریخ می‌مانند.",
+    "explanation": "ثبت پیوسته نشان می‌دهد باور چگونه و چرا تغییر کرد و از بازنویسی حافظه جلوگیری می‌کند.",
+    "conceptIds": ["logos.models.belief-updating-in-a-decision-journal"],
+    "sourceIds": [
+      "logos.source.sep-bayes-theorem",
+      "logos.source.openstax-psychology-decision-biases"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forecast-calibration-and-brier-score-definition",
+    "kind": "definition",
+    "prompt": "واسنجی و امتیاز بریر را در یک جمله از هم جدا کن.",
+    "answer": "واسنجی تطابق احتمال اعلام‌شده با فراوانی مشاهده‌شده است. امتیاز بریر میانگین مربع اختلاف پیش‌بینی و پیامد است؛ پایین‌بودن آن به‌تنهایی واسنجی خوب را ثابت نمی‌کند.",
+    "explanation": "یک عدد کلی و یک ویژگی سطح‌به‌سطح دو چیزند؛ برای داوری به هر دو نگاه کن.",
+    "conceptIds": ["logos.models.forecast-calibration-and-brier-score"],
+    "sourceIds": ["logos.source.hoessly-brier-2025"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forecast-calibration-and-brier-score-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو مجموعه پیش‌بینی امتیاز بریر برابر دارند؛ یکی واسنجی خوب و تفکیک کم، دیگری واسنجی بد و تفکیک زیاد. چه می‌گویی؟",
+    "answer": "امتیاز کلی یکی است اما کیفیت دو مجموعه متفاوت است. برای داوری باید پایایی یعنی واسنجی و تفکیک‌پذیری را جدا دید؛ امتیاز خام به‌تنهایی کافی نیست.",
+    "explanation": "تجزیهٔ امتیاز به پایایی، تفکیک‌پذیری و عدم‌قطعیت همین تفاوت پنهان را آشکار می‌کند.",
+    "conceptIds": ["logos.models.forecast-calibration-and-brier-score"],
+    "sourceIds": ["logos.source.siegert-brier-decomposition-2013"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forecast-calibration-and-brier-score-application",
+    "kind": "application",
+    "prompt": "پنج پیش‌بینی ۰٫۸۰ با چهار موفقیت و پنج پیش‌بینی ۰٫۲۰ با یک موفقیت داریم. امتیاز بریر را حساب کن.",
+    "answer": "۰٫۱۶. در گروه ۰٫۸۰ جمع خطای مربع ۰٫۸۰ و در گروه ۰٫۲۰ هم ۰٫۸۰ می‌شود؛ مجموع ۱٫۶۰ تقسیم بر ده برابر ۰٫۱۶.",
+    "explanation": "چون فراوانی مشاهده‌شده با احتمال اعلام‌شده برابر است، این مجموعه واسنجی کامل دارد.",
+    "conceptIds": ["logos.models.forecast-calibration-and-brier-score"],
+    "sourceIds": ["logos.source.hoessly-brier-2025"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stocks-and-flows-definition",
+    "kind": "definition",
+    "prompt": "انباره و جریان را با یک مثال و واحد جدا کن.",
+    "answer": "موجودی حساب در پایان ماه (تومان) انباره است؛ واریز ماهانه (تومان در ماه) جریان است. انباره در یک لحظه سنجیده می‌شود و جریان در یک دوره.",
+    "explanation": "تفاوت اصلی در واحد و مرجع زمانی است، نه در بزرگی عدد.",
+    "conceptIds": ["logos.models.stocks-and-flows"],
+    "sourceIds": ["logos.source.sna-2008"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stocks-and-flows-discrimination",
+    "kind": "discrimination",
+    "prompt": "کاهش کسری بودجه با کاهش بدهی چه تفاوتی دارد؟",
+    "answer": "کسری جریان است و بدهی انباره. کسری می‌تواند کم شود و بدهی همچنان بالا رود، چون انباره فقط وقتی کاهش می‌یابد که جریان خالص منفی و کافی باشد.",
+    "explanation": "یکی‌گرفتن این دو، خطای رایج گزارش‌های مالی است.",
+    "conceptIds": ["logos.models.stocks-and-flows"],
+    "sourceIds": ["logos.source.sna-2008"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stocks-and-flows-application",
+    "kind": "application",
+    "prompt": "تانک ۵۰۰ لیتر آب دارد؛ ورود ۳۰ و خروج ۲۰ لیتر بر دقیقه است. پس از ۱۰ دقیقه چه‌قدر آب دارد؟",
+    "answer": "۶۰۰ لیتر. جریان خالص ۱۰ لیتر بر دقیقه است و در ۱۰ دقیقه ۱۰۰ لیتر اضافه می‌شود.",
+    "explanation": "۵۰۰ + (۳۰ − ۲۰) × ۱۰ = ۶۰۰؛ واحد جریان و زمان باید هم‌خوان باشند.",
+    "conceptIds": ["logos.models.stocks-and-flows"],
+    "sourceIds": ["logos.source.sna-2008"],
+    "status": "draft"
+  }
+]

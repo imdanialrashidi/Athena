@@ -1,0 +1,126 @@
+[
+  {
+    "id": "logos.card.equivocation-definition",
+    "kind": "definition",
+    "prompt": "اشتراک لفظی چه زمانی مغالطه می‌سازد و چه چیزی آن را از ابهام معمولی جدا می‌کند؟",
+    "answer": "وقتی یک واژه در استدلال دو بار با دو معنا به کار رود و پیوند مقدمه‌ها به نتیجه به همین جابه‌جایی وابسته باشد. ابهام معمولی ویژگی زبان است و تا وقتی در ساختن استدلال استفاده نشود، مغالطه نیست.",
+    "explanation": "باید دو معنا و محل کاربردشان را نشان دهی؛ صرف چندمعنا بودن واژه کافی نیست.",
+    "conceptIds": ["logos.logic.equivocation"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.sep-ambiguity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.equivocation-discrimination",
+    "kind": "discrimination",
+    "prompt": "در استدلال «او حق دارد نظر خودش را بگوید؛ هر حرف حقی باید پذیرفته شود؛ پس نظر او را باید بپذیریم» کدام دو معنا از «حق» در کار است و چرا نتیجه نمی‌گیرد؟",
+    "answer": "«حق دارد» یعنی اجازه یا اختیار دارد؛ «حرف حق» یعنی سخن درست. اگر «حق» را به معنای اجازه بگیری، مقدمهٔ دوم نادرست است؛ اگر به معنای درست بگیری، مقدمهٔ اول همان نتیجه را فرض کرده است. هیچ خوانشی هر دو مقدمه را هم‌زمان حفظ نمی‌کند.",
+    "explanation": "این نمونهٔ کلاسیک نشان می‌دهد که تکرار واژه، پیوند منطقی نمی‌سازد؛ باید هر معنا را جداگانه در کل استدلال جایگزین کرد.",
+    "conceptIds": ["logos.logic.equivocation"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.sep-ambiguity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.equivocation-application",
+    "kind": "application",
+    "prompt": "در جلسه‌ای دو طرف بر سر «شفافیت» اختلاف دارند: یکی انتشار همهٔ صورت‌جلسه‌ها را می‌خواهد، دیگری توضیح تصمیم‌ها را. چه گام عملی برای تشخیص اشتراک لفظی برداری؟",
+    "answer": "دو تعریف را جدا بنویس، برای هر کدام یک مثال بزن، سپس هر تعریف را در استدلال طرفین جایگزین کن و ببین اختلاف بر سر معناست یا بر سر پیامدها. اگر معناها متفاوت‌اند، پیش از ادامه دربارهٔ تعریف توافق کن.",
+    "explanation": "این کار اختلاف لفظی را از اختلاف واقعی دربارهٔ دسترسی، مسئولیت و پیامدها جدا می‌کند.",
+    "conceptIds": ["logos.logic.equivocation"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.sep-ambiguity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.ad-hominem-fallacy-definition",
+    "kind": "definition",
+    "prompt": "مغالطهٔ حمله به شخص چه کاری می‌کند و سه صورت رایج آن کدام‌اند؟",
+    "answer": "ویژگی‌های گوینده یا موقعیت او را جای شاهد دربارهٔ ادعا می‌گذارد. سه صورت رایج: حملهٔ مستقیم به شخصیت، حملهٔ موقعیتی با اشاره به نفع یا وابستگی، و ریاکاری‌نمایی (tu quoque).",
+    "explanation": "هر اشاره‌ای به شخص مغالطه نیست؛ اگر ادعا دربارهٔ خود شخص یا اعتبار گزارش او باشد، بررسی شخصیت می‌تواند مرتبط باشد.",
+    "conceptIds": ["logos.logic.ad-hominem-fallacy"],
+    "sourceIds": [
+      "logos.source.sep-fallacies",
+      "logos.source.openstax-informal-fallacies",
+      "logos.source.van-cleave-fallacies-relevance"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.ad-hominem-fallacy-discrimination",
+    "kind": "discrimination",
+    "prompt": "در دادگاهی فرضی، وکیل می‌گوید شاهد از یک گروه زیست‌محیطی پول گرفته است. این حمله به شخص است یا بررسی مرتبط؟",
+    "answer": "می‌تواند بررسی مرتبط باشد، چون ادعای شاهد یک گزارش مشاهده‌ای است و انگیزهٔ او به اعتبار گزارش مربوط می‌شود. اما دریافت پول به‌تنهایی ثابت نمی‌کند شاهد دروغ گفته است؛ این نگرانی باید با شاهد دیگر بررسی شود.",
+    "explanation": "مرز، ارتباط ویژگی با ادعاست؛ در دادگاه اعتبار گواه موضوعیت دارد، در ارزیابی یک طرح عمومی معمولاً نه.",
+    "conceptIds": ["logos.logic.ad-hominem-fallacy"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.ad-hominem-fallacy-application",
+    "kind": "application",
+    "prompt": "همکاری می‌گوید «این طرح را رد کنیم، چون پیشنهاددهنده قبلاً اشتباه کرده است». چه پاسخ کوتاهی می‌دهی که بحث را به ادعا برگرداند و نگرانی مشروع را حفظ کند؟",
+    "answer": "«سابقهٔ او می‌تواند برای اعتماد به اجرا مهم باشد، اما نشان نمی‌دهد خودِ طرح بد است. بیا شاهدهای طرح را دربارهٔ هزینه و ایمنی بررسی کنیم و سابقه را جداگانه بسنجیم.»",
+    "explanation": "پاسخ، نگرانی را انکار نمی‌کند اما آن را جای ارزیابی ادعا نمی‌نشاند.",
+    "conceptIds": ["logos.logic.ad-hominem-fallacy"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallacious-appeal-to-authority-definition",
+    "kind": "definition",
+    "prompt": "توسل ناموجه به مرجع چه زمانی رخ می‌دهد و چه تفاوتی با تکیهٔ معقول بر تخصص دارد؟",
+    "answer": "وقتی گفتهٔ کسی به‌عنوان شاهد قطعی پذیرفته شود، در حالی که تخصص او به حوزهٔ ادعا مربوط نیست، یا میان متخصصان اختلاف جدی است و فقط یک طرف نمایندهٔ علم معرفی می‌شود. تکیهٔ معقول بر تخصص گریزناپذیر است و به حوزهٔ تخصص، شاهد و اجماع توجه می‌کند.",
+    "explanation": "توسل به مرجع فقط وقتی مغالطه است که تناسب تخصص و ادعا از دست برود یا استناد به حکم قطعی تبدیل شود.",
+    "conceptIds": ["logos.logic.fallacious-appeal-to-authority"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallacious-appeal-to-authority-discrimination",
+    "kind": "discrimination",
+    "prompt": "پزشکی دربارهٔ ایمنی یک واکسن و همان پزشک دربارهٔ سیاست اقتصادی حرف می‌زند. کدام استناد به تخصص مربوط است و چرا؟",
+    "answer": "ادعای ایمنی واکسن در حوزهٔ تخصص پزشکی است و استناد به آن می‌تواند مربوط باشد. ادعای سیاست اقتصادی در حوزهٔ تخصص او نیست؛ حتی اگر پزشک خوبی باشد، شهرت یا مدرک پزشکی به آن ادعا اعتبار تخصصی نمی‌دهد.",
+    "explanation": "تناسب حوزه مهم است، نه عنوان کلی یا شهرت؛ در هر دو مورد هم باید شاهد و اجماع را جداگانه سنجید.",
+    "conceptIds": ["logos.logic.fallacious-appeal-to-authority"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallacious-appeal-to-authority-application",
+    "kind": "application",
+    "prompt": "در جلسهٔ شهری، یک بازیگر مشهور و یک مهندس سازه دربارهٔ ایمنی یک پل نظر می‌دهند. چه سه پرسشی برای ارزیابی استنادها می‌پرسی؟",
+    "answer": "حوزه: هر کدام در چه زمینه‌ای تخصص دارند و ادعا در چه زمینه‌ای است؟ شاهد: محاسبات یا دادهٔ هر کدام چیست؟ اجماع: مهندسان دیگر چه می‌گویند؟",
+    "explanation": "بازیگر برای ادعای ایمنی فاقد تخصص مرتبط است؛ مهندس مرتبط است اما گفته‌اش هم باید قابل بررسی و مقایسه باشد.",
+    "conceptIds": ["logos.logic.fallacious-appeal-to-authority"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.appeal-to-ignorance-definition",
+    "kind": "definition",
+    "prompt": "توسل به نادانی چه نتیجه‌ای از نبودِ شاهد می‌گیرد و چه چیزی را نادیده می‌گذارد؟",
+    "answer": "از نبودِ شاهد، نتیجهٔ قطعی دربارهٔ وجود یا درستی می‌گیرد. قدرت کشف و پوشش جست‌وجو را نادیده می‌گذارد و «ندانستن» را به «دانستن که نیست» تبدیل می‌کند.",
+    "explanation": "نبودِ شاهد وقتی می‌تواند شاهدی بر نبود باشد که آزمون قدرت کشف کافی داشته باشد؛ حتی آن هم نتیجه‌ای مشروط است.",
+    "conceptIds": ["logos.logic.appeal-to-ignorance"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.appeal-to-ignorance-discrimination",
+    "kind": "discrimination",
+    "prompt": "در جست‌وجوی یک بسته، نگهبان فقط راهرو را نگاه می‌کند و تیم کل انبار را می‌گردد. کدام نتیجه از نبودِ شاهد معقول‌تر است و چرا؟",
+    "answer": "نتیجهٔ تیم معقول‌تر است، چون پوشش و قدرت کشف بیشتری دارد؛ اما حتی آن هم اگر اتاق قفل یا مخفیگاه باشد قطعی نیست. نتیجهٔ نگهبان بیش از حد قطعی است، چون جست‌وجو فقط بخش کوچکی را پوشش داده است.",
+    "explanation": "تفاوت در پوشش و قدرت کشف آزمون است، نه در تعداد دفعات تکرار یک جملهٔ قطعی.",
+    "conceptIds": ["logos.logic.appeal-to-ignorance"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.appeal-to-ignorance-application",
+    "kind": "application",
+    "prompt": "شرکتی می‌گوید «هیچ مطالعه‌ای آسیب این ماده را نشان نداده، پس بی‌خطر است». چه پرسش‌هایی می‌پرسی و نتیجه را چطور بیان می‌کنی؟",
+    "answer": "می‌پرسم چه مطالعه‌هایی، با چه دوز و در چه گروهی، با چه قدرت کشفی انجام شده و آیا مطالعهٔ مستقل تکرار شده است. نتیجه را مشروط بیان می‌کنم: «با این شواهد، نشانه‌ای از آسیب پیدا نشده؛ این به معنای اثبات بی‌خطر بودن در همهٔ شرایط نیست.»",
+    "explanation": "این پاسخ، نبود شاهد را انکار نمی‌کند اما آن را به اثبات قطعی بی‌خطر بودن تبدیل نمی‌کند.",
+    "conceptIds": ["logos.logic.appeal-to-ignorance"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  }
+]

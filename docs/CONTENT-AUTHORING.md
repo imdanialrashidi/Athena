@@ -31,6 +31,7 @@ academies/<slug>/
     evidence/*.md
     playbooks/*.md
     challenges.json
+    dossiers.json
 ```
 
 Every entity belongs to exactly one academy. IDs are namespaced with the academy id. Slugs are stable, lowercase Latin, URL-safe, and are used in routes. Titles and display names may change without breaking progress because persistence uses IDs, not slugs.
@@ -290,6 +291,49 @@ Frontmatter: id, slug, title, summary, `useWhen[]`, `avoidWhen[]`, `relatedConce
 
 Challenges must be real actions, bounded in scope/time, with explicit success criteria and reflection prompts. No points, punishment, sharing, recording, or data intake about another person. The app stores only the local status/reflection.
 
+## Dossiers (`dossiers.json`)
+
+A dossier records one recurring disagreement without pretending that all sides have equal evidential weight. `question` is neutral; `definitions` fix the terms; `sharedPremises` state what does not need re-litigating; `positions` carry the strongest case for each side plus the direct replies; `distinctions` separates factual, value and forecast disputes; `evidenceIds` link published evidence entries; `cruxes` name what remains unresolved; `shortResponse` and `longResponse` answer in 30 seconds and 2 minutes; `discussionQuestions` keep 2–3 respectful prompts.
+
+```json
+{
+  "id": "logos.dossier.aid-obligations",
+  "slug": "aid-obligations",
+  "title": "مرزهای وظیفهٔ کمک به غریبه‌ها",
+  "question": "آیا توانگران وظیفهٔ اخلاقی دارند بخشی از درآمدشان را به کاهش فقر جهانی اختصاص دهند؟",
+  "summary": "خلاصه‌ای از اختلاف، ارزش‌های رقیب و چیزی که به شواهد وابسته است.",
+  "conceptIds": ["logos.ethics.duty-to-aid-strangers"],
+  "definitions": [{ "term": "وظیفهٔ مثبت", "definition": "وظیفه‌ای که مستلزم کمک به دیگری است." }],
+  "sharedPremises": ["کمک به غریبهٔ دور بی‌معنا نیست."],
+  "positions": [
+    {
+      "label": "وظیفهٔ مثبت قوی",
+      "strongestArgument": "فاصله و ملیت، وزن اخلاقی کمک را از بین نمی‌برند.",
+      "replies": ["منتقد می‌گوید این معیار بیش از حد سختگیرانه است."]
+    }
+  ],
+  "distinctions": {
+    "fact": ["اثربخشی مداخله‌ها متفاوت است."],
+    "value": ["آیا تعهدهای ویژه وزن مستقل دارند؟"],
+    "forecast": ["اثر کمک به ظرفیت نهادها وابسته است."]
+  },
+  "evidenceIds": ["logos.source.singer-famine-morality"],
+  "cruxes": ["حد فداکاری قابل مطالبه چیست؟"],
+  "shortResponse": "پاسخ کوتاه و بی‌طرفانه به اختلاف.",
+  "longResponse": "بازسازی مواضع، شواهد و نقاطی که تصمیم را معلق می‌کنند.",
+  "discussionQuestions": ["چه چیزی نظر تو را تغییر می‌دهد؟"],
+  "status": "published"
+}
+```
+
+Rules:
+
+- `id` is `logos.dossier.<slug>`; symbols are `logos.dossier.…`. Slugs are unique and URL-safe.
+- 2–3 positions, each with at least one reply; definitions must be non-empty and terms unique.
+- `conceptIds` and `evidenceIds` must reference published content. A published dossier may not point at drafts.
+- Separate fact, value and forecast claims. Do not manufacture balance: the strongest case can be stronger on one side, and the dossier must say so when evidence is unequal.
+- Every dossier needs at least two cruxes and 2–3 discussion questions. The public validator enforces a minimum of 30 published dossiers.
+
 ## Content inventory targets (v1 public academies)
 
 | Entity                    | Minimum per public academy |
@@ -304,6 +348,7 @@ Challenges must be real actions, bounded in scope/time, with explicit success cr
 | Comparisons               |                          2 |
 | Playbooks                 |                          4 |
 | Challenges                |                          3 |
+| Debate dossiers           |                         30 |
 | Holdout assessment items  |                          6 |
 
 The validator enforces these on `release: 'public'`. Distinct items only. All renderers and flashcard kinds must appear in the public bank.

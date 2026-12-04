@@ -16,13 +16,18 @@
       "logos.logic.deductive-validity",
       "logos.logic.counterexample",
       "logos.logic.soundness",
+      "logos.logic.inductive-generalization",
+      "logos.logic.best-explanation",
+      "logos.logic.analogical-argument",
+      "logos.logic.argument-vs-explanation",
+      "logos.logic.linked-convergent-premises",
       "logos.logic.burden",
       "logos.logic.straw-man",
       "logos.evidence.causation",
       "logos.dialogue.charity",
       "logos.economics.opportunity-cost"
     ],
-    "estimatedMinutes": 90,
+    "estimatedMinutes": 115,
     "status": "published"
   },
   {
@@ -61,6 +66,7 @@
     ],
     "conceptIds": [
       "logos.evidence.source-quality",
+      "logos.epistemology.knowledge-true-belief",
       "logos.evidence.primary-source-verification",
       "logos.evidence.statistics",
       "logos.evidence.rates-and-percentages",
@@ -79,7 +85,7 @@
     "prerequisitePathIds": [
       "logos.path.reasoning"
     ],
-    "estimatedMinutes": 90,
+    "estimatedMinutes": 98,
     "status": "published"
   },
   {
@@ -170,12 +176,13 @@
       "logos.philosophy.phronesis",
       "logos.philosophy.aristotelian-habituation",
       "logos.philosophy.aristotelian-mean",
-      "logos.philosophy.stoic-control"
+      "logos.philosophy.stoic-control",
+      "logos.philosophy.epicurean-tranquility"
     ],
     "prerequisitePathIds": [
       "logos.path.reasoning"
     ],
-    "estimatedMinutes": 105,
+    "estimatedMinutes": 113,
     "status": "published"
   },
   {
@@ -199,12 +206,13 @@
       "logos.politics.negative-liberty",
       "logos.politics.positive-liberty",
       "logos.politics.non-domination",
-      "logos.politics.harm-principle"
+      "logos.politics.harm-principle",
+      "logos.politics.rule-of-law"
     ],
     "prerequisitePathIds": [
       "logos.path.reasoning"
     ],
-    "estimatedMinutes": 70,
+    "estimatedMinutes": 75,
     "status": "published"
   },
   {
@@ -222,12 +230,84 @@
       "logos.religion.omnipotence-logical-possibility",
       "logos.religion.foreknowledge-free-will",
       "logos.religion.analogy-religious-language",
-      "logos.religion.methodological-metaphysical-naturalism"
+      "logos.religion.methodological-metaphysical-naturalism",
+      "logos.religion.faith-trust-belief",
+      "logos.religion.religious-evidentialism",
+      "logos.religion.reformed-epistemology",
+      "logos.religion.anselm-ontological-argument",
+      "logos.religion.existence-not-real-predicate",
+      "logos.religion.modal-ontological-argument"
     ],
     "prerequisitePathIds": [
       "logos.path.reasoning"
     ],
-    "estimatedMinutes": 45,
+    "estimatedMinutes": 83,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.progress-and-ai",
+    "slug": "progress-and-ai",
+    "title": "پیشرفت، هوش مصنوعی و تغییر جهانی",
+    "description": "ادعای پیشرفت را با شاخص و بازه بسنج، میان سطح و روند فرق بگذار و سپس ادعاهای توانمندی و پیش‌بینی هوش مصنوعی را به آزمون، عدم‌قطعیت و تصمیم برگردان.",
+    "objectives": [
+      "ادعای پیشرفت را با بُعد، شاخص، مقیاس و بازه بازسازی کنی",
+      "میان سطح، روند و اثر ترکیب جمعیتی در یک شاخص تمایز بگذاری",
+      "ادعای هوش مصنوعی عمومی و پیش‌بینی آینده را به شاهد و شرط شکست برگردانی"
+    ],
+    "conceptIds": [
+      "logos.progress.progress-measurement-and-indicator-choice",
+      "logos.progress.trend-level-and-baseline-selection",
+      "logos.progress.period-life-expectancy",
+      "logos.progress.human-development-index",
+      "logos.progress.global-aggregates-and-regional-gaps",
+      "logos.progress.poverty-headcount-and-purchasing-power-parity",
+      "logos.progress.development-reversals-and-recovery",
+      "logos.progress.relative-and-absolute-emissions-decoupling",
+      "logos.ai.benchmark-validity",
+      "logos.ai.artificial-general-intelligence-and-capability-criteria",
+      "logos.ai.resolvable-ai-forecast",
+      "logos.ai.task-based-occupational-exposure",
+      "logos.ai.risk-based-ai-governance"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.how-we-know"
+    ],
+    "estimatedMinutes": 125,
+    "status": "published"
+  },
+  {
+    "id": "logos.path.advanced-decision-debate",
+    "slug": "advanced-decision-debate",
+    "title": "تصمیم و مناظرهٔ پیشرفته",
+    "description": "یک اختلاف را به محل اصلی، قوی‌ترین اعتراض و پذیرش روشن برسان و در همان حال تصمیم را با عدم‌قطعیت، ارزش اطلاعات و برگشت‌پذیری بسنج.",
+    "objectives": [
+      "در یک مناظره، ادعا، محل اختلاف و قوی‌ترین اعتراض را روشن کنی",
+      "پاسخ شفاهی کوتاه بسازی که ادعا، دلیل، شاهد و قید داشته باشد",
+      "میان ارزش انتظار، مطلوبیت، ارزش اطلاعات و تصمیم تاب‌آور تمایز بگذاری و یک تصمیم را با آن بسنجی"
+    ],
+    "conceptIds": [
+      "logos.dialogue.standpoint-clarification",
+      "logos.dialogue.crux-of-disagreement",
+      "logos.dialogue.responding-to-the-strongest-objection",
+      "logos.dialogue.concession-in-argumentation",
+      "logos.dialogue.concise-oral-argument",
+      "logos.dialogue.argumentation-debrief",
+      "logos.models.decision-framing",
+      "logos.models.expected-value-decision-criterion",
+      "logos.models.expected-utility-and-risk-attitude",
+      "logos.models.decision-trees-and-rollback",
+      "logos.models.value-of-information",
+      "logos.models.sensitivity-analysis-and-switching-value",
+      "logos.models.reversibility-and-option-value",
+      "logos.models.robust-decision-making-under-deep-uncertainty",
+      "logos.models.scenario-planning"
+    ],
+    "prerequisitePathIds": [
+      "logos.path.reasoning",
+      "logos.path.dialogue",
+      "logos.path.economy-for-life"
+    ],
+    "estimatedMinutes": 155,
     "status": "published"
   }
 ]

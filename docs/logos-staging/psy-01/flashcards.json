@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.judgment-heuristic-definition",
+    "kind": "definition",
+    "prompt": "میان‌بُر ذهنی چیست و چه نسبتی با خطا دارد؟",
+    "answer": "قاعده‌ای سرانگشتی است که قضاوت پیچیده را با یک نشانهٔ ساده‌تر جایگزین می‌کند. میان‌بُر می‌تواند درست کار کند؛ خطا وقتی رخ می‌دهد که نشانه در آن محیط معتبر نباشد. میان‌بُر با سوگیری یکی نیست.",
+    "explanation": "فرایند ساده‌سازی را از الگوی نظام‌مند خطا جدا کن؛ یک میان‌بُر در بسیاری از موقعیت‌ها کارآمد است.",
+    "conceptIds": ["logos.psychology.judgment-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judgment-heuristic-discrimination",
+    "kind": "discrimination",
+    "prompt": "جملهٔ «هر کسی از میان‌بُر استفاده می‌کند، پس برآوردش نادرست است» چه خطایی دارد؟",
+    "answer": "فرایند را با نتیجه یکی گرفته است. استفاده از میان‌بُر فقط نشان می‌دهد ذهن محاسبه را ساده کرده؛ درستی برآورد به معتبر بودن نشانه در آن محیط بستگی دارد.",
+    "explanation": "نقد درست به نشانه و شرایط کاربرد آن می‌پردازد، نه به صرف وجود میان‌بُر.",
+    "conceptIds": ["logos.psychology.judgment-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judgment-heuristic-application",
+    "kind": "application",
+    "prompt": "مدیری زمان پروندهٔ جدید را از مدت آخرین پرونده برآورد می‌کند. چه پرسشی این میان‌بُر را قابل‌آزمون می‌کند؟",
+    "answer": "بپرس آخرین پرونده چقدر نمایندهٔ توزیع زمان همهٔ پرونده‌هاست، گروه مرجع چیست و سوابق چه توزیعی نشان می‌دهند. پرسش «آیا حسم درست است؟» همان میان‌بُر را تکرار می‌کند.",
+    "explanation": "نمونهٔ در دسترس باید با دادهٔ مستقل و گروه مرجع سنجیده شود، نه با اطمینان شخصی.",
+    "conceptIds": ["logos.psychology.judgment-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.availability-heuristic-definition",
+    "kind": "definition",
+    "prompt": "دسترس‌پذیری چه معیاری را جای فراوانی واقعی می‌گذارد؟",
+    "answer": "آسانیِ به‌یادآوردن نمونه‌ها را جای شمارش واقعی می‌گذارد. تازگی، هیجان، تکرار رسانه‌ای و تجربهٔ شخصی این آسانی را بالا می‌برند، بدون آنکه فراوانی واقعی تغییر کند.",
+    "explanation": "معیار ذهنی، سهولت یادآوری است؛ همین می‌تواند با نرخ واقعی فاصله بگیرد.",
+    "conceptIds": ["logos.psychology.availability-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.availability-heuristic-discrimination",
+    "kind": "discrimination",
+    "prompt": "در تیمی با ۲۰ پروژه و ۴ شکست، چرا مدیر ممکن است نرخ شکست را بیش از ۲۰ درصد ببیند؟",
+    "answer": "چون ۴ شکست در جلسه‌ها بارها مرور می‌شوند و ۱۶ موفقیت فراموش می‌شوند. نرخ واقعی ۴ از ۲۰، یعنی ۲۰ درصد است؛ برآورد از آسانی یادآوری، نه از شمارش، بالا می‌رود.",
+    "explanation": "نمونهٔ برجسته جای گروه مرجع را گرفته است؛ شمارش سوابق تصویر دیگری می‌دهد.",
+    "conceptIds": ["logos.psychology.availability-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.availability-heuristic-application",
+    "kind": "application",
+    "prompt": "برای برآورد احتمال یک حادثهٔ نادر، چند گزارش خبری دیده‌ای. چه دو کاری کمک می‌کند آسانی یادآوری را از فراوانی جدا کنی؟",
+    "answer": "شمارنده و مخرج را از سوابق مستقل بگیر و بپرس رسانه چه رویدادهایی را انتخاب می‌کند. گروه مرجع و نرخ پایه را مشخص کن؛ گزارش خبری را کنار داده بگذار، نه جای آن.",
+    "explanation": "پرسش «چند مورد از چند مورد؟» جای «چند گزارش دیده‌ام؟» را می‌گیرد.",
+    "conceptIds": ["logos.psychology.availability-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.representativeness-heuristic-definition",
+    "kind": "definition",
+    "prompt": "بازنمایندگی چه چیزی را جای احتمال می‌گذارد و چه اطلاعاتی را نادیده می‌گیرد؟",
+    "answer": "شباهت یک مورد به الگوی ذهنی یک طبقه را جای احتمال می‌گذارد. در این میان‌بُر، نرخ پایه، اندازهٔ نمونه، شانس و اطلاعات تشخیصی ممکن است نادیده گرفته شوند.",
+    "explanation": "شباهت به «معمولی بودن» پاسخ می‌دهد، نه به «چند مورد از این نوع در جهان وجود دارد».",
+    "conceptIds": ["logos.psychology.representativeness-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.representativeness-heuristic-discrimination",
+    "kind": "discrimination",
+    "prompt": "توصیف یک فرد شبیه کتابدار است. چرا این شباهت به‌تنهایی برای حدس شغل کافی نیست؟",
+    "answer": "چون نرخ پایهٔ کتابداران ممکن است پایین باشد و بسیاری از افراد دیگر هم همین توصیف را داشته باشند. باید پرسید توصیف در کدام فرضیه‌ها محتمل‌تر است و آیا ویژگی‌ها واقعاً تشخیصی‌اند.",
+    "explanation": "شباهت قوی نرخ پایهٔ پایین را جبران نمی‌کند؛ احتمال به توزیع موارد در گروه مرجع بستگی دارد.",
+    "conceptIds": ["logos.psychology.representativeness-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.representativeness-heuristic-application",
+    "kind": "application",
+    "prompt": "در انتخاب نامزدی که شبیه بهترین کارمند قبلی است، چه دو دادهٔ مستقل را بررسی می‌کنی؟",
+    "answer": "شاهد رفتاری و عملکردی مرتبط با خود نقش، و نرخ پایهٔ موفقیت در آن نقش همراه با اندازهٔ نمونه. شباهت را به‌عنوان فرضیه ببین و با معیارهای از پیش تعیین‌شده بسنج.",
+    "explanation": "شباهت می‌تواند سرنخ باشد، اما جای شاهد مربوط و نرخ پایه را نمی‌گیرد.",
+    "conceptIds": ["logos.psychology.representativeness-heuristic"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anchoring-definition",
+    "kind": "definition",
+    "prompt": "لنگرگیری چیست و چه تفاوتی با استفاده از یک عدد اطلاعاتی دارد؟",
+    "answer": "تکیه بر یک نقطهٔ شروع هنگام برآورد است، حتی اگر آن عدد نامربوط باشد؛ تعدیل از لنگر معمولاً کافی نیست. لنگر اطلاعاتی از منبع مرتبط می‌آید، اما لنگر تصادفی فقط ترتیب ارائه را وارد برآورد می‌کند.",
+    "explanation": "پرسش کلیدی منشأ عدد است: دادهٔ مرتبط یا نقطهٔ شروع بی‌ربط.",
+    "conceptIds": ["logos.psychology.anchoring"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anchoring-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو برآورد با دادهٔ یکسان، یکی از عدد ۱۰ و دیگری از ۹۰ شروع می‌کند. فاصلهٔ زیاد چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "نشان می‌دهد نقطهٔ شروع بر برآورد اثر گذاشته است. نشان نمی‌دهد کدام برآورد درست است یا داده‌ها متفاوت‌اند؛ برای داوری به شاهد مستقل نیاز است.",
+    "explanation": "اثر لنگر را می‌توان دید، اما جهت درست را از خود لنگر نمی‌توان خواند.",
+    "conceptIds": ["logos.psychology.anchoring"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anchoring-application",
+    "kind": "application",
+    "prompt": "در مذاکره، پیشنهاد اول طرف مقابل بسیار بالا است. چه دو کار برای کاهش اثر لنگر انجام می‌دهی؟",
+    "answer": "پیش از شنیدن پیشنهاد، ارزش و حد پذیرش خودت را با معیارهای مستقل بنویس، و برآورد را با چند مرجع مستقل بسنج. سپس پیشنهاد را به‌عنوان یک عدد بررسی کن، نه مبنای ارزش.",
+    "explanation": "ساختن دامنهٔ مستقل و جدا کردن ارزش از پیشنهاد اول، اثر لنگر را کم می‌کند.",
+    "conceptIds": ["logos.psychology.anchoring"],
+    "sourceIds": ["logos.source.tversky-kahneman-1974"],
+    "status": "draft"
+  }
+]

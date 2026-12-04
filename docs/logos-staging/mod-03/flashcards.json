@@ -1,0 +1,125 @@
+[
+  {
+    "id": "logos.card.bounded-rationality-and-satisficing-definition",
+    "kind": "definition",
+    "prompt": "عقلانیت محدود چه محدودیت‌هایی را شامل می‌شود و انتخاب رضایت‌بخش چگونه جست‌وجو را پایان می‌دهد؟",
+    "answer": "سه محدودیت: ندانستن همهٔ بدیل‌ها، عدم‌قطعیت دربارهٔ رویدادهای بیرونی، و ناتوانی در محاسبهٔ پیامدها. انتخاب رضایت‌بخش سطح پذیرش تعیین می‌کند و با یافتن نخستین گزینه‌ای که به آن سطح برسد، جست‌وجو را پایان می‌دهد.",
+    "explanation": "قاعدهٔ توقف به سطح پذیرش و هزینهٔ جست‌وجو وابسته است؛ بهینه‌سازی مطلق در این وضع ممکن یا مقرون‌به‌صرفه نیست.",
+    "conceptIds": ["logos.models.bounded-rationality-and-satisficing"],
+    "sourceIds": ["logos.source.simon-lecture-1978"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bounded-rationality-and-satisficing-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی نخستین خانه‌ای را که می‌بیند اجاره می‌کند و می‌گوید «به‌اندازهٔ کافی خوب بود». آیا این انتخاب رضایت‌بخش است؟",
+    "answer": "به‌تنهایی نه. انتخاب رضایت‌بخش جست‌وجو و سطح پذیرش از پیش تعیین‌شده می‌خواهد؛ اگر شرط‌ها پیشاپیش نوشته نشده و جست‌وجویی انجام نشده باشد، این انتخاب تصادفی است، نه رضایت‌بخش.",
+    "explanation": "سایمون جست‌وجو را پیش‌فرض می‌گیرد؛ بدون کف پذیرش روشن، «کافی» به هر گزینه‌ای که پیش بیاید فروکاسته می‌شود.",
+    "conceptIds": ["logos.models.bounded-rationality-and-satisficing"],
+    "sourceIds": ["logos.source.simon-lecture-1978"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bounded-rationality-and-satisficing-application",
+    "kind": "application",
+    "prompt": "برای خرید یک لپ‌تاپ، سه شرط کف پذیرش و یک قاعدهٔ پایان جست‌وجو بنویس و بگو چه چیزی کف را بالا می‌برد.",
+    "answer": "نمونه: شرط‌ها حافظهٔ کافی، وزن قابل حمل و قیمت زیر سقف؛ قاعده: بررسی حداکثر پنج مدل در یک هفته و انتخاب نخستین مدل واجد هر سه شرط. اگر مدل‌های واجد شرط فراوان شوند، کف می‌تواند بالا برود؛ اگر کمیاب شوند، ممکن است سقف زمان بالا برود یا یکی از شرط‌ها بازنگری شود.",
+    "explanation": "کف پذیرش باید پیشاپیش و قابل بررسی باشد؛ تغییر آن باید با شاهد و تجربه توجیه شود، نه با فشار لحظه‌ای.",
+    "conceptIds": ["logos.models.bounded-rationality-and-satisficing"],
+    "sourceIds": ["logos.source.simon-lecture-1978"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scenario-planning-definition",
+    "kind": "definition",
+    "prompt": "سناریو در برنامه‌ریزی سناریویی چه تفاوتی با پیش‌بینی دارد و چرا محورها باید مستقل باشند؟",
+    "answer": "سناریو آیندهٔ ممکن و سازگار است، نه پیش‌بینی آیندهٔ محتمل. محورها باید مستقل باشند تا ترکیب آن‌ها تنوع واقعی بسازد؛ اگر یک محور تکرار دیگری باشد، چهار سناریو در عمل دو سناریو هستند.",
+    "explanation": "هدف، آزمون تصمیم در دامنه‌ای از آینده‌هاست؛ تنوع سناریوها به استقلال عدم‌قطعیت‌ها بستگی دارد.",
+    "conceptIds": ["logos.models.scenario-planning"],
+    "sourceIds": ["logos.source.futures-toolkit-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scenario-planning-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو سناریو «خوش‌بینانه» و «بدبینانه» بر پایهٔ یک محور ساخته شده‌اند. آیا این برنامه‌ریزی سناریویی کافی است؟",
+    "answer": "نه لزوماً؛ این دو معمولاً یک محور واحد را می‌چرخانند و تنوع واقعی نمی‌سازند. برنامه‌ریزی سناریویی معمولاً دو عدم‌قطعیت مهم و مستقل را ترکیب می‌کند تا آینده‌های متفاوت، نه دو درجه از یک محور، ساخته شود.",
+    "explanation": "بهترین و بدترین حالت یک محور، جای سناریوهای چندمحوری را نمی‌گیرد؛ تنوع باید ناشی از استقلال فرض‌ها باشد.",
+    "conceptIds": ["logos.models.scenario-planning"],
+    "sourceIds": ["logos.source.futures-toolkit-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scenario-planning-application",
+    "kind": "application",
+    "prompt": "برای تصمیم استخدام در یک تیم، دو محور عدم‌قطعیت مستقل پیشنهاد کن و بگو تصمیم را چگونه در چهار سناریو می‌آزمایی.",
+    "answer": "نمونه: محور اول تقاضای خدمات بالا یا پایین، محور دوم دسترسی به نیروی متخصص آسان یا سخت. چهار سناریو از ترکیب این دو ساخته می‌شود. تصمیم ثابت، مثلاً استخدام دو نفر امسال، در هر چهار سناریو بررسی می‌شود: کجا ظرفیت کافی است، کجا هزینهٔ بیکار ماندن نیرو بالا می‌رود و کجا کمبود مهارت مشکل می‌سازد.",
+    "explanation": "آزمون تصمیم ثابت در چند سناریو، بخش‌های پایدار و بخش‌های وابسته به یک آینده را آشکار می‌کند.",
+    "conceptIds": ["logos.models.scenario-planning"],
+    "sourceIds": ["logos.source.futures-toolkit-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.robust-decision-making-under-deep-uncertainty-definition",
+    "kind": "definition",
+    "prompt": "عدم‌قطعیت عمیق چه زمانی مطرح می‌شود و تصمیم تاب‌آور چه تفاوتی با بهینه‌سازی برای یک تخمین دارد؟",
+    "answer": "وقتی بر مدل‌های مفهومی، توزیع‌های احتمال یا ارزش‌گذاری پیامدها توافق نیست. تصمیم تاب‌آور به‌جای بهینه‌سازی برای یک بهترین تخمین، گزینه‌ها را در چند سناریو می‌آزماید و گزینه‌ای را می‌جوید که در دامنهٔ آینده‌ها پذیرفتنی بماند.",
+    "explanation": "در عدم‌قطعیت عمیق، احتمال دقیق قابل دفاع نیست؛ معیار پذیرفتنی‌بودن در چند آینده جای بهینگی در یک آینده را می‌گیرد.",
+    "conceptIds": ["logos.models.robust-decision-making-under-deep-uncertainty"],
+    "sourceIds": ["logos.source.frontiers-dmdu-2024", "logos.source.futures-toolkit-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.robust-decision-making-under-deep-uncertainty-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو گزینه داریم: یکی در سناریوی محتمل بهترین است اما در سناریوی بد فاجعه‌بار؛ دیگری در هیچ سناریو بهترین نیست اما در همه پذیرفتنی است. کدام تاب‌آورتر است و چرا؟",
+    "answer": "گزینهٔ دوم معمولاً تاب‌آورتر است، چون در هیچ آیندهٔ بدی به فاجعه نمی‌رسد. گزینهٔ اول ممکن است میانگین بهتری داشته باشد، اما پشیمانی و ریسک بدترین حالتش بزرگ است؛ انتخاب نهایی به معیار و ارزش‌ها بستگی دارد.",
+    "explanation": "تاب‌آوری دربارهٔ پذیرفتنی‌بودن در دامنهٔ آینده‌هاست، نه بهترین بودن در یک آینده؛ پشیمانی این تفاوت را آشکار می‌کند.",
+    "conceptIds": ["logos.models.robust-decision-making-under-deep-uncertainty"],
+    "sourceIds": ["logos.source.frontiers-dmdu-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.robust-decision-making-under-deep-uncertainty-application",
+    "kind": "application",
+    "prompt": "برای یک تصمیم فرضی، جدول گزینه در برابر سناریو بساز؛ پشیمانی هر خانه را چگونه حساب می‌کنی و «شرایط شکست» را کجا می‌نویسی؟",
+    "answer": "در هر سناریو، بهترین پیامد را پیدا کن و برای هر گزینه فاصلهٔ پیامدش از آن بهترین را به‌عنوان پشیمانی بنویس. شرایط شکست را در ستون هر گزینه بنویس: ترکیب فرض‌هایی که پیامد آن گزینه را غیرقابل قبول می‌کند. سپس گزینه‌ای را انتخاب کن که در بیشترین شمار سناریوها پذیرفتنی است، نه لزوماً بهترین در یک سناریو.",
+    "explanation": "جدول، بدترین حالت و پشیمانی را قابل مقایسه می‌کند؛ شرایط شکست، مرزهای پذیرفتنی‌بودن هر گزینه را نشان می‌دهد.",
+    "conceptIds": ["logos.models.robust-decision-making-under-deep-uncertainty"],
+    "sourceIds": ["logos.source.frontiers-dmdu-2024", "logos.source.futures-toolkit-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reversibility-and-option-value-definition",
+    "kind": "definition",
+    "prompt": "گزینهٔ واقعی چیست و ارزش گزینه از چه چیزی می‌آید؟",
+    "answer": "گزینهٔ واقعی حقِ تصمیم‌گیری بعدی است، نه الزام به آن؛ مانند آماده‌سازی سازه برای افزودن طبقه یا آزمایش کوچک قابل انصراف. ارزش آن از امکان تصمیم بهتر پس از رسیدن اطلاعات می‌آید، منهای هزینهٔ نگه‌داشتن گزینه و هزینهٔ تأخیر.",
+    "explanation": "انعطاف رایگان نیست؛ ارزش خالص گزینه باید هزینهٔ طراحی و هزینهٔ انتظار را هم حساب کند.",
+    "conceptIds": ["logos.models.reversibility-and-option-value"],
+    "sourceIds": [
+      "logos.source.de-neufville-real-options-2006",
+      "logos.source.frontiers-dmdu-2024"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reversibility-and-option-value-discrimination",
+    "kind": "discrimination",
+    "prompt": "«فعلاً صبر می‌کنیم تا ببینیم چه می‌شود» چه زمانی ارزش گزینه است و چه زمانی فقط تعویق؟",
+    "answer": "وقتی انتظار اطلاعات مفیدی می‌آورد که تصمیم را عوض می‌کند و هزینهٔ انتظار از فایدهٔ آن کمتر است، ارزش گزینه است. اگر اطلاعات تازه‌ای نمی‌رسد یا هزینهٔ تأخیر بزرگ است، تعویق است، نه ارزش گزینه.",
+    "explanation": "ارزش گزینه به یادگیری و توان تغییر تصمیم وابسته است؛ صبر بدون این دو فقط هزینهٔ فرصت است.",
+    "conceptIds": ["logos.models.reversibility-and-option-value"],
+    "sourceIds": ["logos.source.de-neufville-real-options-2006"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reversibility-and-option-value-application",
+    "kind": "application",
+    "prompt": "برای یک دورهٔ گران، نمونهٔ کوتاه قابل انصراف را با ثبت‌نام کامل مقایسه کن؛ چه هزینه‌هایی را در دو طرف حساب می‌کنی؟",
+    "answer": "در طرف نمونه: هزینهٔ نمونه، زمان انتظار و احتمال از دست دادن ظرفیت. در طرف ثبت‌نام کامل: هزینهٔ کامل و زیان احتمالی اگر دوره مناسب نباشد. نمونه وقتی ارزش دارد که اطلاعات واقعی بدهد و بازگشت‌پذیر باشد؛ ثبت‌نام کامل وقتی بهتر است که اطلاعات تازه ارزش کافی ندارد یا هزینهٔ انتظار بزرگ است.",
+    "explanation": "ارزش گزینه از تفاوت این دو ساختار می‌آید؛ باید هزینهٔ انعطاف و هزینهٔ تأخیر جدا حساب شوند.",
+    "conceptIds": ["logos.models.reversibility-and-option-value"],
+    "sourceIds": ["logos.source.de-neufville-real-options-2006"],
+    "status": "draft"
+  }
+]

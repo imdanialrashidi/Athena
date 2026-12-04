@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.hasty-generalization-definition",
+    "kind": "definition",
+    "prompt": "تعمیم شتاب‌زده چه چیزی است و چرا با هر تعمیمی یکی نیست؟",
+    "answer": "وقتی از نمونه‌ای که برای نتیجهٔ کلی کافی نیست، حکمی دربارهٔ دامنهٔ گسترده‌تری گرفته می‌شود. هر تعمیم استقرایی از موارد محدود شروع می‌کند؛ مسئله این است که آیا نمونه برای همان دامنه کافی و نماینده است.",
+    "explanation": "معیار، تناسب نمونه با دامنهٔ ادعاست، نه پرهیز کامل از تعمیم.",
+    "conceptIds": ["logos.logic.hasty-generalization"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hasty-generalization-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت تعمیم شتاب‌زده با تعمیم از نمونهٔ سوگیرانه چیست؟",
+    "answer": "در تعمیم شتاب‌زده، شاهد برای دامنهٔ نتیجه کافی نیست، معمولاً چون نمونه کوچک است. در نمونهٔ سوگیرانه، ممکن است نمونه بزرگ باشد اما فقط بخشی از جمعیت را پوشش دهد و نتیجه را به سمت خاصی ببرد. هر دو می‌توانند تعمیم را بی‌پشتوانه کنند.",
+    "explanation": "کوچکی نمونه و سوگیری انتخاب دو اشکال جدا هستند و راه‌حلشان هم متفاوت است.",
+    "conceptIds": ["logos.logic.hasty-generalization"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hasty-generalization-application",
+    "kind": "application",
+    "prompt": "مدیری از سه بازخورد منفی میان ۳۰۰ خرید نتیجه می‌گیرد «همهٔ مشتریان ناراضی‌اند». چه دو پرسشی این تعمیم را بررسی می‌کند؟",
+    "answer": "نخست بپرس این سه نفر چگونه انتخاب شده‌اند و چه گروه‌هایی در نمونه غایب‌اند. دوم بپرس ادعا دربارهٔ «همه» است یا «بیشتر»؛ اگر «همه» است، یک مشتری راضی ادعا را نقض می‌کند.",
+    "explanation": "پرسش از نمونه و دامنه، حکم کلی را به ادعایی قابل بررسی تبدیل می‌کند.",
+    "conceptIds": ["logos.logic.hasty-generalization"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.false-dilemma-definition",
+    "kind": "definition",
+    "prompt": "دوگانهٔ کاذب چه ساختاری دارد و مشکل اصلی آن کجاست؟",
+    "answer": "ساختار رایج آن «یا الف یا ب؛ الف نیست؛ پس ب» است. صورت استدلال می‌تواند معتبر باشد؛ مشکل در مقدمهٔ اول است که بدون توجیه ادعا می‌کند الف و ب همهٔ گزینه‌ها هستند.",
+    "explanation": "اعتبار صوری، درستی ادعای انحصار را تضمین نمی‌کند.",
+    "conceptIds": ["logos.logic.false-dilemma"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.false-dilemma-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه یک انتخاب واقعاً دوتایی را از دوگانهٔ کاذب جدا می‌کنی؟",
+    "answer": "ببین آیا گزینهٔ سوم شدنی وجود دارد که هدف را برآورده کند و حذفش توجیه داشته باشد. اگر محدودیت واقعی، مانند زمان، بودجه یا قانون، گزینه‌های دیگر را ناممکن کند، انتخاب ممکن است واقعاً دوتایی باشد؛ اگر نه، دوگانه توجیه نشده است.",
+    "explanation": "معیار، شدنی بودن و مربوط بودن گزینه‌های حذف‌شده است، نه تعداد گزینه‌ها.",
+    "conceptIds": ["logos.logic.false-dilemma"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.false-dilemma-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «یا همین شغل را تا آخر عمر بپذیر یا امروز استعفا بده». چه گزینهٔ سومی را می‌سنجی و با چه شرطی؟",
+    "answer": "می‌توانی مذاکره برای کاهش ساعت، انتقال به بخش دیگر یا ماندن موقت تا پیدا شدن جایگزین را بسنجی. شرط این است که گزینه از نظر کارفرما، حقوق و توان مالی شدنی باشد و فقط آرزو یا تعویق تصمیم نباشد.",
+    "explanation": "گزینهٔ سوم باید قابل اجرا و مربوط به هدف باشد، وگرنه فقط چارچوب دوگانه را پیچیده‌تر می‌کند.",
+    "conceptIds": ["logos.logic.false-dilemma"],
+    "sourceIds": ["logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.begging-the-question-definition",
+    "kind": "definition",
+    "prompt": "مصادره به مطلوب چه چیزی است و در ساده‌ترین صورت چگونه رخ می‌دهد؟",
+    "answer": "وقتی استدلال در یکی از مقدمه‌ها همان نتیجه‌ای را فرض می‌کند که می‌خواهد اثبات کند، یا فرضی را می‌پذیرد که اعتبارش به همان نتیجه وابسته است. ساده‌ترین صورت، تکرار نتیجه با واژه‌های دیگر است.",
+    "explanation": "مسئله، نبود پشتوانهٔ مستقل برای مقدمه است، نه صرف شباهت لفظی.",
+    "conceptIds": ["logos.logic.begging-the-question"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.begging-the-question-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا هر استدلال معتبری مصادره به مطلوب نیست؟",
+    "answer": "در استدلال معتبر، نتیجه از مقدمه‌ها به‌دست می‌آید؛ این طبیعی است. مصادره به مطلوب وقتی است که مقدمهٔ کلیدی خودش پشتوانهٔ مستقل نداشته باشد و فقط با همان نتیجه یا بازنویسی آن تأیید شود.",
+    "explanation": "اعتبار صوری و استقلال معرفتی مقدمه دو پرسش جدا هستند.",
+    "conceptIds": ["logos.logic.begging-the-question"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.begging-the-question-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید «به من اعتماد کنید، چون روش کارم دقیق است». چه زمانی این استدلال دوری است و چه زمانی نیست؟",
+    "answer": "اگر تنها شاهد دقت گزارش، ادعای خود گزارش باشد، دوری است. اگر بازرسی مستقل، سابقهٔ قابل بررسی یا نمونه‌ای بیرون از گزارش، دقت آن را تأیید کند، مقدمه پشتوانهٔ جداگانه دارد و استدلال دیگر مصادره به مطلوب نیست.",
+    "explanation": "منبع اعتماد به مقدمه، مرز میان دور و پشتوانهٔ مستقل را مشخص می‌کند.",
+    "conceptIds": ["logos.logic.begging-the-question"],
+    "sourceIds": ["logos.source.sep-fallacies", "logos.source.openstax-informal-fallacies"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modus-ponens-definition",
+    "kind": "definition",
+    "prompt": "وضع مقدم چه صورتی دارد و چرا معتبر است؟",
+    "answer": "صورت آن «اگر الف آنگاه ب؛ الف؛ پس ب» است. جملهٔ شرطی می‌گوید الف برای ب کافی است؛ مقدمهٔ دوم می‌گوید الف برقرار است؛ بنابراین ب باید برقرار باشد. اگر هر دو مقدمه درست باشند، نتیجه نمی‌تواند کاذب باشد.",
+    "explanation": "اعتبار صورت به معنای درستی مقدمه‌ها در جهان واقعی نیست.",
+    "conceptIds": ["logos.logic.modus-ponens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modus-ponens-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت وضع مقدم با اثبات تالی چیست؟",
+    "answer": "در وضع مقدم، مقدمهٔ دوم صدق مقدم را تأیید می‌کند و نتیجه صدق تالی است. در اثبات تالی، مقدمهٔ دوم صدق تالی را تأیید می‌کند و از آن صدق مقدم نتیجه گرفته می‌شود؛ این معتبر نیست، چون تالی می‌تواند دلیل دیگری داشته باشد.",
+    "explanation": "جای مقدم و تالی در مقدمهٔ دوم، دو صورت را از هم جدا می‌کند.",
+    "conceptIds": ["logos.logic.modus-ponens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modus-ponens-application",
+    "kind": "application",
+    "prompt": "قاعده این است: «اگر کلید تحویل داده شود، رسید صادر می‌شود.» کارمند می‌گوید کلید تحویل داده شد. چه نتیجه‌ای می‌گیری و چه چیزی را جداگانه بررسی می‌کنی؟",
+    "answer": "نتیجه می‌گیری رسید صادر می‌شود، چون صورت وضع مقدم است. جداگانه بررسی می‌کنی که آیا کلید واقعاً تحویل داده شده و آیا قاعده در این دفتر استثنا یا شرط دیگری دارد.",
+    "explanation": "اعتبار استنتاج، صدق مقدمه و دامنهٔ قاعده را تضمین نمی‌کند.",
+    "conceptIds": ["logos.logic.modus-ponens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  }
+]

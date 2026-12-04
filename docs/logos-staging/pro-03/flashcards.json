@@ -1,0 +1,130 @@
+[
+  {
+    "id": "logos.card.human-development-index-definition",
+    "kind": "definition",
+    "prompt": "شاخص توسعهٔ انسانی چه ابعادی را با چه نماگرهایی می‌سنجد و چرا از میانگین هندسی استفاده می‌کند؟",
+    "answer": "سه بُعد سلامت، دانش و سطح زندگی را با چهار نماگر می‌سنجد: امید زندگی در بدو تولد، میانگین سال‌های تحصیل، سال‌های تحصیل مورد انتظار و تولید ناخالص ملی سرانه بر پایهٔ برابری قدرت خرید. نماگرها نرمال می‌شوند و با میانگین هندسی ترکیب می‌شوند تا ضعف شدید یک بُعد با قوت بُعد دیگر جبران نشود.",
+    "explanation": "شاخص یک عدد خلاصه است؛ سه بُعد و چهار نماگر را نباید با هم اشتباه گرفت.",
+    "conceptIds": ["logos.progress.human-development-index"],
+    "sourceIds": ["logos.source.owid-human-development-index"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.human-development-index-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو کشور نمرهٔ `HDI` یکسانی دارند، اما یکی امید زندگی بالاتر و درآمد سرانهٔ پایین‌تری دارد. از این برابری نمره چه چیزی را می‌توان و چه چیزی را نمی‌توان نتیجه گرفت؟",
+    "answer": "می‌توان نتیجه گرفت نمرهٔ ترکیبی دو کشور در آن نسخه و سال نزدیک است؛ نمی‌توان نتیجه گرفت وضعیت سلامت، آموزش و درآمد دو کشور یکسان است. نمرهٔ یکسان می‌تواند از ترکیب‌های متفاوت ساخته شود. برای داوری دربارهٔ یک بُعد، باید نماگر همان بُعد را جدا مقایسه کرد.",
+    "explanation": "برابری یک عدد خلاصه، برابری مؤلفه‌ها یا توزیع را نشان نمی‌دهد.",
+    "conceptIds": ["logos.progress.human-development-index"],
+    "sourceIds": ["logos.source.owid-human-development-index"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.human-development-index-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید کشور الف در `HDI` دو رتبه بالاتر از کشور ب است. برای ارزیابی این ادعا چه چیزهایی را بررسی می‌کنی؟",
+    "answer": "نسخهٔ گزارش و سال داده را بررسی می‌کنم تا مطمئن شوم مقایسه در یک نسخه انجام شده است. سه بُعد و چهار نماگر را جدا می‌بینم تا بدانم اختلاف از کجا می‌آید. اگر پرسش دربارهٔ نابرابری است، سراغ `IHDI` می‌روم. رتبه را به‌تنهایی توصیف وضعیت کامل مردم نمی‌گیرم.",
+    "explanation": "رتبه بدون نسخه، سال، مؤلفه‌ها و توزیع، ادعای مبهمی است.",
+    "conceptIds": ["logos.progress.human-development-index"],
+    "sourceIds": ["logos.source.owid-human-development-index"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.school-participation-and-learning-outcomes-definition",
+    "kind": "definition",
+    "prompt": "نماگرهای مشارکت مدرسه چه چیزی را می‌سنجند و چه تفاوتی با نماگرهای یادگیری دارند؟",
+    "answer": "نماگرهای مشارکت، ثبت‌نام، حضور، اتمام دوره یا سال‌های تحصیل را می‌سنجند؛ یعنی رابطهٔ فرد با نظام آموزشی. نماگرهای یادگیری، مهارت واقعی فرد را می‌سنجند، مانند توانایی خواندن و فهم یک متن ساده در پایان یک پایه. حضور در مدرسه شرط دسترسی است، اما شاهد یادگیری نیست.",
+    "explanation": "یکی بودن مدرسه با یادگیری فرضی است، نه نتیجه‌ای که از داده برمی‌آید.",
+    "conceptIds": ["logos.progress.school-participation-and-learning-outcomes"],
+    "sourceIds": ["logos.source.owid-global-education"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.school-participation-and-learning-outcomes-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو کشور نرخ اتمام دورهٔ ابتدایی یکسانی دارند، اما سهم کودکانِ توانا به خواندن متن ساده در آن‌ها متفاوت است. این وضعیت چه چیزی را نشان می‌دهد و برای تفسیر آن چه چیزی را باید بررسی کرد؟",
+    "answer": "نشان می‌دهد اتمام دوره و یادگیری دو سنجهٔ متفاوت‌اند؛ نرخ اتمام یکسان، تسلط یکسان را تضمین نمی‌کند. برای تفسیر باید محتوای آزمون، پایه، آستانهٔ قبولی، نمونه‌گیری، زبان و سال اجرا را بررسی کرد و دید کودکان خارج از مدرسه در کدام سنجه دیده می‌شوند.",
+    "explanation": "تفاوت در یادگیری می‌تواند واقعی باشد یا از تفاوت آزمون و نمونه بیاید؛ هر دو باید بررسی شوند.",
+    "conceptIds": ["logos.progress.school-participation-and-learning-outcomes"],
+    "sourceIds": ["logos.source.owid-global-education"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.school-participation-and-learning-outcomes-application",
+    "kind": "application",
+    "prompt": "مدیری می‌گوید «نرخ ثبت‌نام ما بالا رفته، پس کیفیت آموزش بهتر شده است». چه پرسش‌هایی برای آزمودن این نتیجه‌گیری می‌پرسی؟",
+    "answer": "می‌پرسم کدام نماگر تغییر کرده و مخرج آن چیست؛ ثبت‌نام با حضور و اتمام دوره یکی نیست. می‌پرسم آیا سنجه‌ای از یادگیری وجود دارد، چه مهارتی را با چه آزمون و آستانه‌ای می‌سنجد، و نمونه‌اش چه کسانی را پوشش می‌دهد. اگر دادهٔ یادگیری نیست، نتیجه می‌گیرم ادعای کیفیت پشتیبانی ندارد.",
+    "explanation": "افزایش دسترسی می‌تواند با کیفیت پایین همراه باشد؛ برای کیفیت به سنجهٔ یادگیری نیاز است.",
+    "conceptIds": ["logos.progress.school-participation-and-learning-outcomes"],
+    "sourceIds": ["logos.source.owid-global-education"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hunger-food-insecurity-and-stunting-definition",
+    "kind": "definition",
+    "prompt": "شیوع کم‌تغذیه، ناامنی غذایی و کوتاه‌قدی هر کدام چه واحدی را با چه معیاری می‌سنجند؟",
+    "answer": "شیوع کم‌تغذیه سهم جمعیتی را می‌سنجد که انرژی دریافتی‌اش کمتر از نیاز برآوردشده است؛ معیارش کفایت کالری است. ناامنی غذایی سهم جمعیت با تجربهٔ دسترسی نامطمئن به غذای کافی و مغذی را در یک دورهٔ دوازده‌ماهه می‌سنجد. کوتاه‌قدی سهم کودکان زیر پنج سال با قد پایین نسبت به سن را می‌سنجد و نشانهٔ کم‌تغذیهٔ مزمن است.",
+    "explanation": "سه شاخص سه واحد تحلیل و سه معنا دارند؛ نمی‌توان آن‌ها را به‌جای هم گذاشت.",
+    "conceptIds": ["logos.progress.hunger-food-insecurity-and-stunting"],
+    "sourceIds": [
+      "logos.source.owid-hunger-undernourishment",
+      "logos.source.owid-food-insecurity",
+      "logos.source.who-malnutrition"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hunger-food-insecurity-and-stunting-discrimination",
+    "kind": "discrimination",
+    "prompt": "خانواری کالری کافی دریافت می‌کند اما در چند ماه سال از ترس تمام‌شدن غذا، وعده‌ها را کم می‌کند. کدام شاخص این وضعیت را بهتر نشان می‌دهد و کدام شاخص آن را نمی‌بیند؟",
+    "answer": "ناامنی غذایی، به‌ویژه سنجهٔ تجربه‌محور مانند `FIES`، این وضعیت را بهتر نشان می‌دهد، چون تجربهٔ دسترسی نامطمئن و کاهش وعده‌ها را می‌سنجد. شیوع کم‌تغذیه ممکن است آن را نبیند، چون معیارش کفایت میانگین کالری است و کیفیت و تجربهٔ ناامنی را در بر نمی‌گیرد.",
+    "explanation": "کفایت کالری و تجربهٔ ناامنی دو سنجهٔ متفاوت‌اند و می‌توانند هم‌زمان وضعیت‌های متفاوتی را نشان دهند.",
+    "conceptIds": ["logos.progress.hunger-food-insecurity-and-stunting"],
+    "sourceIds": ["logos.source.owid-hunger-undernourishment", "logos.source.owid-food-insecurity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hunger-food-insecurity-and-stunting-application",
+    "kind": "application",
+    "prompt": "برای پاسخ به این سه پرسش، کدام شاخص را انتخاب می‌کنی: «آیا انرژی کافی به جمعیت می‌رسد؟»، «آیا دسترسی به غذای مغذی مطمئن است؟»، «آیا کودکان از کم‌تغذیهٔ مزمن رنج می‌برند؟»",
+    "answer": "برای پرسش انرژی، شیوع کم‌تغذیه؛ برای پرسش دسترسی مطمئن و مغذی، ناامنی غذایی با سنجهٔ تجربه‌محور؛ و برای کم‌تغذیهٔ مزمن کودکان، کوتاه‌قدی زیر پنج سال. در هر مورد باید سال داده، گروه سنی، منبع و آستانه را جدا گزارش کرد.",
+    "explanation": "انتخاب شاخص باید از پرسش شروع شود، نه از عددی که در دسترس است.",
+    "conceptIds": ["logos.progress.hunger-food-insecurity-and-stunting"],
+    "sourceIds": [
+      "logos.source.owid-hunger-undernourishment",
+      "logos.source.owid-food-insecurity",
+      "logos.source.who-malnutrition"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.drinking-water-and-sanitation-service-ladders-definition",
+    "kind": "definition",
+    "prompt": "در پلکان آب آشامیدنی، «مدیریت‌شده به‌طور ایمن» چه شرط‌هایی دارد و با «خدمات پایه» چه تفاوتی دارد؟",
+    "answer": "مدیریت‌شده به‌طور ایمن یعنی آب از منبع بهبودیافته‌ای که در محل دسترسی دارد، در زمان نیاز در دسترس است و از آلودگی مدفوعی و شیمیایی اولویت‌دار پاک است. خدمات پایه یعنی منبع بهبودیافته با رفت‌وبرگشت حداکثر ۳۰ دقیقه، بدون شرط دسترسی در محل و کیفیت. پس پایه ردهٔ پایین‌تری است.",
+    "explanation": "«بهبودیافته» و «مدیریت‌شده به‌طور ایمن» یکی نیستند؛ سه شرط اضافی وجود دارد.",
+    "conceptIds": ["logos.progress.drinking-water-and-sanitation-service-ladders"],
+    "sourceIds": ["logos.source.jmp-drinking-water"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.drinking-water-and-sanitation-service-ladders-discrimination",
+    "kind": "discrimination",
+    "prompt": "خانوار الف لوله‌کشی در محل دارد اما آبش قطعی دارد و آلودگی مدفوعی نشان می‌دهد؛ خانوار ب چاه محافظت‌شدهٔ ۲۰ دقیقه‌ای با آب در دسترس دارد. این دو را در کدام رده‌های پلکان می‌گذاری؟",
+    "answer": "خانوار الف در ردهٔ «خدمات پایه» است، چون منبع بهبودیافته در محل دارد اما شرط دسترس‌پذیری در زمان نیاز و کیفیت را ندارد؛ لوله‌کشی در محل به‌تنهایی مدیریت ایمن نمی‌سازد. خانوار ب با منبع بهبودیافته و رفت‌وبرگشت ۲۰ دقیقه در ردهٔ «پایه» است، نه مدیریت ایمن، چون دسترسی در محل و کیفیت آب احراز نشده است.",
+    "explanation": "ردهٔ پلکان به مجموعهٔ شرط‌ها وابسته است، نه فقط به نوع منبع.",
+    "conceptIds": ["logos.progress.drinking-water-and-sanitation-service-ladders"],
+    "sourceIds": ["logos.source.jmp-drinking-water"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.drinking-water-and-sanitation-service-ladders-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید «دسترسی به آب سالم و بهداشت در کشور افزایش یافته است». چه پرسش‌هایی می‌پرسی تا بفهمی کدام سطح خدمت اندازه‌گیری شده است؟",
+    "answer": "می‌پرسم کدام ردهٔ پلکان گزارش شده: مدیریت ایمن، پایه، محدود یا پایین‌تر. در آب می‌پرسم دسترسی در محل، دسترس‌پذیری در زمان نیاز و کیفیت چگونه سنجیده شده‌اند. در بهداشت می‌پرسم تأسیسات خصوصی است یا مشترک و مدفوع چگونه دفع یا تصفیه می‌شود. سال داده و تعریف را هم با گزارش قبلی مقایسه می‌کنم.",
+    "explanation": "بدون رده، شرط‌ها و سال، «دسترسی» می‌تواند دو چیز کاملاً متفاوت باشد.",
+    "conceptIds": ["logos.progress.drinking-water-and-sanitation-service-ladders"],
+    "sourceIds": ["logos.source.jmp-drinking-water", "logos.source.jmp-sanitation"],
+    "status": "draft"
+  }
+]

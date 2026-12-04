@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.universal-and-existential-quantification-definition",
+    "kind": "definition",
+    "prompt": "سور کلی و سور وجودی چه الگویی برای نمادگذاری دارند و چرا یکی شرطی است و دیگری عطفی؟",
+    "answer": "سور کلی «هر F، G است» با `∀x(Fx → Gx)` و سور وجودی «برخی F، G هستند» با `∃x(Fx ∧ Gx)` نوشته می‌شود. سور کلی دربارهٔ همهٔ دامنه حرف می‌زند و F را به G پیوند می‌دهد، پس شرطی است؛ اگر عطفی بنویسی، ادعا می‌کنی همه‌چیز F است. سور وجودی به یک شاهد نیاز دارد که هر دو ویژگی را داشته باشد، پس عطفی است.",
+    "explanation": "این دو الگو، پرکاربردترین منبع خطا در نمادگذاری سورها را پوشش می‌دهند.",
+    "conceptIds": ["logos.logic.universal-and-existential-quantification"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.universal-and-existential-quantification-discrimination",
+    "kind": "discrimination",
+    "prompt": "«همهٔ کتاب‌های امانت‌شده مهر دارند»، «هیچ کتاب امانت‌شده‌ای دیرکرد ندارد» و «همهٔ کتاب‌ها امانت‌شده و مهر دارند» را با نماد از هم جدا کن.",
+    "answer": "اولی `∀x(Bx → Sx)` است: هر کتاب امانت‌شده مهر دارد. دومی `∀x(Bx → ¬Ox)` یا `¬∃x(Bx ∧ Ox)` است: هیچ کتاب امانت‌شده‌ای دیرکرد ندارد. سومی `∀x(Bx ∧ Sx)` است و می‌گوید همه‌چیز در دامنه کتاب امانت‌شده و مهر دارد؛ این از اولی قوی‌تر و متفاوت است.",
+    "explanation": "تفاوت اولی و سومی در جایگاه عطف و شرطی است؛ تفاوت اولی و دومی در نفی محمول دیرکرد است.",
+    "conceptIds": ["logos.logic.universal-and-existential-quantification"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.universal-and-existential-quantification-application",
+    "kind": "application",
+    "prompt": "در دامنهٔ چهار کتاب فرضی، حکم «همهٔ کتاب‌های امانت‌شده مهر دارند» را با یک مورد نقض باطل کن و حکم «برخی کتاب‌های امانت‌شده دیرکرد دارند» را با یک شاهد تأیید کن.",
+    "answer": "برای ابطال حکم کلی، یک کتاب امانت‌شدهٔ بی‌مهر در دامنه بگذار: `∃x(Bx ∧ ¬Sx)` شاهد نقض است. برای تأیید حکم وجودی، یک کتاب امانت‌شدهٔ دیرکرددار بگذار: `∃x(Bx ∧ Ox)` شاهد تأیید است. اگر هیچ کتاب امانت‌شده‌ای نباشد، حکم اول صادق و حکم دوم کاذب است؛ این صدق تهی است.",
+    "explanation": "ابطال کلی با یک مورد نقض و تأیید وجودی با یک شاهد مشخص انجام می‌شود.",
+    "conceptIds": ["logos.logic.universal-and-existential-quantification"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.quantifier-scope-definition",
+    "kind": "definition",
+    "prompt": "دامنهٔ سور چه چیزی را تعیین می‌کند و چرا ترتیب دو سور مهم است؟",
+    "answer": "دامنهٔ سور مشخص می‌کند یک سور کدام بخش صورت منطقی را می‌گیرد. ترتیب سورها مهم است چون `∀x∃y` می‌گوید برای هر مورد یک مورد وابسته هست، اما `∃y∀x` می‌گوید یک مورد ثابت برای همه هست. دومی اولی را نتیجه می‌دهد، ولی عکس آن معتبر نیست.",
+    "explanation": "پرانتزها در منطق، دامنه را دقیق می‌کنند؛ ابهام زبان طبیعی را باید با دو صورت صریح نشان داد.",
+    "conceptIds": ["logos.logic.quantifier-scope"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.quantifier-scope-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو خوانش «همه یک نفر را دوست دارند» را با سور بنویس و بگو کدام قوی‌تر است.",
+    "answer": "خوانش اول `∀x∃y L(x,y)` است: هر کس کسی را دوست دارد، و ممکن است افراد مختلف افراد مختلفی را دوست داشته باشند. خوانش دوم `∃y∀x L(x,y)` است: یک شخص ثابت هست که همه او را دوست دارند. خوانش دوم قوی‌تر است و اولی را نتیجه می‌دهد؛ عکس آن معتبر نیست.",
+    "explanation": "همین جملهٔ فارسی دو صورت منطقی دارد؛ ترتیب سور، تفاوت را می‌سازد.",
+    "conceptIds": ["logos.logic.quantifier-scope"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.quantifier-scope-application",
+    "kind": "application",
+    "prompt": "یک وضعیت سه‌نفره بساز که `∀x∃y L(x,y)` صادق و `∃y∀x L(x,y)` کاذب باشد.",
+    "answer": "آرش بهار را دوست دارد، بهار آرش را دوست دارد، سینا آرش را دوست دارد، و هیچ‌کس خودش را دوست ندارد. هر سه نفر کسی را دوست دارند، پس `∀x∃y L(x,y)` صادق است. اما هیچ‌کس نیست که هر سه دوستش داشته باشند: آرش خودش را دوست ندارد، بهار فقط آرش را دارد و سینا هیچ‌کس را ندارد؛ پس `∃y∀x L(x,y)` کاذب است.",
+    "explanation": "این وضعیت جهت استنتاج را نشان می‌دهد: صدق خوانش ضعیف، خوانش قوی را نتیجه نمی‌دهد.",
+    "conceptIds": ["logos.logic.quantifier-scope"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-equivalence-and-contraposition-definition",
+    "kind": "definition",
+    "prompt": "عکس نقیض شرطی `P → Q` چیست و چه نسبتی با خود شرطی دارد؟",
+    "answer": "عکس نقیض `¬Q → ¬P` است: مقدم و تالی جابه‌جا و هر دو نفی می‌شوند. این صورت با `P → Q` هم‌ارز است؛ در هر ارزش‌گذاری ارزش صدق یکسانی دارند. عکس ساده `Q → P` است و چنین هم‌ارزی‌ای ندارد.",
+    "explanation": "هم‌ارزی دربارهٔ همهٔ ارزش‌گذاری‌هاست، نه یک مورد مشترک.",
+    "conceptIds": ["logos.logic.logical-equivalence-and-contraposition"],
+    "sourceIds": ["logos.source.forallx-calgary-logic", "logos.source.sep-square"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-equivalence-and-contraposition-discrimination",
+    "kind": "discrimination",
+    "prompt": "برای «اگر باران ببارد، سنسور خیس می‌شود» عکس نقیض، عکس ساده و نقیض عکس را بنویس و بگو کدام هم‌ارز است.",
+    "answer": "عکس نقیض: «اگر سنسور خیس نباشد، باران نباریده است» (`¬W → ¬R`). عکس ساده: «اگر سنسور خیس شود، باران باریده است» (`W → R`). نقیض عکس: «چنین نیست که اگر سنسور خیس شود، باران باریده باشد» (`¬(W → R)`). فقط عکس نقیض با شرطی اصلی هم‌ارز است؛ عکس ساده می‌تواند با آب‌پاش نقض شود.",
+    "explanation": "جابه‌جایی بدون نفی، عکس ساده می‌سازد؛ نفی کل عکس، نقیض عکس است.",
+    "conceptIds": ["logos.logic.logical-equivalence-and-contraposition"],
+    "sourceIds": ["logos.source.forallx-calgary-logic", "logos.source.sep-square"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-equivalence-and-contraposition-application",
+    "kind": "application",
+    "prompt": "برای «هر کارمند این بخش قرارداد دارد» عکس نقیض و عکس ساده را بنویس و یک وضعیت نقض برای عکس ساده بده.",
+    "answer": "عکس نقیض: «هر کس قرارداد ندارد، کارمند این بخش نیست.» عکس ساده: «هر کس قرارداد دارد، کارمند این بخش است.» وضعیت نقض عکس ساده: یک پیمانکار از بخش دیگر قرارداد دارد، اما کارمند این بخش نیست. این وضعیت عکس نقیض را نقض نمی‌کند، چون عکس نقیض دربارهٔ کسانی است که قرارداد ندارند.",
+    "explanation": "عکس نقیض محدودیت را از سمت مقابل حفظ می‌کند؛ عکس ساده دامنه را گسترش می‌دهد.",
+    "conceptIds": ["logos.logic.logical-equivalence-and-contraposition"],
+    "sourceIds": ["logos.source.forallx-calgary-logic", "logos.source.sep-square"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proof-by-contradiction-definition",
+    "kind": "definition",
+    "prompt": "برهان خلف برای اثبات `φ` چه فرضی می‌کند و چه چیزی را نتیجه می‌گیرد؟",
+    "answer": "فرض می‌کند `¬φ` درست است، از این فرض و مقدمه‌های پذیرفته‌شده به تناقض `⊥` می‌رسد، سپس زیربرهان را می‌بندد و `φ` را نتیجه می‌گیرد. این کار در منطق کلاسیک معتبر است؛ در منطق شهودی فقط `¬¬φ` بهدست می‌آید.",
+    "explanation": "اعتبار برهان خلف به اصل کلاسیک دو ارزشی وابسته است.",
+    "conceptIds": ["logos.logic.proof-by-contradiction"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proof-by-contradiction-discrimination",
+    "kind": "discrimination",
+    "prompt": "فرق برهان خلف با معرفی نقیض چیست؟",
+    "answer": "در برهان خلف برای اثبات `φ`، فرض `¬φ` را می‌پذیری و به `⊥` می‌رسی. در معرفی نقیض برای اثبات `¬φ`، فرض `φ` را می‌پذیری و به `⊥` می‌رسی. در هر دو تناقض نقش دارد، اما فرض و نتیجه جابه‌جا شده‌اند؛ یکی حکم مثبت می‌سازد و دیگری حکم منفی.",
+    "explanation": "این تفاوت در منطق شهودی تعیین‌کننده می‌شود: معرفی نقیض پذیرفته است، برهان خلف نه.",
+    "conceptIds": ["logos.logic.proof-by-contradiction"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proof-by-contradiction-application",
+    "kind": "application",
+    "prompt": "یک برهان خلف کوتاه برای «رویداد در اتاق ب است» با مقدمه‌های `A ∨ B` و `¬A` بنویس.",
+    "answer": "فرض خلف: رویداد در ب نیست (`¬B`). از `A ∨ B` و `¬B` نتیجه می‌شود `A`. اما مقدمهٔ دوم `¬A` است؛ پس `A` و `¬A` با هم تناقض می‌سازند. فرض `¬B` ناسازگار است، پس رویداد در ب است (`B`). این برهان فقط با این دو مقدمه معتبر است.",
+    "explanation": "برهان خلف، نقیض نتیجه را موقتاً می‌پذیرد و با مقدمه‌ها به تناقض می‌رسد.",
+    "conceptIds": ["logos.logic.proof-by-contradiction"],
+    "sourceIds": ["logos.source.forallx-calgary-logic"],
+    "status": "draft"
+  }
+]

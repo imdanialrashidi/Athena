@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.reinforcing-and-balancing-feedback-loops-definition",
+    "kind": "definition",
+    "prompt": "حلقهٔ بازخورد تقویتی و تعدیلی چه تفاوتی در جهت تغییر دارند و چگونه جهت حلقه را از علامت پیوندها تشخیص می‌دهی؟",
+    "answer": "حلقهٔ تقویتی تغییر آغازین را در همان جهت بزرگ‌تر می‌کند؛ حلقهٔ تعدیلی در برابر تغییر می‌ایستد و آن را به سمت هدف یا حد می‌برد. اگر تعداد پیوندهای منفی در حلقه زوج باشد تقویتی و اگر فرد باشد تعدیلی است.",
+    "explanation": "جهت حلقه به خوب یا بد بودن آن مربوط نیست؛ یک حلقهٔ تقویتی می‌تواند رشد مطلوب یا مارپیچ زیان بسازد.",
+    "conceptIds": ["logos.models.reinforcing-and-balancing-feedback-loops"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reinforcing-and-balancing-feedback-loops-discrimination",
+    "kind": "discrimination",
+    "prompt": "در کتابخانهٔ ابزار فرضی، «وام بیشتر → اعضای بیشتر → ابزار بیشتر» با «وام بیشتر → تعمیر بیشتر → ابزار سالم کمتر» چه تفاوتی دارد؟",
+    "answer": "زنجیرهٔ اول تقویتی است، چون افزایش وام را به افزایش عضو و ابزار و سپس وام بیشتر وصل می‌کند. زنجیرهٔ دوم تعدیلی است، چون افزایش وام را به کاهش ابزار سالم و کاهش وام برمی‌گرداند. هر دو در یک سیستم وجود دارند و رفتار به قدرت نسبی آن‌ها بستگی دارد.",
+    "explanation": "یک سیستم می‌تواند هم‌زمان حلقهٔ رشد و حلقهٔ محدودکننده داشته باشد؛ دیدن فقط یکی، تصویر ناقص می‌دهد.",
+    "conceptIds": ["logos.models.reinforcing-and-balancing-feedback-loops"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reinforcing-and-balancing-feedback-loops-application",
+    "kind": "application",
+    "prompt": "برای یک اهدای ابزار به کتابخانهٔ فرضی، چگونه پیش‌بینی می‌کنی کدام حلقه ابتدا واکنش نشان می‌دهد و چه شاخصی این را می‌سنجد؟",
+    "answer": "ابتدا حلقهٔ تقویتی را می‌بینم که اهدا را به وام بیشتر و عضو بیشتر وصل می‌کند؛ سپس حلقهٔ تعدیلی تعمیر و فرسودگی. برای سنجش، شمار وام، زمان انتظار تعمیر و نرخ ازکارافتادگی را پیش و پس از اهدا در چند دوره اندازه می‌گیرم و می‌گویم کدام الگو با کدام حلقه سازگار است.",
+    "explanation": "نمودار حلقه فرضیه می‌سازد؛ برای داوری به شاخص رفتاری و مقایسهٔ دوره‌ها نیاز است.",
+    "conceptIds": ["logos.models.reinforcing-and-balancing-feedback-loops"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.feedback-delay-and-oscillation-definition",
+    "kind": "definition",
+    "prompt": "تأخیر اندازه‌گیری و تأخیر پاسخ چه تفاوتی دارند و چرا در حلقهٔ تعدیلی می‌توانند نوسان بسازند؟",
+    "answer": "تأخیر اندازه‌گیری یعنی اطلاعات وضعیت دیر می‌رسد؛ تأخیر پاسخ یعنی اثر اقدام دیر ظاهر می‌شود. وقتی اصلاح بر پایهٔ شکاف قدیمی انجام شود و اثرش هم دیر برسد، تصمیم‌گیرنده ممکن است بیش‌تصحیح کند و سیستم حول هدف بالا و پایین برود.",
+    "explanation": "نوسان از ترکیب تأخیر، اندازهٔ اصلاح و قدرت حلقه می‌آید؛ تأخیر به‌تنهایی علت قطعی نیست.",
+    "conceptIds": ["logos.models.feedback-delay-and-oscillation"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.feedback-delay-and-oscillation-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا افزودن ظرفیت بیشتر در اوج کمبود می‌تواند نوسان را شدیدتر کند، نه کمتر؟",
+    "answer": "چون تصمیم بر پایهٔ کمبود فعلی گرفته می‌شود اما اثر ظرفیت تازه با تأخیر می‌رسد. وقتی ظرفیت می‌رسد، کمبود ممکن است برطرف شده باشد و اکنون مازاد ایجاد شود؛ واکنش بعدی کاهش ظرفیت، دوباره کمبود می‌سازد.",
+    "explanation": "اصلاح بزرگ با اطلاعات کهنه، دامنهٔ نوسان را افزایش می‌دهد؛ راه جایگزین، اصلاح کوچک‌تر یا شاخص پیشرو است.",
+    "conceptIds": ["logos.models.feedback-delay-and-oscillation"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.feedback-delay-and-oscillation-application",
+    "kind": "application",
+    "prompt": "برای کتابخانهٔ فرضی که سفارش ابزارش با تأخیر می‌رسد، دو تنظیم جایگزین برای کاهش نوسان پیشنهاد کن و هزینهٔ هرکدام را بگو.",
+    "answer": "اول، تقسیم سفارش به مراحل کوچک‌تر تا اثر هر مرحله پیش از تصمیم بعدی دیده شود؛ هزینه‌اش از دست دادن تخفیف حجمی است. دوم، استفاده از شاخص پیشرو مانند زمان انتظار و روند تقاضا؛ هزینه‌اش وابستگی به پیش‌بینی است که ممکن است اشتباه شود.",
+    "explanation": "کاهش نوسان معمولاً با هزینهٔ کارایی، سرعت یا پیچیدگی اندازه‌گیری همراه است و باید مبادله را صریح کرد.",
+    "conceptIds": ["logos.models.feedback-delay-and-oscillation"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-effects-definition",
+    "kind": "definition",
+    "prompt": "پیامد مرتبهٔ دوم چه تفاوتی با اثر اولیه و با اثر بلندمدت دارد؟",
+    "answer": "اثر اولیه همان تغییر مستقیم مداخله است؛ پیامد مرتبهٔ دوم واکنش افراد یا بخش‌های دیگر به آن اثر اولیه است. با اثر بلندمدت یکی نیست، چون معیار ترتیب علّی است نه فقط گذشت زمان؛ یک واکنش می‌تواند سریع و مرتبهٔ دوم باشد.",
+    "explanation": "برای تشخیص، بپرس آیا این تغییر به اثر اولیه پاسخ می‌دهد یا ادامهٔ خودِ اثر اولیه است.",
+    "conceptIds": ["logos.models.second-order-effects"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-effects-discrimination",
+    "kind": "discrimination",
+    "prompt": "حذف جریمهٔ دیرکرد در کتابخانهٔ فرضی چه اثر اولیه‌ای دارد و کدام واکنش‌ها پیامد مرتبهٔ دوم‌اند؟",
+    "answer": "اثر اولیه حذف هزینهٔ مستقیم دیرکرد است. تعویق بازگرداندن ابزار، طولانی‌شدن صف انتظار، افزایش وقت کارکنان برای پیگیری و احساس بی‌عدالتی اعضای وقت‌شناس، واکنش‌های مرتبهٔ دوم‌اند، چون به تغییر قاعده پاسخ می‌دهند.",
+    "explanation": "اثر اولیه را مستقیماً هدف گرفته‌ای؛ پیامدهای مرتبهٔ دوم از تصمیم افراد دیگر در پاسخ به همان تغییر می‌آیند.",
+    "conceptIds": ["logos.models.second-order-effects"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-effects-application",
+    "kind": "application",
+    "prompt": "برای حذف جریمهٔ دیرکرد، یک پیامد مرتبهٔ دوم را به پیش‌بینی آزمون‌پذیر تبدیل کن و مشاهدهٔ ردکننده را بنویس.",
+    "answer": "پیش‌بینی: اگر جریمه حذف شود، میانگین روزهای امانت در سه ماه بعد افزایش می‌یابد. شاخص: میانگین روزهای امانت و زمان انتظار. مشاهدهٔ ردکننده: اگر میانگین روزهای امانت تغییر نکند اما زمان انتظار بالا برود، باید توضیح دیگری مانند کاهش موجودی یا تقاضای فصلی را بررسی کنم.",
+    "explanation": "پیامد مرتبهٔ دوم وقتی قابل بررسی است که شاخص، بازه و مشاهدهٔ ردکننده داشته باشد، نه فقط فهرست احتمال‌ها.",
+    "conceptIds": ["logos.models.second-order-effects"],
+    "sourceIds": ["logos.source.mit-system-dynamics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.metric-gaming-and-proxy-failure-definition",
+    "kind": "definition",
+    "prompt": "بهینه‌سازی سنجه و انحراف جانشین چیست و چه تفاوتی با بهبود واقعی دارد؟",
+    "answer": "بهینه‌سازی سنجه یعنی رفتار طوری عوض شود که عدد سنجه بهتر شود؛ انحراف جانشین یعنی سنجه از هدفی که قرار بود نمایندگی کند فاصله بگیرد. بهبود واقعی وقتی است که هم سنجه و هم هدف بهتر شود؛ اگر فقط عدد بهتر شود، باید ترکیب، تعریف و مشاهدهٔ مستقل را بررسی کرد.",
+    "explanation": "بهتر شدن عدد به‌تنهایی نشان نمی‌دهد هدف بهتر شده است؛ سنجه یک جانشین است، نه خود هدف.",
+    "conceptIds": ["logos.models.metric-gaming-and-proxy-failure"],
+    "sourceIds": ["logos.source.reynaert-sallee-2016-goodhart"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.metric-gaming-and-proxy-failure-discrimination",
+    "kind": "discrimination",
+    "prompt": "وقتی نرخ تکمیل دوره بالا می‌رود اما ارزیابی مستقل مهارت تغییری نمی‌کند، کدام توضیح‌ها را باید از هم جدا کنی؟",
+    "answer": "بهبود واقعی آموزش، تغییر ترکیب ثبت‌نام (جذب افراد با احتمال تکمیل بالا)، تمدید مهلت یا بازتعریف تکمیل، گزارش گزینشی، و تقلب. هر توضیح شاهد جداگانه می‌خواهد؛ شکاف به‌تنهایی هیچ‌کدام را اثبات نمی‌کند.",
+    "explanation": "شکاف میان گزارش و مشاهدهٔ مستقل نشانهٔ نیاز به بررسی است، نه مدرک تقلب.",
+    "conceptIds": ["logos.models.metric-gaming-and-proxy-failure"],
+    "sourceIds": ["logos.source.reynaert-sallee-2016-goodhart"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.metric-gaming-and-proxy-failure-application",
+    "kind": "application",
+    "prompt": "برای آموزشگاه فرضی، یک چرخهٔ بازنگری معیار پیشنهاد کن که شکاف گزارش و مهارت را ببیند.",
+    "answer": "عدد گزارش‌شده را با ارزیابی مستقل نمونه‌ای و ترکیب ثبت‌نام مقایسه می‌کنم؛ پاسخ‌های ممکن را فهرست و برای هرکدام شاهد ردکننده تعیین می‌کنم؛ سپس سنجه را با چند شاخص مکمل، ارزیابی دوره‌ای و ثبت موارد استثنا بازنگری می‌کنم.",
+    "explanation": "چرخهٔ بازنگری باید گزارش، مشاهدهٔ مستقل و ترکیب گروه را با هم ببیند و معیار را قابل اصلاح نگه دارد.",
+    "conceptIds": ["logos.models.metric-gaming-and-proxy-failure"],
+    "sourceIds": ["logos.source.reynaert-sallee-2016-goodhart"],
+    "status": "draft"
+  }
+]

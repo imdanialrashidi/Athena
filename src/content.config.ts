@@ -6,6 +6,7 @@ import {
   challengeSchema,
   comparisonContentSchema,
   conceptFrontmatterSchema,
+  dossierSchema,
   evidenceFrontmatterSchema,
   exerciseSchema,
   flashcardSchema,
@@ -58,6 +59,10 @@ for (const academy of allAcademies) {
   registeredCollections[key('challenges')] = defineCollection({
     loader: file(`${base}/challenges.json`),
     schema: challengeSchema
+  });
+  registeredCollections[key('dossiers')] = defineCollection({
+    loader: file(`${base}/dossiers.json`),
+    schema: dossierSchema
   });
   registeredCollections[key('concepts')] = defineCollection({
     loader: glob({ base: `${base}/concepts`, pattern: '**/*.md' }),

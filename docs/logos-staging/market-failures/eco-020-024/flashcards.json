@@ -1,0 +1,137 @@
+[
+  {
+    "id": "logos.card.pareto-efficiency-definition",
+    "conceptIds": ["logos.economics.pareto-efficiency"],
+    "kind": "definition",
+    "prompt": "تخصیص کارای پارتو چه ویژگی‌ای دارد؟",
+    "answer": "در میان گزینه‌های شدنی، تغییری نیست که وضع دست‌کم یک نفر را بهتر کند و وضع هیچ‌کس را بدتر نکند.",
+    "sourceIds": ["logos.source.core-pareto-efficiency"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pareto-efficiency-discrimination",
+    "conceptIds": ["logos.economics.pareto-efficiency"],
+    "kind": "discrimination",
+    "prompt": "اگر یکی از انتقال منتفع شود و دیگری زیان کند، آیا جمع منفعت بیشتر از زیان برای بهبود پارتویی کافی است؟",
+    "answer": "خیر. باید وضع فرد زیان‌دیده هم پس از تغییر بررسی شود. جبران فقط اگر واقعاً جزو تغییر شدنی باشد و زیان را برطرف کند، به حساب می‌آید.",
+    "sourceIds": ["logos.source.core-pareto-efficiency"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pareto-efficiency-application",
+    "conceptIds": ["logos.economics.pareto-efficiency"],
+    "kind": "application",
+    "prompt": "دو همکار داوطلبانه نوبت‌هایشان را عوض می‌کنند و هر دو خوشحال‌اند. پیش از حکم به بهبود پارتویی چه چیزی مانده؟",
+    "answer": "اثر بر دیگران را بررسی کن. اگر همکار سوم مجبور به ماندنِ اضافه شود یا پوشش مشتری آسیب ببیند، رضایت این دو نفر کافی نیست.",
+    "sourceIds": ["logos.source.core-pareto-efficiency"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-good-definition",
+    "conceptIds": ["logos.economics.public-good"],
+    "kind": "definition",
+    "prompt": "دو معیار کالای عمومی در معنای اقتصادی کدام‌اند؟",
+    "answer": "مصرفِ یک نفر باقی‌ماندهٔ دیگران را کم نمی‌کند و جلوگیری از دسترسی یا بهره‌مندیِ افراد دشوار یا ناممکن است.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-good-discrimination",
+    "conceptIds": ["logos.economics.public-good"],
+    "kind": "discrimination",
+    "prompt": "اگر ورود به یک سالن موسیقی رایگان ولی تحت کنترل گیت باشد، شرطِ غیرقابل‌محروم‌سازی برقرار است؟",
+    "answer": "از رایگان بودن نمی‌توان چنین نتیجه‌ای گرفت. گیت سازوکاری برای جلوگیری از ورود است. برای رقابت در مصرف نیز گنجایش سالن را جدا می‌سنجیم.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.public-good-application",
+    "conceptIds": ["logos.economics.public-good"],
+    "kind": "application",
+    "prompt": "پیام هشدار سیلاب برای همهٔ رادیوهای منطقه بدون رمز پخش می‌شود. از کدام دو جهت شبیه کالای عمومی است؟",
+    "answer": "دریافت پیام توسط یک نفر مقدار اطلاعاتِ در دسترس دیگری را کم نمی‌کند و در محدودهٔ دریافت، حذف جداگانهٔ افراد دشوار است.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.externality-definition",
+    "conceptIds": ["logos.economics.externality"],
+    "kind": "definition",
+    "prompt": "برای پیدا کردن پیامد بیرونی در یک خرید باید دنبال چه بگردیم؟",
+    "answer": "شخص ثالث و هزینه یا منفعتی را پیدا می‌کنیم که از فعالیت به او می‌رسد و در حساب طرف‌های معامله وارد نشده است.",
+    "sourceIds": ["logos.source.openstax-public-economics", "logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.externality-discrimination",
+    "conceptIds": ["logos.economics.externality"],
+    "kind": "discrimination",
+    "prompt": "اگر کارگاه بابت صدا غرامت بدهد اما صدا ثابت بماند، کدام جنبه تغییر کرده؟",
+    "answer": "تقسیم هزینه و انگیزهٔ کارگاه ممکن است عوض شود. در این فرض خودِ صدای واردشده به ساکنان کم نشده است.",
+    "sourceIds": ["logos.source.openstax-public-economics", "logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.externality-application",
+    "conceptIds": ["logos.economics.externality"],
+    "kind": "application",
+    "prompt": "در خیابانی پوشش گیاهیِ ساختمان در هوای گرم به توقفگاه همسایه سایه می‌دهد و از او پولی نمی‌گیرند. چرا ممکن است پیامد بیرونی باشد؟",
+    "answer": "صاحب توقفگاه طرف تصمیمِ ساخت پوشش نیست و از سایه سود می‌برد. اگر منفعتش در تصمیم ساخت وارد نشده، می‌تواند یک پیامد بیرونی مثبت باشد.",
+    "sourceIds": ["logos.source.openstax-public-economics", "logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.transaction-costs-definition",
+    "conceptIds": ["logos.economics.transaction-costs"],
+    "kind": "definition",
+    "prompt": "سه نمونهٔ هزینهٔ مبادله را در خرید خدمت نام ببر.",
+    "answer": "زمان پیدا کردن عرضه‌کننده، خرج مذاکره و ثبت شرایط، و هزینهٔ وارسی یا پیگیریِ اجرای قرارداد.",
+    "sourceIds": ["logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.transaction-costs-discrimination",
+    "conceptIds": ["logos.economics.transaction-costs"],
+    "kind": "discrimination",
+    "prompt": "آیا قیمت خرید قطعهٔ قفسه و قیمت بازرسی پس از نصب هر دو هزینهٔ مبادله‌اند؟",
+    "answer": "قطعه هزینهٔ خود کالا یا تولید است. بازرسی از نظر این مثال هزینهٔ سنجیدن انجام تعهد است. هر دو در مقایسهٔ گزینه‌ها مهم‌اند.",
+    "sourceIds": ["logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.transaction-costs-application",
+    "conceptIds": ["logos.economics.transaction-costs"],
+    "kind": "application",
+    "prompt": "الف ۱۲ واحد ارزان‌تر است و بررسی‌اش سه ساعت بیشتر طول می‌کشد. ارزش هر ساعت برای برابری دو گزینه چقدر است؟",
+    "answer": "با فرض برابر بودن بقیهٔ شرایط، ۴ واحد؛ چون سه ساعت در ۴، مزیت ۱۲ واحدیِ قیمت را خنثی می‌کند.",
+    "sourceIds": ["logos.source.coase-social-cost"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.positive-normative-economics-definition",
+    "conceptIds": ["logos.economics.positive-normative-economics"],
+    "kind": "definition",
+    "prompt": "گزارهٔ «عوارض تعداد خودروها را کم می‌کند» چه نوع ادعایی است؟",
+    "answer": "اثباتی، چون دربارهٔ پیامدی قابل سنجش حرف می‌زند. ممکن است نادرست، نامطمئن یا به شرط‌های خاص وابسته باشد.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.positive-normative-economics-discrimination",
+    "conceptIds": ["logos.economics.positive-normative-economics"],
+    "kind": "discrimination",
+    "prompt": "شواهد قوی نشان می‌دهد هزینهٔ سفر اتوبوس بالا می‌رود. آیا این داده به‌تنهایی به پرسشِ تصویب سیاست پاسخ می‌دهد؟",
+    "answer": "خیر. برای توصیه باید معلوم باشد کاهش یا افزایش کدام پیامدها و هزینهٔ کدام گروه‌ها در اولویت است.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.positive-normative-economics-application",
+    "conceptIds": ["logos.economics.positive-normative-economics"],
+    "kind": "application",
+    "prompt": "در جملهٔ «این عوارض به سود شهر است چون سفرهای خودرویی را کم می‌کند»، پیش‌بینی و معیار ضمنی چیست؟",
+    "answer": "پیش‌بینی کاهش سفر خودرویی است. معیار ضمنی این است که این کاهش ارزش هزینه‌ها یا اثرهای دیگر سیاست را دارد. معیار و گروه‌های درگیر را باید روشن کرد.",
+    "sourceIds": ["logos.source.openstax-public-economics"],
+    "status": "draft"
+  }
+]

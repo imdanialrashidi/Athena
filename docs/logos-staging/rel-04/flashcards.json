@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.free-will-defense-definition",
+    "kind": "definition",
+    "prompt": "دفاع مبتنی بر اختیار چه چیزی را نشان می‌دهد و چه چیزی را نشان نمی‌دهد؟",
+    "answer": "نشان می‌دهد وجود خدا و امکان شر اخلاقی با هم ناسازگار نیستند. نشان نمی‌دهد رنج واقعی توجیه‌شده است، دلیل واقعی خدا را نمی‌گوید، و شر طبیعی را پوشش نمی‌دهد.",
+    "explanation": "دفاع فقط داستان سازگاری می‌سازد؛ ادعای توجیه واقعی کار تئودیسه است.",
+    "conceptIds": ["logos.religion.free-will-defense"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.free-will-defense-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید «خدا ارادهٔ آزاد را آفرید تا ما با انتخاب‌های سخت رشد کنیم.» این جمله دفاع است یا تئودیسه، و چرا؟",
+    "answer": "تئودیسه است، چون دلیل واقعی خدا را ادعا می‌کند. دفاع فقط امکان سازگاری را نشان می‌دهد و ادعا نمی‌کند این دلیل واقعاً همان است.",
+    "explanation": "معیار تفکیک، دامنهٔ ادعاست: امکان سازگاری در برابر دلیل واقعی.",
+    "conceptIds": ["logos.religion.free-will-defense"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.free-will-defense-application",
+    "kind": "application",
+    "prompt": "در بحثی طرف مقابل می‌گوید زلزله و بیماری اثبات می‌کنند خدا نیست. دفاع مبتنی بر اختیار چه بخشی از این اعتراض را پاسخ می‌دهد و چه بخشی را نه؟",
+    "answer": "پاسخ می‌دهد که شر اخلاقی با وجود خدا ناسازگار نیست، اما زلزله و بیماری را توضیح نمی‌دهد؛ برای شر طبیعی به پاسخ جداگانه نیاز است. پرسش بعدی این است که ادعا ناسازگاری است یا نامحتملی.",
+    "explanation": "اختیار انسانی علت شر طبیعی نیست؛ دفاع دامنهٔ محدودی دارد.",
+    "conceptIds": ["logos.religion.free-will-defense"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidential-problem-of-evil-definition",
+    "kind": "definition",
+    "prompt": "مسئلهٔ قرینه‌ای شر چه نتیجه‌ای می‌خواهد و چه تفاوتی با مسئلهٔ منطقی دارد؟",
+    "answer": "نتیجه می‌گیرد وجود خدا با توجه به شواهد شر نامحتمل است، نه متناقض. مسئلهٔ منطقی ادعای ناسازگاری دارد؛ مسئلهٔ قرینه‌ای ادعای احتمال و شاهد.",
+    "explanation": "نوع ادعا متفاوت است: تناقض در برابر نامحتملی؛ پاسخ به یکی، پاسخ به دیگری نیست.",
+    "conceptIds": ["logos.religion.evidential-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidential-problem-of-evil-discrimination",
+    "kind": "discrimination",
+    "prompt": "«هیچ خیر توجیه‌کننده‌ای برای این رنج نمی‌شناسم» با «هیچ خیر توجیه‌کننده‌ای برای این رنج وجود ندارد» چه تفاوتی دارد؟",
+    "answer": "اولی ادعایی دربارهٔ دانش ماست، دومی ادعایی دربارهٔ واقعیت. استدلال قرینه‌ای به دومی نیاز دارد و گذار از اولی به دومی همان استنتاج نادیدنی است.",
+    "explanation": "نبودِ شاهد دیدنی با نبودِ شاهد یکی نیست؛ نیروی گذار به دسترسی ما بستگی دارد.",
+    "conceptIds": ["logos.religion.evidential-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil", "logos.source.sep-skeptical-theism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidential-problem-of-evil-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی یک استدلال قرینه‌ای دربارهٔ یک رنج مشخص، دو پرسش بنویس.",
+    "answer": "کدام ویژگی این رنج آن را بی‌وجه می‌کند و چه خیرهایی بررسی و رد شده‌اند؟ و آیا دسترسی ما برای تشخیص خیر توجیه‌کننده کافی است؟ پرسش سوم می‌تواند احتمال پیشین باشد.",
+    "explanation": "این پرسش‌ها مقدمهٔ شاهدگونه و مقدمهٔ استنتاجی را جدا می‌کنند.",
+    "conceptIds": ["logos.religion.evidential-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil", "logos.source.sep-skeptical-theism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.skeptical-theism-definition",
+    "kind": "definition",
+    "prompt": "خداباوری شکاکانه چه ادعایی دارد و چرا به‌تنهایی وجود خدا را ثابت نمی‌کند؟",
+    "answer": "می‌گوید توان ما برای فهم همهٔ دلیل‌های خدا محدود است و این استدلال‌های شر را تضعیف می‌کند. ادعای وجود خدا، دلیل خاص یا توجیه رنج را مطرح نمی‌کند.",
+    "explanation": "این موضع دفاعی است؛ تضعیف یک استنتاج با اثبات نتیجهٔ مقابل یکی نیست.",
+    "conceptIds": ["logos.religion.skeptical-theism"],
+    "sourceIds": ["logos.source.sep-skeptical-theism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.skeptical-theism-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا «من دلیلی برای این حرکت شطرنج نمی‌بینم» به «دلیلی وجود ندارد» نمی‌رسد؟",
+    "answer": "چون دسترسی تازه‌کار به برنامهٔ استاد محدود است؛ ندیدن دلیل می‌تواند از ضعف دسترسی باشد. برای گذار به نبودِ دلیل باید معقول باشد که در صورت وجود دلیل، آن را می‌دیدیم.",
+    "explanation": "این همان شرط اصل دسترسی معرفتی معقول است.",
+    "conceptIds": ["logos.religion.skeptical-theism"],
+    "sourceIds": ["logos.source.sep-skeptical-theism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.skeptical-theism-application",
+    "kind": "application",
+    "prompt": "یک خداباور شکاکانه برای اینکه شکاکیتش گزینشی نباشد چه پرسشی باید از خود بپرسد؟",
+    "answer": "باید بپرسد آیا همان محدودیت شناخت ارزش‌ها، داوری اخلاقی روزمره و امکان توصیف خدا به «خیر» را هم تضعیف می‌کند. اگر شکاکیت فقط در تشخیص خیرهای توجیه‌کننده فعال شود، گزینشی است.",
+    "explanation": "هزینهٔ تعمیم، سازگاری موضع را می‌سنجد.",
+    "conceptIds": ["logos.religion.skeptical-theism"],
+    "sourceIds": ["logos.source.sep-skeptical-theism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.soul-making-theodicy-definition",
+    "kind": "definition",
+    "prompt": "تئودیسهٔ پرورش منش چه خیری را برای توجیه شر مطرح می‌کند و چه تفاوتی با دفاع دارد؟",
+    "answer": "خیر رشد منش از راه مواجههٔ آزاد با چالش را مطرح می‌کند و ادعا می‌کند این دلیل واقعی خداست. دفاع فقط امکان سازگاری را نشان می‌دهد.",
+    "explanation": "تئودیسه ادعای دلیل واقعی دارد؛ دفاع ادعای امکان.",
+    "conceptIds": ["logos.religion.soul-making-theodicy"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.soul-making-theodicy-discrimination",
+    "kind": "discrimination",
+    "prompt": "«از این سختی خیری بیرون آمد» چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "نشان می‌دهد خیر ممکن است؛ نشان نمی‌دهد رنج ضروری یا عادلانه بود، یا اینکه آن خیر دلیل واقعی خدا بود.",
+    "explanation": "توصیف نتیجه با توجیه هنجاری فرق دارد.",
+    "conceptIds": ["logos.religion.soul-making-theodicy"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.soul-making-theodicy-application",
+    "kind": "application",
+    "prompt": "برای آزمودن تئودیسهٔ پرورش منش در برابر رنج یک نوزاد، دو پرسش بنویس.",
+    "answer": "آیا نوزاد سوژه و قادر به رشد منش است؟ و چه خیری با این شدت رنج تناسب دارد؟ پرسش سوم می‌تواند این باشد که چرا این رنج برای آن خیر ضروری بود.",
+    "explanation": "این پرسش‌ها شرط‌های سوژه‌بودن و تناسب را می‌سنجند.",
+    "conceptIds": ["logos.religion.soul-making-theodicy"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "logos.card.metacognitive-monitoring-definition",
+    "kind": "definition",
+    "prompt": "پایش فراشناختی چه چیزی را دنبال می‌کند و چه تفاوتی با کنترل فراشناختی دارد؟",
+    "answer": "پایش، وضعیت یادگیری و اطمینان خود را می‌سنجد: آیا می‌فهمم، چقدر مطمئنم و آیا می‌توانم بدون مراجعه بازیابی کنم. کنترل، بر پایهٔ این اطلاعات تصمیم می‌گیرد که ادامه بدهم، راهبرد را عوض کنم یا موضوع را رها کنم.",
+    "explanation": "پایش داده می‌دهد و کنترل از آن استفاده می‌کند؛ یکی‌گرفتن این دو باعث می‌شود فرد شکاف را ببیند اما برنامه را تغییر ندهد.",
+    "conceptIds": ["logos.psychology.metacognitive-monitoring"],
+    "sourceIds": ["logos.source.stanton-metacognition-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.metacognitive-monitoring-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا حس آشنایی با متن را نباید شاهد تسلط بر آن گرفت؟",
+    "answer": "آشنایی و بازشناسی می‌توانند آسان باشند، در حالی که بازیابی بدون مراجعه سخت‌تر است. متنی که هنگام خواندن روان به نظر می‌رسد ممکن است پس از بستن کتاب به‌سختی بازتولید شود؛ بنابراین باید توان بازیابی سنجیده شود، نه فقط احساس آشنایی.",
+    "explanation": "روانی خواندن با توان تولید پاسخ یکی نیست؛ همین شکاف، منبع اصلی بیش‌اطمینانی در پایش است.",
+    "conceptIds": ["logos.psychology.metacognitive-monitoring"],
+    "sourceIds": ["logos.source.stanton-metacognition-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.metacognitive-monitoring-application",
+    "kind": "application",
+    "prompt": "دانشجویی پیش‌بینی می‌کند ۸۰ از ۱۰۰ می‌داند، اما پس از بستن کتاب ۵۰ از ۱۰۰ بازیابی می‌کند. چه شکافی ثبت می‌شود و قدم بعدی چیست؟",
+    "answer": "شکاف ۸۰ − ۵۰ = ۳۰ واحد و از نوع بیش‌اطمینانی است. قدم بعدی ثبت علت (مثلاً آشنایی با اصطلاح‌ها)، تغییر برنامه به بازیابی فعال و فاصله‌دار، و سنجش دوبارهٔ بدون مراجعه است.",
+    "explanation": "عدد شکاف به‌تنهایی کافی نیست؛ باید به یک تغییر مشخص در برنامه و یک اندازه‌گیری دوباره وصل شود.",
+    "conceptIds": ["logos.psychology.metacognitive-monitoring"],
+    "sourceIds": ["logos.source.stanton-metacognition-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affective-forecasting-definition",
+    "kind": "definition",
+    "prompt": "پیش‌بینی عاطفی چه سه بخشی دارد و چرا شدت و دوام باید جدا شوند؟",
+    "answer": "نوع یا جهت احساس، شدت آن و دوام آن. فرد ممکن است شدت را درست و دوام را اشتباه پیش‌بینی کند یا برعکس؛ چون این دو پرسش متفاوت‌اند و هر کدام به تصمیم و سازگاری متفاوتی مربوط می‌شوند.",
+    "explanation": "خطای رایج، بیش‌برآورد شدت و دوام با هم است؛ جداکردن آن‌ها نشان می‌دهد کدام بخش پیش‌بینی مشکل دارد.",
+    "conceptIds": ["logos.psychology.affective-forecasting"],
+    "sourceIds": ["logos.source.halpern-affective-forecasting-2008"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affective-forecasting-discrimination",
+    "kind": "discrimination",
+    "prompt": "تمرکز بر تغییر با نادیده‌گرفتن سازگاری چه تفاوتی دارد؟",
+    "answer": "تمرکز بر تغییر یعنی توجه به آنچه در رویداد عوض می‌شود و کم‌توجهی به بخش‌هایی از زندگی که ادامه دارند. نادیده‌گرفتن سازگاری یعنی توجه‌نکردن به تغییر ارزش‌ها، عادت‌ها و مهارت‌های مقابله‌ای در طول زمان. هر دو می‌توانند پیش‌بینی را شدیدتر و طولانی‌تر از تجربه کنند.",
+    "explanation": "یکی بر دامنهٔ توجه در لحظهٔ پیش‌بینی تمرکز دارد و دیگری بر تغییر تدریجی فرد در ماه‌های بعد؛ این دو سازوکار متفاوت‌اند.",
+    "conceptIds": ["logos.psychology.affective-forecasting"],
+    "sourceIds": ["logos.source.halpern-affective-forecasting-2008"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affective-forecasting-application",
+    "kind": "application",
+    "prompt": "در تصمیم تغییر شغل، چگونه پیش‌بینی عاطفی را به دو پرسش جدا و عامل سازگاری را وارد می‌کنی؟",
+    "answer": "می‌پرسم احساس چقدر شدید و چقدر طولانی خواهد بود؛ سپس می‌نویسم چه چیزهایی در زندگی ادامه دارند، چه مهارت‌های مقابله‌ای دارم و چه ارزش‌هایی ممکن است تغییر کنند. پیش‌بینی را یک سناریو می‌گیرم و تصمیم را با معیارهای دیگر هم می‌سنجم.",
+    "explanation": "پیش‌بینی عاطفی یک ورودی محدود است، نه پیش‌گویی قطعی؛ واردکردن سازگاری و معیارهای دیگر تصمیم را در برابر خطا مقاوم‌تر می‌کند.",
+    "conceptIds": ["logos.psychology.affective-forecasting"],
+    "sourceIds": ["logos.source.halpern-affective-forecasting-2008"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.global-value-chains-definition",
+    "kind": "definition",
+    "prompt": "زنجیرهٔ ارزش جهانی چه چیزی را در تولید و تجارت تقسیم می‌کند؟",
+    "answer": "مراحل طراحی، تولید نهاده، مونتاژ، توزیع و خدمات را میان کشورها تقسیم می‌کند و هر مرحله ارزشی به محصول اضافه می‌کند.",
+    "explanation": "مرزهای ملی واحد تحلیل ارزش افزوده نیستند؛ یک محصول می‌تواند چند بار از مرز بگذرد.",
+    "conceptIds": ["logos.economics.global-value-chains"],
+    "sourceIds": ["logos.source.wto-tiva-notes", "logos.source.world-bank-wdr2020"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.global-value-chains-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا ارزش ناخالص صادرات با ارزش افزودهٔ داخلی یکی است؟",
+    "answer": "خیر؛ ارزش ناخالص صادرات می‌تواند شامل ارزش افزودهٔ خارجی و ارزشی باشد که چند بار از مرز گذشته است.",
+    "explanation": "برای مقایسهٔ درآمد داخلی باید ارزش افزودهٔ خارجی و بازگردنده را جدا کرد.",
+    "conceptIds": ["logos.economics.global-value-chains"],
+    "sourceIds": ["logos.source.wto-tiva-notes"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.global-value-chains-application",
+    "kind": "application",
+    "prompt": "در زنجیرهٔ فرضی، صادرات ۱۰۰ واحد و نهادهٔ وارداتی ۴۰ واحد است. ارزش افزودهٔ داخلی و سهم آن چقدر است؟",
+    "answer": "۶۰ واحد و ۶۰ درصد؛ ۱۰۰ منهای ۴۰ و سپس ۶۰ تقسیم بر ۱۰۰.",
+    "explanation": "نهادهٔ وارداتی ارزش افزودهٔ خارجی است و در ارزش افزودهٔ داخلی شمرده نمی‌شود.",
+    "conceptIds": ["logos.economics.global-value-chains"],
+    "sourceIds": ["logos.source.wto-tiva-notes"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.minimum-wage-definition",
+    "kind": "definition",
+    "prompt": "حداقل دستمزد چه زمانی در مدل بازار کار اثر دارد؟",
+    "answer": "وقتی بالاتر از دستمزد تعادلی و الزام‌آور باشد؛ اگر پایین‌تر از تعادل باشد، رفتار بازار را تغییر نمی‌دهد.",
+    "explanation": "اثر سیاست به سطح آن نسبت به دستمزد بازار بستگی دارد، نه فقط به وجود قانون.",
+    "conceptIds": ["logos.economics.minimum-wage"],
+    "sourceIds": ["logos.source.openstax-minimum-wage"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.minimum-wage-discrimination",
+    "kind": "discrimination",
+    "prompt": "در بازار رقابتی و بازار با قدرت خرید کارفرما، اثر یک حداقل دستمزد در سطح متوسط بر استخدام چگونه متفاوت است؟",
+    "answer": "در بازار رقابتی مازاد عرضهٔ کار و کاهش استخدام محتمل است؛ در بازار با قدرت خرید، حداقل دستمزد در سطح متوسط می‌تواند استخدام را کم نکند یا افزایش دهد.",
+    "explanation": "در قدرت خرید، کارفرما پیش از سیاست هم کمتر از تعادل رقابتی استخدام می‌کند.",
+    "conceptIds": ["logos.economics.minimum-wage"],
+    "sourceIds": ["logos.source.openstax-minimum-wage", "logos.source.dube-minimum-wage"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.minimum-wage-application",
+    "kind": "application",
+    "prompt": "با عرضهٔ ۱۰ + ۵W و تقاضای ۱۰۰ - ۵W، تعادل و اثر حداقل دستمزد ۱۲ چیست؟",
+    "answer": "تعادل W برابر ۹ و L برابر ۵۵ است؛ در حداقل دستمزد ۱۲ تقاضا ۴۰ و عرضه ۷۰ و مازاد عرضهٔ ۳۰ کارگر است.",
+    "explanation": "این محاسبهٔ یک مدل فرضی است و پیش‌بینی بازار واقعی نیست.",
+    "conceptIds": ["logos.economics.minimum-wage"],
+    "sourceIds": ["logos.source.openstax-minimum-wage"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.antitrust-mergers-definition",
+    "kind": "definition",
+    "prompt": "بازار مربوط در بررسی ادغام چگونه تعریف می‌شود؟",
+    "answer": "با بعد محصول و بعد جغرافیایی و با آزمون انحصارگر فرضی: آیا افزایش کوچک ولی معنادار قیمت برای انحصارگر فرضی سودآور است؟",
+    "explanation": "بازار خیلی گسترده یا خیلی تنگ، نتیجهٔ بررسی را وارونه می‌کند.",
+    "conceptIds": ["logos.economics.antitrust-mergers"],
+    "sourceIds": ["logos.source.doj-ftc-merger-guidelines"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.antitrust-mergers-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا HHI بالاتر از ۱۸۰۰ به‌تنهایی ادغام را ممنوع می‌کند؟",
+    "answer": "خیر؛ فرضیهٔ اولیهٔ کاهش رقابت ایجاد می‌کند که با شواهد رقابت نزدیک، ورود و صرفه‌ها قابل رد است.",
+    "explanation": "آستانه یک غربال است، نه حکم خودکار.",
+    "conceptIds": ["logos.economics.antitrust-mergers"],
+    "sourceIds": ["logos.source.doj-ftc-merger-guidelines"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.antitrust-mergers-application",
+    "kind": "application",
+    "prompt": "سهم‌ها ۳۰، ۲۵، ۲۰، ۱۵ و ۱۰ درصد و ادغام ۲۰ و ۱۰ است. HHI پیش و پس از ادغام و تغییر آن چقدر است؟",
+    "answer": "HHI پیش از ادغام ۲۲۵۰، پس از ادغام ۲۶۵۰ و تغییر آن ۴۰۰ واحد است.",
+    "explanation": "۹۰۰ + ۶۲۵ + ۴۰۰ + ۲۲۵ + ۱۰۰ = ۲۲۵۰ و ۲ × ۲۰ × ۱۰ = ۴۰۰.",
+    "conceptIds": ["logos.economics.antitrust-mergers"],
+    "sourceIds": ["logos.source.doj-ftc-merger-guidelines"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.policy-cost-benefit-definition",
+    "kind": "definition",
+    "prompt": "خط پایه در ارزیابی هزینه-فایده چه نقشی دارد؟",
+    "answer": "وضعیت بدون سیاست را نشان می‌دهد؛ مقایسه باید تفاوت با و بدون سیاست باشد، نه تفاوت قبل و بعد.",
+    "explanation": "بدون خط پایه، روند طبیعی با اثر سیاست اشتباه می‌شود.",
+    "conceptIds": ["logos.economics.policy-cost-benefit"],
+    "sourceIds": ["logos.source.uk-green-book"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.policy-cost-benefit-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا تغییر نرخ تنزیل می‌تواند نتیجهٔ ارزیابی را عوض کند؟",
+    "answer": "بله؛ فایده‌های دورتر وزن کمتری می‌گیرند و ارزش خالص فعلی می‌تواند از مثبت به منفی برود.",
+    "explanation": "نرخ تنزیل یک انتخاب ارزشی است، نه یک واقعیت صرفاً فنی.",
+    "conceptIds": ["logos.economics.policy-cost-benefit"],
+    "sourceIds": ["logos.source.uk-green-book", "logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.policy-cost-benefit-application",
+    "kind": "application",
+    "prompt": "هزینهٔ ۱۰۰ در سال صفر و فایدهٔ ۶۰ در سال‌های یک و دو با نرخ تنزیل ۱۰ درصد. ارزش خالص فعلی چقدر است؟",
+    "answer": "حدود ۴٫۱ واحد؛ ۶۰ تقسیم بر ۱٫۱۰ به‌علاوهٔ ۶۰ تقسیم بر ۱٫۲۱ منهای ۱۰۰.",
+    "explanation": "اگر دورهٔ ارزیابی یک سال باشد، ارزش خالص فعلی منفی می‌شود.",
+    "conceptIds": ["logos.economics.policy-cost-benefit"],
+    "sourceIds": ["logos.source.uk-green-book", "logos.source.openstax-time-value-money"],
+    "status": "draft"
+  }
+]

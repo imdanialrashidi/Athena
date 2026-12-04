@@ -1,0 +1,154 @@
+[
+  {
+    "id": "logos.exercise.double-effect-transfer",
+    "title": "گذرگاه و وسایل",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.double-effect"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-double-effect"],
+    "prompt": "یک کتابخانه می‌خواهد راه خروج را باز کند. جابه‌جایی قفسه ممکن است به کف آسیب بزند. راه دیگری با صرف ده دقیقهٔ بیشتر بدون آسیب در دسترس است و خطر فوری وجود ندارد. هدف، آسیب، بدیل و پرسش تناسب را مشخص کن.",
+    "sampleAnswer": "هدف باز کردن راه است و آسیبِ کف پیامد ممکن است. چون خطر فوری نیست و راه ده‌دقیقه‌ایِ بدون آسیب وجود دارد، صرف قصد خوب برای انتخاب راه زیان‌بار کافی نیست. اگر گزارش ایمنی فوریت تازه‌ای نشان دهد، باید امکان استفاده از راه دوم دوباره بررسی شود.",
+    "rubric": [
+      "نقشِ آسیب را از هدف جدا کن.",
+      "راه موجود و هزینهٔ آن را مقایسه کن.",
+      "شرط بازنگری را روشن کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.moral-luck-transfer",
+    "title": "دو خطای همسان",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.moral-luck"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-moral-luck"],
+    "prompt": "دو مسئول با اطلاع و اختیار یکسان در بستن درِ انبار کوتاهی می‌کنند. تنها در مورد دوم باد در را باز می‌کند و بسته‌ای آسیب می‌بیند. دو دیدگاه دربارهٔ سرزنش و یک اقدام برای فرد آسیب‌دیده بنویس.",
+    "sampleAnswer": "یک دیدگاه سرزنش را به تصمیم یکسان محدود می‌کند. دیدگاه دیگر ممکن است نتیجهٔ زیان‌بار و رابطه با آسیب‌دیده را در سرزنش مهم بداند. در مورد دوم باید هزینهٔ آسیب بررسی شود و دربارهٔ جبران با صاحب بسته گفت‌وگو شود.",
+    "rubric": [
+      "عامل خارج از کنترل را مشخص کن.",
+      "دو تقریر رقیب را بازسازی کن.",
+      "جبران را از حکم دربارهٔ سرزنش جدا کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.epistemic-condition-responsibility-transfer",
+    "title": "پیامِ دو شیفت",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.epistemic-condition-responsibility"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-epistemic-responsibility"],
+    "prompt": "در شیفت اول اخطار تازه هنوز به مرکز نرسیده است. در شیفت دوم مسئول می‌بیند پیام حاوی هشدار فوری است و فرصت خواندن دارد، اما بدون دلیل آن را کنار می‌گذارد. چه تفاوتی در ارزیابی هست و چه چیزی را هنوز باید پرسید؟",
+    "sampleAnswer": "در شیفت دوم نشانهٔ فوری و امکان بررسی وجود داشته و ترک بررسی می‌تواند مربوط به غفلت باشد. در اولی دسترسی به اخطار فرض نشده است. باید دربارهٔ فهمِ پیام و اطلاعات دیگری که هر نفر داشت پرسید.",
+    "rubric": [
+      "دسترسی و فرصت را در هر مورد مشخص کن.",
+      "غفلت احتمالی را به نشانهٔ معلوم پیوند بده.",
+      "یک اطلاعات لازم برای داوری را نام ببر."
+    ]
+  },
+  {
+    "id": "logos.exercise.moral-remainder-transfer",
+    "title": "قول و کمک فوری",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.moral-remainder"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-moral-dilemmas"],
+    "prompt": "برای کمک در پایان یک جلسه قول داده‌ای. در راه، شخصی به تماس فوری با نگهبانی نیاز دارد و کسی دیگر در دسترس نیست. تماس تو ده دقیقه طول می‌کشد و همکارت ناچار است بخشی از کار را تنها انجام دهد. تصمیم، دلیل باقی‌مانده و یک پاسخ متناسب را بنویس.",
+    "sampleAnswer": "تماس فوری را انجام می‌دهم. قولِ کمک و هزینهٔ اضافیِ همکار همچنان مهم‌اند. پس از تماس خبر می‌دهم، از دشواری ایجادشده ابراز تأسف می‌کنم و دربارهٔ کمکِ باقی‌مانده می‌پرسم.",
+    "rubric": [
+      "دلیلِ تأخیر را مشخص کن.",
+      "نیاز و انتظار فرد دیگر را شناسایی کن.",
+      "پاسخ قابل انجام و متناسب پیشنهاد بده."
+    ]
+  },
+  {
+    "id": "logos.exercise.informed-consent-transfer",
+    "title": "اجازه برای انتشار",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.informed-consent"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.belmont-report"],
+    "prompt": "مربی اجازهٔ ضبط جلسه را گرفته است. سپس می‌خواهد فایل را در کانال عمومی بگذارد. فرد گمان می‌کرد فقط مربی به آن دسترسی دارد. چه چیزهایی را باید پیش از انتشار بررسی و اصلاح کرد؟",
+    "sampleAnswer": "اجازهٔ ضبط به‌تنهایی رفع‌کنندهٔ سوءتفاهم دربارهٔ انتشار عمومی نیست. باید مخاطب، استفاده و محدودیت حذف را توضیح داد، فهم را سنجید و بدون فشار امکان رد کردن داد.",
+    "rubric": [
+      "تفاوت ضبط و انتشار را روشن کن.",
+      "اطلاع و فهم را جداگانه بررسی کن.",
+      "امکان رد بدون فشار را مشخص کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.undue-influence-transfer",
+    "title": "دعوت از زیردست",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.undue-influence"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.belmont-report"],
+    "prompt": "مدیر در جلسه‌ای عمومی از کارمندان می‌خواهد داوطلب مطالعه شوند و پاسخ را همان‌جا اعلام کنند. تهدیدی بیان نمی‌کند. دو نگرانی و دو تغییر عملی پیشنهاد بده.",
+    "sampleAnswer": "وابستگی شغلی و علنی بودن پاسخ ممکن است رد کردن را دشوار کند، هرچند تهدید صریح فرض نشده است. دعوت مستقل و پاسخ خصوصی همراه با اعلام نبود پیامد شغلی می‌تواند فشار را کاهش دهد.",
+    "rubric": [
+      "تهدید بیان‌نشده را اختراع نکن.",
+      "نقش قدرت و علنی بودن را توضیح بده.",
+      "دو تغییر متناسب پیشنهاد کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.caring-paternalism-transfer",
+    "title": "همراهی در رفت‌وآمد",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.caring-paternalism"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-paternalism"],
+    "prompt": "یکی از نزدیکانت می‌خواهد خودش به قرار برود و همراهی را رد می‌کند. تو نگران خستگی او هستی، اما از خطر فوری خبر نداری. یک گزینهٔ محدودکننده و یک گزینهٔ کم‌محدودیت را مقایسه کن و بگو چه اطلاعاتی قضاوت را عوض می‌کند.",
+    "sampleAnswer": "گرفتن کلید انتخاب او را محدود می‌کند؛ پیشنهاد مسیر آسان‌تر و پرسیدن ترجیحش محدودیت کمتری دارد. شواهد معتبر خطر جدی و فوری یا ناتوانی در فهم موقعیت می‌تواند ارزیابی را تغییر دهد.",
+    "rubric": [
+      "ترجیح اعلام‌شده را لحاظ کن.",
+      "هدف و میزان محدودیت دو گزینه را مقایسه کن.",
+      "اطلاعات تغییر‌دهندهٔ قضاوت را نام ببر."
+    ]
+  },
+  {
+    "id": "logos.exercise.contextual-integrity-transfer",
+    "title": "فهرست شماره‌های باشگاه",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.contextual-integrity"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.nissenbaum-contextual-integrity"],
+    "prompt": "باشگاهی شمارهٔ اعضا را برای اعلام تغییر جلسه گرفته و قصد دارد به شرکت تبلیغاتی بدهد. پنج جزء جریان تازه، تفاوت آن با جریان اولیه و یک بدیل کم‌داده‌تر را بنویس.",
+    "sampleAnswer": "موضوع داده عضو، فرستنده باشگاه، گیرنده شرکت، نوع داده شماره و شرط اولیه اطلاع‌رسانی دربارهٔ جلسه است. گیرنده و هدف جدیدند. باشگاه می‌تواند فقط با انتخاب خود اعضا پیام پیشنهادی را بدون تحویل فهرست ارسال کند.",
+    "rubric": [
+      "پنج جزء و شرط انتقال اولیه را شناسایی کن.",
+      "تفاوت گیرنده و هدف را توضیح بده.",
+      "بدیلی متناسب و کم‌داده‌تر پیشنهاد کن."
+    ]
+  }
+]

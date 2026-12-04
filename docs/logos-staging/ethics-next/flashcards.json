@@ -1,0 +1,62 @@
+[
+  {
+    "id": "logos.card.professional-confidentiality-01",
+    "conceptIds": ["logos.ethics.professional-confidentiality"],
+    "kind": "definition",
+    "prompt": "محرمانگی حرفه‌ای به چه رابطه‌ای مربوط است؟",
+    "answer": "به مراقبت از اطلاعاتی که در رابطهٔ حرفه‌ای به فرد سپرده شده است.",
+    "explanation": "حد و استثنای آن به حرفه و قواعد مرتبط بستگی دارد.",
+    "sourceIds": ["logos.source.acm-code-confidentiality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.professional-confidentiality-02",
+    "conceptIds": ["logos.ethics.professional-confidentiality"],
+    "kind": "application",
+    "prompt": "برای رسیدگی به نقص دسترسی، چه کسی باید چه اطلاعاتی دریافت کند؟",
+    "answer": "گیرندهٔ صلاحیت‌دار باید اطلاعات لازم برای رسیدگی را دریافت کند.",
+    "explanation": "ابتدا امکان گزارش بدون محتوای پرونده را بسنج.",
+    "sourceIds": ["logos.source.acm-code-confidentiality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.professional-confidentiality-03",
+    "conceptIds": ["logos.ethics.professional-confidentiality"],
+    "kind": "discrimination",
+    "prompt": "آیا وجود تخلف مجوز فرستادن کل پرونده به همهٔ تیم است؟",
+    "answer": "خیر؛ ضرورت، مخاطب مناسب و مقدار اطلاعات را جداگانه بررسی کن.",
+    "explanation": "گزارش مسئولانه می‌تواند محدود و هدفمند باشد.",
+    "sourceIds": ["logos.source.acm-code-confidentiality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.promising-assurance-01",
+    "conceptIds": ["logos.ethics.promising-assurance"],
+    "kind": "definition",
+    "prompt": "در دیدگاه اطمینان‌بخشی چه چیزی به توضیح تعهد وعده کمک می‌کند؟",
+    "answer": "ایجاد عمدی اطمینان برای کسی که خواهان آن است، با شرایط مربوط به فهم متقابل.",
+    "explanation": "این دیدگاه یکی از توضیح‌های رقیب است.",
+    "sourceIds": ["logos.source.sep-promises"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.promising-assurance-02",
+    "conceptIds": ["logos.ethics.promising-assurance"],
+    "kind": "application",
+    "prompt": "اگر نمی‌دانی می‌توانی حیوان دوستت را نگه داری، چه بگویی؟",
+    "answer": "عدم قطعیت و زمان اعلام پاسخ نهایی را روشن بگو.",
+    "explanation": "این کار از ایجاد اطمینان بی‌پایه جلوگیری می‌کند.",
+    "sourceIds": ["logos.source.sep-promises"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.promising-assurance-03",
+    "conceptIds": ["logos.ethics.promising-assurance"],
+    "kind": "discrimination",
+    "prompt": "آیا «امیدوارم بتوانم» همان وعدهٔ صریح «روی من حساب کن» است؟",
+    "answer": "معمولاً خیر؛ اولی عدم قطعیت را بیان می‌کند و دومی اطمینان می‌دهد.",
+    "explanation": "زمینه و فهم مشترک را نیز بررسی کن.",
+    "sourceIds": ["logos.source.sep-promises"],
+    "status": "draft"
+  }
+]

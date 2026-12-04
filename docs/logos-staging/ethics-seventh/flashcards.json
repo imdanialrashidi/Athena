@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.shareholder-stakeholder-01",
+    "conceptIds": ["logos.ethics.shareholder-stakeholder"],
+    "kind": "definition",
+    "prompt": "تفاوت هدف مدیریت در دو نظریهٔ سهامدار و ذی‌نفع چیست؟",
+    "answer": "اولی منافع سهامداران را هدف اصلی می‌گیرد؛ دومی در برخی صورت‌بندی‌ها توازن منافع گروه‌های ذی‌نفع را می‌خواهد.",
+    "explanation": "هر دو با محدودیت‌های اخلاقی و تعهدها سنجیده می‌شوند.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.shareholder-stakeholder-02",
+    "conceptIds": ["logos.ethics.shareholder-stakeholder"],
+    "kind": "application",
+    "prompt": "در انتقال کارخانه کدام گروه‌ها را باید شناسایی کرد؟",
+    "answer": "مالکان، کارکنان، همسایگان و مشتریان، همراه با منافع و زیان‌های هر گروه.",
+    "explanation": "فهرست کامل به شرایط شرکت وابسته است.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.shareholder-stakeholder-03",
+    "conceptIds": ["logos.ethics.shareholder-stakeholder"],
+    "kind": "discrimination",
+    "prompt": "آیا اولویت سهامدار خودکار مجوز نقض قرارداد کارکنان است؟",
+    "answer": "خیر؛ هدف مدیریت تعهدها و محدودیت‌های اخلاقی را از بین نمی‌برد.",
+    "explanation": "نظریهٔ هدف را از محدودیت‌های عمل جدا کن.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  }
+]

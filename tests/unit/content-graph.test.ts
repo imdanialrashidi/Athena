@@ -3,6 +3,7 @@ import type { AcademyDefinition } from '../../src/schemas/academy';
 import type {
   Category,
   ConceptFrontmatter,
+  Dossier,
   EvidenceFrontmatter,
   Exercise,
   Flashcard,
@@ -15,6 +16,7 @@ import { buildContentGraph } from '../../src/engine/content/graph';
 import {
   categoryPage,
   conceptPage,
+  dossierPage,
   pathPage,
   playbookPage
 } from '../../src/engine/content/page-models';
@@ -28,7 +30,8 @@ const academy = {
     playbook: true,
     comparisons: true,
     scenarios: true,
-    challenges: true
+    challenges: true,
+    dossiers: true
   }
 } as unknown as AcademyDefinition;
 
@@ -125,6 +128,14 @@ const source = {
   entry: { id: 'source-one', data: {}, body: '' }
 } as unknown as MarkdownRecord<EvidenceFrontmatter>;
 
+const dossier = {
+  id: 'logos.dossier.one',
+  slug: 'one',
+  conceptIds: [first.data.id],
+  evidenceIds: [source.data.id],
+  status: 'published'
+} as unknown as Dossier;
+
 const playbook = {
   id: 'logos.playbook.one',
   data: {
@@ -156,7 +167,8 @@ const content = {
   paths: [{ ...path, prerequisitePathIds: [prerequisite.id] }, prerequisite],
   evidence: [source],
   playbooks: [playbook],
-  challenges: []
+  challenges: [],
+  dossiers: [dossier]
 } as unknown as AcademyContent;
 
 describe('content graph', () => {
@@ -165,7 +177,7 @@ describe('content graph', () => {
     expect(graph.get('concept', 'first')).toBe(first);
     expect(graph.get('concept', { id: 'logos.concept.second' })).toBe(second);
     expect(graph.list('concept')).toEqual([first, second]);
-    expect(graph.counts()).toMatchObject({ concept: 2, category: 1, path: 2 });
+    expect(graph.counts()).toMatchObject({ concept: 2, category: 1, path: 2, dossier: 1 });
   });
 
   it('assembles concept relations from one place', () => {
@@ -211,6 +223,10 @@ describe('page models', () => {
     expect(play?.concepts).toEqual([first]);
     expect(play?.exercises).toEqual([exercise]);
     expect(play?.sources).toEqual([source]);
+    const debate = dossierPage(graph, 'one');
+    expect(debate?.concepts).toEqual([first]);
+    expect(debate?.sources).toEqual([source]);
+    expect(dossierPage(graph, 'missing')).toBeUndefined();
     expect(conceptPage(graph, 'missing')).toBeUndefined();
     expect(categoryPage(graph, 'missing')).toBeUndefined();
   });

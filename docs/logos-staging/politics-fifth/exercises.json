@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.democratic-backsliding-transfer",
+    "title": "سه تغییر در قانون",
+    "type": "free-response",
+    "conceptIds": ["logos.politics.democratic-backsliding"],
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "advanced",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.little-meng-backsliding"],
+    "prompt": "مجلس فرضی بودجهٔ پارک را کم می‌کند، امکان عزل بی‌دلیل ناظر انتخابات را می‌دهد و برای مجوز تبلیغ مهلت پاسخ تعیین نمی‌کند. برای هر تغییر اثر احتمالی بر رقابت یا نظارت و یک شاهد لازم را بنویس.",
+    "sampleAnswer": "کاهش بودجهٔ پارک به تنهایی فرسایش رقابت را نشان نمی‌دهد؛ متن بودجه و اثر آن را می‌خواهم. عزل بی‌دلیل ممکن است استقلال ناظر را تضعیف کند؛ سوابق عزل و رسیدگی لازم است. نبود مهلت پاسخ ممکن است مانع تبلیغ شود؛ مدت پاسخ به درخواست گروه‌های مختلف را مقایسه می‌کنم.",
+    "rubric": [
+      "هر سه تغییر را از منظر رقابت یا نظارت جدا کن.",
+      "برای هر تغییر شاهد مرتبط بخواه.",
+      "احتمال را از نتیجهٔ اثبات‌شده جدا نگه دار."
+    ]
+  }
+]

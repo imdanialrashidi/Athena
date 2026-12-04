@@ -1,0 +1,62 @@
+[
+  {
+    "id": "logos.card.loyalty-partiality-01",
+    "conceptIds": ["logos.ethics.loyalty-partiality"],
+    "kind": "definition",
+    "prompt": "تعهد ویژه به چه کسانی مربوط است؟",
+    "answer": "به اشخاصی خاص که رابطه، نقش یا تعهدی معین با آنان داریم.",
+    "explanation": "این مفهوم حدود چنین تعهدی را به‌تنهایی تعیین نمی‌کند.",
+    "sourceIds": ["logos.source.sep-special-obligations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.loyalty-partiality-02",
+    "conceptIds": ["logos.ethics.loyalty-partiality"],
+    "kind": "application",
+    "prompt": "مسئول استخدام با یکی از داوطلبان دوست است. چه اقدامی به انصاف کمک می‌کند؟",
+    "answer": "رابطه را اعلام کند و ارزیابی را به فرد بی‌طرف بسپارد.",
+    "explanation": "اختیار استخدام برای هدفی مشترک سپرده شده است.",
+    "sourceIds": ["logos.source.sep-special-obligations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.loyalty-partiality-03",
+    "conceptIds": ["logos.ethics.loyalty-partiality"],
+    "kind": "discrimination",
+    "prompt": "آیا مراقبت از والد وابسته و ترجیح دوست در استخدام از نظر اخلاقی یکسان‌اند؟",
+    "answer": "نه لزوماً؛ رابطه، نوع اختیار، تعهد نقش و اثر بر دیگران فرق دارند.",
+    "explanation": "هر دو مورد را با شرایط خود بسنج.",
+    "sourceIds": ["logos.source.sep-special-obligations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forgiveness-accountability-01",
+    "conceptIds": ["logos.ethics.forgiveness-accountability"],
+    "kind": "definition",
+    "prompt": "آیا بخشیدن مستلزم این است که خطا را درست بدانیم؟",
+    "answer": "خیر؛ فرد می‌تواند ببخشد و همچنان رفتار را نادرست بداند.",
+    "explanation": "بخشش با توجیه کردن یکی نیست.",
+    "sourceIds": ["logos.source.sep-forgiveness"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forgiveness-accountability-02",
+    "conceptIds": ["logos.ethics.forgiveness-accountability"],
+    "kind": "application",
+    "prompt": "پس از حذف تکراری فایل، بخشش چه رابطه‌ای با درخواست جبران دارد؟",
+    "answer": "فرد می‌تواند ببخشد و همچنان جبران و تدابیر پیشگیری بخواهد.",
+    "explanation": "مرز و اعتماد را جداگانه ارزیابی کن.",
+    "sourceIds": ["logos.source.sep-forgiveness"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.forgiveness-accountability-03",
+    "conceptIds": ["logos.ethics.forgiveness-accountability"],
+    "kind": "discrimination",
+    "prompt": "آیا همهٔ فیلسوفان آشتی را جزء ضروری بخشش می‌دانند؟",
+    "answer": "خیر؛ دیدگاهی رایج بخشش بدون آشتی را ممکن می‌داند، هرچند اختلاف وجود دارد.",
+    "explanation": "اختلاف نظری را از تصمیم عملی فرد دربارهٔ ادامهٔ رابطه جدا بررسی کن.",
+    "sourceIds": ["logos.source.sep-forgiveness"],
+    "status": "draft"
+  }
+]

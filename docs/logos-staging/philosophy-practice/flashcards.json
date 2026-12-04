@@ -1,0 +1,314 @@
+[
+  {
+    "id": "logos.card.stoic-impressions-assent-01",
+    "kind": "definition",
+    "prompt": "در کاربرد رواقی، تصدیق چه چیزی به انطباع می‌افزاید؟",
+    "answer": "پذیرفتن محتوای آنچه به ذهن می‌نماید به‌عنوان امری درست.",
+    "explanation": "می‌توانیم از پیدایش یک برداشت باخبر باشیم و هنوز دربارهٔ درست بودنش داوری نکرده باشیم.",
+    "conceptIds": ["logos.philosophy.stoic-impressions-assent"],
+    "sourceIds": ["logos.source.sep-epictetus", "logos.source.epictetus-enchiridion-control"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stoic-impressions-assent-02",
+    "kind": "discrimination",
+    "prompt": "زمانی که صدایی ناگهانی می‌شنوی و می‌ترسی، آیا لزوماً خطری را تصدیق کرده‌ای؟",
+    "answer": "خیر. واکنش فوری می‌تواند قبل از داوریِ پذیرفته‌شده رخ بدهد.",
+    "explanation": "در گزارش گریور، واکنش بدنیِ ناگهانی با قبولِ گزارشی دربارهٔ واقعیت یکی نیست.",
+    "conceptIds": ["logos.philosophy.stoic-impressions-assent"],
+    "sourceIds": ["logos.source.sep-epictetus", "logos.source.epictetus-enchiridion-control"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stoic-impressions-assent-03",
+    "kind": "application",
+    "prompt": "همکارت می‌گوید «می‌شود خارج از جلسه صحبت کنیم؟» و به ذهنت می‌رسد که از کارت ناراضی است. چه پرسشی تعبیر را می‌آزماید؟",
+    "answer": "بپرسم «دربارهٔ کدام موضوع می‌خواهی حرف بزنیم تا آماده باشم؟»",
+    "explanation": "پاسخ می‌تواند موضوعِ واقعی را روشن کند، بدون آنکه نارضایتی را از قبل قطعی بدانی.",
+    "conceptIds": ["logos.philosophy.stoic-impressions-assent"],
+    "sourceIds": ["logos.source.sep-epictetus", "logos.source.epictetus-enchiridion-control"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stoic-preferred-indifferents-01",
+    "kind": "definition",
+    "prompt": "رواقیان سلامت را به چه معنا ترجیح‌دادنی و در عین حال بی‌تفاوت می‌دانند؟",
+    "answer": "در وضع عادی دلیل داریم سلامت را انتخاب کنیم. در معنای فنیِ رواقی، داشتن سلامت بر فضیلت یا شکوفایی نمی‌افزاید.",
+    "explanation": "دلیلِ انتخاب به کیفیتِ عمل مربوط می‌شود و داشتن نتیجه جایگاهی جدا دارد.",
+    "conceptIds": ["logos.philosophy.stoic-preferred-indifferents"],
+    "sourceIds": ["logos.source.sep-stoicism", "logos.source.aristotle-ethics-book-one"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stoic-preferred-indifferents-02",
+    "kind": "discrimination",
+    "prompt": "چه پرسشی ارسطو و یک مدافع رواقی دربارهٔ امکانات بیرونی متفاوت پاسخ می‌دهند؟",
+    "answer": "آیا فقدان بعضی امکانات می‌تواند با وجود عملِ بافضیلت به شکوفایی آسیب بزند؟ ارسطو برای بعضی امکانات چنین نقشی قائل است.",
+    "explanation": "رواقی می‌تواند برای استفادهٔ سنجیده از امکانات دلیل داشته باشد و خیرِ نهایی را وابسته به داشتن آن‌ها نداند.",
+    "conceptIds": ["logos.philosophy.stoic-preferred-indifferents"],
+    "sourceIds": ["logos.source.sep-stoicism", "logos.source.aristotle-ethics-book-one"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stoic-preferred-indifferents-03",
+    "kind": "application",
+    "prompt": "اگر پس‌انداز بیشتر تنها با پنهان کردنِ هزینه‌ای از هم‌خانه‌ات ممکن باشد، دو داوری جدا چیست؟",
+    "answer": "رسیدنِ پول بیشتر مزیتی عملی است. فریب دادن هم‌خانه با عدالت و صداقت ناسازگار است.",
+    "explanation": "در تحلیل رواقی با نتیجهٔ مادی بهتر نمی‌توان شیوهٔ انتخاب را موجه دانست.",
+    "conceptIds": ["logos.philosophy.stoic-preferred-indifferents"],
+    "sourceIds": ["logos.source.sep-stoicism", "logos.source.aristotle-ethics-book-one"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-tranquility-01",
+    "kind": "definition",
+    "prompt": "آرامش خاطر و نبود درد جسمانی در حساب اپیکور دو پاسخ به چه پرسش‌هایی‌اند؟",
+    "answer": "آرامش خاطر به نبود آشفتگی ذهنی مربوط است و نبود درد جسمانی به وضع بدن.",
+    "explanation": "اپیکور هر دو را در توضیح زندگی خوش به کار می‌گیرد.",
+    "conceptIds": ["logos.philosophy.epicurean-tranquility"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-tranquility-02",
+    "kind": "discrimination",
+    "prompt": "چگونه در نگاه اپیکور می‌توان لذتی را ارزشمند دانست و از دنبالش نرفت؟",
+    "answer": "انتخاب آن لذت ممکن است درد یا نگرانی بیشتری در پی داشته باشد.",
+    "explanation": "داوری دربارهٔ خوشایندیِ خود تجربه را از سنجش پیامدهای انتخاب جدا کن.",
+    "conceptIds": ["logos.philosophy.epicurean-tranquility"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-tranquility-03",
+    "kind": "application",
+    "prompt": "چه نمونه‌ای نشان می‌دهد دردسرِ یک کار گاهی در حساب اپیکوری دلیل کافی برای کنار گذاشتنش نیست؟",
+    "answer": "شاید برای دیدنِ دوستی سفرِ طولانی را بپذیری، چون دیدار برایت لذت و آرامش بیشتری دارد.",
+    "explanation": "چیزی که در همان لحظه سخت است ممکن است راه رسیدن به منفعتِ بعدی باشد.",
+    "conceptIds": ["logos.philosophy.epicurean-tranquility"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-desires-01",
+    "kind": "definition",
+    "prompt": "اپیکور خواسته‌های طبیعی را به چه دو دسته تقسیم می‌کند؟",
+    "answer": "طبیعیِ ضروری و طبیعیِ غیرضروری. ضرورت می‌تواند به زنده ماندن، رفع ناراحتی جسمانی یا زندگی خوش مربوط باشد.",
+    "explanation": "خواسته‌های ناشی از باورهای تهی دسته‌ای جدا هستند.",
+    "conceptIds": ["logos.philosophy.epicurean-desires"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-desires-02",
+    "kind": "discrimination",
+    "prompt": "چرا تنوع غذا و تحسین شدن با همان غذا در طبقه‌ای واحد قرار نمی‌گیرند؟",
+    "answer": "تنوع می‌تواند صورتِ طبیعی و غیرضروری لذت باشد. نیاز مداوم به تحسین از باوری دربارهٔ ارزشِ منزلت می‌آید.",
+    "explanation": "دلیلِ خواستن و آنچه انتظار داری با آن به دست بیاوری مهم‌تر از ظاهر خود کالا است.",
+    "conceptIds": ["logos.philosophy.epicurean-desires"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-desires-03",
+    "kind": "application",
+    "prompt": "برای سنجش اینکه خواستِ پس‌انداز از نیاز روشن می‌آید یا مقایسه‌ای بی‌انتها چه پرسشی می‌پرسی؟",
+    "answer": "چه مقدار برای رفع کدام نیاز کافی است و با چه نشانه‌ای می‌فهمم به آن رسیده‌ام؟",
+    "explanation": "اگر هر افزایش انتظاری تازه برای جلو زدن از دیگری بسازد، باید رابطهٔ آن انتظار و نیاز را بررسی کرد.",
+    "conceptIds": ["logos.philosophy.epicurean-desires"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.sep-epicurus"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-argument-death-01",
+    "kind": "definition",
+    "prompt": "کدام مقدمه استدلال اپیکور را به نبود آگاهی در مرگ پیوند می‌دهد؟",
+    "answer": "مقدمهٔ او این است که خیر و شر برای شخص به حس وابسته‌اند. وقتی آگاهی پایان می‌یابد، مرده‌بودن را به صورت تجربه‌ای ناخوشایند احساس نمی‌کنیم.",
+    "explanation": "اگر کسی زیانِ تجربه‌نشده را ممکن بداند، باید دربارهٔ همین مقدمه بحث کرد.",
+    "conceptIds": ["logos.philosophy.epicurean-argument-death"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-argument-death-02",
+    "kind": "discrimination",
+    "prompt": "آیا استدلال اپیکور نشان می‌دهد که مردن دردناک نیست؟",
+    "answer": "خیر. فرایندِ پیش از مرگ می‌تواند برای فرد زنده تجربه‌ای دردناک باشد.",
+    "explanation": "استدلال دربارهٔ مرده‌بودن است. درد پیش از آن در همان دامنه قرار نمی‌گیرد.",
+    "conceptIds": ["logos.philosophy.epicurean-argument-death"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epicurean-argument-death-03",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «پس از مرگ زمان برایم بی‌پایان می‌گذرد». اپیکور کدام فرض را زیر سؤال می‌برد؟",
+    "answer": "این فرض را که پس از مرگ هنوز کسی هست که گذشت زمان را تجربه می‌کند.",
+    "explanation": "اگر منظور او ترسِ اکنون از آینده باشد، آن ترس تجربه‌ای واقعی در زمانِ زندگی است و پرسش دیگری دارد.",
+    "conceptIds": ["logos.philosophy.epicurean-argument-death"],
+    "sourceIds": ["logos.source.epicurus-letter-menoceus", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.deprivation-account-death-01",
+    "kind": "definition",
+    "prompt": "برای تشخیصِ زیانِ مرگ به‌مثابه محرومیت، کدام دو مسیر را مقایسه می‌کنیم؟",
+    "answer": "زندگیِ همان فرد تا پایانِ واقعی، و ادامه‌ای ممکن که مرگ آن را قطع کرده است.",
+    "explanation": "بدیِ ادعایی از خیرهای مسیرِ بدیل می‌آید، نه از تجربهٔ پس از مرگ.",
+    "conceptIds": ["logos.philosophy.deprivation-account-death"],
+    "sourceIds": ["logos.source.nagel-death-1970", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.deprivation-account-death-02",
+    "kind": "discrimination",
+    "prompt": "غمِ دیگران و محرومیتِ فردِ درگذشته دربارهٔ چه کسانی‌اند؟",
+    "answer": "غم، تجربهٔ بازمانده است. محرومیت ادعایی به شخصِ درگذشته و خیرهایی مربوط است که در ادامهٔ زندگیِ خودش می‌توانست داشته باشد.",
+    "explanation": "غمِ بازمانده می‌تواند دلیلِ جداگانه‌ای برای اهمیت یک مرگ باشد.",
+    "conceptIds": ["logos.philosophy.deprivation-account-death"],
+    "sourceIds": ["logos.source.nagel-death-1970", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.deprivation-account-death-03",
+    "kind": "application",
+    "prompt": "چرا در ادعای «او از دیدن دوستش محروم شد» معلوم بودنِ زمان و امکان دیدار اهمیت دارد؟",
+    "answer": "چون دیدار باید بخشی قابل دفاع از مسیرِ بدیل باشد. اگر دیدار پیش‌تر ناممکن شده یا برنامه‌اش از میان رفته باشد، همین خیرِ خاص کم‌تر قابل انتساب به پایان زندگی است.",
+    "explanation": "آیندهٔ بدیل را با تکیه بر واقعیت‌های شناخته‌شده تعیین کن.",
+    "conceptIds": ["logos.philosophy.deprivation-account-death"],
+    "sourceIds": ["logos.source.nagel-death-1970", "logos.source.kagan-deprivation-yale"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.desirability-immortality-01",
+    "kind": "definition",
+    "prompt": "در استدلال ویلیامز، بقای همان شخص و جذاب بودن آن بقا چه فرق دارند؟",
+    "answer": "پرسش نخست دربارهٔ این است که فردِ آینده همان شخص کنونی است یا نه. پرسش دوم این است که آیا آن شکل از آینده به خواسته‌های کنونی و دلیلِ ادامه ربط دارد.",
+    "explanation": "می‌توان از استمرار هویت حرف زد و همچنان نتوان زندگیِ وعده‌داده‌شده را برای این شخص خواستنی دانست.",
+    "conceptIds": ["logos.philosophy.desirability-immortality"],
+    "sourceIds": [
+      "logos.source.williams-makropulos-1973",
+      "logos.source.fischer-immortality",
+      "logos.source.kagan-immortality-yale"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.desirability-immortality-02",
+    "kind": "discrimination",
+    "prompt": "چرا استفادهٔ دوباره از یک لذت، به‌خودی‌خود پاسخ کامل به ایراد ویلیامز نیست؟",
+    "answer": "تکرارپذیریِ برخی لذت‌ها علیه ناگزیر بودن ملال دلیل می‌دهد. هنوز باید نشان داد آن زندگی برای همین شخص یک ادامهٔ قابل تشخیص است.",
+    "explanation": "فیشر علاوه بر لذتِ تکرارپذیر، امکان تغییر پیوستهٔ منش را هم بررسی می‌کند.",
+    "conceptIds": ["logos.philosophy.desirability-immortality"],
+    "sourceIds": [
+      "logos.source.williams-makropulos-1973",
+      "logos.source.fischer-immortality",
+      "logos.source.kagan-immortality-yale"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.desirability-immortality-03",
+    "kind": "application",
+    "prompt": "اگر چند سال به فرد فرصتِ مشارکت در پروژهٔ محبوبش بدهد، چرا این دلیل به‌تنهایی زندگی بی‌پایان را موجه نمی‌کند؟",
+    "answer": "دلیل مربوط به ارزشِ همان فرصت و سال‌های محدود است. ادامهٔ بی‌پایان نیازمند داوری دیگری دربارهٔ دوام نیازها، هویت و شرایط زندگی است.",
+    "explanation": "تقابل میان طول عمر بیشتر و جاودانگیِ ناگزیر در بحث کیگن مهم است.",
+    "conceptIds": ["logos.philosophy.desirability-immortality"],
+    "sourceIds": [
+      "logos.source.williams-makropulos-1973",
+      "logos.source.fischer-immortality",
+      "logos.source.kagan-immortality-yale"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-precedes-essence-01",
+    "kind": "definition",
+    "prompt": "چرا سارتر از کاغذبُر برای توضیحِ تقدم ماهیت بر وجود در اشیای ساخته‌شده استفاده می‌کند؟",
+    "answer": "سازنده پیش از ساخت ابزار، کارکردش را در نظر دارد و شکل آن را از روی همان غایت تعیین می‌کند.",
+    "explanation": "سارتر این الگو را دربارهٔ نوع زندگی‌ای که انسان با انتخاب‌هایش می‌سازد وارونه می‌کند.",
+    "conceptIds": ["logos.philosophy.existence-precedes-essence"],
+    "sourceIds": ["logos.source.sartre-existentialism-humanism", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-precedes-essence-02",
+    "kind": "discrimination",
+    "prompt": "در نگاه سارتر، چرا گفتنِ «می‌خواهم پژوهشگر باشم» برای داشتنِ طرح پژوهش کافی نیست؟",
+    "answer": "گفته می‌تواند صرفِ آرزو باشد. طرح با انتخاب و پیگیریِ عملی، از طرح سؤال تا پذیرفتنِ زحمت بررسی، نمود پیدا می‌کند.",
+    "explanation": "توان یا علاقه به انتخاب مربوط است، اما خودبه‌خود تعهدی بالفعل پدید نمی‌آورد.",
+    "conceptIds": ["logos.philosophy.existence-precedes-essence"],
+    "sourceIds": ["logos.source.sartre-existentialism-humanism", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-precedes-essence-03",
+    "kind": "application",
+    "prompt": "اگر به کسی بگویند «از کودکی اجتماعی بودی، پس باید فروشنده شوی»، پاسخِ سازگار با این درس چیست؟",
+    "answer": "اجتماعی بودن می‌تواند مزیتی در فروش باشد، ولی مقصد مرا تعیین نمی‌کند. می‌توانم کارِ واقعیِ فروش و یک کارِ دیگر را بسنجم و ببینم به کدام نوع فعالیت می‌خواهم متعهد شوم.",
+    "explanation": "در پاسخ، دادهٔ مربوط به توان حفظ می‌شود و نتیجهٔ «از پیش برایش ساخته شده‌ای» به آزمون گذاشته می‌شود.",
+    "conceptIds": ["logos.philosophy.existence-precedes-essence"],
+    "sourceIds": ["logos.source.sartre-existentialism-humanism", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.situated-freedom-01",
+    "kind": "definition",
+    "prompt": "چرا فرصت رسمی با فرصتِ عملیِ انتخاب یکی نیست؟",
+    "answer": "قانون یا ثبت‌نام می‌تواند به همه اجازهٔ یکسان بدهد، ولی وقت، هزینه، دسترسی و همکاریِ لازم برای استفاده از آن ممکن است متفاوت باشد.",
+    "explanation": "برای سنجش دامنهٔ عمل، شرط‌های استفاده از گزینه را بررسی کن.",
+    "conceptIds": ["logos.philosophy.situated-freedom"],
+    "sourceIds": ["logos.source.beauvoir-ethics-ambiguity-ii", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.situated-freedom-02",
+    "kind": "discrimination",
+    "prompt": "گفتنِ «راه دیگری نداری» و گفتنِ «این راه برایت خطر زیادی دارد» چه فرقی دارند؟",
+    "answer": "اولی ممکن بودنِ گزینه را انکار می‌کند. دومی منعی عملی یا هزینهٔ سنگین را مشخص می‌کند و لازم است با گزینه‌های دیگر و تعهدهای شخص سنجیده شود.",
+    "explanation": "تفاوت در امکانِ اسمی و عملِ قابل دفاع است. فشارِ واقعی را نباید فقط مسئلهٔ خواستن دید.",
+    "conceptIds": ["logos.philosophy.situated-freedom"],
+    "sourceIds": ["logos.source.beauvoir-ethics-ambiguity-ii", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.situated-freedom-03",
+    "kind": "application",
+    "prompt": "اگر دورکاریِ بخشی از هفته ممکن باشد، چگونه آزادیِ عملِ یک مراقب عوض می‌شود؟",
+    "answer": "انعطاف زمانی ممکن است کاری را که با وظیفهٔ مراقبی تداخل داشت شدنی کند.",
+    "explanation": "باید نوع مراقبت، زمان مورد نیاز و امکان مذاکره با کارفرما معلوم باشد. هیچ ترتیبی لزوماً برای همه نتیجهٔ یکسان ندارد.",
+    "conceptIds": ["logos.philosophy.situated-freedom"],
+    "sourceIds": ["logos.source.beauvoir-ethics-ambiguity-ii", "logos.source.sep-existentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existential-bad-faith-01",
+    "kind": "definition",
+    "prompt": "دو صورتِ سوءایمان در این درس کدام‌اند؟",
+    "answer": "یکی فروکاستنِ خود به نقش و گذشته و ندیدنِ امکانِ کنش است. دیگری تکیه بر آزادی به قیمت ندیدن واقعیت، گذشته یا حدود امکان است.",
+    "explanation": "این دو حالت بیش از اینکه برچسبی برای اشخاص باشند، راهی برای بررسیِ توجیهِ یک تصمیم‌اند.",
+    "conceptIds": ["logos.philosophy.existential-bad-faith"],
+    "sourceIds": ["logos.source.sep-existentialism", "logos.source.sep-sartre"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existential-bad-faith-02",
+    "kind": "discrimination",
+    "prompt": "آیا انجامِ وظیفه مطابق آیین‌نامه نشان می‌دهد شخص لزوماً در سوءایمان است؟",
+    "answer": "خیر. باید دید محدودیت واقعی چیست، شخص چه اختیاری دارد و تصمیمش بر چه تعهد یا خطری استوار است.",
+    "explanation": "ممکن است همان تصمیم با توجه روشن به گزینه‌ها و به دلایل موجه گرفته شود.",
+    "conceptIds": ["logos.philosophy.existential-bad-faith"],
+    "sourceIds": ["logos.source.sep-existentialism", "logos.source.sep-sartre"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existential-bad-faith-03",
+    "kind": "application",
+    "prompt": "چگونه ادعای «هیچ مسئولیتی ندارم؛ فقط فرم را اجرا می‌کنم» را در مورد یک رویهٔ مشکل‌دار می‌آزمایی؟",
+    "answer": "جدا می‌پرسم اختیار تغییرِ فرم با چه کسی است و آیا شخص می‌تواند اثر آن را ثبت، گزارش یا ارجاع دهد.",
+    "explanation": "می‌توان نسبت به بررسیِ شواهد مسئول بود، حتی وقتی تصمیم نهایی در اختیار شخص دیگری است.",
+    "conceptIds": ["logos.philosophy.existential-bad-faith"],
+    "sourceIds": ["logos.source.sep-existentialism", "logos.source.sep-sartre"],
+    "status": "draft"
+  }
+]

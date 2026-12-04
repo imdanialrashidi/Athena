@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.primary-sources-historiography-definition",
+    "kind": "definition",
+    "prompt": "منبع دست‌اول چیست و چرا دست‌اول‌بودن یک سند به پرسش پژوهشگر بستگی دارد؟",
+    "answer": "منبع دست‌اول سندی است که در دورهٔ مورد مطالعه یا از سوی کنشگران آن پدید آمده است. یک رمان برای پرسش از بازنمایی خانواده در آن دوره دست‌اول است، اما برای پرسش از یک رویداد سیاسی ثانویه شمرده می‌شود؛ بنابراین نسبت سند با پرسش تعیین می‌کند.",
+    "explanation": "دست‌اول‌بودن ویژگی مطلق سند نیست؛ همان سند می‌تواند برای دو پرسش دو نقش داشته باشد.",
+    "conceptIds": ["logos.history.primary-sources-historiography"],
+    "sourceIds": ["logos.source.nara-document-analysis", "logos.source.sep-philosophy-history"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.primary-sources-historiography-discrimination",
+    "kind": "discrimination",
+    "prompt": "در مثال نامهٔ مدیر کارخانه، چاپ ۱۹۹۸ و کتاب تفسیری، کدام بخش مشاهده و کدام بخش تفسیر است؟",
+    "answer": "متن نامه، تاریخ، فرستنده و گیرنده مشاهده‌پذیرند. مقدمهٔ پژوهشگر و جملهٔ کتاب دربارهٔ خواستهٔ کارگران تفسیرند. حتی ادعای «مدیر نارضایتی را پنهان کرده» از متن فراتر می‌رود و به شاهد بیشتری نیاز دارد.",
+    "explanation": "مشاهده به ویژگی‌های قابل بررسی سند محدود است؛ تفسیر معنایی است که با فرض و زمینه ساخته می‌شود.",
+    "conceptIds": ["logos.history.primary-sources-historiography"],
+    "sourceIds": ["logos.source.nara-document-analysis", "logos.source.sep-philosophy-history"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.primary-sources-historiography-application",
+    "kind": "application",
+    "prompt": "برای پرسش «کارگران چه خواسته‌ای داشتند؟» از نامهٔ مدیر چه چیزی را می‌توانی بگیری و چه چیزی را نه؟",
+    "answer": "می‌توانی بگیری که مدیر چه چیزی را به تأمین‌کننده گفته و نارضایتی را چگونه بازنمایی کرده است. نمی‌توانی خواستهٔ مستقل کارگران را اثبات کنی؛ برای آن به صورت‌جلسه، دفتر دستمزد، نامهٔ انجمن یا مصاحبهٔ شفاهی نیاز داری.",
+    "explanation": "سند دربارهٔ کنش نویسندهٔ خودش شاهد می‌دهد، نه لزوماً دربارهٔ تجربهٔ گروهی که دربارهٔ آن حرف می‌زند.",
+    "conceptIds": ["logos.history.primary-sources-historiography"],
+    "sourceIds": ["logos.source.nara-document-analysis", "logos.source.sep-philosophy-history"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-contextualization-definition",
+    "kind": "definition",
+    "prompt": "زمینه‌گذاری تاریخی چه کاری می‌کند و زمان‌پریشی چه خطایی است؟",
+    "answer": "زمینه‌گذاری، معنای یک واژه یا کنش را با شرایط هم‌دوره توضیح می‌دهد: مخاطب، نهادها، زبان رایج و گزینه‌های موجود. زمان‌پریشی حمل مفهوم، نهاد یا معیار امروزی به دوره‌ای است که آن را نمی‌شناخته است.",
+    "explanation": "زمینه‌گذاری فقط افزودن اطلاعات عمومی نیست؛ باید نشان بدهد کدام شرط، معنای همین عبارت را روشن می‌کند.",
+    "conceptIds": ["logos.history.historical-contextualization"],
+    "sourceIds": ["logos.source.dig-historical-thinking-chart"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-contextualization-discrimination",
+    "kind": "discrimination",
+    "prompt": "زمینه‌گذاری با توجیه چه تفاوتی دارد؟",
+    "answer": "زمینه‌گذاری توضیح می‌دهد چرا یک کنش در آن دوره معنادار یا ممکن بود. توجیه داوری می‌کند که آن کنش درست بود یا نه. فهمیدن شرایط، خودِ کنش را درست نمی‌کند.",
+    "explanation": "توضیح و داوری دو لایهٔ جدا هستند؛ یکی به فهم کمک می‌کند و دیگری به ارزش‌گذاری.",
+    "conceptIds": ["logos.history.historical-contextualization"],
+    "sourceIds": ["logos.source.dig-historical-thinking-chart"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-contextualization-application",
+    "kind": "application",
+    "prompt": "در سند بندری فرضی، «آزادی تجارت» را چگونه با شواهد هم‌دوره محدود می‌کنی؟",
+    "answer": "کاربردهای همان واژه را در چند شاهد هم‌دوره از گونه‌های مختلف می‌سنجم: نامهٔ اداری، روزنامهٔ محلی و صورت‌جلسهٔ اتاق بازرگانی. اگر هر سه به دسترسی به مسیر حمل و مخالفت با یک انحصار اشاره کنند، معنای امروزی و فراگیر را کنار می‌گذارم و نتیجه را مشروط می‌نویسم.",
+    "explanation": "هم‌دوره‌بودن به‌تنهایی کافی نیست؛ تنوع گونهٔ شاهد و تطبیق با کاربرد همین متن اهمیت دارد.",
+    "conceptIds": ["logos.history.historical-contextualization"],
+    "sourceIds": ["logos.source.dig-historical-thinking-chart"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-corroboration-definition",
+    "kind": "definition",
+    "prompt": "هم‌سنجی روایت‌های تاریخی چه چیزی را می‌سنجد و چرا تعداد متن‌ها معیار نیست؟",
+    "answer": "می‌سنجد که آیا گزارش‌ها از مسیرهای مستقل به رویداد رسیده‌اند یا به یک منبع مشترک برمی‌گردند. چند متن می‌توانند بازنشر، ترجمه یا نقل یک مشاهده باشند؛ بنابراین باید مسیرها را شمرد، نه متن‌ها را.",
+    "explanation": "استقلال ویژگی زنجیرهٔ انتقال خبر است، نه ویژگی نویسنده یا نام نشریه.",
+    "conceptIds": ["logos.history.historical-corroboration"],
+    "sourceIds": [
+      "logos.source.dig-historical-thinking-chart",
+      "logos.source.sep-philosophy-history"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-corroboration-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو گزارش با جمله‌های تقریباً یکسان چه زمانی شاهد مستقل به حساب نمی‌آیند؟",
+    "answer": "وقتی هر دو به یک منبع برسند: یکی از دیگری نقل کرده باشد، هر دو از یک خبرگزاری یا شاهد مشترک آمده باشند، یا خاطره‌نویس روزنامه را خوانده و بعد آن را به‌عنوان خاطرهٔ خود نوشته باشد. در این حالت‌ها توافق، بازتاب یک ریشه است.",
+    "explanation": "جملهٔ یکسان می‌تواند نشانهٔ وابستگی باشد؛ باید ارجاع و تاریخ نگارش را دنبال کرد.",
+    "conceptIds": ["logos.history.historical-corroboration"],
+    "sourceIds": [
+      "logos.source.dig-historical-thinking-chart",
+      "logos.source.sep-philosophy-history"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.historical-corroboration-application",
+    "kind": "application",
+    "prompt": "چهار گزارش با دو ریشهٔ مستقل داری. چگونه شجرهٔ نقل می‌سازی و ادعایت را محدود می‌کنی؟",
+    "answer": "هر گزارش را یک گره و هر ارجاع را یک خط می‌کشم. گزارش‌هایی را که به یک ریشه می‌رسند یک شاهد حساب می‌کنم. سپس می‌نویسم «دو مسیر مستقل» و فقط جزئیاتی را که هر دو مسیر جداگانه ثبت کرده‌اند، با اطمینان بیشتر بیان می‌کنم.",
+    "explanation": "شجرهٔ نقل، وابستگی پنهان را آشکار می‌کند و ادعا را به تعداد واقعی مسیرها محدود می‌کند.",
+    "conceptIds": ["logos.history.historical-corroboration"],
+    "sourceIds": [
+      "logos.source.dig-historical-thinking-chart",
+      "logos.source.sep-philosophy-history"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.archival-silences-definition",
+    "kind": "definition",
+    "prompt": "سکوت آرشیوی چیست و چه سازوکارهایی می‌توانند آن را بسازند؟",
+    "answer": "سکوت آرشیوی غیبت نیازمند توضیح یک صدا یا نوع سند است. می‌تواند از تولید نشدن سند، نگه داشته نشدن، فهرست نشدن، محدودیت دسترسی یا انتخاب آگاهانهٔ گروه برای نسپردن سند بیاید. هر سازوکار، پرسش و شاهد متفاوتی می‌خواهد.",
+    "explanation": "سکوت با «سند نداشتن» یکی نیست؛ غیبت می‌تواند در هر مرحله از تولید تا دسترسی ساخته شود.",
+    "conceptIds": ["logos.history.archival-silences"],
+    "sourceIds": ["logos.source.carter-archival-silences"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.archival-silences-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا نبود نامهٔ کارگران در آرشیو مدیریت، ثابت نمی‌کند کارگران اعتراضی نداشتند؟",
+    "answer": "چون ممکن است نامه‌ها هرگز تولید نشده باشند، در برنامهٔ نگهداری حذف شده باشند، فهرست نشده باشند، دسترسی‌شان محدود باشد یا در آرشیوی دیگر نگهداری شوند. نبود سند فقط وقتی شاهد نبود رویداد است که بدانی چنین سندی باید تولید و حفظ می‌شد و اکنون قابل دسترسی بود.",
+    "explanation": "استدلال از سکوت به فرض‌های مشخص دربارهٔ تولید، حفظ و دسترسی نیاز دارد.",
+    "conceptIds": ["logos.history.archival-silences"],
+    "sourceIds": ["logos.source.carter-archival-silences"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.archival-silences-application",
+    "kind": "application",
+    "prompt": "برای غیبت نامهٔ کارگران، چه شاهد جایگزینی می‌جویی و چه ادعای محدودی می‌نویسی؟",
+    "answer": "سیاست نگهداری و فهرست حذفیات، نامه‌های اداری دربارهٔ جابه‌جایی پرونده، مجموعهٔ شخصی کارگران، مصاحبهٔ شفاهی، دفتر دستمزد و گزارش بازرس را می‌جویم. ادعا را چنین می‌نویسم: «در پروندهٔ مدیریت سندی از خود کارگران دیده نشد؛ چند توضیح سازگارند و برای داوری به آرشیوهای دیگر نیاز است.»",
+    "explanation": "شاهد جایگزین می‌تواند صدا را غیرمستقیم نشان بدهد، اما جای سند مستقیم را نمی‌گیرد و باید محدودیتش ذکر شود.",
+    "conceptIds": ["logos.history.archival-silences"],
+    "sourceIds": ["logos.source.carter-archival-silences"],
+    "status": "draft"
+  }
+]

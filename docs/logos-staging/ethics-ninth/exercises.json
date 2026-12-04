@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.fair-scarce-allocation-transfer",
+    "title": "شش ساعت پشتیبانی",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.fair-scarce-allocation"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-distributive-justice", "logos.source.belmont-report"],
+    "prompt": "مرکزی شش ساعت پشتیبانی برای سه متقاضی واجد شرایط دارد. نتیجهٔ تقسیم برابر را بنویس، توضیح بده معیار نیاز و منفعت بیشتر چگونه ممکن است نتیجه را عوض کنند و چه اطلاعاتی لازم است.",
+    "sampleAnswer": "تقسیم برابر دو ساعت به هر نفر می‌دهد. نیاز ممکن است سهم بیشتری به کسی بدهد که بدون حمایت از دوره محروم می‌شود؛ معیار منفعت به اثر هر ساعت بر هر نفر نگاه می‌کند. اطلاعات دربارهٔ موانع و اثر پشتیبانی لازم است و نتیجهٔ عددی دو معیار دیگر از داده‌های مسئله معلوم نیست.",
+    "rubric": [
+      "تقسیم برابر را درست محاسبه کن.",
+      "دو معیار دیگر و تعارض احتمالی را توضیح بده.",
+      "اطلاعات ناموجود را مشخص کن."
+    ]
+  }
+]

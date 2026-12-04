@@ -57,6 +57,7 @@ export const academyConfigSchema = z.strictObject({
     evidence: shortText.optional(),
     playbook: shortText.optional(),
     challenges: shortText.optional(),
+    dossiers: shortText.optional(),
     // The bottom bar has five columns, so a long academy label needs a short
     // form there. Sidebar labels stay unchanged.
     mobile: z

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.correlation-association-shape-definition",
+    "kind": "definition",
+    "prompt": "ضریب پیرسون کدام نوع رابطه را خلاصه می‌کند؟",
+    "answer": "جهت و شدت رابطهٔ خطی میان دو متغیر عددی را.",
+    "explanation": "برای رابطهٔ خمیده لازم است شکل نقاط را بررسی کرد.",
+    "conceptIds": ["logos.evidence.correlation-association-shape"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.correlation-association-shape-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا همبستگی صفر به معنای نبود هر رابطه‌ای است؟",
+    "answer": "خیر؛ رابطه‌ای مانند U می‌تواند همبستگی خطی صفر داشته باشد.",
+    "explanation": "اثرهای دو سمت الگوی متقارن ممکن است در ضریب خطی خنثی شوند.",
+    "conceptIds": ["logos.evidence.correlation-association-shape"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.correlation-association-shape-application",
+    "kind": "application",
+    "prompt": "برای دماهای منفی ۲، منفی ۱، صفر، ۱ و ۲، مصرف‌های متناظر ۴، ۱، صفر، ۱ و ۴ است. چه الگویی می‌بینی؟",
+    "answer": "رابطه U شکل است و مصرف در دو سوی صفر بالا می‌رود.",
+    "explanation": "یک عدد همبستگی خطی به تنهایی این شکل را آشکار نمی‌کند.",
+    "conceptIds": ["logos.evidence.correlation-association-shape"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  }
+]

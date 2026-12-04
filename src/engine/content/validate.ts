@@ -8,6 +8,7 @@ import {
   challengeSchema,
   comparisonContentSchema,
   conceptFrontmatterSchema,
+  dossierSchema,
   evidenceFrontmatterSchema,
   exerciseSchema,
   flashcardSchema,
@@ -19,6 +20,7 @@ import {
   type Challenge,
   type ComparisonContent,
   type ConceptFrontmatter,
+  type Dossier,
   type EvidenceFrontmatter,
   type Exercise,
   type Flashcard,
@@ -49,6 +51,7 @@ export interface LoadedAcademy {
   evidence: Loaded<EvidenceFrontmatter>[];
   playbooks: Loaded<PlaybookFrontmatter>[];
   challenges: Loaded<Challenge>[];
+  dossiers: Loaded<Dossier>[];
 }
 
 export interface ValidationIssue {
@@ -70,6 +73,7 @@ export interface InventoryRow {
   comparisons: number;
   playbooks: number;
   challenges: number;
+  dossiers: number;
   holdout: number;
 }
 
@@ -92,6 +96,7 @@ const DEMO_TARGETS = {
   comparisons: 2,
   playbooks: 4,
   challenges: 3,
+  dossiers: 30,
   holdout: 6
 };
 
@@ -274,6 +279,7 @@ async function loadAcademy(
     comparisons,
     paths,
     challenges,
+    dossiers,
     concepts,
     evidence,
     playbooks
@@ -286,6 +292,7 @@ async function loadAcademy(
     loadJson('comparisons.json', comparisonContentSchema),
     loadJson('paths.json', pathSchema),
     loadJson('challenges.json', challengeSchema),
+    loadJson('dossiers.json', dossierSchema),
     loadMarkdown('concepts', conceptFrontmatterSchema),
     loadMarkdown('evidence', evidenceFrontmatterSchema),
     loadMarkdown('playbooks', playbookFrontmatterSchema)
@@ -301,6 +308,7 @@ async function loadAcademy(
     comparisons,
     paths,
     challenges,
+    dossiers,
     concepts,
     evidence,
     playbooks
@@ -385,7 +393,8 @@ function validateAcademy(
       paths: academy.paths,
       evidence: academy.evidence,
       playbooks: academy.playbooks,
-      challenges: academy.challenges
+      challenges: academy.challenges,
+      dossiers: academy.dossiers
     },
     config
   );
@@ -407,7 +416,8 @@ function validateAcademy(
     ...academy.paths,
     ...academy.evidence,
     ...academy.playbooks,
-    ...academy.challenges
+    ...academy.challenges,
+    ...academy.dossiers
   ];
 
   for (const entity of allCollections) {
@@ -431,6 +441,7 @@ function validateAcademy(
   uniqueSlug(academy.comparisons, 'مقایسه', errors);
   uniqueSlug(academy.paths, 'مسیر', errors);
   uniqueSlug(academy.challenges, 'چالش', errors);
+  uniqueSlug(academy.dossiers, 'پروندهٔ مناظره', errors);
 
   const categoryOrders = new Map<number, string>();
   for (const category of academy.categories) {
@@ -717,6 +728,27 @@ function validateAcademy(
     );
   }
 
+  for (const dossier of academy.dossiers) {
+    checkRefs(dossier.file, dossier.data.conceptIds, conceptById, 'conceptId', errors);
+    checkRefs(dossier.file, dossier.data.evidenceIds, sourceById, 'evidenceId', errors);
+    checkPublishedRefs(
+      dossier.file,
+      dossier.data.conceptIds,
+      conceptById,
+      'conceptId',
+      dossier.data.status,
+      errors
+    );
+    checkPublishedRefs(
+      dossier.file,
+      dossier.data.evidenceIds,
+      sourceById,
+      'evidenceId',
+      dossier.data.status,
+      errors
+    );
+  }
+
   for (const source of academy.evidence) {
     const checked = Date.parse(source.data.checkedAt);
     if (checked > now.getTime() + 24 * 60 * 60 * 1000) {
@@ -738,6 +770,7 @@ function validateAcademy(
     comparisons: selection.counts.comparisons,
     playbooks: selection.counts.playbooks,
     challenges: selection.counts.challenges,
+    dossiers: selection.counts.dossiers,
     holdout: selection.counts.holdout
   };
 
@@ -932,6 +965,7 @@ export function inventoryFor(academy: LoadedAcademy): InventoryRow {
     comparisons: academy.comparisons.filter((item) => item.data.status === 'published').length,
     playbooks: academy.playbooks.filter((item) => item.data.status === 'published').length,
     challenges: academy.challenges.filter((item) => item.data.status === 'published').length,
+    dossiers: academy.dossiers.filter((item) => item.data.status === 'published').length,
     holdout: academy.exercises.filter(
       (item) => item.data.holdout && item.data.status === 'published'
     ).length
@@ -940,15 +974,15 @@ export function inventoryFor(academy: LoadedAcademy): InventoryRow {
 
 export function formatInventory(rows: InventoryRow[]): string {
   const header =
-    '| Academy | Release | Categories | Concepts | Flashcards | Exercises | Scenarios | Paths | Evidence | Comparisons | Playbooks | Challenges | Holdout |';
+    '| Academy | Release | Categories | Concepts | Flashcards | Exercises | Scenarios | Paths | Evidence | Comparisons | Playbooks | Challenges | Dossiers | Holdout |';
   const divider =
-    '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |';
+    '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |';
   return [
     header,
     divider,
     ...rows.map(
       (row) =>
-        `| ${row.name} | ${row.release} | ${row.categories} | ${row.concepts} | ${row.flashcards} | ${row.exercises} | ${row.scenarios} | ${row.paths} | ${row.evidence} | ${row.comparisons} | ${row.playbooks} | ${row.challenges} | ${row.holdout} |`
+        `| ${row.name} | ${row.release} | ${row.categories} | ${row.concepts} | ${row.flashcards} | ${row.exercises} | ${row.scenarios} | ${row.paths} | ${row.evidence} | ${row.comparisons} | ${row.playbooks} | ${row.challenges} | ${row.dossiers} | ${row.holdout} |`
     )
   ].join('\n');
 }

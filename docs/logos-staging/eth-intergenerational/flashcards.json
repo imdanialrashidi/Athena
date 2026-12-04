@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.intergenerational-justice-definition",
+    "kind": "definition",
+    "prompt": "عدالت میان‌نسلی چه پرسشی را مطرح می‌کند و چرا روابط میان نسل‌ها با روابط میان معاصران متفاوت است؟",
+    "answer": "می‌پرسد نسل کنونی چه وظیفه‌ای در قبال آیندگان و گذشتگان دارد و آن را چگونه توجیه می‌کند. تفاوت اصلی، نبود عمل متقابل مستقیم، نامتقارنی پایدار قدرت و وابستگی وجود و هویت آیندگان به تصمیم‌های کنونی است.",
+    "explanation": "این سه ویژگی باعث می‌شوند توجیه وظیفه نتواند فقط بر رضایت یا دادوستد متقابل تکیه کند.",
+    "conceptIds": ["logos.ethics.intergenerational-justice"],
+    "sourceIds": ["logos.source.sep-intergenerational-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intergenerational-justice-discrimination",
+    "kind": "discrimination",
+    "prompt": "«آیندگان خودشان حل می‌کنند» با «عدم‌قطعیت دربارهٔ آینده» چه تفاوتی دارد؟",
+    "answer": "اولی وظیفه را به آیندگان منتقل می‌کند و اغلب برای توجیه بی‌عملی به کار می‌رود؛ دومی فقط می‌گوید جزئیات و اندازهٔ خطر نامعلوم است. عدم‌قطعیت می‌تواند دلیل احتیاط و برگشت‌پذیری باشد، نه دلیل حذف وظیفه.",
+    "explanation": "احتیاط در برابر عدم‌قطعیت با تنزیل زمانی یا انکار وظیفه یکی نیست.",
+    "conceptIds": ["logos.ethics.intergenerational-justice"],
+    "sourceIds": ["logos.source.sep-intergenerational-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intergenerational-justice-application",
+    "kind": "application",
+    "prompt": "در تصمیم دربارهٔ تعویق تعمیر یک پل مشترک، چه سه پرسشی را برای سنجش بار منتقل‌شده به آیندگان می‌پرسی؟",
+    "answer": "چه باری منتقل می‌شود (پول، خطر، فرصت)؛ اگر تعمیر امروز انجام شود آیندگان چه چیزی به دست می‌آورند؛ و آیا تعویق برگشت‌پذیر است و چه کسی آن را پیگیری می‌کند. سپس توجیه صرفه‌جویی را از تنزیل صرف جدا می‌کنم.",
+    "explanation": "پرسش از بار، خط پایه و برگشت‌پذیری، ادعای اخلاقی را از پیش‌بینی و بهانهٔ عدم‌قطعیت جدا می‌کند.",
+    "conceptIds": ["logos.ethics.intergenerational-justice"],
+    "sourceIds": ["logos.source.sep-intergenerational-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intrinsic-instrumental-nature-definition",
+    "kind": "definition",
+    "prompt": "ارزش ابزاری و ارزش ذاتی طبیعت چه تفاوتی دارند و چرا این تفاوت در اخلاق محیط زیست مهم است؟",
+    "answer": "ارزش ابزاری، ارزش چیز به‌عنوان وسیله برای هدفی دیگر است؛ ارزش ذاتی، ارزش آن به‌عنوان هدف در خودش. این تفاوت مهم است چون ارزش ذاتی معمولاً وظیفهٔ مستقیم حفاظت می‌سازد، در حالی که ارزش ابزاری به سودمندی و جایگزین‌پذیری وابسته است.",
+    "explanation": "یکی به پرسش «به چه کار می‌آید؟» پاسخ می‌دهد و دیگری به پرسش «آیا خودش شایستهٔ حفاظت است؟».",
+    "conceptIds": ["logos.ethics.intrinsic-instrumental-nature"],
+    "sourceIds": ["logos.source.sep-environmental-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intrinsic-instrumental-nature-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو استدلال برای حفظ یک تالاب را از هم جدا کن: یکی بر منفعت انسان تکیه می‌کند و دیگری بر ارزش مستقل. کدام پرسش، تفاوت را آشکار می‌کند؟",
+    "answer": "بپرس اگر خدمات تالاب با گزینهٔ دیگری تأمین شود، آیا حفاظت همچنان وظیفه است؟ استدلال ابزاری ممکن است ضعیف شود؛ استدلال ذاتی می‌گوید آسیب به موجودات تالاب با جایگزین‌کردن خدمات انسان پاسخ داده نمی‌شود.",
+    "explanation": "آزمون جانشینی، وابستگی استدلال ابزاری به سود و جایگزین را نشان می‌دهد، نه ارزش مستقل را.",
+    "conceptIds": ["logos.ethics.intrinsic-instrumental-nature"],
+    "sourceIds": ["logos.source.sep-environmental-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intrinsic-instrumental-nature-application",
+    "kind": "application",
+    "prompt": "در تعارض میان حذف یک گونهٔ مهاجم و حفاظت از یک گونهٔ بومی، چرا «طبیعت ارزش ذاتی دارد» به‌تنهایی تصمیم را تعیین نمی‌کند؟",
+    "answer": "چون مشخص نمی‌کند حامل ارزش فرد است، گونه است یا بوم‌سازگان. زیست‌محور فردگرا ممکن است کشتن فرد مهاجم را هم خطا بداند، در حالی که بوم‌محور ممکن است یکپارچگی بوم‌سازگان را مقدم بدارد؛ باید دامنه و وزن ارزش‌ها را اعلام کرد.",
+    "explanation": "ارزش ذاتی خانواده‌ای از مواضع است، نه یک دستور یکسان برای همهٔ تعارض‌ها.",
+    "conceptIds": ["logos.ethics.intrinsic-instrumental-nature"],
+    "sourceIds": ["logos.source.sep-environmental-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.collective-responsibility-definition",
+    "kind": "definition",
+    "prompt": "مسئولیت جمعی، مسئولیت مشترک و مسئولیت فردی چه تفاوتی دارند؟",
+    "answer": "در مسئولیت جمعی، گروه خودش عامل اخلاقی شمرده می‌شود؛ در مسئولیت مشترک، افراد به‌عنوان اعضای گروهی که با هم عمل کرده‌اند مسئول‌اند؛ مسئولیت فردی به کنش و قصد همان فرد مربوط است. این سه می‌توانند هم‌زمان باشند.",
+    "explanation": "تفکیک گروه به‌عنوان عامل از افراد به‌عنوان اعضا، از جمع‌زدن سادهٔ مسئولیت‌ها جلوگیری می‌کند.",
+    "conceptIds": ["logos.ethics.collective-responsibility"],
+    "sourceIds": ["logos.source.sep-collective-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.collective-responsibility-discrimination",
+    "kind": "discrimination",
+    "prompt": "مسئولیت پس‌نگر و پیش‌نگر را با یک پرسش مشخص از هم جدا کن.",
+    "answer": "پس‌نگر می‌پرسد چه کسی آسیب را سبب شد و سزاوار سرزنش است؛ پیش‌نگر می‌پرسد چه کسی اکنون وظیفهٔ جبران و جلوگیری از تکرار را دارد. دومی می‌تواند به کسی تعلق بگیرد که در آسیب مقصر نبوده اما توان اصلاح دارد.",
+    "explanation": "مالک جدید یا مدیر تازه‌وارد می‌تواند مسئولیت ترمیمی داشته باشد بی‌آنکه در ایجاد آسیب مقصر باشد.",
+    "conceptIds": ["logos.ethics.collective-responsibility"],
+    "sourceIds": ["logos.source.sep-collective-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.collective-responsibility-application",
+    "kind": "application",
+    "prompt": "در یک آسیب سازمانی، چرا «همهٔ کارکنان مسئول‌اند» تحلیل کافی نیست؟",
+    "answer": "چون سهم افراد در دانش، اختیار، منفعت و توان مخالفت یکسان نیست؛ گفتن «همه» می‌تواند مسئولیت را رقیق کند و رهبران را از پاسخ‌گویی خارج کند. باید مشخص کرد هر فرد برای کدام بخش، با چه شاهدی و چه توانی مسئول است و چه کسی اکنون ترمیم را انجام می‌دهد.",
+    "explanation": "توزیع مسئولیت به معیارهایی مانند سبب‌بودن، آگاهی، اختیار، منفعت و توان اصلاح نیاز دارد، نه به یک برچسب کلی.",
+    "conceptIds": ["logos.ethics.collective-responsibility"],
+    "sourceIds": ["logos.source.sep-collective-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.restorative-justice-definition",
+    "kind": "definition",
+    "prompt": "عدالت ترمیمی چه چیزی را در پاسخ به خطا محور قرار می‌دهد و چه تفاوتی با تنبیه محض دارد؟",
+    "answer": "آسیب، نیازها و مشارکت طرف‌های درگیر را محور قرار می‌دهد و می‌کوشد با گفت‌وگوی داوطلبانه به جبران و پاسخ‌گویی برسد. تنبیه محض بر مجازات قاعدهٔ نقض‌شده تمرکز می‌کند؛ عدالت ترمیمی می‌تواند تنبیه را کنار نگذارد، اما آن را هدف اصلی نمی‌داند.",
+    "explanation": "تمرکز از «چه مجازاتی سزاوار است؟» به «چه آسیب و نیازی باید پاسخ داده شود؟» تغییر می‌کند.",
+    "conceptIds": ["logos.ethics.restorative-justice"],
+    "sourceIds": ["logos.source.unodc-restorative-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.restorative-justice-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه عدالت ترمیمی را از چشم‌پوشی جدا می‌کنی؟",
+    "answer": "با پرسش از پاسخ‌گویی و جبران: آیا خطاکار مسئولیت را پذیرفته، آیا آسیب جبران یا برای آن برنامه روشن گذاشته شده و آیا رویه تغییر کرده است؟ در چشم‌پوشی، پاسخ و پیگیری حذف می‌شود؛ در عدالت ترمیمی، فرایند و توافق باید پیگیری شود.",
+    "explanation": "نبود تنبیه با نبود پاسخ یکی نیست؛ معیار، پذیرش مسئولیت و اقدام ترمیمی قابل بررسی است.",
+    "conceptIds": ["logos.ethics.restorative-justice"],
+    "sourceIds": ["logos.source.unodc-restorative-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.restorative-justice-application",
+    "kind": "application",
+    "prompt": "در یک پروندهٔ فرضی، چه شرط‌هایی را پیش از ارجاع به فرایند ترمیمی بررسی می‌کنی؟",
+    "answer": "ایمنی و توازن قدرت، رضایت آگاهانه و حق کناررفتن، شواهد کافی، آماده‌سازی و تسهیلگر آموزش‌دیده، تناسب توافق، محرمانگی و امکان نظارت. اگر خطر تکرار یا آسیب جدی باشد، فرایند جایگزین پاسخ رسمی نمی‌شود.",
+    "explanation": "بدون ایمنی و رضایت واقعی، فرایند ترمیمی می‌تواند به فشار یا آسیب تازه تبدیل شود.",
+    "conceptIds": ["logos.ethics.restorative-justice"],
+    "sourceIds": ["logos.source.unodc-restorative-justice"],
+    "status": "draft"
+  }
+]

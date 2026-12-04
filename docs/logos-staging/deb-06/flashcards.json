@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.repairing-misunderstanding-in-dialogue-definition",
+    "kind": "definition",
+    "prompt": "سوءتفاهم در گفت‌وگو چه تفاوتی با اختلاف نظر دارد و ترمیم از چه چیزی شروع می‌شود؟",
+    "answer": "در سوءتفاهم، دو طرف هنوز یک معنا را متفاوت می‌فهمند؛ در اختلاف نظر، معنا مشترک است و داوری دربارهٔ درستی یا اهمیت آن متفاوت. ترمیم با نقل دقیق جملهٔ پیشین و جدا کردن برداشت خود از متن شروع می‌شود، نه با توضیح نیت طرف مقابل.",
+    "explanation": "اگر پیش از روشن شدن معنا دفاع شروع شود، ممکن است به جمله‌ای پاسخ داده شود که طرف مقابل نگفته است.",
+    "conceptIds": ["logos.dialogue.repairing-misunderstanding-in-dialogue"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.repairing-misunderstanding-in-dialogue-discrimination",
+    "kind": "discrimination",
+    "prompt": "جملهٔ «پس منظورت لغو بود» چه خطایی دارد و چه جملهٔ جایگزینی بهتر است؟",
+    "answer": "این جمله برداشت خود را به گوینده نسبت می‌دهد و نیت او را ذهن‌خوانی می‌کند. جایگزین بهتر: «من از جابه‌جا کردن، لغو را فهمیدم؛ منظورت تغییر مکان بود یا تغییر زمان؟» یعنی متن را نقل کن، برداشت را به خودت نسبت بده و پرسش روشن‌کننده بپرس.",
+    "explanation": "نسبت دادن برداشت به گوینده، فرصت اصلاح را می‌بندد؛ پرسش دربارهٔ بخش مبهم آن را باز می‌کند.",
+    "conceptIds": ["logos.dialogue.repairing-misunderstanding-in-dialogue"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.repairing-misunderstanding-in-dialogue-application",
+    "kind": "application",
+    "prompt": "همکاری می‌گوید «اگر باران بیاید، برنامه را جابه‌جا می‌کنیم» و تو آن را لغو فهمیده‌ای. دو جملهٔ ترمیمی بنویس که گفت‌وگو را به مسیر اصلی برگرداند.",
+    "answer": "نخست: «اجازه می‌دهی جمله‌ات را دقیق نقل کنم؟ گفتی اگر باران بیاید برنامه را جابه‌جا می‌کنیم؛ من از جابه‌جا کردن، لغو را فهمیدم.» دوم: «منظورت تغییر مکان بود یا تغییر زمان، یا هر دو؟» پس از پاسخ، برداشت تازه را بازگو کن و تأیید بگیر.",
+    "explanation": "ترمیم وقتی کامل می‌شود که طرف مقابل برداشت تازه را تأیید یا اصلاح کند، نه فقط وقتی پرسش پرسیده شد.",
+    "conceptIds": ["logos.dialogue.repairing-misunderstanding-in-dialogue"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-rule-in-critical-discussion-definition",
+    "kind": "definition",
+    "prompt": "قاعدهٔ آزادی مخالفت چه چیزی را تضمین می‌کند و چه چیزی را نه؟",
+    "answer": "تضمین می‌کند که هر طرف بتواند موضعی را مطرح یا نقد کند و از آن دفاع بخواهد، بدون تهدید، تحقیر یا جریمه. تضمین نمی‌کند که اعتراض درست باشد یا پذیرفته شود؛ نقد محتوایی و رأی مخالف همچنان بخشی از گفت‌وگو هستند.",
+    "explanation": "قاعده فرصت اعتراض را حفظ می‌کند، نه نتیجه را؛ فشار برای بستن مسیر اعتراض با نقد محتوایی یکی نیست.",
+    "conceptIds": ["logos.dialogue.freedom-rule-in-critical-discussion"],
+    "sourceIds": ["logos.source.sep-freedom-speech", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-rule-in-critical-discussion-discrimination",
+    "kind": "discrimination",
+    "prompt": "کدام رفتار نقد محتوایی است و کدام فشار رویه‌ای؟",
+    "answer": "«این شاهد ادعا را پشتیبانی نمی‌کند» نقد محتوایی است. «اگر زیاد مخالفت کنی، در هماهنگی‌های بعدی جایی نداری» فشار رویه‌ای است، چون به جای پاسخ به دلیل، هزینهٔ شخصی برای مخالفت می‌سازد.",
+    "explanation": "نقد به محتوای ادعا و شاهد آن مربوط است؛ فشار رویه‌ای مسیر گفتن اعتراض را گران یا خطرناک می‌کند.",
+    "conceptIds": ["logos.dialogue.freedom-rule-in-critical-discussion"],
+    "sourceIds": ["logos.source.sep-freedom-speech", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.freedom-rule-in-critical-discussion-application",
+    "kind": "application",
+    "prompt": "برای یک جلسهٔ تصمیم گروهی، سه شرط اجرایی پیشنهاد کن که فرصت اعتراض واقعی بسازد.",
+    "answer": "زمان برابر و اعلام‌شده برای موافق و مخالف؛ ثبت اعتراض و پاسخ آن در صورت‌جلسه؛ و مسیر بی‌نام یا کتبی برای اعتراض وقتی گفتن حضوری هزینه دارد. می‌توان تعهد به نبود پیامد منفی و مسئول رسیدگی به نقض آن را هم اضافه کرد.",
+    "explanation": "شرط‌های اجرایی باید پیش از ظهور مخالفت اعلام شوند و برای همه یکسان باشند، وگرنه خودشان به ابزار مدیریت مخالف تبدیل می‌شوند.",
+    "conceptIds": ["logos.dialogue.freedom-rule-in-critical-discussion"],
+    "sourceIds": ["logos.source.sep-freedom-speech", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standards-of-proof-in-dialogue-definition",
+    "kind": "definition",
+    "prompt": "نصاب دلیل چه تفاوتی با بار اثبات و کیفیت شاهد دارد؟",
+    "answer": "بار اثبات تعیین می‌کند چه کسی باید دلیل بیاورد؛ کیفیت شاهد می‌گوید شاهد چقدر معتبر و مرتبط است؛ نصاب می‌گوید چه اندازه و ترکیبی از شاهد برای این تصمیم کافی است. ممکن است شاهد خوب باشد اما نصاب تصمیم بالا باشد و هنوز کافی نباشد.",
+    "explanation": "این سه پرسش جدا هستند و یکی‌گرفتن آن‌ها معمولاً به جابه‌جایی بی‌دلیل مسئولیت یا آستانه منجر می‌شود.",
+    "conceptIds": ["logos.dialogue.standards-of-proof-in-dialogue"],
+    "sourceIds": ["logos.source.sep-legal-probabilism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standards-of-proof-in-dialogue-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا بالا بردن نصاب دلیل همیشه ایمن‌تر نیست؟",
+    "answer": "چون آستانهٔ سخت‌گیرانه‌تر خطاهای پذیرش نادرست را کم می‌کند اما خطاهای رد نادرست را زیاد می‌کند. اگر رد نادرست هم هزینه داشته باشد، بالا بردن نصاب می‌تواند خطر تازه بسازد؛ باید هر دو نوع خطا سنجیده شود.",
+    "explanation": "نصاب، مبادلهٔ بین دو نوع خطاست؛ هیچ آستانه‌ای هر دو خطا را هم‌زمان کم نمی‌کند.",
+    "conceptIds": ["logos.dialogue.standards-of-proof-in-dialogue"],
+    "sourceIds": ["logos.source.sep-legal-probabilism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standards-of-proof-in-dialogue-application",
+    "kind": "application",
+    "prompt": "برای تصمیم برگشت‌پذیر تعطیلی موقت و تصمیم برگشت‌ناپذیر فروش ساختمان، چه نصاب‌هایی پیشنهاد می‌کنی و چرا؟",
+    "answer": "برای تعطیلی موقت، گزارش بازرس و عکس ترک می‌تواند کافی باشد، چون تصمیم برگشت‌پذیر و هزینهٔ خطا محدود است. برای فروش، بازرسی مستقل، برآورد تعمیر، بررسی جایگزین و فرصت اعتراض لازم است، چون تصمیم برگشت‌ناپذیر و پرهزینه است.",
+    "explanation": "تفاوت نصاب باید با تفاوت هزینهٔ خطا و برگشت‌پذیری توجیه شود، نه با اطمینان شخصی یا دلخواه بودن نتیجه.",
+    "conceptIds": ["logos.dialogue.standards-of-proof-in-dialogue"],
+    "sourceIds": ["logos.source.sep-legal-probabilism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-round-argumentation-definition",
+    "kind": "definition",
+    "prompt": "استدلال چنددوری چه چیزی را از تکرار دفاع اولیه جدا می‌کند؟",
+    "answer": "در استدلال چنددوری، هر دور باید پاسخ به اعتراض و تغییری در ادعا، شاهد یا دامنه داشته باشد و دلیل تغییر ثبت شود. تکرار دفاع اولیه، حتی با مثال بیشتر، دور تازه نمی‌سازد چون چیزی در موضع عوض نشده است.",
+    "explanation": "معیار پیشرفت، تغییر موجه و ثبت‌شده است، نه تعداد نوبت‌های گفت‌وگو.",
+    "conceptIds": ["logos.dialogue.multi-round-argumentation"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.kuhn-crowell-2011"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-round-argumentation-discrimination",
+    "kind": "discrimination",
+    "prompt": "در دور دوم، پذیرش اعتراض با تسلیم شدن چه تفاوتی دارد؟",
+    "answer": "پذیرش اعتراض یعنی بخش درست آن را قبول کنی، بخش پشتیبانی‌شدهٔ موضع را حفظ کنی و دامنه یا شرط را با دلیل اصلاح کنی. تسلیم شدن یعنی کل موضع را بدون ثبت دلیل کنار بگذاری یا برای پایان تنش هر اعتراضی را بپذیری.",
+    "explanation": "اصلاح موضع باید نشان بدهد چه چیزی حفظ و چه چیزی عوض شده است؛ وگرنه طرف مقابل نمی‌تواند تغییر را ارزیابی کند.",
+    "conceptIds": ["logos.dialogue.multi-round-argumentation"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.kuhn-crowell-2011"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-round-argumentation-application",
+    "kind": "application",
+    "prompt": "اعتراض قوی به پیشنهاد اول رسیده است. سه سطر از دفتر دور را بنویس که نسخهٔ دوم را قابل بررسی کند.",
+    "answer": "سطر اول: ادعای فعلی در یک جمله. سطر دوم: قوی‌ترین اعتراض و بخش درست آن. سطر سوم: چه چیزی در ادعا یا شاهد عوض شد و چه پرسشی برای دور بعد باز ماند. سپس نسخهٔ تازه را برای طرف مقابل بازگو کن و تأیید بگیر.",
+    "explanation": "دفتر دور، تغییر را از تکرار جدا می‌کند و به طرف مقابل نشان می‌دهد کدام بخش از اعتراض پاسخ گرفته است.",
+    "conceptIds": ["logos.dialogue.multi-round-argumentation"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.kuhn-crowell-2011"],
+    "status": "draft"
+  }
+]

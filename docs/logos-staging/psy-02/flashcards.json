@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.confirmation-bias-definition",
+    "kind": "definition",
+    "prompt": "سوگیری تأییدی چیست و در کدام سه مرحله می‌تواند وارد شود؟",
+    "answer": "گرایش به جست‌وجو، تفسیر و یادآوری اطلاعاتی که باور موجود را تأیید می‌کند و کم‌رنگ‌کردن اطلاعات ناهمخوان. سه مرحله: انتخاب منبع یا نمونه، تفسیر شاهد مبهم، و یادآوری نمونه‌ها.",
+    "explanation": "این گرایش می‌تواند ناخودآگاه باشد و به فریب آگاهانه نیاز ندارد.",
+    "conceptIds": ["logos.psychology.confirmation-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confirmation-bias-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت سوگیری تأییدی و پنهان‌کردن عمدی شاهد ناهمخوان چیست؟",
+    "answer": "در سوگیری تأییدی، فرد ممکن است ناخودآگاه نمونه یا منبع را به سمت تأیید باور انتخاب کند و خود را بی‌طرف بداند. در پنهان‌کردن عمدی، فرد از شاهد ناهمخوان آگاه است و آگاهانه آن را حذف یا تحریف می‌کند.",
+    "explanation": "نیت آگاهانه برای مسئولیت اخلاقی مهم است، اما برای اصلاح استدلال، باید فرایند انتخاب و تفسیر شاهد را دید.",
+    "conceptIds": ["logos.psychology.confirmation-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confirmation-bias-application",
+    "kind": "application",
+    "prompt": "باور «کافهٔ محله همیشه شلوغ است» را چگونه با یک آزمون کوچک می‌سنجی که امکان رد داشته باشد؟",
+    "answer": "پیش از آزمون شرط رد را بنویس و بازدیدها را در ساعت‌های اوج و خلوت برنامه‌ریزی کن؛ شمار میزهای پرشده یا سطح صدا را ثبت کن. اگر در ساعت‌های خلوت هم شلوغ بود، باور تأیید می‌شود؛ اگر فقط در اوج شلوغ بود، باور «همیشه شلوغ» رد و با گزارهٔ دقیق‌تری جایگزین می‌شود.",
+    "explanation": "نمونه‌گیری از هر دو حالت و تعیین شرط رد پیش از مشاهده، آزمون را از تأیید گرفتن جدا می‌کند.",
+    "conceptIds": ["logos.psychology.confirmation-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.motivated-reasoning-definition",
+    "kind": "definition",
+    "prompt": "استدلال انگیزه‌مند چیست و چه تفاوتی با انگیزهٔ دقت دارد؟",
+    "answer": "استدلال انگیزه‌مند زمانی است که خواسته یا هدف، دسترسی، ساخت و ارزیابی باورها را به سمت نتیجهٔ دلخواه می‌برد. انگیزهٔ دقت نیز بر استدلال اثر می‌گذارد، اما فرد را محتاط‌تر و سخت‌گیرتر می‌کند، نه به سمت یک نتیجهٔ از پیش خواسته‌شده.",
+    "explanation": "هر دو انگیزه‌اند، اما جهت‌گیری متفاوت دارند: یکی به سمت نتیجهٔ مطلوب، دیگری به سمت کاهش خطا.",
+    "conceptIds": ["logos.psychology.motivated-reasoning"],
+    "sourceIds": ["logos.source.noba-social-cognition-attitudes"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.motivated-reasoning-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو همکار با دادهٔ یکسان به نتیجه‌های متفاوت می‌رسند. چه پرسشی کمک می‌کند استدلال انگیزه‌مند را از تفاوت دانسته‌ها جدا کنی؟",
+    "answer": "بپرس اگر نتیجه برعکس بود، هر کدام همان معیار پذیرش را به کار می‌برد یا نه؛ سپس اطلاعات، آموزش و منابعی را که هر طرف پیش از بحث در اختیار داشته مقایسه کن. تقارن معیار نشانهٔ انگیزه است و شکاف اطلاعاتی توضیح جایگزین.",
+    "explanation": "اختلاف نتیجه به‌تنهایی نه انگیزه را ثابت می‌کند و نه تفاوت دانش را؛ باید معیار و اطلاعات را جدا بررسی کرد.",
+    "conceptIds": ["logos.psychology.motivated-reasoning"],
+    "sourceIds": ["logos.source.noba-social-cognition-attitudes"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.motivated-reasoning-application",
+    "kind": "application",
+    "prompt": "در یک تصمیم گروهی، چگونه معیار پذیرش شواهد را برای نتیجهٔ موافق و مخالف یکسان نگه داری؟",
+    "answer": "پیش از دیدن نتیجه، معیار را مکتوب کن؛ همان معیار را برای هر دو جهت به کار ببر؛ از هر طرف شرط تغییر نظر را بپرس؛ و اطلاعات در دسترس هر عضو را بررسی کن. اگر معیار فقط برای نتیجهٔ ناهمخوان سخت‌تر شد، آن را علامت بزن.",
+    "explanation": "تقارن معیار و ثبت پیشینی، برچسب‌زدن سریع و نادیده‌گرفتن شکاف دانش را محدود می‌کند.",
+    "conceptIds": ["logos.psychology.motivated-reasoning"],
+    "sourceIds": ["logos.source.noba-social-cognition-attitudes"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bias-blind-spot-definition",
+    "kind": "definition",
+    "prompt": "نقطهٔ کور سوگیری چیست و چرا با بی‌طرفی یکی نیست؟",
+    "answer": "گرایش به اینکه خود را کمتر از دیگران در معرض سوگیری ببینی، یا سوگیری را در دیگران ببینی و در خودت نادیده بگیری. این یک شکاف در ادراک خود است، نه شاهد بی‌طرفی؛ ممکن است فرد هم‌زمان از سوگیری‌ها آگاه باشد و همچنان خود را استثنا بداند.",
+    "explanation": "آگاهی از مفهوم با اصلاح فرایند تصمیم یکی نیست.",
+    "conceptIds": ["logos.psychology.bias-blind-spot"],
+    "sourceIds": ["logos.source.elashi-mills-2015-bias-blind-spot"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bias-blind-spot-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا دیدن سوگیری در دیگران برای برآورد سوگیری خود کافی نیست؟",
+    "answer": "چون تو به نیت و افکار خودت دسترسی داری و به افکار دیگران نه؛ درون‌نگری فرایندهای ناخودآگاه را نشان نمی‌دهد؛ و خودت را با نیت و شرایط می‌سنجی، دیگری را با رفتار و نتیجه. این سه تفاوت می‌توانند شکاف خود-دیگری بسازند.",
+    "explanation": "شناخت نشانه‌های سوگیری در دیگران، معیار بیرونی برای سنجش خطای خودت نیست.",
+    "conceptIds": ["logos.psychology.bias-blind-spot"],
+    "sourceIds": ["logos.source.elashi-mills-2015-bias-blind-spot"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bias-blind-spot-application",
+    "kind": "application",
+    "prompt": "برای کاهش نقطهٔ کور سوگیری در یک تصمیم کاری، چه روش بیرونی‌ای به کار می‌بری؟",
+    "answer": "معیارها و پیش‌بینی را پیش از تصمیم ثبت می‌کنم، ارزیابی را بی‌نام یا با نمونهٔ دوم انجام می‌دهم و یک بازبین مستقل را وارد می‌کنم. سپس داوری خودم را با معیار بیرونی مقایسه می‌کنم، نه فقط با نیت خودم.",
+    "explanation": "روش بیرونی، خودارزیابی را با رفتار و نتیجهٔ قابل بررسی مقایسه می‌کند.",
+    "conceptIds": ["logos.psychology.bias-blind-spot"],
+    "sourceIds": ["logos.source.elashi-mills-2015-bias-blind-spot"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hindsight-bias-definition",
+    "kind": "definition",
+    "prompt": "سوگیری پس‌نگر چیست و چه تفاوتی با درس‌گرفتن از نتیجه دارد؟",
+    "answer": "گرایش به قابل‌پیش‌بینی‌دانستن رویدادی که رخ داده است، با استفاده از دانشی که فقط پس از رخداد در دسترس است. درس‌گرفتن از نتیجه یعنی بررسی اینکه چه چیزی کار کرد یا نه؛ سوگیری پس‌نگر وقتی است که فرایند پیش از تصمیم را با دانش پس از نتیجه قضاوت کنی.",
+    "explanation": "مرور پس از اقدام مشروع است؛ مسئله نسبت‌دادن دانش تازه به تصمیم‌گیرندهٔ گذشته است.",
+    "conceptIds": ["logos.psychology.hindsight-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hindsight-bias-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه سوگیری پس‌نگر را از یک پیش‌بینی واقعی پیش از رخداد جدا می‌کنی؟",
+    "answer": "به یادداشت یا شاهد پیش از رخداد نگاه کن: آیا نتیجهٔ رخ‌داده پیش‌بینی شده بود، یا فقط یکی از خطرهای ممکن ثبت شده بود؟ اگر گزاره فقط پس از نتیجه آمده و در سند پیشین نیست، آن را «گزارهٔ تازه» علامت بزن.",
+    "explanation": "مقایسهٔ سند پیشین با روایت پسین، حافظهٔ بازسازی‌شده را از پیش‌بینی واقعی جدا می‌کند.",
+    "conceptIds": ["logos.psychology.hindsight-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.hindsight-bias-application",
+    "kind": "application",
+    "prompt": "پس از یک نتیجهٔ بد، چگونه نشان می‌دهی کدام بخش روایت «گزارهٔ تازه» است؟",
+    "answer": "یادداشت پیش از تصمیم را باز کن و جمله‌های روایت پس از رخداد را کنار آن بگذار. هر جمله‌ای که در یادداشت پیشین نیست یا خطر ممکن را به قطعیت تبدیل می‌کند، با علامت «گزارهٔ تازه» مشخص کن و بنویس چه شاهدی در آن زمان در دسترس نبود.",
+    "explanation": "علامت‌گذاری گزارهٔ تازه، داوری پس از رخداد را از اطلاعات در دسترس پیش از تصمیم جدا می‌کند.",
+    "conceptIds": ["logos.psychology.hindsight-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-decision-biases"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "logos.card.social-networks-weak-ties-definition",
+    "kind": "definition",
+    "prompt": "پیوند ضعیف چیست و چرا ارزش خبری آن از «صمیمیت کم‌تر» نمی‌آید؟",
+    "answer": "پیوند ضعیف پیوندی است که در زمان، شدت عاطفی، صمیمیت و خدمات متقابل کم‌تر سرمایه‌گذاری شده است. ارزش آن از این می‌آید که دو طرف معمولاً در خوشه‌های متفاوت‌اند و خبر تازه‌ای دارند که در خوشهٔ خود فرد تکرار نمی‌شود؛ نه از بی‌ارزش‌بودن رابطه.",
+    "explanation": "اگر پیوند ضعیف دو سر یک خوشهٔ متراکم را وصل کند، همان خبر تکراری را می‌رساند. ارزش به موقعیت ساختاری (پل‌بودن) بستگی دارد، نه فقط به ضعف رابطه.",
+    "conceptIds": ["logos.history.social-networks-weak-ties"],
+    "sourceIds": ["logos.source.granovetter-1973-weak-ties"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-networks-weak-ties-discrimination",
+    "kind": "discrimination",
+    "prompt": "همهٔ پیوندهای ضعیف پل نیستند. با یک نشانهٔ ساختاری، پیوند ضعیف پل را از پیوند ضعیف درون‌خوشه‌ای جدا کن.",
+    "answer": "اگر با حذف آن پیوند، هنوز مسیر دیگری میان دو خوشه وجود داشته باشد، پل نیست. پیوند ضعیف پل، تنها مسیر یا کوتاه‌ترین مسیر میان دو بخش شبکه است و دو طرفش دوستان مشترک کمی دارند.",
+    "explanation": "پل‌بودن ویژگی موقعیت است، نه ویژگی نوع رابطه. یک آشنا می‌تواند پل باشد و آشناهای زیاد دیگری همان دو خوشه را از راه دیگری وصل کنند.",
+    "conceptIds": ["logos.history.social-networks-weak-ties"],
+    "sourceIds": ["logos.source.granovetter-1973-weak-ties"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-networks-weak-ties-application",
+    "kind": "application",
+    "prompt": "در جست‌وجوی کار، چگونه از یک پیوند ضعیف برای «اطلاعات» استفاده می‌کنی، نه برای «فشار»؟",
+    "answer": "پیام کوتاه و مشخص بفرست: چه کاری می‌کنی، چه نوع فرصتی می‌خواهی و چه چیزی می‌توانی ارائه بدهی. از وضعیت حوزهٔ او و تغییرهایش بپرس، منبع خبر را بررسی کن و درخواست توصیه را به بعد از خبر و شناخت متقابل موکول کن.",
+    "explanation": "خبر، توصیه و نفوذ سه چیز جدا هستند. درخواست فوری توصیه از یک آشنا، رابطه را به معامله تبدیل می‌کند و ممکن است خبر تازه را هم قطع کند.",
+    "conceptIds": ["logos.history.social-networks-weak-ties"],
+    "sourceIds": ["logos.source.granovetter-1973-weak-ties"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intergenerational-mobility-definition",
+    "kind": "definition",
+    "prompt": "تحرک مطلق و تحرک نسبی میان‌نسلی چه تفاوتی دارند؟",
+    "answer": "تحرک مطلق می‌پرسد آیا فرزندان به سطح بالاتری از والدین رسیده‌اند، مثلاً تحصیلات بیشتر. تحرک نسبی می‌پرسد جایگاه فرزند تا چه اندازه به جایگاه والدین وابسته است. یکی سطح را می‌سنجد و دیگری شدت پیوند رتبه‌ها را.",
+    "explanation": "این دو عدد مستقل‌اند: می‌توان صعود مطلق بالا و وابستگی نسبی قوی داشت. نتیجه‌گیری دربارهٔ فرصت برابر بدون مشخص‌کردن سنجه، گمراه‌کننده است.",
+    "conceptIds": ["logos.history.intergenerational-mobility"],
+    "sourceIds": [
+      "logos.source.openstax-social-mobility",
+      "logos.source.world-bank-intergenerational-mobility"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intergenerational-mobility-discrimination",
+    "kind": "discrimination",
+    "prompt": "ممکن است نیمی از فرزندان به سطح بالاتری از والدین برسند و باز هم فرصت برابر نباشد؟ توضیح بده.",
+    "answer": "بله. صعود مطلق فقط می‌گوید سطح متوسط بالا رفته است. اگر احتمال رسیدن به سطح عالی برای فرزندان خانواده‌های متوسط چهار برابر فرزندان خانواده‌های ابتدایی باشد، وابستگی نسبی قوی است و فرصت برابر نیست.",
+    "explanation": "گسترش مدرک یا مشاغل می‌تواند صعود مطلق را بالا ببرد، بی‌آنکه رتبه‌ها به والدین وابسته‌تر یا مستقل‌تر شوند. دو پرسش را باید جدا پاسخ داد.",
+    "conceptIds": ["logos.history.intergenerational-mobility"],
+    "sourceIds": ["logos.source.world-bank-intergenerational-mobility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.intergenerational-mobility-application",
+    "kind": "application",
+    "prompt": "پیش از گفتن «فرصت برابر شد»، کدام دو عدد را جدا می‌پرسی و چرا؟",
+    "answer": "نخست سهم کسانی که سطح بالاتری از والدین دارند (تحرک مطلق)، دوم نسبت رسیدن به سطح بالا در گروه‌های مختلف والدین (وابستگی نسبی). سپس می‌پرسم سنجه آموزش است یا درآمد و آیا ساختار مشاغل تغییر کرده است.",
+    "explanation": "یک عدد به‌تنهایی نمی‌تواند هم سطح و هم وابستگی را نشان دهد. تغییر ساختار می‌تواند صعود مطلق را بالا ببرد بدون آنکه دسترسی گروه‌های کم‌درآمد برابر شود.",
+    "conceptIds": ["logos.history.intergenerational-mobility"],
+    "sourceIds": [
+      "logos.source.openstax-social-mobility",
+      "logos.source.world-bank-intergenerational-mobility"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-movements-mobilization-definition",
+    "kind": "definition",
+    "prompt": "جنبش اجتماعی چه چیزی به نارضایتی مشترک اضافه می‌کند؟",
+    "answer": "سازمان پایدار و توان بسیج منابع را اضافه می‌کند: زمان، پول، مهارت، فضای گردهمایی، ارتباطات و تصمیم‌گیری مشترک. نارضایتی مادهٔ خام است؛ جنبش وقتی شکل می‌گیرد که گروهی بتواند این منابع را جذب و مشارکت را حفظ کند.",
+    "explanation": "نارضایتی شرط لازم است، نه کافی. نظریهٔ بسیج منابع موفقیت را با توان جذب منابع و سازمان‌دهی افراد توضیح می‌دهد، نه فقط با شدت خشم.",
+    "conceptIds": ["logos.history.social-movements-mobilization"],
+    "sourceIds": [
+      "logos.source.openstax-social-movements",
+      "logos.source.openstax-collective-action"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-movements-mobilization-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو محله با نارضایتی یکسان‌اند، اما یکی جلسهٔ دوم را برگزار می‌کند و دیگری نه. کدام تفاوت را بررسی می‌کنی و کدام را نه؟",
+    "answer": "سازمان و منابع را بررسی می‌کنم: زمان و مکان ثابت جلسه، مسئول پیگیری، صورت‌جلسه، بودجه، مهارت حقوقی و شبکهٔ وصل‌کننده به گروه‌های دیگر. شدت نارضایتی را توضیح اصلی نمی‌گیرم، چون در دو محله یکسان فرض شده است.",
+    "explanation": "مشارکت پایدار به ساختار و هزینهٔ مشارکت وابسته است. نبود جلسهٔ منظم و تقسیم‌نشدن کار، مشارکت را حتی با انگیزهٔ بالا فرسوده می‌کند.",
+    "conceptIds": ["logos.history.social-movements-mobilization"],
+    "sourceIds": [
+      "logos.source.openstax-social-movements",
+      "logos.source.openstax-collective-action"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-movements-mobilization-application",
+    "kind": "application",
+    "prompt": "برای یک گروه کوچک محلی، یک فهرست منابع و سازمان بساز. سه ستون و سه پرسش را نام ببر.",
+    "answer": "ستون‌ها: داریم، نداریم، می‌توانیم بسازیم. پرسش‌ها: چه کسی زمان دارد و چه کسی مهارت یا پول؟ جلسهٔ منظم و مسئول پیگیری وجود دارد؟ شبکهٔ ما به کدام گروه‌ها پل می‌زند و کدام گروه غایب است؟ سپس یک وظیفهٔ کوچک و یک نتیجهٔ قابل دیدن تعیین کن.",
+    "explanation": "فهرست منابع، خواسته را به ظرفیت واقعی وصل می‌کند. وظیفهٔ مبهم و جلسهٔ بی‌پایان مشارکت را کم می‌کند؛ کار کوچک و روشن آن را پایدار می‌سازد.",
+    "conceptIds": ["logos.history.social-movements-mobilization"],
+    "sourceIds": [
+      "logos.source.openstax-social-movements",
+      "logos.source.openstax-collective-action"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.industrialization-work-definition",
+    "kind": "definition",
+    "prompt": "در صنعتی‌شدن، کدام سه تغییر را باید از هم جدا کرد و چرا؟",
+    "answer": "تغییر فناوری (ماشین و انرژی)، تغییر سازمان کار (تقسیم وظایف، نظم زمانی، سرپرستی) و تغییر رابطهٔ کار (کار دستمزدبگیر و وابستگی به کارفرما). چون این سه همیشه با هم و به یک شکل تغییر نمی‌کنند و از یکی نمی‌توان دیگری را نتیجه گرفت.",
+    "explanation": "یک فناوری را می‌توان با سازمان‌های متفاوت به کار برد. جداکردن سه لایه مانع جبر فناوری و مانع یکی‌گرفتن بهره‌وری با رفاه کارگر می‌شود.",
+    "conceptIds": ["logos.history.industrialization-work"],
+    "sourceIds": [
+      "logos.source.openstax-industrial-america",
+      "logos.source.owid-working-hours",
+      "logos.source.ilo-working-time-2023"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.industrialization-work-discrimination",
+    "kind": "discrimination",
+    "prompt": "مدیریتی می‌گوید «چون ماشین آمد، ناچار شدیم سرپرست و شیفت ثابت بگذاریم». کدام بخش ادعا نیاز به شاهد جدا دارد؟",
+    "answer": "بخش «ناچار شدیم». آمدن ماشین یک ادعای فناوری است؛ افزودن سرپرست و شیفت یک انتخاب سازمانی است که به مالکیت، قانون، بازار کار و قدرت چانه‌زنی بستگی دارد. برای آن بخش به شاهد مستقل نیاز است، نه به وجود ماشین.",
+    "explanation": "فناوری امکان‌هایی می‌سازد و محدود می‌کند، اما سلسله‌مراتب و نظم زمانی را به‌تنهایی تعیین نمی‌کند. نمونه‌های تاریخی متفاوت نشان می‌دهند سازمان‌های گوناگون با فناوری مشابه ممکن‌اند.",
+    "conceptIds": ["logos.history.industrialization-work"],
+    "sourceIds": ["logos.source.openstax-industrial-america"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.industrialization-work-application",
+    "kind": "application",
+    "prompt": "برای مقایسهٔ متن مقررات یک کارگاه با روایت کارگران، چهار پرسش و یک شاهد سوم پیشنهاد بده.",
+    "answer": "پرسش‌ها: چه کسی ریتم و شیفت را تعیین می‌کند؟ کدام مهارت حذف یا افزوده شده و چه کسی آموزش می‌بیند؟ چه کسی پایش می‌کند و اعتراض از چه راهی ممکن است؟ دستمزد و ریسک بازار بر دوش کیست؟ شاهد سوم: سابقهٔ حوادث، تغییر نرخ ترک کار، صورت‌جلسهٔ اعتراض یا گزارش بازرس.",
+    "explanation": "مقرره می‌گوید چه باید بشود و روایت می‌گوید در عمل چه شد. شاهد سوم اجازه می‌دهد تفاوت این دو را به پیامد و نه فقط به حافظه نسبت دهیم.",
+    "conceptIds": ["logos.history.industrialization-work"],
+    "sourceIds": ["logos.source.openstax-industrial-america", "logos.source.ilo-working-time-2023"],
+    "status": "draft"
+  }
+]

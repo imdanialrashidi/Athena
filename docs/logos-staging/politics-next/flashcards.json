@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.emergency-powers-definition",
+    "kind": "definition",
+    "prompt": "تعریف اختیار اضطراری به چه اجزایی نیاز دارد؟",
+    "answer": "شرط آغاز، صاحب و دامنهٔ اختیار، پایان و روش تمدید یا بررسی.",
+    "explanation": "هر جزء تعیین می‌کند چه کسی، چه زمانی و تا چه حد می‌تواند از اختیار استفاده کند.",
+    "conceptIds": ["logos.politics.emergency-powers"],
+    "sourceIds": ["logos.source.idea-emergency-powers"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.emergency-powers-application",
+    "kind": "application",
+    "prompt": "در طرح چهارده‌روزه، پیش از تمدید چه باید روشن شود؟",
+    "answer": "مرجع تمدید، دلیل استمرار وضعیت و مهلت تازه.",
+    "explanation": "تاریخ انقضا وقتی مؤثرتر است که تمدید آن نیز قاعده و نظارت داشته باشد.",
+    "conceptIds": ["logos.politics.emergency-powers"],
+    "sourceIds": ["logos.source.idea-emergency-powers"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.emergency-powers-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا نیاز به سرعت نشان نمی‌دهد هر اختیار نامحدودی لازم است؟",
+    "answer": "می‌توان سازوکار فوری را با ثبت، مهلت و نظارت پسینی همراه کرد.",
+    "explanation": "طراحی باید هزینهٔ تأخیر و خطر استفادهٔ نامرتبط را با هم بسنجد.",
+    "conceptIds": ["logos.politics.emergency-powers"],
+    "sourceIds": ["logos.source.idea-emergency-powers"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.electoral-democracy-definition",
+    "kind": "definition",
+    "prompt": "در چارچوب V-Dem کدام شرایط افزون بر رأی‌گیری مهم‌اند؟",
+    "answer": "حق رأی گسترده، آزادی بیان و تشکل، سلامت انتخابات و اختیار مقام منتخب.",
+    "explanation": "این مؤلفه‌ها نشان می‌دهند آیا انتخاب و رقابت در عمل معنادار است.",
+    "conceptIds": ["logos.politics.electoral-democracy"],
+    "sourceIds": ["logos.source.vdem-electoral-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.electoral-democracy-application",
+    "kind": "application",
+    "prompt": "برای سنجش امکان رقابت نامزدها چه شواهدی می‌خواهی؟",
+    "answer": "ثبت‌نام‌ها، دلایل رد، امکان تبلیغ و گزارش‌های مستقل دربارهٔ اجرا.",
+    "explanation": "تعداد نامزدهای روی برگه دربارهٔ موانع ورود یا امکان رساندن پیام اطلاعات کامل نمی‌دهد.",
+    "conceptIds": ["logos.politics.electoral-democracy"],
+    "sourceIds": ["logos.source.vdem-electoral-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.electoral-democracy-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا مشارکت بالا به‌تنهایی انتخابات منصفانه را ثابت می‌کند؟",
+    "answer": "خیر؛ آزادی انتخاب و سلامت شمارش نیازمند شواهد جداگانه است.",
+    "explanation": "درصد مشارکت دربارهٔ دسترسی نامزدها و رفتار با منتقدان پاسخ مستقلی نمی‌دهد.",
+    "conceptIds": ["logos.politics.electoral-democracy"],
+    "sourceIds": ["logos.source.vdem-electoral-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liberal-democracy-definition",
+    "kind": "definition",
+    "prompt": "دموکراسی لیبرال چه دو بعدی را به هم پیوند می‌دهد؟",
+    "answer": "رقابت انتخاباتی و محدودیت حقوقی قدرت عمومی برای حمایت از حقوق.",
+    "explanation": "این تعریف دربارهٔ ساختار سیاسی است و الزاماً یک برنامهٔ اقتصادی حزبی را تعیین نمی‌کند.",
+    "conceptIds": ["logos.politics.liberal-democracy"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liberal-democracy-application",
+    "kind": "application",
+    "prompt": "برای بررسی محرومیت انجمن اقلیت از سالن عمومی چه می‌خواهی؟",
+    "answer": "متن تصمیم، دلیل رسمی، رفتار با گروه‌های مشابه و مسیر اعتراض.",
+    "explanation": "اطلاعات مقایسه‌ای به سنجش مبنای تصمیم و امکان تبعیض کمک می‌کند.",
+    "conceptIds": ["logos.politics.liberal-democracy"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liberal-democracy-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا اعتراض به تصمیم اکثریت به معنی بی‌ارزش شمردن انتخابات نیست؟",
+    "answer": "چون می‌توان هم انتخاباتی بودن تصمیم و هم محدودیت‌های حقوقی آن را بررسی کرد.",
+    "explanation": "تعارض میان اختیار اکثریت و حمایت از حقوق موضوع بحث نهادی جدی است.",
+    "conceptIds": ["logos.politics.liberal-democracy"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  }
+]

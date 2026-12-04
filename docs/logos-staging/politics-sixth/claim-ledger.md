@@ -1,0 +1,8 @@
+# POL-032 claim-to-source ledger
+
+Inspected 2026-12-03; city proposal is fictional.
+
+| Claim                                                                              | Source and limit                                                                                                                                                                                                                                                                                              |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Referendums and citizen initiatives, who initiates them and binding/advisory forms | Elliot W. Bulmer, [Direct Democracy](https://www.idea.int/sites/default/files/publications/direct-democracy-primer.pdf), revised 2017, section 3, pp. 6–7 and section 6. Boundaries differ across jurisdictions.                                                                                              |
+| Legislature may debate or offer alternative to initiative                          | [International IDEA, Direct Democracy Handbook](https://www.idea.int/sites/default/files/publications/direct-democracy-the-international-idea-handbook.pdf#page=96), section on legislature and initiatives. The hypothetical city imposes a binary vote as a stipulated design rather than a universal rule. |

@@ -29,7 +29,7 @@ describe('content validation CLI', () => {
     expect(result.status).toBe(0);
     expect(result.stdout).toContain('Logos');
     expect(result.stdout).toContain(
-      '| Logos | public | 3 | 12 | 36 | 17 | 3 | 2 | 4 | 2 | 4 | 3 | 6 |'
+      '| Logos | public | 13 | 520 | 1560 | 530 | 40 | 10 | 467 | 30 | 15 | 14 | 30 | 60 |'
     );
     expect(result.stdout).not.toContain('Midas');
   });

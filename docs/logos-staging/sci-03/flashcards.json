@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.external-validity-and-generalizability-definition",
+    "kind": "definition",
+    "prompt": "اعتبار بیرونی را تعریف کن و بگو از اعتبار درونی چه تفاوتی دارد.",
+    "answer": "اعتبار بیرونی به این پرسش پاسخ می‌دهد که اثر برآوردشده در یک مطالعه تا چه حد به جمعیت، زمینه یا زمان دیگری منتقل می‌شود. اعتبار درونی به درستی برآورد در همان مطالعه مربوط است. یک مطالعه می‌تواند در درون خودش معتبر باشد و در عین حال برای جمعیت هدف دیگری تعمیم‌پذیر نباشد.",
+    "explanation": "اعتبار درونی دربارهٔ صحت برآورد در مطالعه است؛ اعتبار بیرونی دربارهٔ انتقال آن به زمینهٔ دیگر. این دو معیار جدا هستند.",
+    "conceptIds": ["logos.evidence.external-validity-and-generalizability"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.external-validity-and-generalizability-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک کارآزمایی تصادفی در یک شرکت فناوری اثر مثبت نشان می‌دهد. کدام بخش ادعا به اعتبار درونی و کدام بخش به تعمیم مربوط است؟",
+    "answer": "اینکه با تقسیم تصادفی و سنجش مشخص، اثر در همان کارکنان به‌درستی برآورد شد، به اعتبار درونی مربوط است. اینکه همان اثر برای کارکنان کارخانه یا همهٔ شرکت‌ها هم برقرار است، ادعای اعتبار بیرونی است و به توزیع عوامل تغییردهندهٔ اثر در جمعیت هدف وابسته است.",
+    "explanation": "نتیجهٔ مطالعه دربارهٔ همان جمعیت است؛ جملهٔ «برای همه کار می‌کند» یک استنتاج اضافی و نیازمند شاهد تعمیم است.",
+    "conceptIds": ["logos.evidence.external-validity-and-generalizability"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.external-validity-and-generalizability-application",
+    "kind": "application",
+    "prompt": "برای تعمیم نتیجهٔ یک برنامهٔ آموزشی از کارمندان داوطلب به کارکنان تمام‌وقت، دو عامل تغییردهندهٔ نامزد و یک شاهد لازم نام ببر.",
+    "answer": "دو نامزد: انگیزهٔ داوطلبانه و میزان اختیار در زمان‌بندی کار. شاهد لازم: اندازه‌گیری این دو عامل در مطالعه و مقایسهٔ توزیعشان با جمعیت هدف، یا یک پایلوت در جمعیت هدف. اگر عامل اندازه‌گیری نشده باشد، تعمیم یک فرض است و باید صریح گفته شود.",
+    "explanation": "تعمیم وقتی معتبرتر است که عوامل تغییردهندهٔ مرتبط اندازه‌گیری و مقایسه شوند؛ نبود اندازه‌گیری، عدم‌قطعیت را بالا می‌برد.",
+    "conceptIds": ["logos.evidence.external-validity-and-generalizability"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.preregistration-and-exploratory-analysis-definition",
+    "kind": "definition",
+    "prompt": "پیش‌ثبت چیست و چه چیزی را از چه چیزی جدا می‌کند؟",
+    "answer": "پیش‌ثبت یعنی ثبت پرسش، فرضیه، پیامد اصلی، قاعدهٔ حذف داده و برنامهٔ تحلیل پیش از دیدن داده. این کار تحلیل تأییدی را از تحلیل اکتشافی جدا می‌کند: تأییدی، پیش از داده تعیین شده است؛ اکتشافی، پس از دیدن الگو ساخته می‌شود. پیش‌ثبت اکتشاف را ممنوع نمی‌کند، آن را برچسب‌دار می‌کند.",
+    "explanation": "معیار اصلی، ترتیب زمانی تصمیم‌ها است؛ نه صرفاً وجود یک سند.",
+    "conceptIds": ["logos.evidence.preregistration-and-exploratory-analysis"],
+    "sourceIds": ["logos.source.nosek-preregistration-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.preregistration-and-exploratory-analysis-discrimination",
+    "kind": "discrimination",
+    "prompt": "تیمی پیامد اصلی را «نرخ تکمیل» ثبت کرده بود، اما پس از دیدن داده «رضایت» را به‌عنوان یافتهٔ اصلی گزارش می‌کند. این چه خطایی است و چرا؟",
+    "answer": "این گزارش، یک تحلیل اکتشافی را به‌عنوان آزمون تأییدی جا می‌زند؛ نمونهٔ رایج آن `HARKing` و گزینش پیامد است. چون پیامد پس از دیدن داده انتخاب شده، همان داده نمی‌تواند آن را بی‌طرفانه بیازماید. گزارش درست این است که «رضایت» را اکتشافی بنامد و برای آزمون تأییدی، پیش‌ثبت و نمونهٔ تازه ارائه کند.",
+    "explanation": "خطا در وجود تحلیل اکتشافی نیست؛ در برچسب تأییدی زدن به آن و پنهان‌کردن زمان انتخاب است.",
+    "conceptIds": ["logos.evidence.preregistration-and-exploratory-analysis"],
+    "sourceIds": ["logos.source.nosek-preregistration-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.preregistration-and-exploratory-analysis-application",
+    "kind": "application",
+    "prompt": "یک تحلیل اکتشافی را با سه نشانه از یک آزمون تأییدی جدا کن.",
+    "answer": "نخست، زمان تصمیم: فرضیه و پیامد پیش از دیدن داده انتخاب شده یا بعد از آن؟ دوم، شمار تحلیل‌ها: چند پیامد، زیرگروه و مدل امتحان شده و آیا همه گزارش شده‌اند؟ سوم، استقلال داده: آزمون تأییدی در نمونهٔ تازه یا دادهٔ نگه‌داشته‌شده انجام شده یا روی همان داده‌ای که فرضیه را ساخته؟",
+    "explanation": "این سه نشانه، امکان تأیید را از حدس پس از مشاهده جدا می‌کنند.",
+    "conceptIds": ["logos.evidence.preregistration-and-exploratory-analysis"],
+    "sourceIds": ["logos.source.nosek-preregistration-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.computational-reproducibility-and-replicability-definition",
+    "kind": "definition",
+    "prompt": "بازتولید محاسباتی و تکرار مطالعه را با یک جملهٔ مقایسه‌ای تعریف کن.",
+    "answer": "بازتولید محاسباتی همان تحلیل را با همان داده و همان کد یا روش تکرار می‌کند و نتیجهٔ یکسان می‌خواهد؛ تکرار مطالعه همان پرسش را با دادهٔ تازه و در نمونه یا زمینهٔ تازه می‌آزماید. تفاوت اصلی در داده است: بازتولید دادهٔ موجود را بازمی‌سازد، تکرار دادهٔ تازه می‌خواهد.",
+    "explanation": "یکسان‌بودن عددها و تکرار یافته در نمونهٔ تازه دو ادعای متفاوت‌اند.",
+    "conceptIds": ["logos.evidence.computational-reproducibility-and-replicability"],
+    "sourceIds": [
+      "logos.source.plesser-reproducibility-2018",
+      "logos.source.sandve-ten-rules-2013"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.computational-reproducibility-and-replicability-discrimination",
+    "kind": "discrimination",
+    "prompt": "همکارت همان داده و کد را اجرا می‌کند و همان عدد را می‌گیرد، اما در شعبهٔ دیگر با دادهٔ تازه عدد متفاوتی می‌گیرد. کدام بازتولید و کدام تکرار است؟",
+    "answer": "اجرای همان داده و کد و رسیدن به همان عدد، بازتولید محاسباتی است. جمع‌آوری دادهٔ تازه از شعبهٔ دیگر و آزمون همان پرسش، تلاش برای تکرار است. عدد متفاوت در شعبهٔ دیگر، شکست کد نیست؛ ممکن است تفاوت زمینه، اجرا یا شانس باشد و باید بررسی شود.",
+    "explanation": "بازتولید دربارهٔ گردش‌کار است؛ تکرار دربارهٔ تعمیم یافته به نمونهٔ تازه.",
+    "conceptIds": ["logos.evidence.computational-reproducibility-and-replicability"],
+    "sourceIds": [
+      "logos.source.plesser-reproducibility-2018",
+      "logos.source.sandve-ten-rules-2013"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.computational-reproducibility-and-replicability-application",
+    "kind": "application",
+    "prompt": "برای بازتولید یک گزارش فروش، سه چیز لازم را نام ببر و بگو کدام‌یک با دادهٔ تازه عوض می‌شود.",
+    "answer": "سه چیز: دادهٔ خام، کد یا اسکریپت تحلیل، و نسخهٔ نرم‌افزار و پارامترها. با دادهٔ تازه، خودِ داده عوض می‌شود و تلاش از بازتولید به تکرار تغییر می‌کند؛ کد و روش می‌توانند همان بمانند، اما نتیجهٔ تازه ادعای تازه‌ای دربارهٔ نمونهٔ تازه است.",
+    "explanation": "بازتولید به داده و کد موجود وابسته است؛ تکرار به دادهٔ تازه و همان پرسش.",
+    "conceptIds": ["logos.evidence.computational-reproducibility-and-replicability"],
+    "sourceIds": ["logos.source.sandve-ten-rules-2013"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.publication-bias-and-selective-outcome-reporting-definition",
+    "kind": "definition",
+    "prompt": "سوگیری انتشار و گزینش پیامد را تعریف کن و تفاوتشان را بگو.",
+    "answer": "سوگیری انتشار وقتی است که احتمال انتشار یک مطالعه به جهت یا معناداری نتیجه‌اش وابسته باشد؛ کل مطالعه از ادبیات غایب یا دیر حاضر می‌شود. گزینش پیامد وقتی است که مطالعه منتشر می‌شود اما فقط بعضی پیامدها یا تحلیل‌ها گزارش می‌شوند. اولی دربارهٔ حضور مطالعه است، دومی دربارهٔ گزینش نتیجه درون مطالعهٔ حاضر.",
+    "explanation": "این دو مسیر گم‌شدن شواهد سند تشخیص متفاوتی می‌خواهند: ثبت/انتشار برای اولی، پروتکل/برنامهٔ تحلیل برای دومی.",
+    "conceptIds": ["logos.evidence.publication-bias-and-selective-outcome-reporting"],
+    "sourceIds": ["logos.source.cochrane-reporting-biases", "logos.source.cochrane-certainty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.publication-bias-and-selective-outcome-reporting-discrimination",
+    "kind": "discrimination",
+    "prompt": "در یک مرور، ۹ مطالعهٔ مثبت و ۳ مطالعهٔ صفر داری؛ یک ثبت بدون مقاله و یک پروتکل با پیامد اصلی متفاوت. کدام مورد کدام مسیر است؟",
+    "answer": "ثبت بدون مقاله نشانهٔ سوگیری انتشار است: مطالعه طراحی یا آغاز شده اما نتیجه‌اش در ادبیات نیست. پروتکلی که پیامد اصلی‌اش با مقاله فرق دارد نشانهٔ گزینش پیامد است: مطالعه حاضر است، اما نتیجهٔ گزارش‌شده گزیده یا جابه‌جا شده است. هر دو یک شکاف می‌سازند، اما سند و پرسش تشخیصی متفاوت دارند.",
+    "explanation": "یکی حضور مطالعه را می‌سنجد، دیگری وفاداری گزارش به برنامهٔ پیشین را.",
+    "conceptIds": ["logos.evidence.publication-bias-and-selective-outcome-reporting"],
+    "sourceIds": ["logos.source.cochrane-reporting-biases"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.publication-bias-and-selective-outcome-reporting-application",
+    "kind": "application",
+    "prompt": "برای بررسی شکاف شواهد در یک مرور، دو سند و یک آزمون آماری نام ببر و بگو آزمون چه چیزی را نمی‌تواند ثابت کند.",
+    "answer": "دو سند: ثبت کارآزمایی و پروتکل یا برنامهٔ تحلیل آماری. آزمون: نمودار قیفی یا آزمون اثر مطالعات کوچک. این آزمون می‌تواند نشانهٔ عدم‌تقارن را نشان دهد، اما نمی‌تواند ثابت کند علت آن سوگیری انتشار است؛ ناهمگنی، اثر مطالعات کوچک و شانس هم توضیح‌های رقیب‌اند.",
+    "explanation": "عدم‌تقارن یک نشانه است، نه اثبات؛ باید با پروتکل، ثبت و تحلیل حساسیت ترکیب شود.",
+    "conceptIds": ["logos.evidence.publication-bias-and-selective-outcome-reporting"],
+    "sourceIds": ["logos.source.cochrane-reporting-biases", "logos.source.cochrane-certainty"],
+    "status": "draft"
+  }
+]

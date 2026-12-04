@@ -1,0 +1,182 @@
+[
+  {
+    "id": "logos.card.faith-trust-belief-definition",
+    "kind": "definition",
+    "prompt": "اعتماد در یک رابطه چه چیزی فراتر از باور به وجودِ شخص می‌خواهد؟",
+    "answer": "اعتماد به آن شخص دربارهٔ کار یا پیامدی معین و آمادگی برای اتکا به تصمیم او.",
+    "explanation": "از نام شخص به کار یا پیامدی برس که با اعتماد به او واگذار می‌شود.",
+    "conceptIds": ["logos.religion.faith-trust-belief"],
+    "sourceIds": ["logos.source.believe-faith"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.faith-trust-belief-application",
+    "kind": "application",
+    "prompt": "کسی برنامهٔ هفتگی نیایش را ادامه می‌دهد و دربارهٔ مخاطب آن داوری نمی‌کند. کدام جنبه را می‌توان از شرحش شناخت؟",
+    "answer": "التزام عملی به برنامه. دربارهٔ باور گزاره‌ای او به مخاطب، اطلاعات کافی نداریم.",
+    "explanation": "عمل می‌تواند با تصدیق، تعلیق داوری یا انگیزه‌ای مستقل همراه باشد.",
+    "conceptIds": ["logos.religion.faith-trust-belief"],
+    "sourceIds": ["logos.source.believe-faith"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.faith-trust-belief-discrimination",
+    "kind": "discrimination",
+    "prompt": "«راهنما راز را حفظ می‌کند» و «راز را به راهنما می‌سپارم» هر کدام چه نقشی دارند؟",
+    "answer": "اولی محتوای یک باور است. دومی در صورت اتکا به او می‌تواند عملِ اعتماد باشد.",
+    "explanation": "ممکن است کسی انتظار را معقول بداند و در موقعیتی پرهزینه از سپردن راز صرف‌نظر کند.",
+    "conceptIds": ["logos.religion.faith-trust-belief"],
+    "sourceIds": ["logos.source.believe-faith"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-evidentialism-definition",
+    "kind": "definition",
+    "prompt": "در اعتراض شاهدگرایانه، چرا درست درآمدن اتفاقیِ یک ادعا کافی نیست؟",
+    "answer": "شاهدگرایی به پشتیبانی شواهد در دسترس از باور می‌پردازد. درست از کار درآمدن، دلیلِ هنگامِ باور را عوض نمی‌کند.",
+    "explanation": "کلیفورد تفاوت را با دو سرانجام یک ماجرا نشان می‌دهد.",
+    "conceptIds": ["logos.religion.religious-evidentialism"],
+    "sourceIds": ["logos.source.clifford-inquiry", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-evidentialism-application",
+    "kind": "application",
+    "prompt": "دو روایت آیینی متأخر به یک دفتر گمشده ارجاع می‌دهند. آیا خودِ تعدد روایت‌ها دلیل مستقل دوم می‌دهد؟",
+    "answer": "اگر هر دو صرفاً از همان دفتر آمده باشند، باید اعتبار سرچشمهٔ مشترک را جداگانه سنجید.",
+    "explanation": "تعداد گزارش‌ها و تعداد مسیرهای مستقل انتقال می‌توانند متفاوت باشند.",
+    "conceptIds": ["logos.religion.religious-evidentialism"],
+    "sourceIds": ["logos.source.clifford-inquiry", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-evidentialism-discrimination",
+    "kind": "discrimination",
+    "prompt": "وقتی می‌گویی «فعلاً نمی‌دانم این انتساب درست است»، چه فرقی با «انتساب نادرست است» دارد؟",
+    "answer": "در اولی دربارهٔ قوت دلیل یا داوری خود سخن می‌گویی. دومی دربارهٔ واقع ادعای منفی می‌کند.",
+    "explanation": "اگر در صورت صدق، شاهد مشخصی انتظار می‌رود، نبود آن هم ممکن است به نفع ادعای منفی باشد.",
+    "conceptIds": ["logos.religion.religious-evidentialism"],
+    "sourceIds": ["logos.source.clifford-inquiry", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reformed-epistemology-definition",
+    "kind": "definition",
+    "prompt": "در کاربرد پلنتینگا، پایه‌بودنِ یک باور چه چیز را روشن می‌کند؟",
+    "answer": "اینکه باور از سایر باورهای شخص استنتاج نشده است.",
+    "explanation": "اعتبار معرفتی آن به شروط دیگری وابسته است.",
+    "conceptIds": ["logos.religion.reformed-epistemology"],
+    "sourceIds": ["logos.source.plantinga-warrant"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reformed-epistemology-application",
+    "kind": "application",
+    "prompt": "دو نفر از تجربه‌هایی شبیه هم به باورهای دینی ناسازگار رسیده‌اند. کدام سؤال به اعتبار فرایند مربوط می‌شود؟",
+    "answer": "چه شواهدی منشأهای پیشنهادی را از هم جدا می‌کند و آیا هر دو فرایند در این وضعیت صدق‌جو و قابل اتکا بوده‌اند؟",
+    "explanation": "شباهت شدت احساس، سازگاری باورها یا اعتبار آن‌ها را تعیین نمی‌کند.",
+    "conceptIds": ["logos.religion.reformed-epistemology"],
+    "sourceIds": ["logos.source.plantinga-warrant"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reformed-epistemology-discrimination",
+    "kind": "discrimination",
+    "prompt": "یافتن توضیح روان‌شناختی برای تجربه چه فرقی با اثبات نقیض باور دارد؟",
+    "answer": "ممکن است اعتماد به پیوند تجربه و باور را کم کند. اثبات نقیض به استدلال جدا نیاز دارد.",
+    "explanation": "بپرس آیا توضیح رقیب با منشأ ادعایی ناسازگار است یا می‌تواند سازوکار همراه آن باشد.",
+    "conceptIds": ["logos.religion.reformed-epistemology"],
+    "sourceIds": ["logos.source.plantinga-warrant"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anselm-ontological-argument-definition",
+    "kind": "definition",
+    "prompt": "وجود در فهم در مثال نقاشِ آنسلم به چه معناست؟",
+    "answer": "نقاش پیش از پدید آوردن اثر آن را در تصور دارد و می‌فهمد. آگاهی از تحقق اثر مرحله‌ای دیگر است.",
+    "explanation": "نقش مثال جدا کردن دو کاربرد است.",
+    "conceptIds": ["logos.religion.anselm-ontological-argument"],
+    "sourceIds": ["logos.source.anselm-proslogion", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anselm-ontological-argument-application",
+    "kind": "application",
+    "prompt": "اگر با فرضِ وجود صرفاً ذهنیِ موضوع ادامه بدهیم، برهان آنسلم چگونه به تناقض می‌رسد؟",
+    "answer": "مصداقِ موجود در واقع از صورتِ صرفاً ذهنی بزرگ‌تر فرض می‌شود و این با تصورناپذیریِ چیزی بزرگ‌تر تعارض می‌سازد.",
+    "explanation": "برتریِ وجود در واقع بخشی از استدلال است و باید جدا بررسی شود.",
+    "conceptIds": ["logos.religion.anselm-ontological-argument"],
+    "sourceIds": ["logos.source.anselm-proslogion", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.anselm-ontological-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "مثال جزیرهٔ گائونیلو کدام بخشِ برهان را می‌آزماید؟",
+    "answer": "اینکه آیا می‌توان از فهمِ وصفِ عالی و مقایسهٔ وجودی به وجود واقعی نمونه‌ای مطابق آن رسید.",
+    "explanation": "مدافع باید تفاوتِ مرتبطِ جزیره و وصف اصلی را نشان دهد.",
+    "conceptIds": ["logos.religion.anselm-ontological-argument"],
+    "sourceIds": ["logos.source.anselm-proslogion", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-not-real-predicate-definition",
+    "kind": "definition",
+    "prompt": "محمول واقعی در بحث کانت چه کاری می‌کند؟",
+    "answer": "محتوای توصیفیِ مفهوم را با افزودن تعینی تازه بیشتر می‌کند.",
+    "explanation": "کانت کاربرد دستوری یک واژه را از نقش آن در مفهوم جدا می‌کند.",
+    "conceptIds": ["logos.religion.existence-not-real-predicate"],
+    "sourceIds": ["logos.source.kant-real-predicate", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-not-real-predicate-application",
+    "kind": "application",
+    "prompt": "صورت یک پرداخت مبلغ و تاریخ را مشخص کرده است. از خواندن آن چگونه به ادعای واریز بالفعل می‌رسی؟",
+    "answer": "به شاهدی برای وقوع واریز نیاز است، مثلاً ثبت بانکی که به همان پرداخت مربوط باشد.",
+    "explanation": "مبلغ و تاریخ می‌گویند واریزِ مورد نظر در صورت وقوع چگونه است.",
+    "conceptIds": ["logos.religion.existence-not-real-predicate"],
+    "sourceIds": ["logos.source.kant-real-predicate", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.existence-not-real-predicate-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا کنار گذاشتن یک برهانِ وجودی، عدم وجودِ مدعای آن را ثابت می‌کند؟",
+    "answer": "خیر. نقد نشان می‌دهد دلیل مشخص نتیجه را برقرار نمی‌کند.",
+    "explanation": "اثبات عدم وجود به مقدمات و استدلال خود نیاز دارد.",
+    "conceptIds": ["logos.religion.existence-not-real-predicate"],
+    "sourceIds": ["logos.source.kant-real-predicate", "logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modal-ontological-argument-definition",
+    "kind": "definition",
+    "prompt": "کدام صورتِ امکان در اصل محوری S5 به ضرورت می‌رسد؟",
+    "answer": "ممکن بودنِ اینکه یک گزاره ضروری باشد.",
+    "explanation": "ممکن بودنِ خود گزاره، به‌تنهایی آن را ضروری نمی‌کند.",
+    "conceptIds": ["logos.religion.modal-ontological-argument"],
+    "sourceIds": ["logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modal-ontological-argument-application",
+    "kind": "application",
+    "prompt": "حتی پس از قبول اعتبار گذارِ S5، چه ادعایی همچنان دفاع می‌خواهد؟",
+    "answer": "اینکه وجودِ موجود مورد نظر به‌صورت ضروری واقعاً ممکن است.",
+    "explanation": "بی‌اطلاعی از تناقض ممکن است هنوز برای آن کافی نباشد.",
+    "conceptIds": ["logos.religion.modal-ontological-argument"],
+    "sourceIds": ["logos.source.sep-ontological"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modal-ontological-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "«نمی‌دانیم این مدعا محال است» و «این مدعا متافیزیکاً ممکن است» چه تفاوتی دارند؟",
+    "answer": "اولی وضعِ دانسته‌های ما را بیان می‌کند و دومی دربارهٔ واقعیتِ ممکن سخن می‌گوید.",
+    "explanation": "برای گذار از این وضع دانش به امکان، مقدمهٔ دیگری لازم است.",
+    "conceptIds": ["logos.religion.modal-ontological-argument"],
+    "sourceIds": ["logos.source.sep-ontological"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.blinding-and-expectancy-effects-definition",
+    "kind": "definition",
+    "prompt": "کورسازی چه کسانی را در بر می‌گیرد و چه تفاوتی با پنهان‌سازی توالی تخصیص دارد؟",
+    "answer": "کورسازی پس از تخصیص، آگاهی شرکت‌کننده، مجری و ارزیاب پیامد را از گروه تخصیص‌یافته می‌گیرد یا از اثرگذاری آن جلوگیری می‌کند. پنهان‌سازی توالی تخصیص پیش از تخصیص است و جلوی دستکاری در ورود به مطالعه را می‌گیرد؛ این دو یکی نیستند و هر کدام تهدید جداگانه‌ای را کاهش می‌دهند.",
+    "explanation": "پنهان‌سازی، تخصیص را دستکاری‌ناپذیر می‌کند؛ کورسازی، آگاهی پس از تخصیص را از مسیر اجرا و اندازه‌گیری دور می‌کند.",
+    "conceptIds": ["logos.evidence.blinding-and-expectancy-effects"],
+    "sourceIds": ["logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.blinding-and-expectancy-effects-discrimination",
+    "kind": "discrimination",
+    "prompt": "در یک کارآزمایی فرضی، شرکت‌کنندگان می‌دانند در کدام گروه‌اند اما ارزیاب پیامد بی‌خبر است. آیا مطالعه کور است؟ کدام خطر کم می‌شود و کدام می‌ماند؟",
+    "answer": "مطالعه فقط از سمت ارزیاب کور است، نه دوسوکور. خطر سوگیری در اندازه‌گیری پیامدهای داوری‌محور کم می‌شود، اما خطر ناشی از آگاهی شرکت‌کننده — تغییر گزارش یا رفتار — و آگاهی مجری — تفاوت در اجرا یا توجه — باقی می‌ماند.",
+    "explanation": "کورسازی سه جای جدا دارد؛ کوربودن یک جای آن، جای دیگر را پوشش نمی‌دهد.",
+    "conceptIds": ["logos.evidence.blinding-and-expectancy-effects"],
+    "sourceIds": ["logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.blinding-and-expectancy-effects-application",
+    "kind": "application",
+    "prompt": "برنامهٔ فرضی بهبود خواب کارکنان نوبت‌شب با پیامد خودگزارشی و پیامد دستگاه اجرا می‌شود. سه گام برای کاهش اثر انتظار پیشنهاد بده و بگو چه چیزی کور نمی‌ماند.",
+    "answer": "نخست ارزیاب پیامد را از گروه‌ها بی‌خبر کن و دفترچه‌ها را بدون برچسب رمزگذاری کن. دوم پیامد دستگاه را به‌عنوان شاهد مستقل در کنار خودگزارشی نگه دار. سوم دستورها، تماس‌ها و زمان‌بندی را برای هر دو گروه یکسان کن. اگر برنامه آشکار باشد، کورسازی کامل شرکت‌کننده ممکن نیست؛ این محدودیت باید گزارش شود.",
+    "explanation": "کورسازی ارزیاب و پیامد عینی، دو مسیر قابل کنترل‌اند؛ کورسازی کامل همیشه ممکن نیست.",
+    "conceptIds": ["logos.evidence.blinding-and-expectancy-effects"],
+    "sourceIds": ["logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.natural-experiments-and-quasi-experimental-design-definition",
+    "kind": "definition",
+    "prompt": "آزمایش طبیعی و شبه‌آزمایش چه تفاوتی دارند و چرا «طبیعی» بودن به‌تنهایی اعتبار نمی‌آورد؟",
+    "answer": "در آزمایش طبیعی، رویداد یا قاعده‌ای بیرون از پژوهشگر تخصیص را تعیین می‌کند؛ شبه‌آزمایش طراحی‌ای است که بدون تصادفی‌سازی می‌کوشد ضدواقعی را تقریب بزند، گاه با گروه مقایسه و گاه با روند پیش و پس. طبیعی‌بودن فقط منشأ تغییر را می‌گوید، نه اینکه تخصیص به‌اندازهٔ تصادفی است یا عامل هم‌زمانی مقایسه را مخدوش نمی‌کند.",
+    "explanation": "اعتبار به استدلال شناسایی و بررسی تهدیدها وابسته است، نه به برچسب رویداد.",
+    "conceptIds": ["logos.evidence.natural-experiments-and-quasi-experimental-design"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.natural-experiments-and-quasi-experimental-design-discrimination",
+    "kind": "discrimination",
+    "prompt": "شهری گذرنامهٔ حمل‌ونقل رایگان معرفی می‌کند و مقایسهٔ حضور پیش و پس از آن بالا رفتن حضور را نشان می‌دهد. چه چیزی لازم است تا این مقایسه به یک آزمایش طبیعی قابل دفاع نزدیک شود؟",
+    "answer": "باید منشأ تخصیص روشن شود، گروه مقایسه‌ای با روند قابل دفاع انتخاب شود، و تغییرهای هم‌زمان — مثل برنامهٔ تغذیه یا تعطیلی کارخانه — بررسی شوند. بدون این‌ها مقایسه فقط یک روند پیش و پس است، نه استدلال علّی.",
+    "explanation": "گروه مقایسه و تهدیدهای هم‌زمان، تفاوت آزمایش طبیعی با مشاهدهٔ سادهٔ تغییر هستند.",
+    "conceptIds": ["logos.evidence.natural-experiments-and-quasi-experimental-design"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.natural-experiments-and-quasi-experimental-design-application",
+    "kind": "application",
+    "prompt": "یک استان فرضی ساعات مدرسه را تغییر می‌دهد و استان همسایه نه. برای بررسی اثر بر خواب دانش‌آموزان، گروه مقایسه، فرض شناسایی و یک تهدید اصلی را بنویس.",
+    "answer": "گروه مقایسه می‌تواند دانش‌آموزان استان همسایه با روند مشابه پیش از تغییر باشند. فرض شناسایی این است که بدون تغییر ساعات، تغییر خواب در استان مداخله مانند استان مقایسه می‌شد. تهدید اصلی، تغییر هم‌زمان دیگری مثل برنامهٔ ورزش صبحگاهی یا تفاوت روند فصلی دو استان است.",
+    "explanation": "گروه مقایسه باید ضدواقعی معتبر بدهد؛ فرض شناسایی باید صریح و قابل نقد باشد.",
+    "conceptIds": ["logos.evidence.natural-experiments-and-quasi-experimental-design"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.difference-in-differences-definition",
+    "kind": "definition",
+    "prompt": "تفاوت در تفاوت‌ها چه چیزی را می‌سنجد و فرض روندهای موازی دقیقاً چه می‌گوید؟",
+    "answer": "تفاوت تغییر گروه مداخله و گروه مقایسه را می‌سنجد، نه تفاوت سطح آن‌ها. فرض روندهای موازی می‌گوید اگر مداخله رخ نمی‌داد، تغییر پیامد گروه مداخله با تغییر مشاهده‌شده در گروه مقایسه برابر می‌شد.",
+    "explanation": "فرض دربارهٔ شیب تغییر است، نه دربارهٔ شباهت سطح‌ها یا برابری مطلق گروه‌ها.",
+    "conceptIds": ["logos.evidence.difference-in-differences"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.difference-in-differences-discrimination",
+    "kind": "discrimination",
+    "prompt": "در دو گروه فرضی، زمان انتظار از ۴۰ به ۳۰ و از ۳۸ به ۳۳ رسیده است. آیا کاهش ۱۰ دقیقه‌ای اثر مداخله است؟",
+    "answer": "نه؛ گروه مقایسه هم ۵ دقیقه کاهش داشته است. تفاوت در تفاوت‌ها منفی ۱۰ منهای منفی ۵ برابر منفی ۵ دقیقه است. این عدد فقط تحت فرض روند موازی به اثر مداخله نزدیک می‌شود.",
+    "explanation": "تفاوت سطح پس از مداخله با تفاوت تغییرات یکی نیست؛ گروه مقایسه بخشی از تغییر را توضیح می‌دهد.",
+    "conceptIds": ["logos.evidence.difference-in-differences"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.difference-in-differences-application",
+    "kind": "application",
+    "prompt": "برای یک مداخلهٔ فرضی که در میانهٔ دوره اجرا شده است، چه چیزهایی را بررسی می‌کنی تا فرض روند موازی را تقویت یا تضعیف کنی؟",
+    "answer": "روند پیامد را در چند دورهٔ پیش از مداخله بررسی می‌کنم؛ پیامد جانشینی را می‌آزمایم که مداخله نباید بر آن اثر می‌گذاشت؛ و گروه مقایسهٔ جایگزین را امتحان می‌کنم. تغییر هم‌زمان، پیش‌بینی، سرریز و تغییر ترکیب گروه‌ها را هم فهرست می‌کنم.",
+    "explanation": "روند موازی مستقیماً آزمون‌پذیر نیست؛ شواهد پیشین و جانشین آن را پشتیبانی یا تضعیف می‌کنند.",
+    "conceptIds": ["logos.evidence.difference-in-differences"],
+    "sourceIds": ["logos.source.cunningham-causal-mixtape"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.causal-diagrams-and-colliders-definition",
+    "kind": "definition",
+    "prompt": "متغیر برخوردگاه چیست و چرا شرط‌گذاری بر آن می‌تواند ارتباط ایجاد کند؟",
+    "answer": "برخوردگاه گرهی است که دو فلش روی آن به هم می‌رسند، مانند `A → C ← B`. اگر بر `C` یا فرزندانش شرط بگذاری، مسیر بین `A` و `B` باز می‌شود و ممکن است در حالی که در جامعه مستقل‌اند، وابسته به نظر برسند.",
+    "explanation": "برخوردگاه پیامد مشترک است؛ شرط‌گذاری بر آن، انتخاب یا تبیین مشترک را وارد تحلیل می‌کند.",
+    "conceptIds": ["logos.evidence.causal-diagrams-and-colliders"],
+    "sourceIds": ["logos.source.sep-causal-models", "logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.causal-diagrams-and-colliders-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو متغیر مستقل هر دو بر یک پیامد مشترک اثر می‌گذارند. اگر فقط افرادی را بررسی کنی که آن پیامد را دارند، چه اتفاقی می‌افتد و چرا؟",
+    "answer": "شرط‌گذاری بر پیامد مشترک، مسیر برخوردگاه را باز می‌کند و می‌تواند بین دو علت مستقل همبستگی مصنوعی بسازد. این همبستگی از انتخاب نمونه می‌آید، نه از رابطهٔ علّی بین آن دو متغیر.",
+    "explanation": "انتخاب بر اساس پیامد مشترک، همان سوگیری برخوردگاه است.",
+    "conceptIds": ["logos.evidence.causal-diagrams-and-colliders"],
+    "sourceIds": ["logos.source.sep-causal-models", "logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.causal-diagrams-and-colliders-application",
+    "kind": "application",
+    "prompt": "پژوهشگری اثر یک برنامهٔ آموزشی بر درآمد را فقط میان افرادی می‌سنجد که گواهی پایان دوره گرفته‌اند. چه مشکلی در این انتخاب وجود دارد و چه بدیلی پیشنهاد می‌کنی؟",
+    "answer": "گواهی گرفتن می‌تواند پیامد مشترک برنامه و انگیزه یا توانایی قبلی باشد؛ شرط‌گذاری بر آن مسیر برخوردگاه را باز می‌کند. بدیل، بررسی همهٔ شرکت‌کنندگان بر اساس تخصیص اولیه یا مدل‌سازی صریح فرایند گواهی است.",
+    "explanation": "انتخاب بر اساس متغیر پس از مداخله می‌تواند اثر را با انتخاب قاطی کند.",
+    "conceptIds": ["logos.evidence.causal-diagrams-and-colliders"],
+    "sourceIds": ["logos.source.sep-causal-models", "logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.cross-examination-definition",
+    "kind": "definition",
+    "prompt": "پرسش متقابل چه چیزی را می‌آزماید و چه تفاوتی با پرسش سقراطی دارد؟",
+    "answer": "سه چیز را جدا می‌آزماید: شاهد (چه چیزی ادعا را نشان می‌دهد و چگونه به دست آمده)، دامنه (دربارهٔ چه کسانی و چه مدت) و نتیجه (چه چیزی واقعاً ثابت می‌شود). برخلاف پرسش سقراطی که باز است و فرض‌ها را آشکار می‌کند، پرسش متقابل باریک، بسته و ترتیبی است و پاسخ هر پرسش زمینهٔ پرسش بعدی می‌شود.",
+    "explanation": "معیار تشخیص، وجود یک زنجیرهٔ هدفمند با سه هدف روشن است، نه تعداد پرسش‌ها یا تندی لحن.",
+    "conceptIds": ["logos.dialogue.cross-examination"],
+    "sourceIds": ["logos.source.wellman-cross-examination", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cross-examination-discrimination",
+    "kind": "discrimination",
+    "prompt": "کدام پرسش به پرسش متقابل نزدیک‌تر است و چرا: «چرا فکر می‌کنی این ابزار خوب است؟» یا «این عدد را روی چند تیم و چند هفته اندازه گرفتی؟»",
+    "answer": "دومی؛ بسته است، یک نکته (دامنه) را جدا می‌کند و پاسخ آن قابل ثبت است. اولی پاسخ روایی می‌خواهد و شاهد، دامنه و نتیجه را در هم می‌آمیزد.",
+    "explanation": "پرسش متقابل دنبال پاسخ قابل استفاده است، نه دنبال توضیح کلی.",
+    "conceptIds": ["logos.dialogue.cross-examination"],
+    "sourceIds": ["logos.source.wellman-cross-examination", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cross-examination-application",
+    "kind": "application",
+    "prompt": "پیش از تصمیم دربارهٔ یک ابزار تازه، سه پرسش متقابل به ترتیب بنویس که شاهد، دامنه و نتیجه را جدا کنند.",
+    "answer": "نمونه: «این صرفه‌جویی را از کجا به دست آوردی؟» (شاهد)؛ «چند تیم و چند هفته را دیدی؟» (دامنه)؛ «پس ادعا این است که این عدد فقط برای همان تیم‌ها و همان دوره درست است؟» (نتیجه). پاسخ هر پرسش را یادداشت کن و پرسش بعدی را از آن بساز.",
+    "explanation": "ترتیب مهم است: بدون شاهد و دامنه، پرسش دربارهٔ نتیجه به جدال تفسیری تبدیل می‌شود.",
+    "conceptIds": ["logos.dialogue.cross-examination"],
+    "sourceIds": ["logos.source.wellman-cross-examination", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internal-critique-definition",
+    "kind": "definition",
+    "prompt": "انتقاد درونی با چه معیاری یک موضع را می‌سنجد و چه تفاوتی با نقد بیرونی دارد؟",
+    "answer": "با معیارها و تعهدهای خودِ آن موضع؛ نشان می‌دهد موضع در یک مورد خاص با تعهدهایش ناسازگار است. نقد بیرونی با معیاری شروع می‌شود که طرف مقابل آن را نپذیرفته و باید جداگانه توجیه شود.",
+    "explanation": "معیار سنجش از خود موضع گرفته می‌شود؛ همین آن را از تحمیل معیار بیرونی جدا می‌کند.",
+    "conceptIds": ["logos.dialogue.internal-critique"],
+    "sourceIds": ["logos.source.sep-critical-theory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internal-critique-discrimination",
+    "kind": "discrimination",
+    "prompt": "چه چیزی انتقاد درونی را از اتهام ریاکاری جدا می‌کند؟",
+    "answer": "انتقاد درونی سازگاری یک موضع با تعهدهای خودش را بررسی می‌کند؛ اتهام ریاکاری به رفتار گذشتهٔ شخص می‌پردازد. ممکن است کسی ریاکار نباشد و موضعش ناسازگار باشد، یا ریاکار باشد و موضعش سازگار.",
+    "explanation": "موضوع انتقاد درونی گزاره‌ها و معیارهاست، نه صداقت شخص.",
+    "conceptIds": ["logos.dialogue.internal-critique"],
+    "sourceIds": ["logos.source.sep-critical-theory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internal-critique-application",
+    "kind": "application",
+    "prompt": "قاعده‌ای داریم: «هیچ تصمیمی دربارهٔ شیفت‌ها بدون شنیدن نظر کسانی که از تغییر اثر می‌گیرند گرفته نمی‌شود.» مدیری یک جابه‌جایی کوچک را بدون مشورت انجام داده است. دو راه اصلاح سازگار پیشنهاد بده.",
+    "answer": "یک: قاعده را با استثنای صریح اصلاح کن، مثلاً جابه‌جایی کمتر از یک هفته با رضایت هر دو نفر. دو: تصمیم را برگردان و نظر کسانی که از تغییر اثر می‌گیرند را بشنو. در هر دو حالت، استثنا باید عمومی و قابل دفاع باشد، نه پنهان.",
+    "explanation": "اصلاح یا حکم مورد را عوض می‌کند یا اصل را؛ هدف، برگرداندن سازگاری است، نه اثبات نادرستی نتیجه.",
+    "conceptIds": ["logos.dialogue.internal-critique"],
+    "sourceIds": ["logos.source.sep-critical-theory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concise-oral-argument-definition",
+    "kind": "definition",
+    "prompt": "سه بخش اصلی یک استدلال شفاهی سی‌ثانیه‌ای چیست و هر بخش چه کاری می‌کند؟",
+    "answer": "ادعا (چه پیشنهادی، با چه دامنه‌ای)، دلیل (یک شاهد یا سازوکار که آن را پشتیبانی می‌کند) و محدودیت (چه چیزی را ثابت نمی‌کند و چه شرطی آن را متوقف می‌کند). بخش اختیاری چهارم، درخواست مشخص است.",
+    "explanation": "هر بخش یک کار متفاوت دارد؛ حذف محدودیت، ادعا را از آنچه شاهد پشتیبانی می‌کند بزرگ‌تر می‌کند.",
+    "conceptIds": ["logos.dialogue.concise-oral-argument"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.sep-aristotle-rhetoric"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concise-oral-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت خلاصه و استدلال کوتاه در چیست؟",
+    "answer": "خلاصه می‌کوشد همهٔ مطلب را بگوید؛ استدلال کوتاه یک ادعا را با یک دلیل می‌گوید و بقیه را کنار می‌گذارد. استدلال کوتاه باید قابل پاسخ باشد، در حالی که خلاصه می‌تواند فقط گزارش باشد.",
+    "explanation": "معیار، انتخاب یک ادعا و دلیل قابل بررسی است، نه کوتاه‌بودن صرف.",
+    "conceptIds": ["logos.dialogue.concise-oral-argument"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.sep-aristotle-rhetoric"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concise-oral-argument-application",
+    "kind": "application",
+    "prompt": "برای پیشنهاد یک تغییر کوچک در یک جلسه، کارت چهارخطی بساز: ادعا، دلیل، محدودیت، درخواست.",
+    "answer": "نمونه: ادعا «دو شب در هفته، سه ماه آزمایشی»؛ دلیل «۴۵ از ۶۰ درخواست بعد از ساعت شش بود، یعنی سه چهارم»؛ محدودیت «فقط درخواست‌های ثبت‌شده و نه دورهٔ امتحان‌ها»؛ درخواست «تصویب آزمایش و بازبینی هفتهٔ ششم». عددها را از پیش بررسی کن.",
+    "explanation": "کارت چهارخطی ادعا را از زمینه جدا می‌کند و محدودیت را پیش از اعتراض آشکار می‌کند.",
+    "conceptIds": ["logos.dialogue.concise-oral-argument"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.sep-aristotle-rhetoric"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-the-strongest-objection-definition",
+    "kind": "definition",
+    "prompt": "قوی‌ترین اعتراض چه ویژگی‌ای دارد و چهار پاسخ معتبر به آن کدام‌اند؟",
+    "answer": "قوی‌ترین اعتراض، اگر درست باشد، بخش اصلی پیشنهاد را از کار می‌اندازد؛ لزوماً تندترین یا محتمل‌ترین نیست. چهار پاسخ: رد با شاهد، پذیرش و اصلاح، محدود کردن ادعا، و پذیرش هزینه با دلیل.",
+    "explanation": "معیار قوت، اثر بر پیشنهاد است، نه شدت لحن.",
+    "conceptIds": ["logos.dialogue.responding-to-the-strongest-objection"],
+    "sourceIds": ["logos.source.kuhn-crowell-2011", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-the-strongest-objection-discrimination",
+    "kind": "discrimination",
+    "prompt": "پاسخ به ضعیف‌ترین اعتراض چه نشانه‌ای دارد؟",
+    "answer": "جلسه را می‌برد اما اعتراض اصلی را دست‌نخورده می‌گذارد. نشانه‌اش این است که پاسخ برای ایرادی آماده شده که پرسیده نشده، و بعد از جلسه هنوز نمی‌دانی قوی‌ترین ایراد چه بود.",
+    "explanation": "پیروزی در برابر اعتراض آسان، معیار خوبی برای کیفیت پاسخ نیست.",
+    "conceptIds": ["logos.dialogue.responding-to-the-strongest-objection"],
+    "sourceIds": ["logos.source.kuhn-crowell-2011", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-the-strongest-objection-application",
+    "kind": "application",
+    "prompt": "پیشنهادی برای جابه‌جایی یک جلسه به شکل ترکیبی مطرح است. قوی‌ترین اعتراض این است که مشارکت دورکاران برابر نیست. یک پاسخ اصلاحی مشخص بنویس.",
+    "answer": "اعتراض را بازگو کن: «می‌گویی دورکاران نمی‌توانند به‌موقع وارد بحث شوند و صدایشان شنیده نمی‌شود.» سپس اصلاح کن: یک تسهیل‌گر برای خواندن نوشته‌های دورکاران، یک سند مشترک برای پرسش‌ها، و چرخش نوبت صحبت. ادعا را محدود کن: «این تغییر مشارکت را برابر نمی‌کند؛ هدف، کاهش عقب‌ماندگی دورکاران است.»",
+    "explanation": "پاسخ اصلاحی، اعتراض را می‌پذیرد و پیشنهاد را عوض می‌کند؛ پاسخ دفاعی فقط توضیح می‌دهد.",
+    "conceptIds": ["logos.dialogue.responding-to-the-strongest-objection"],
+    "sourceIds": ["logos.source.kuhn-crowell-2011", "logos.source.sep-argument"],
+    "status": "draft"
+  }
+]

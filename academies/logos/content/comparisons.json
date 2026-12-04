@@ -275,5 +275,1567 @@
       "logos.source.pettit-republican-basic-income"
     ],
     "status": "published"
+  },
+  {
+    "id": "logos.compare.hidden-type-and-action",
+    "slug": "hidden-type-and-action",
+    "title": "اطلاعات پنهان در انتخاب و اجرا",
+    "description": "در یک قرارداد، تفاوت دانسته‌های طرف‌ها را پیش از انتخاب و پس از شروع کار دنبال کن.",
+    "conceptIds": [
+      "logos.economics.adverse-selection",
+      "logos.economics.moral-hazard-principal-agent"
+    ],
+    "dimensions": [
+      {
+        "id": "timing",
+        "label": "زمان و موضوع اطلاعات",
+        "cells": {
+          "logos.economics.adverse-selection": "یک ویژگیِ مؤثر پیش از توافق میان طرف‌ها به یک اندازه معلوم نیست.",
+          "logos.economics.moral-hazard-principal-agent": "انتخابی که پس از توافق بر نتیجه یا ریسک اثر می‌گذارد به‌خوبی مشاهده نمی‌شود."
+        }
+      },
+      {
+        "id": "mechanism",
+        "label": "مسیر اثر",
+        "cells": {
+          "logos.economics.adverse-selection": "شرایطِ واحد می‌تواند ترکیبِ کسانی را که به بازار می‌آیند عوض کند.",
+          "logos.economics.moral-hazard-principal-agent": "تقسیم هزینه و منفعت می‌تواند رفتارِ طرفِ دارای اختیار را عوض کند."
+        }
+      },
+      {
+        "id": "assessment",
+        "label": "ردپای قابل بررسی",
+        "cells": {
+          "logos.economics.adverse-selection": "ببین در هر قیمت چه نوع فروشنده‌ای حاضر به عرضه است و راه احراز نوع چیست.",
+          "logos.economics.moral-hazard-principal-agent": "ببین کدام کار را نمی‌توان ثبت کرد و آیا پاداش به انجام آن مربوط است."
+        }
+      },
+      {
+        "id": "action",
+        "label": "ابزار احتمالی",
+        "cells": {
+          "logos.economics.adverse-selection": "گزارش مستقل، ضمانت معنادار یا آزمون کیفیت می‌تواند تشخیص نوع را آسان‌تر کند.",
+          "logos.economics.moral-hazard-principal-agent": "بازرسی مرحله‌ای یا پاداشِ مبتنی بر معیارِ مناسب می‌تواند انگیزهٔ اجرا را بهتر هماهنگ کند."
+        }
+      },
+      {
+        "id": "limits",
+        "label": "وقتی ابزار هزینه دارد",
+        "cells": {
+          "logos.economics.adverse-selection": "کارشناسی ممکن است گران یا ناقص باشد و کیفیتِ دیده‌شده نمایندهٔ همهٔ کیفیت نباشد.",
+          "logos.economics.moral-hazard-principal-agent": "نظارت هزینه دارد. پاداشِ شاخص ناقص می‌تواند تلاش را از کارهای سنجش‌ناپذیر دور کند."
+        }
+      }
+    ],
+    "caveats": [
+      "در یک قرارداد هر دو مسئله می‌توانند هم‌زمان پدید آیند.",
+      "اگر کیفیت پیش از معامله به‌آسانی احراز شود، صرفِ تفاوت میان فروشندگان گزینش نامساعد را برقرار نمی‌کند."
+    ],
+    "practiceExerciseId": "logos.exercise.compare-hidden-type-and-action",
+    "sourceIds": [
+      "logos.source.akerlof-lemons",
+      "logos.source.openstax-markets",
+      "logos.source.holmstrom-observability"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.necessary-vs-counterexample",
+    "slug": "necessary-vs-counterexample",
+    "title": "شرط لازم و کافی در برابر مثال نقض",
+    "description": "یکی دامنهٔ ادعای شرطی را روشن می‌کند و دیگری با یک مورد نشان می‌دهد ادعا در همان دامنه برقرار نیست. برای خواندن یک قاعده یا تعمیم، هر دو ابزار لازم‌اند.",
+    "conceptIds": [
+      "logos.logic.necessary-sufficient",
+      "logos.logic.counterexample"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش محوری",
+        "cells": {
+          "logos.logic.necessary-sufficient": "آیا شرط برای رسیدن به نتیجه لازم است، کافی است یا هر دو؟",
+          "logos.logic.counterexample": "آیا وضعی هست که مقدّمات برقرار باشند و نتیجه برقرار نباشد؟"
+        }
+      },
+      {
+        "id": "method",
+        "label": "راه بررسی",
+        "cells": {
+          "logos.logic.necessary-sufficient": "ادعا را به دو گزارهٔ کامل تبدیل کن و جهت «اگر» و «فقط اگر» را جدا بنویس.",
+          "logos.logic.counterexample": "یک مورد مشخص بساز که تعریف‌ها و قیدهای ادعا را نگه دارد و نتیجه را نقض کند."
+        }
+      },
+      {
+        "id": "scope",
+        "label": "دامنهٔ نتیجه",
+        "cells": {
+          "logos.logic.necessary-sufficient": "یک شرط می‌تواند برای همهٔ موارد لازم باشد، اما تضمین نکند که آن‌ها رخ دهند.",
+          "logos.logic.counterexample": "یک مورد نقض، ادعای عام را رد می‌کند؛ برای ادعای احتمالی تنها وزن شاهد می‌دهد."
+        }
+      },
+      {
+        "id": "common-error",
+        "label": "خطای رایج",
+        "cells": {
+          "logos.logic.necessary-sufficient": "یکی‌گرفتن «اگر الف آن‌گاه ب» با «اگر ب آن‌گاه الف» و نتیجه‌گیری از جهت معکوس.",
+          "logos.logic.counterexample": "ساختن موردی که قید اصلی ادعا را حذف کرده و سپس آن را نقض ادعا نامیدن."
+        }
+      },
+      {
+        "id": "use",
+        "label": "در تصمیم و گفت‌وگو",
+        "cells": {
+          "logos.logic.necessary-sufficient": "پیش از اجرا بپرس کدام شرط واقعاً لازم است و کدام فقط یکی از راه‌های رسیدن به نتیجه.",
+          "logos.logic.counterexample": "برای نقد یک قاعدهٔ کلی، یک نمونهٔ واقعی یا فرضیِ روشن بیاور و شرایطش را کنار ادعا بگذار."
+        }
+      }
+    ],
+    "caveats": [
+      "مثال نقض فقط وقتی ادعا را رد می‌کند که همان ادعا و قیدهایش را درست بازسازی کرده باشی؛ نقض یک نسخهٔ تحریف‌شده چیزی را ثابت نمی‌کند.",
+      "تشخیص لازم یا کافی بودن یک شرط گاهی به تعریف نتیجه وابسته است؛ پیش از داوری، تعریف‌ها را روشن کن."
+    ],
+    "practiceExerciseId": "logos.exercise.foundation-counter-program",
+    "sourceIds": [
+      "logos.source.openstax-logic",
+      "logos.source.sep-argument"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.hedonism-vs-desire-fulfillment",
+    "slug": "hedonism-vs-desire-fulfillment",
+    "title": "لذت‌گرایی دربارهٔ به‌زیستی در برابر ارضای خواسته",
+    "description": "هر دو نظریه می‌خواهند بگویند زندگی خوب چیست، اما یکی تجربهٔ خوشایند را معیار می‌گیرد و دیگری برآورده شدن خواسته‌ها را. مقایسه کن چه چیزی را اندازه می‌گیرند و کجا از هم جدا می‌شوند.",
+    "conceptIds": [
+      "logos.philosophy.hedonism-well-being",
+      "logos.philosophy.desire-fulfillment"
+    ],
+    "dimensions": [
+      {
+        "id": "criterion",
+        "label": "معیار به‌زیستی",
+        "cells": {
+          "logos.philosophy.hedonism-well-being": "نسبت لذت به رنج در زندگی؛ تجربهٔ خوشایند بیشتر، زندگی را بهتر می‌کند.",
+          "logos.philosophy.desire-fulfillment": "برآورده شدن خواسته‌های شخص؛ زندگی خوب زندگی‌ای است که خواسته‌هایش بیشتر تحقق یافته باشد."
+        }
+      },
+      {
+        "id": "experience-role",
+        "label": "نقش تجربه",
+        "cells": {
+          "logos.philosophy.hedonism-well-being": "تجربهٔ درونی نقش محوری دارد؛ آنچه در آگاهی رخ می‌دهد اهمیت اصلی را دارد.",
+          "logos.philosophy.desire-fulfillment": "تجربه شرط لازم نیست؛ ممکن است خواسته‌ای بدون آگاهی شخص برآورده شود و همچنان برای او خوب باشد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ اقامت هنری",
+        "cells": {
+          "logos.philosophy.hedonism-well-being": "بپرس اقامت چقدر لذت و رضایت تجربه‌شده می‌سازد و چه رنجی را کم می‌کند.",
+          "logos.philosophy.desire-fulfillment": "بپرس کدام خواستهٔ خودِ آذر را برمی‌آورد، حتی اگر تجربهٔ روزمره‌اش چندان خوشایند نباشد."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد جدی",
+        "cells": {
+          "logos.philosophy.hedonism-well-being": "ماشین تجربه نشان می‌دهد ممکن است تجربهٔ خوشایند تمام‌وقت برای یک زندگی خوب کافی نباشد.",
+          "logos.philosophy.desire-fulfillment": "خواسته‌های سازگارشده با وضعیت بد یا خواسته‌های بی‌اطلاع می‌توانند معیار را به نتیجه‌ای ناخواسته برسانند."
+        }
+      },
+      {
+        "id": "practical",
+        "label": "پرسش عملی",
+        "cells": {
+          "logos.philosophy.hedonism-well-being": "در تصمیم روزمره، اثر گزینه را بر تجربهٔ زیسته و حال درونی‌اش بسنج.",
+          "logos.philosophy.desire-fulfillment": "روشن کن چه می‌خواهی، این خواسته از کجا آمده و اگر اکنون آن را برآورده کنی چه چیزی عوض می‌شود."
+        }
+      }
+    ],
+    "caveats": [
+      "لذت‌گرایی دربارهٔ به‌زیستی با لذت‌گرایی اخلاقی یکی نیست؛ این‌جا پرسش دربارهٔ زندگی خوب است، نه دربارهٔ درستی عمل.",
+      "نظریه‌های ارضای خواسته یکسان نیستند؛ برخی خواستهٔ واقعی و برخی خواستهٔ آگاهانه را معیار می‌گیرند. این تفاوت را در بحث نگه دار."
+    ],
+    "practiceExerciseId": "logos.exercise.well-being-artist-in-residence",
+    "sourceIds": [
+      "logos.source.crisp-well-being",
+      "logos.source.parfit-well-being",
+      "logos.source.kagan-value-of-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.eudaimonia-vs-objective-list",
+    "slug": "eudaimonia-vs-objective-list",
+    "title": "شکوفایی ارسطویی در برابر فهرست عینی",
+    "description": "هر دو به‌زیستی را به چیزی بیش از لذت و خواسته گره می‌زنند، اما یکی آن را در فعالیت و منش انسانی می‌بیند و دیگری در مجموعه‌ای از خیرهای عینی. شباهت و اختلاف را روی یک تصمیم روشن کن.",
+    "conceptIds": [
+      "logos.philosophy.aristotelian-eudaimonia",
+      "logos.philosophy.objective-list-well-being"
+    ],
+    "dimensions": [
+      {
+        "id": "source",
+        "label": "منبع معیار",
+        "cells": {
+          "logos.philosophy.aristotelian-eudaimonia": "کارکرد و فعالیتِ ویژهٔ انسان؛ شکوفایی در به‌کارگیری خرد و فضیلت در زندگی عملی شکل می‌گیرد.",
+          "logos.philosophy.objective-list-well-being": "فهرستی از خیرهایی که مستقل از خواستهٔ شخص برای او خوب‌اند؛ دانش، دوستی، سلامت و فعالیت معنادار نمونه‌اند."
+        }
+      },
+      {
+        "id": "structure",
+        "label": "ساختار نظریه",
+        "cells": {
+          "logos.philosophy.aristotelian-eudaimonia": "یک غایتِ یکپارچه که فضیلت‌ها و خیرهای بیرونی را در یک زندگیِ در حال انجام سازمان می‌دهد.",
+          "logos.philosophy.objective-list-well-being": "چند خیرِ ناهمگون که لازم نیست همه به یک غایت واحد برگردند و ممکن است با هم تعارض پیدا کنند."
+        }
+      },
+      {
+        "id": "activity",
+        "label": "نقش فعالیت",
+        "cells": {
+          "logos.philosophy.aristotelian-eudaimonia": "فعالیت خودش بخشی از شکوفایی است؛ داشتن استعداد بدون به‌کار بردن آن کافی نیست.",
+          "logos.philosophy.objective-list-well-being": "برخی فهرست‌ها حالت‌ها را هم می‌پذیرند؛ برآورده بودن یک خیر می‌تواند مستقل از فعالیت شخص ارزش داشته باشد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ اتاق تمرین",
+        "cells": {
+          "logos.philosophy.aristotelian-eudaimonia": "بپرس تصمیم چه اثری بر عادت‌ها، توان عملی و شکوفایی بلندمدت آذر دارد.",
+          "logos.philosophy.objective-list-well-being": "بپرس کدام خیرهای فهرست — سلامت، دوستی، دانش — تقویت یا تضعیف می‌شوند و آیا تبادل میان آن‌ها موجه است."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد جدی",
+        "cells": {
+          "logos.philosophy.aristotelian-eudaimonia": "تعریف کارکرد انسانی می‌تواند به تصویری خاص از زندگی خوب وابسته شود و راه‌های دیگر را نادیده بگیرد.",
+          "logos.philosophy.objective-list-well-being": "فهرست می‌تواند دلبخواه یا وابسته به فرهنگ باشد؛ باید بگویی چرا همین خیرها و نه خیرهای دیگر."
+        }
+      }
+    ],
+    "caveats": [
+      "اقدام ارسطویی شکوفایی را با خوشی یا موفقیت بیرونی یکی نمی‌داند؛ خیرهای بیرونی شرط‌هایی برای شکوفایی‌اند، نه خودِ آن.",
+      "فهرست عینی نیز یک نظریهٔ واحد نیست؛ نسخه‌ها در تعداد و وزن خیرها اختلاف دارند. مقایسه را روی نسخهٔ مشخص انجام بده."
+    ],
+    "practiceExerciseId": "logos.exercise.flourishing-rehearsal-room",
+    "sourceIds": [
+      "logos.source.aristotle-ethics-book-one",
+      "logos.source.crisp-well-being",
+      "logos.source.parfit-well-being"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.meaning-vs-subjectivism",
+    "slug": "meaning-vs-subjectivism",
+    "title": "معناداری زندگی در برابر ذهن‌گرایی دربارهٔ معنا",
+    "description": "یکی می‌پرسد چه چیزی به زندگی معنا می‌دهد و دیگری می‌پرسد آیا معنا به نگرش یا درگیری شخص وابسته است. این دو پرسش به هم مربوط‌اند، اما یکی نیستند.",
+    "conceptIds": [
+      "logos.philosophy.meaning-in-life",
+      "logos.philosophy.subjectivism-about-meaning"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.philosophy.meaning-in-life": "چه چیزی زندگی را معنادار می‌کند و معنا با خوشی، اخلاق یا موفقیت چه تفاوتی دارد؟",
+          "logos.philosophy.subjectivism-about-meaning": "آیا منبع معنا در دلبستگی و درگیری خودِ شخص است یا در ارزش مستقل فعالیت؟"
+        }
+      },
+      {
+        "id": "engagement",
+        "label": "نقش درگیری شخصی",
+        "cells": {
+          "logos.philosophy.meaning-in-life": "در حساب ولف، کشش و درگیری شخص باید با ارزش مستقل فعالیت پیوند داشته باشد؛ هر یک به‌تنهایی کافی نیست.",
+          "logos.philosophy.subjectivism-about-meaning": "در خوانش تیلور، دلبستگی و خواست شخص می‌تواند منبع معنا باشد، حتی اگر حاصل بیرونی تغییر نکند."
+        }
+      },
+      {
+        "id": "objective-worth",
+        "label": "ارزش مستقل",
+        "cells": {
+          "logos.philosophy.meaning-in-life": "ارزش فعالیت بخشی از پاسخ است؛ کاری که فقط وقت را پر می‌کند، حتی اگر شخص دوستش داشته باشد، معنا نمی‌سازد.",
+          "logos.philosophy.subjectivism-about-meaning": "پرسش اصلی این است که چرا دلبستگیِ شخصی وزن داوری داشته باشد و آیا هر دلبستگی‌ای چنین وزنی دارد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ آرشیو محله",
+        "cells": {
+          "logos.philosophy.meaning-in-life": "بپرس کار آرشیو چه ارزشی برای خوانندگان آینده دارد و چگونه با مسئولیت و دلبستگی خودِ شخص گره خورده است.",
+          "logos.philosophy.subjectivism-about-meaning": "بپرس اگر شخص هیچ علاقه‌ای به خودِ کار نداشته باشد، آیا ثبت نامه‌ها هنوز برای زندگی او معنا دارد."
+        }
+      },
+      {
+        "id": "test",
+        "label": "آزمون تمایز",
+        "cells": {
+          "logos.philosophy.meaning-in-life": "اگر همان کار را کسی دیگر هم می‌توانست انجام دهد، نقش خودِ شخص و رابطه‌اش با کار چه چیزی به معنا اضافه می‌کند؟",
+          "logos.philosophy.subjectivism-about-meaning": "اگر دلبستگی با تأمل و آگاهی تأیید شود، چه چیزی آن را از یک عادت تحمیل‌شده جدا می‌کند؟"
+        }
+      }
+    ],
+    "caveats": [
+      "ذهن‌گرایی دربارهٔ معنا به «هر چه خوشایند است معنادار است» فروکاسته نمی‌شود؛ نسخه‌های آن در نقش تأمل و ارزش مستقل اختلاف دارند.",
+      "معناداری را با به‌زیستی یکی نگیر؛ ممکن است زندگی‌ای از نظر لذت و خواسته خوب باشد و از نظر معنا پرسش‌برانگیز بماند."
+    ],
+    "practiceExerciseId": "logos.exercise.meaning-museum-volunteer",
+    "sourceIds": [
+      "logos.source.wolf-meaning-in-life",
+      "logos.source.taylor-meaning-life"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.experience-machine-vs-achievement",
+    "slug": "experience-machine-vs-achievement",
+    "title": "ماشین تجربه در برابر ارزش دستاورد",
+    "description": "ماشین تجربه می‌پرسد آیا تجربهٔ خوشایند برای زندگی خوب کافی است؛ ارزش دستاورد می‌پرسد آیا انجام دادن کاری که واقعاً رخ دهد، مستقل از تجربهٔ آن ارزش دارد.",
+    "conceptIds": [
+      "logos.philosophy.experience-machine",
+      "logos.philosophy.value-of-achievement"
+    ],
+    "dimensions": [
+      {
+        "id": "target",
+        "label": "آنچه می‌سنجد",
+        "cells": {
+          "logos.philosophy.experience-machine": "یک آزمایش فکری دربارهٔ کفایت تجربه؛ اگر زندگیِ متصل به ماشین را انتخاب نکنی، تجربه به‌تنهایی کافی نیست.",
+          "logos.philosophy.value-of-achievement": "ارزشی که به تحقق یک دستاورد واقعی داده می‌شود، فراتر از لذت یا رضایت ناشی از آن."
+        }
+      },
+      {
+        "id": "role-of-reality",
+        "label": "نقش واقعیت",
+        "cells": {
+          "logos.philosophy.experience-machine": "تجربهٔ شبیه‌سازی‌شده می‌تواند از تجربهٔ واقعی تشخیص‌ناپذیر باشد؛ پرسش این است که آیا همین برای خوبی زندگی کافی است.",
+          "logos.philosophy.value-of-achievement": "وقوع واقعی کار اهمیت دارد؛ دستاورد شبیه‌سازی‌شده یا وانمودشده همان ارزش را ندارد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ برنامهٔ قابل‌خواندن",
+        "cells": {
+          "logos.philosophy.experience-machine": "بپرس اگر برنامه فقط تجربهٔ موفقیت را ثبت کند و هیچ اثری در جهان نداشته باشد، آیا برای سازنده‌اش ارزش دارد.",
+          "logos.philosophy.value-of-achievement": "بپرس چه چیزی در به سرانجام رساندن واقعی کار ارزش دارد: تلاش، نتیجهٔ بیرونی، یا هر دو."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد",
+        "cells": {
+          "logos.philosophy.experience-machine": "شهودهای افراد دربارهٔ ماشین یکسان نیست و بعضی افراد ممکن است واقعاً زندگی متصل را انتخاب کنند؛ آزمایش به‌تنهایی نظریه را رد نمی‌کند.",
+          "logos.philosophy.value-of-achievement": "اگر ارزش دستاورد را بپذیری، باید بگویی چرا دستاوردی که به دیگران آسیب می‌زند یا بی‌فایده است هم ارزش دارد."
+        }
+      },
+      {
+        "id": "practical",
+        "label": "کاربرد عملی",
+        "cells": {
+          "logos.philosophy.experience-machine": "در انتخاب کار یا سرگرمی بپرس آیا به دنبال تجربهٔ خوشایند هستی یا چیزی که در جهان واقعاً تغییر کند.",
+          "logos.philosophy.value-of-achievement": "هنگام ارزیابی یک برنامه یا گواهی، تحقق واقعی مهارت را از احساس موفقیت جدا کن."
+        }
+      }
+    ],
+    "caveats": [
+      "ارزش دستاورد جایگزین کامل به‌زیستی نیست؛ می‌تواند یکی از خیرها باشد، نه تنها معیار.",
+      "شهود ماشین تجربه دربارهٔ یک زندگی فرضی است و به‌تنهایی دربارهٔ سیاست یا تجربهٔ واقعی افراد حکم نمی‌دهد."
+    ],
+    "practiceExerciseId": "logos.exercise.achievement-data-repair",
+    "sourceIds": [
+      "logos.source.nozick-experience-machine",
+      "logos.source.bradford-achievement-meaning",
+      "logos.source.forsberg-skelton-achievement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.consequentialism-vs-deontology",
+    "slug": "consequentialism-vs-deontology",
+    "title": "پیامدگرایی در برابر وظیفه‌گرایی",
+    "description": "یکی درستی عمل را به پیامدهایش می‌سنجد و دیگری به قواعد و تعهدهایی که مستقل از نتیجه الزام می‌آورند. اختلاف را روی یک تصمیم واقعی و یک اعتراض جدی دنبال کن.",
+    "conceptIds": [
+      "logos.ethics.consequentialism",
+      "logos.ethics.deontological-ethics"
+    ],
+    "dimensions": [
+      {
+        "id": "locus",
+        "label": "جای داوری",
+        "cells": {
+          "logos.ethics.consequentialism": "درستی و نادرستی عمل بر اساس پیامدها و ارزش کلی‌ای که تولید می‌کند داوری می‌شود.",
+          "logos.ethics.deontological-ethics": "درستی عمل به ویژگی‌های خودِ عمل، قاعده یا رابطهٔ آن با تکلیف وابسته است، نه فقط به نتیجه."
+        }
+      },
+      {
+        "id": "constraints",
+        "label": "محدودیت‌ها",
+        "cells": {
+          "logos.ethics.consequentialism": "در اصل می‌توان یک نفر را قربانی کرد اگر پیامد کلی بهتر شود؛ البته محدودیت‌های عملی و قاعده‌ای می‌توانند وارد شوند.",
+          "logos.ethics.deontological-ethics": "برخی اعمال ممنوع‌اند حتی اگر پیامد بهتری داشته باشند؛ فرد به‌عنوان ابزار تنها مصرف نمی‌شود."
+        }
+      },
+      {
+        "id": "intention",
+        "label": "نقش نیت",
+        "cells": {
+          "logos.ethics.consequentialism": "نیت در ارزیابی اخلاقی وزن مستقل کمی دارد؛ آنچه مهم است پیامد واقعی یا مورد انتظار است.",
+          "logos.ethics.deontological-ethics": "نیت و قاعدهٔ عمل می‌توانند تعیین کنند که عمل چه نوع عملی است و آیا مجاز شمرده می‌شود."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ داده و تعهد",
+        "cells": {
+          "logos.ethics.consequentialism": "بپرس انتشار داده چه سود و زیانی برای افراد درگیر دارد و آیا گزینهٔ کم‌زیان‌تری وجود دارد.",
+          "logos.ethics.deontological-ethics": "بپرس آیا انتشار، تعهدی را که به اعضا داده شده نقض می‌کند و آیا این نقض حتی با سود بیشتر موجه است."
+        }
+      },
+      {
+        "id": "disagreement",
+        "label": "نقطهٔ اختلاف",
+        "cells": {
+          "logos.ethics.consequentialism": "منکر وزن مستقل تعهد نیست، اما می‌پرسد چرا تعهد باید از پیامد بهتر پیشی بگیرد.",
+          "logos.ethics.deontological-ethics": "منکر اهمیت پیامد نیست، اما می‌پرسد آیا می‌توان برای نتیجهٔ بهتر، قاعده‌ای را زیر پا گذاشت."
+        }
+      }
+    ],
+    "caveats": [
+      "وظیفه‌گرایی با اخلاق دینی یا با پیروی کورکورانه از قانون یکی نیست؛ می‌تواند مبتنی بر عقل، حقوق یا کرامت باشد.",
+      "پیامدگرایی نیز خانواده‌ای متنوع است و قاعده‌گرایی و ملاحظات توزیعی می‌تواند آن را از محاسبهٔ ساده دور کند. مقایسه را روی نسخهٔ مشخص انجام بده."
+    ],
+    "practiceExerciseId": "logos.exercise.ethics-data-access",
+    "sourceIds": [
+      "logos.source.sep-consequentialism",
+      "logos.source.sep-deontological-ethics",
+      "logos.source.kant-groundwork"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.moral-realism-vs-relativism",
+    "slug": "moral-realism-vs-relativism",
+    "title": "واقع‌گرایی اخلاقی در برابر نسبی‌گرایی اخلاقی",
+    "description": "یکی می‌پرسد آیا داوری اخلاقی می‌تواند مستقل از پذیرش جمعی صادق یا کاذب باشد؛ دیگری می‌پرسد آیا معیار درست به چارچوب فرهنگی یا نگرش گروه وابسته است. اختلاف را روی یک مورد و یک اعتراض دنبال کن.",
+    "conceptIds": [
+      "logos.ethics.moral-realism",
+      "logos.ethics.moral-relativism"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش محوری",
+        "cells": {
+          "logos.ethics.moral-realism": "آیا گزاره‌های اخلاقی می‌توانند مستقل از باور و پذیرش جمعی، صادق یا کاذب باشند؟",
+          "logos.ethics.moral-relativism": "آیا درستی یک داوری اخلاقی به معیارهای چارچوب فرهنگی یا نگرش گروه وابسته است؟"
+        }
+      },
+      {
+        "id": "truth-maker",
+        "label": "مبنای صدق",
+        "cells": {
+          "logos.ethics.moral-realism": "واقعیت یا معیار اخلاقیِ مستقل از نگرش افراد و گروه‌ها؛ اختلاف نظر به‌تنهایی آن را از بین نمی‌برد.",
+          "logos.ethics.moral-relativism": "پذیرش، هنجار یا نگرش یک چارچوب؛ صدق داوری نسبت به همان چارچوب سنجیده می‌شود."
+        }
+      },
+      {
+        "id": "disagreement",
+        "label": "خواندن اختلاف اخلاقی",
+        "cells": {
+          "logos.ethics.moral-realism": "اختلاف می‌تواند نشانهٔ خطا، اطلاعات ناقص یا استدلال ضعیف یکی از طرف‌ها باشد.",
+          "logos.ethics.moral-relativism": "اختلاف می‌تواند نشان‌دهندهٔ تفاوت چارچوب‌ها باشد؛ داوری یک چارچوب دربارهٔ چارچوب دیگر اعتبار جهانی ندارد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ بازدید بدون خبر",
+        "cells": {
+          "logos.ethics.moral-realism": "می‌توان پرسید کدام هنجار مهم‌تر است — صمیمیت یا احترام به وقت — و چه دلیلی مستقل از عرف محلی آن را پشتیبانی می‌کند.",
+          "logos.ethics.moral-relativism": "بپرس داوری دربارهٔ این رفتار در کدام چارچوب و برای کدام گروه سنجیده می‌شود؛ تعمیم حکم به همهٔ چارچوب‌ها موجه نیست."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد جدی",
+        "cells": {
+          "logos.ethics.moral-realism": "واقع‌گرایی می‌تواند به جزم‌گرایی یا تحمیل یک معیار خاص بینجامد اگر مرزهای شناخت و خطاپذیری روشن نشوند.",
+          "logos.ethics.moral-relativism": "نسبی‌گرایی می‌تواند نقد اخلاقی بیرونی را تضعیف کند و تفاوت میان مدارا و بی‌تفاوتی را پنهان سازد."
+        }
+      }
+    ],
+    "caveats": [
+      "واقع‌گرایی اخلاقی با جزم‌گرایی یا اطمینان کامل یکی نیست؛ می‌توان به واقعیت اخلاقی باور داشت و در داوری‌های مشخص خطاپذیر بود.",
+      "نسبی‌گرایی توصیفی (تفاوت باورها) با نسبی‌گرایی فرااخلاقی (وابستگی صدق به چارچوب) فرق دارد؛ یکی مشاهده است و دیگری ادعایی دربارهٔ صدق.",
+      "هر دو خانواده درونی متنوع‌اند؛ مقایسه را روی نسخه‌های مشخص انجام بده و هر یک را با قوی‌ترین تقریرش بسنج."
+    ],
+    "practiceExerciseId": "logos.exercise.moral-relativism-case",
+    "sourceIds": [
+      "logos.source.sep-moral-realism",
+      "logos.source.sep-moral-relativism"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.doing-vs-double-effect",
+    "slug": "doing-vs-double-effect",
+    "title": "آسیب‌زدن و اجازه دادن در برابر اثر دوگانه",
+    "description": "یکی می‌پرسد آیا تفاوت اخلاقی میان انجام دادن و اجازه دادن هست؛ دیگری شرایطی را می‌سنجد که در آن یک عمل خوب، آسیب پیش‌بینی‌شدهٔ جانبی دارد. این دو در تصمیم‌های دشوار به هم می‌رسند.",
+    "conceptIds": [
+      "logos.ethics.doing-allowing-harm",
+      "logos.ethics.double-effect"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش محوری",
+        "cells": {
+          "logos.ethics.doing-allowing-harm": "آیا کشتن یا آسیب رساندن با اجازه دادن به مرگ یا آسیب، از نظر اخلاقی تفاوت دارد؟",
+          "logos.ethics.double-effect": "آیا عملِ با اثر خوب و آسیب جانبی، وقتی آسیب مقصود نبوده و بیش از حد لازم نیست، مجاز است؟"
+        }
+      },
+      {
+        "id": "causal-role",
+        "label": "نقش علّی",
+        "cells": {
+          "logos.ethics.doing-allowing-harm": "تفاوت می‌تواند به نقش علّی عامل، کنترل او و جهت تغییر وضعیت وابسته باشد.",
+          "logos.ethics.double-effect": "آسیب بخشی از پیش‌بینی عمل است، اما هدف یا وسیلهٔ رسیدن به هدف نیست؛ همین باید نشان داده شود."
+        }
+      },
+      {
+        "id": "intention",
+        "label": "نیت",
+        "cells": {
+          "logos.ethics.doing-allowing-harm": "نیت به‌تنهایی تفاوت را توضیح نمی‌دهد؛ ممکن است کسی با نیت خوب کاری کند که آسیب برساند.",
+          "logos.ethics.double-effect": "نیت خوب شرط لازم است: آسیب باید پیش‌بینی‌شده ولی ناخواسته باشد، نه هدف یا ابزار."
+        }
+      },
+      {
+        "id": "proportionality",
+        "label": "تناسب و ضرورت",
+        "cells": {
+          "logos.ethics.doing-allowing-harm": "اگر بدیل کم‌آسیب‌تری در دسترس باشد، تفاوت انجام و اجازه دادن ممکن است وزن خود را از دست بدهد.",
+          "logos.ethics.double-effect": "باید نشان دهی آسیب کمتر از خیر عمل است و راه کم‌آسیب‌تری برای رسیدن به همان خیر وجود ندارد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ حفاظ و نشت",
+        "cells": {
+          "logos.ethics.doing-allowing-harm": "برداشتن حفاظ و نصب‌نکردن حفاظ را از نظر نقش علّی و امکان جلوگیری مقایسه کن.",
+          "logos.ethics.double-effect": "در نمونهٔ کتابخانه، هدف، آسیب، بدیل و تناسب را جدا بنویس تا ببینی شرایط اثر دوگانه برآورده می‌شوند یا نه."
+        }
+      }
+    ],
+    "caveats": [
+      "اثر دوگانه مجوز کلی برای آسیب جانبی نیست؛ بدون نیت درست، تناسب و نبود بدیل کم‌آسیب، شرط‌ها برآورده نمی‌شوند.",
+      "تمایز انجام و اجازه دادن خود محل اختلاف است؛ برخی فیلسوفان آن را اخلاقاً تعیین‌کننده نمی‌دانند. مقایسه را به‌عنوان پرسش باز نگه دار."
+    ],
+    "practiceExerciseId": "logos.exercise.double-effect-transfer",
+    "sourceIds": [
+      "logos.source.sep-doing-allowing",
+      "logos.source.sep-double-effect"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.negative-vs-positive-liberty",
+    "slug": "negative-vs-positive-liberty",
+    "title": "آزادی منفی در برابر آزادی مثبت",
+    "description": "یکی آزادی را نبود مداخله می‌فهمد و دیگری توانِ مؤثر برای خودفرمانی. روی یک محدودیت واقعی، تفاوت این دو را در تشخیص و اندازه‌گیری دنبال کن.",
+    "conceptIds": [
+      "logos.politics.negative-liberty",
+      "logos.politics.positive-liberty"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش محوری",
+        "cells": {
+          "logos.politics.negative-liberty": "آیا کسی در انتخاب یا عمل من مداخله می‌کند و دامنهٔ این مداخله چقدر است؟",
+          "logos.politics.positive-liberty": "آیا توان لازم برای تعیین مسیر خودم و عمل بر اساس خواست تأمل‌شده را دارم؟"
+        }
+      },
+      {
+        "id": "obstacle",
+        "label": "منبع مانع",
+        "cells": {
+          "logos.politics.negative-liberty": "مداخلهٔ عامل دیگر؛ محدودیت ناشی از خرابی دستگاه یا ناتوانی، در این خوانش مداخله نیست.",
+          "logos.politics.positive-liberty": "هم مداخلهٔ بیرونی و هم ناتوانی، وابستگی یا شرایطی که خودفرمانی را ناممکن می‌کند می‌تواند مانع باشد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ کارگاه",
+        "cells": {
+          "logos.politics.negative-liberty": "ناظر اجباری و خرابی دستگاه را جدا ثبت کن: اولی مداخله است، دومی محدودیتِ ناشی از ناتوانی.",
+          "logos.politics.positive-liberty": "بپرس آموزش، اطلاعات و فرصت تصمیم‌گیری چه اندازه به کارگر امکان خودفرمانی می‌دهد."
+        }
+      },
+      {
+        "id": "measurement",
+        "label": "سنجه",
+        "cells": {
+          "logos.politics.negative-liberty": "شمار و دامنهٔ موانع بیرونی، امکان جایگزین و هزینهٔ عبور از آن‌ها.",
+          "logos.politics.positive-liberty": "میزان توان عملی، دسترسی به منابع و امکان تأمل و انتخاب مسیر زندگی."
+        }
+      },
+      {
+        "id": "objection",
+        "label": "یک ایراد جدی",
+        "cells": {
+          "logos.politics.negative-liberty": "اگر فقط مداخلهٔ عمدی را بشماری، محدودیت‌های ساختاری و ناتوانی‌هایی که انتخاب را خالی می‌کنند از نظر پنهان می‌مانند.",
+          "logos.politics.positive-liberty": "تعریف آزادی مثبت می‌تواند به توجیه قیم‌مآبی بینجامد، اگر کسی ادعا کند بهتر از خود فرد می‌داند او چه می‌خواهد."
+        }
+      }
+    ],
+    "caveats": [
+      "این دو مفهوم رقیب مطلق نیستند؛ می‌توان هر دو را به کار برد و پرسید کدام جنبه در یک تصمیم خاص اهمیت دارد.",
+      "آزادی مثبت با قدرت دولت یکی نیست؛ خودفرمانی می‌تواند هم مانع مداخله و هم پشتیبان نهادی بخواهد. برلین خود این خطر را می‌شناسد."
+    ],
+    "practiceExerciseId": "logos.exercise.negative-liberty-01",
+    "sourceIds": [
+      "logos.source.berlin-two-concepts"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.legitimacy-vs-authority",
+    "slug": "legitimacy-vs-authority",
+    "title": "مشروعیت سیاسی در برابر اقتدار سیاسی",
+    "description": "مشروعیت می‌پرسد آیا حکومت یا تصمیم توجیه دارد؛ اقتدار می‌پرسد چه کسی حق دارد تکلیف تعیین کند. یکی می‌تواند بدون دیگری باشد و همین شکاف در تحلیل تصمیم اهمیت دارد.",
+    "conceptIds": [
+      "logos.politics.political-legitimacy",
+      "logos.politics.political-authority"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.politics.political-legitimacy": "آیا حکومت، نهاد یا تصمیمش توجیه اخلاقی یا سیاسی دارد و بر چه مبنایی؟",
+          "logos.politics.political-authority": "آیا مقام یا نهاد حق دارد برای دیگران تکلیف ایجاد کند و ادعای اطاعت داشته باشد؟"
+        }
+      },
+      {
+        "id": "object",
+        "label": "موضوع داوری",
+        "cells": {
+          "logos.politics.political-legitimacy": "نظم سیاسی، رژیم یا تصمیم عمومی و نسبتش با معیارهایی مانند رضایت، عدالت یا خدمت عمومی.",
+          "logos.politics.political-authority": "مقام، نهاد یا دستور مشخص و دامنهٔ صلاحیت آن در یک موضوع."
+        }
+      },
+      {
+        "id": "relation",
+        "label": "نسبت دو مفهوم",
+        "cells": {
+          "logos.politics.political-legitimacy": "مشروعیت می‌تواند بدون اقتدار مؤثر وجود داشته باشد؛ حکومتی ممکن است حق داشته باشد اما نتواند اعمال کند.",
+          "logos.politics.political-authority": "اقتدار می‌تواند به‌طور واقعی اعمال شود و همچنان از نظر اخلاقی یا دموکراتیک محل پرسش باشد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ بازار شبانه",
+        "cells": {
+          "logos.politics.political-legitimacy": "بپرس شورا بر چه مبنایی حق تصمیم دربارهٔ ساعت بازار را دارد و آیا صدای گروه‌های متأثر شنیده شده است.",
+          "logos.politics.political-authority": "بپرس آیا شورا در چارچوب صلاحیت خود تصمیم گرفته و آیا دستور آن برای فروشندگان الزام‌آور است."
+        }
+      },
+      {
+        "id": "test",
+        "label": "پرسش تشخیصی",
+        "cells": {
+          "logos.politics.political-legitimacy": "اگر تصمیم از نظر قانونی معتبر باشد اما گروهی را بی‌دلیل زیان دهد، آیا هنوز مشروع است؟",
+          "logos.politics.political-authority": "اگر مقام فاقد مشروعیت باشد اما بتواند دستور را اجرا کند، آیا اقتدار دارد؟"
+        }
+      }
+    ],
+    "caveats": [
+      "مشروعیت را می‌توان توصیفی (باور عمومی به حق حکومت) یا هنجاری (توجیه واقعی) خواند؛ این دو پاسخ یکسانی نمی‌دهند.",
+      "اقتدار را با زور صرف یکی نگیر؛ اقتدار ادعای حق دارد، هرچند در عمل می‌تواند به اجبار تکیه کند."
+    ],
+    "practiceExerciseId": "logos.exercise.pol-night-market",
+    "sourceIds": [
+      "logos.source.sep-political-legitimacy",
+      "logos.source.sep-authority"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.sovereignty-vs-state-regime",
+    "slug": "sovereignty-vs-state-regime",
+    "title": "حاکمیت در برابر دولت، حکومت و رژیم",
+    "description": "حاکمیت از اقتدار برتر و استقلال سخن می‌گوید؛ دولت، حکومت و رژیم سه لایهٔ نهادی متفاوت‌اند. یک پیمان یا تغییر سیاسی را با این دو دسته پرسش بخوان.",
+    "conceptIds": [
+      "logos.politics.sovereignty",
+      "logos.politics.state-government-regime"
+    ],
+    "dimensions": [
+      {
+        "id": "referent",
+        "label": "مرجع",
+        "cells": {
+          "logos.politics.sovereignty": "اقتدار برتر در یک قلمرو و استقلال واحد سیاسی در برابر واحدهای دیگر.",
+          "logos.politics.state-government-regime": "دولت به‌عنوان مجموعهٔ نهادهای پایدار؛ حکومت به‌عنوان متصدیان دوره؛ رژیم به‌عنوان قواعد دسترسی به قدرت."
+        }
+      },
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.politics.sovereignty": "کدام اختیار، به کدام مرجع و با چه شروطی منتقل یا محدود می‌شود؟",
+          "logos.politics.state-government-regime": "چه چیزی عوض شده: افراد، قواعد رقابت یا خودِ نهاد دولت؟"
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ پیمان راه‌آهن",
+        "cells": {
+          "logos.politics.sovereignty": "تعهد گزارش‌دهی و کمیسیون مشترک را از نظر دامنهٔ اختیار واگذارشده و امکان بازنگری بسنج.",
+          "logos.politics.state-government-regime": "مشخص کن تغییر در سطح حکومت است، رژیم است یا تداوم/گسست دولت؛ هر کدام شاهد متفاوتی می‌خواهد."
+        }
+      },
+      {
+        "id": "evidence",
+        "label": "شاهد لازم",
+        "cells": {
+          "logos.politics.sovereignty": "متن تعهد، نهاد تصمیم‌گیر، آیین اعتراض و شرایط خروج یا اصلاح.",
+          "logos.politics.state-government-regime": "تداوم نهادها در زمان جابه‌جایی افراد، قواعد رقابت و کنترل ابزارهای اجرایی."
+        }
+      },
+      {
+        "id": "practical",
+        "label": "خطای رایج",
+        "cells": {
+          "logos.politics.sovereignty": "هر واگذاری اختیار یا پذیرش تعهد، «از دست رفتن حاکمیت» نیست؛ دامنه و موضوع را مشخص کن.",
+          "logos.politics.state-government-regime": "برکناری یک رهبر یا تغییر کابینه را با تغییر رژیم یا دولت یکی نگیر."
+        }
+      }
+    ],
+    "caveats": [
+      "حاکمیت مطلق نیست؛ در حقوق بین‌الملل و نظام‌های چندسطحی می‌تواند تقسیم‌شده و محدود باشد.",
+      "دولت، حکومت و رژیم در گفتار روزمره در هم می‌آمیزند؛ تعریف را در همان جمله‌ای که به کار می‌بری روشن کن."
+    ],
+    "practiceExerciseId": "logos.exercise.pol-rail-compact",
+    "sourceIds": [
+      "logos.source.sep-sovereignty",
+      "logos.source.un-charter-1945",
+      "logos.source.mit-the-state-2022"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.cpi-vs-relative-price",
+    "slug": "cpi-vs-relative-price",
+    "title": "شاخص قیمت مصرف‌کننده در برابر قیمت نسبی",
+    "description": "یکی میانگین هزینهٔ یک سبد را دنبال می‌کند و دیگری نسبت قیمت دو کالا یا خدمت را. یک گزارش می‌تواند تورم کلی را درست نشان دهد و همچنان تغییر قیمت نسبی را پنهان کند.",
+    "conceptIds": [
+      "logos.economics.consumer-price-index",
+      "logos.economics.relative-price-change"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.economics.consumer-price-index": "هزینهٔ یک سبد نمایندهٔ مصرف خانوار در مقایسه با دورهٔ پایه چقدر تغییر کرده است؟",
+          "logos.economics.relative-price-change": "قیمت یک کالا یا خدمت نسبت به کالا یا خدمت دیگر چه تغییری کرده است؟"
+        }
+      },
+      {
+        "id": "construction",
+        "label": "ساخت",
+        "cells": {
+          "logos.economics.consumer-price-index": "سبد وزن‌دار از اقلام، قیمت‌های جمع‌آوری‌شده و شاخص زنجیره‌ای؛ نتیجه یک عدد میانگین است.",
+          "logos.economics.relative-price-change": "نسبت دو قیمت یا دو شاخص قیمت؛ به سبد و وزن‌های تورم کلی وابسته نیست."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ سبد غذایی و سفر",
+        "cells": {
+          "logos.economics.consumer-price-index": "درصد افزایش هزینهٔ هر سبد را با وزن‌های خودش حساب کن و دو سبد را با هم مقایسه کن.",
+          "logos.economics.relative-price-change": "نسبت قیمت سفر به غذا را قبل و بعد حساب کن تا ببینی کدام نسبتاً گران‌تر شده است."
+        }
+      },
+      {
+        "id": "inference",
+        "label": "استنتاج",
+        "cells": {
+          "logos.economics.consumer-price-index": "شاخص می‌تواند بالا رود، در حالی که قیمت برخی اقلام ثابت یا حتی ارزان شده باشد.",
+          "logos.economics.relative-price-change": "تغییر قیمت نسبی می‌تواند با تورم کلی صفر یا حتی با کاهش قیمت یک کالا رخ دهد."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "محدودیت",
+        "cells": {
+          "logos.economics.consumer-price-index": "سبد و وزن‌ها میانگین‌اند؛ تجربهٔ تورمی خانوارهای مختلف، به‌ویژه کم‌درآمدها، می‌تواند متفاوت باشد.",
+          "logos.economics.relative-price-change": "کیفیت، دسترسی و هزینهٔ جانبی در نسبت قیمت دیده نمی‌شود؛ مقایسه باید همان کالا و همان بازار را بگیرد."
+        }
+      }
+    ],
+    "caveats": [
+      "شاخص قیمت مصرف‌کننده با «تورم شخصی» یکی نیست؛ سبد هر خانوار متفاوت است.",
+      "تغییر قیمت نسبی به‌تنهایی دربارهٔ رفاه یا علت تغییر حکم نمی‌دهد؛ باید مقدار مصرف و درآمد را هم دید."
+    ],
+    "practiceExerciseId": "logos.exercise.econ-family-basket",
+    "sourceIds": [
+      "logos.source.consumer-price-measurement",
+      "logos.source.openstax-real-values",
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.exchange-rate-vs-relative-price",
+    "slug": "exchange-rate-vs-relative-price",
+    "title": "نرخ ارز اسمی در برابر قیمت نسبی",
+    "description": "نرخ ارز اسمی قیمت یک پول برحسب پول دیگر است؛ قیمت نسبی نسبت دو کالا یا خدمت. در یک پیش‌فاکتور وارداتی، هر دو وارد محاسبه می‌شوند اما یک چیز نیستند.",
+    "conceptIds": [
+      "logos.economics.nominal-exchange-rate",
+      "logos.economics.relative-price-change"
+    ],
+    "dimensions": [
+      {
+        "id": "object",
+        "label": "آنچه اندازه‌گیری می‌شود",
+        "cells": {
+          "logos.economics.nominal-exchange-rate": "تعداد واحد پول داخلی که برای یک واحد پول خارجی پرداخت می‌شود.",
+          "logos.economics.relative-price-change": "نسبت قیمت دو کالا، خدمت یا سبد در همان واحد پول."
+        }
+      },
+      {
+        "id": "unit",
+        "label": "واحد",
+        "cells": {
+          "logos.economics.nominal-exchange-rate": "واحد پول داخلی بر واحد پول خارجی؛ عدد به جفت ارز و تاریخ وابسته است.",
+          "logos.economics.relative-price-change": "نسبت بدون واحد یا درصد؛ به انتخاب کالای مبنا وابسته است."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ پیش‌فاکتور",
+        "cells": {
+          "logos.economics.nominal-exchange-rate": "هزینهٔ ارزی قطعه را با نرخ روز به پول داخلی تبدیل کن و هزینهٔ انتقال را جدا اضافه کن.",
+          "logos.economics.relative-price-change": "هزینهٔ گزینهٔ داخلی و خارجی را در یک واحد مقایسه کن و نرخ تعادلی را پیدا کن."
+        }
+      },
+      {
+        "id": "decision",
+        "label": "کاربرد تصمیم",
+        "cells": {
+          "logos.economics.nominal-exchange-rate": "برای مقایسهٔ پرداخت‌های ارزی، نرخ و تاریخ و کارمزد انتقال را ثبت کن.",
+          "logos.economics.relative-price-change": "برای داوری دربارهٔ گران‌شدن یک گزینه نسبت به دیگری، هر دو هزینه را به یک واحد برگردان."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "محدودیت",
+        "cells": {
+          "logos.economics.nominal-exchange-rate": "نرخ اسمی به‌تنهایی قدرت خرید یا رقابت‌پذیری را نشان نمی‌دهد؛ تورم دو طرف و هزینهٔ مبادله مهم‌اند.",
+          "logos.economics.relative-price-change": "نسبت قیمت با کیفیت، تحویل و ریسک یکسان سنجیده نمی‌شود؛ مقایسه باید شرایط را ثابت کند."
+        }
+      }
+    ],
+    "caveats": [
+      "نرخ ارز اسمی با نرخ واقعی یکی نیست؛ برای مقایسهٔ بلندمدت باید اثر تورم دو کشور را جدا کرد.",
+      "تغییر نرخ ارز می‌تواند قیمت نسبی واردات را عوض کند، اما این اثر فوری و کامل نیست؛ قراردادها و هزینه‌های انتقال واسطه‌اند."
+    ],
+    "practiceExerciseId": "logos.exercise.econ-import-quotes",
+    "sourceIds": [
+      "logos.source.openstax-money",
+      "logos.source.openstax-real-values"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.sunk-vs-marginal",
+    "slug": "sunk-vs-marginal",
+    "title": "هزینهٔ غرق‌شده در برابر تحلیل نهایی",
+    "description": "یکی می‌گوید هزینهٔ بازنگشتنی را در تصمیم امروز حساب نکن؛ دیگری می‌گوید فقط تغییر بعدی را بسنج. این دو در یک تصمیم ادامه‌دادن به هم می‌رسند، اما یکی دربارهٔ گذشته و دیگری دربارهٔ آینده است.",
+    "conceptIds": [
+      "logos.economics.sunk-cost",
+      "logos.economics.marginal-analysis"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.economics.sunk-cost": "آیا هزینه‌ای که در هر حال بازنمی‌گردد باید بر تصمیم امروز اثر بگذارد؟",
+          "logos.economics.marginal-analysis": "گام بعدی نسبت به وضع فعلی چه فایده و چه هزینهٔ اضافه‌ای می‌سازد؟"
+        }
+      },
+      {
+        "id": "relevant-cost",
+        "label": "هزینهٔ مرتبط",
+        "cells": {
+          "logos.economics.sunk-cost": "هزینهٔ گذشته فقط تا حدی مرتبط است که بازگشت‌پذیر باشد یا تعهد آینده بسازد.",
+          "logos.economics.marginal-analysis": "هزینه و فایدهٔ اضافیِ همان گام؛ هزینهٔ متوسط یا تاریخی مبنای تصمیم نیست."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ رزرو کارگاه",
+        "cells": {
+          "logos.economics.sunk-cost": "بیعانهٔ ۹۰۰ هزار تومانی را کنار بگذار و بپرس انصراف امروز چه مبلغی را برمی‌گرداند.",
+          "logos.economics.marginal-analysis": "ادامه دادن ۵۰۰ هزار تومان هزینهٔ اضافه دارد؛ آن را با گزینهٔ بی‌هزینهٔ کتابخانه مقایسه کن."
+        }
+      },
+      {
+        "id": "error",
+        "label": "خطای رایج",
+        "cells": {
+          "logos.economics.sunk-cost": "همهٔ پرداخت‌های قبلی غرق‌شده نیستند؛ بخش بازگشت‌پذیر یا اثر آیندهٔ آن‌ها را جدا کن.",
+          "logos.economics.marginal-analysis": "هزینهٔ متوسط را با هزینهٔ نهایی یکی نگیر؛ تصمیم دربارهٔ یک گام اضافه به حساب اضافی نیاز دارد."
+        }
+      },
+      {
+        "id": "practical",
+        "label": "پرسش عملی",
+        "cells": {
+          "logos.economics.sunk-cost": "از خودت بپرس اگر امروز از صفر شروع می‌کردم، همین مسیر را انتخاب می‌کردم؟",
+          "logos.economics.marginal-analysis": "از خودت بپرس یک ساعت یا یک واحد بیشتر، دقیقاً چه چیزی را عوض می‌کند و چه چیزی را عقب می‌اندازد."
+        }
+      }
+    ],
+    "caveats": [
+      "هزینهٔ غرق‌شده با هر هزینهٔ گذشته یکی نیست؛ قرارداد، اعتبار یا تعهد آینده می‌تواند هزینهٔ امروز بسازد.",
+      "تحلیل نهایی به فرض‌های ارزش‌گذاری وابسته است؛ اگر نتوانی فایدهٔ گام بعد را برآورد کنی، عدم‌قطعیت را ثبت کن، نه صفر."
+    ],
+    "practiceExerciseId": "logos.exercise.econ-cancel-workshop",
+    "sourceIds": [
+      "logos.source.openstax-opportunity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.availability-vs-base-rate",
+    "slug": "availability-vs-base-rate",
+    "title": "دسترس‌پذیری در حافظه در برابر نرخ پایه",
+    "description": "یکی فراوانی را از آسانی یادآوری برآورد می‌کند و دیگری از شمارش در گروه مرجع. نمونهٔ به‌یادآمده می‌تواند سرنخ باشد، اما جای مخرج را نمی‌گیرد.",
+    "conceptIds": [
+      "logos.psychology.availability-heuristic",
+      "logos.evidence.base-rate"
+    ],
+    "dimensions": [
+      {
+        "id": "source",
+        "label": "منبع برآورد",
+        "cells": {
+          "logos.psychology.availability-heuristic": "آسانی و سرعت به‌یاد آمدن نمونه‌ها؛ ذهن فراوانی را از دسترس حافظه می‌گیرد.",
+          "logos.evidence.base-rate": "شمارش موارد در یک گروه مرجع مشخص، پیش از توجه به نشانهٔ مورد خاص."
+        }
+      },
+      {
+        "id": "mechanism",
+        "label": "سازوکار خطا",
+        "cells": {
+          "logos.psychology.availability-heuristic": "تازگی، هیجان، تکرار رسانه‌ای و برجستگی، نمونه‌های نادر را در ذهن پررنگ می‌کند.",
+          "logos.evidence.base-rate": "نادیده‌گرفتن مخرج یا گروه مرجع، سهم یک رویداد را بزرگ‌تر از واقع نشان می‌دهد."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ تیم و پروژه‌ها",
+        "cells": {
+          "logos.psychology.availability-heuristic": "اگر جلسه‌ها فقط شکست‌ها را مرور کنند، برآورد شکست از حافظه بالا می‌رود.",
+          "logos.evidence.base-rate": "نرخ واقعی را از ۶ شکست در ۳۰ پروژه حساب کن؛ یعنی ۲۰ درصد، نه ۵۰ درصد."
+        }
+      },
+      {
+        "id": "when-useful",
+        "label": "کجا مفید است",
+        "cells": {
+          "logos.psychology.availability-heuristic": "در محیط‌هایی که نمونه‌های به‌یادآمده نماینده‌اند، آسانی یادآوری می‌تواند سرنخ سریع باشد.",
+          "logos.evidence.base-rate": "برای برآورد خطر، تصمیم دربارهٔ هشدار یا مقایسهٔ گروه‌ها، نرخ پایه و مخرج لازم است."
+        }
+      },
+      {
+        "id": "corrective",
+        "label": "اصلاح",
+        "cells": {
+          "logos.psychology.availability-heuristic": "نمونه‌های برجسته را کنار شمارش نظام‌مند بگذار و از خودت بپرس چه نمونه‌هایی غایب‌اند.",
+          "logos.evidence.base-rate": "گروه مرجع را روشن کن، شمارش را از حافظه جدا کن و اگر داده نداری عدم‌قطعیت را بگو."
+        }
+      }
+    ],
+    "caveats": [
+      "دسترس‌پذیری همیشه خطا نیست؛ در برخی محیط‌ها نمونهٔ ذهنی نماینده است. پرسش این است که آیا این‌جا نماینده است.",
+      "نرخ پایه به تعریف گروه مرجع وابسته است؛ دو نرخ پایه با گروه‌های متفاوت را بدون توضیح مقایسه نکن."
+    ],
+    "practiceExerciseId": "logos.exercise.availability-heuristic-transfer",
+    "sourceIds": [
+      "logos.source.tversky-kahneman-1974",
+      "logos.source.openstax-intro-statistics",
+      "logos.source.gigerenzer-hoffrage-1995"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.center-vs-spread",
+    "slug": "center-vs-spread",
+    "title": "میانگین و میانه در برابر پراکندگی",
+    "description": "یکی می‌گوید مقدار معمول کجاست و دیگری می‌گوید مقدارها چقدر پخش شده‌اند. برای انتخاب بین گزینه‌ها، معمولاً به هر دو نیاز داری.",
+    "conceptIds": [
+      "logos.evidence.mean-median-skewness",
+      "logos.evidence.spread-and-quartiles"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.evidence.mean-median-skewness": "مرکز توزیع کجاست و میانگین یا میانه کدام تصویر بهتری می‌دهد؟",
+          "logos.evidence.spread-and-quartiles": "مقدارها چقدر از هم دورند و نیمهٔ میانی داده چه محدوده‌ای را می‌پوشاند؟"
+        }
+      },
+      {
+        "id": "sensitivity",
+        "label": "حساسیت",
+        "cells": {
+          "logos.evidence.mean-median-skewness": "میانگین به مقادیر دور حساس است؛ میانه در برابر آن‌ها مقاوم‌تر است.",
+          "logos.evidence.spread-and-quartiles": "دامنهٔ میان‌چارکی به دو سر توزیع حساس نیست، اما دامنهٔ کامل هست."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ زمان تحویل",
+        "cells": {
+          "logos.evidence.mean-median-skewness": "میانه و میانگین زمان تحویل را کنار هم بگذار تا ببینی چند تحویل بسیار کند تصویر را کشیده‌اند.",
+          "logos.evidence.spread-and-quartiles": "بازهٔ میان‌چارکی و شمار تحویل در مهلت را ببین تا بدانی معمولاً چقدر پراکندگی هست."
+        }
+      },
+      {
+        "id": "joint",
+        "label": "استفادهٔ هم‌زمان",
+        "cells": {
+          "logos.evidence.mean-median-skewness": "یک مرکز بدون پراکندگی می‌تواند انتخاب را گمراه کند؛ دو تیم با میانگین یکسان می‌توانند ریسک متفاوت داشته باشند.",
+          "logos.evidence.spread-and-quartiles": "پراکندگی بدون مرکز نیز کافی نیست؛ یک بازهٔ پهن حول دو مرکز متفاوت معناهای متفاوتی دارد."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "محدودیت",
+        "cells": {
+          "logos.evidence.mean-median-skewness": "میانگین و میانه هر دو یک عدداند و توزیع دوشاخه یا دنبالهٔ سنگین را کامل نشان نمی‌دهند.",
+          "logos.evidence.spread-and-quartiles": "چارک‌ها فقط چند نقطه‌اند؛ برای تصمیم دربارهٔ بدترین حالت به دامنه یا دادهٔ کامل نیاز داری."
+        }
+      }
+    ],
+    "caveats": [
+      "میانگین همیشه بد نیست؛ وقتی توزیع متقارن و داده کامل است، میانگین اطلاعات مفیدی می‌دهد.",
+      "پراکندگی زیاد همیشه بد نیست؛ بستگی به تصمیم دارد. برای یک مسافر، بازهٔ تحویل مهم است، برای انبار، مجموع."
+    ],
+    "practiceExerciseId": "logos.exercise.quantitative-cold-delivery",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics",
+      "logos.source.nist-interquartile-range"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.rates-vs-statistics",
+    "slug": "rates-vs-statistics",
+    "title": "نرخ و درصد در برابر خواندن آمار",
+    "description": "محاسبهٔ یک نرخ با مخرج روشن، گام اول است؛ خواندن آمار می‌پرسد آن نرخ از کدام نمونه، با چه طراحی و با چه عدم‌قطعیتی آمده است. یکی حساب است و دیگری استنباط.",
+    "conceptIds": [
+      "logos.evidence.rates-and-percentages",
+      "logos.evidence.statistics"
+    ],
+    "dimensions": [
+      {
+        "id": "object",
+        "label": "موضوع",
+        "cells": {
+          "logos.evidence.rates-and-percentages": "یک نسبت یا درصد مشخص با صورت و مخرج روشن.",
+          "logos.evidence.statistics": "مجموعه‌ای از داده‌ها، نمونه، برآورد و عدم‌قطعیت که پشت یک ادعا قرار دارد."
+        }
+      },
+      {
+        "id": "operation",
+        "label": "کار اصلی",
+        "cells": {
+          "logos.evidence.rates-and-percentages": "صورت را بر مخرج تقسیم کن، واحد و پایه را ثابت نگه دار و درصد یا واحد درصد را درست نام ببر.",
+          "logos.evidence.statistics": "نمونه را با جامعه مقایسه کن، خطای نمونه و سوگیری را بسنج و بازهٔ اطمینان را بخوان."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ گزارش تأخیر",
+        "cells": {
+          "logos.evidence.rates-and-percentages": "۳۰ از ۵۰۰ و ۴۸ از ۱۲۰۰ را حساب کن: ۶ و ۴ درصد؛ شمار مطلق هم بالا رفته است.",
+          "logos.evidence.statistics": "بپرس این پرونده‌ها نمونهٔ چه دوره‌ای‌اند، تعریف تأخیر ثابت مانده و آیا شمار پرونده‌ها خودش تغییر کرده است."
+        }
+      },
+      {
+        "id": "error",
+        "label": "خطای رایج",
+        "cells": {
+          "logos.evidence.rates-and-percentages": "مقایسهٔ دو درصد با مخرج‌های متفاوت بدون گفتن پایه، یا جمع‌کردن درصدها.",
+          "logos.evidence.statistics": "تعمیم نتیجهٔ یک نمونهٔ کوچک یا خودگزیده به کل جامعه، بدون بازهٔ خطا و طراحی."
+        }
+      },
+      {
+        "id": "use",
+        "label": "در گفت‌وگو",
+        "cells": {
+          "logos.evidence.rates-and-percentages": "بپرس «چند مورد از چند مورد؟» و «درصد نسبت به چه پایه‌ای؟»",
+          "logos.evidence.statistics": "بپرس «این داده از کجا آمده، چه کسانی در آن نیستند و چقدر دقیق است؟»"
+        }
+      }
+    ],
+    "caveats": [
+      "یک نرخ درست می‌تواند همچنان گمراه‌کننده باشد؛ دقت محاسبه، تفسیر را تضمین نمی‌کند.",
+      "آمار با ریاضیات یکی نیست؛ حتی محاسبهٔ صحیح هم بدون طراحی و نمونهٔ مناسب استنباط معتبر نمی‌سازد."
+    ],
+    "practiceExerciseId": "logos.exercise.quantitative-complaint-report",
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics",
+      "logos.source.eurostat-percentage-points",
+      "logos.source.aapor-standard-definitions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.falsifiability-vs-prediction",
+    "slug": "falsifiability-vs-prediction",
+    "title": "ابطال‌پذیری در برابر پیش‌بینی آزمون‌پذیر",
+    "description": "یکی می‌پرسد چه مشاهده‌ای علیه ادعاست و دیگری می‌پرسد چه پیش‌بینی مشخصی پیش از مشاهده می‌توان از آن گرفت. این دو به هم نزدیک‌اند، اما یکی دربارهٔ ساختار ادعا و دیگری دربارهٔ آزمون است.",
+    "conceptIds": [
+      "logos.evidence.falsifiability-auxiliary-assumptions",
+      "logos.evidence.hypothesis-testable-prediction"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.evidence.falsifiability-auxiliary-assumptions": "چه نتیجه یا مشاهده‌ای با ادعا ناسازگار است، با فرض‌های کمکی مشخص؟",
+          "logos.evidence.hypothesis-testable-prediction": "کدام پیش‌بینی مشاهده‌پذیر، پیش از جمع‌آوری داده، ادعا را در معرض رد قرار می‌دهد؟"
+        }
+      },
+      {
+        "id": "role-aux",
+        "label": "نقش فرض کمکی",
+        "cells": {
+          "logos.evidence.falsifiability-auxiliary-assumptions": "نتیجهٔ آزمایش به فرض‌های کمکی هم وابسته است؛ شکست می‌تواند به آن‌ها برگردد، نه فقط به فرضیهٔ اصلی.",
+          "logos.evidence.hypothesis-testable-prediction": "پیش‌بینی باید گروه، مقایسه، پیامد و دوره را روشن کند؛ وگرنه فرض‌های پنهان بعد از دیدن داده وارد می‌شوند."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ تغییر مقیاس",
+        "cells": {
+          "logos.evidence.falsifiability-auxiliary-assumptions": "اگر نتیجهٔ اندازه‌گیری برخلاف انتظار بود، بررسی کن کدام فرض کمکی — ابزار، شرایط، نمونه — مشکوک است.",
+          "logos.evidence.hypothesis-testable-prediction": "پیش از آزمایش بنویس چه نتیجه‌ای ادعا را تأیید و چه نتیجه‌ای آن را تضعیف می‌کند."
+        }
+      },
+      {
+        "id": "failure",
+        "label": "شکست رایج",
+        "cells": {
+          "logos.evidence.falsifiability-auxiliary-assumptions": "نجات بی‌پایان ادعا با فرض‌های کمکیِ آزمون‌نشده، آن را از آزمون خارج می‌کند.",
+          "logos.evidence.hypothesis-testable-prediction": "پیش‌بینی مبهم یا پس‌نگر، احتمال موفقیت را بالا می‌برد بدون آنکه ادعا واقعاً آزمون شود."
+        }
+      },
+      {
+        "id": "use",
+        "label": "کاربرد",
+        "cells": {
+          "logos.evidence.falsifiability-auxiliary-assumptions": "برای نقد یک ادعا، ناسازگاری ممکن و فرض‌های کمکی را صریح کن.",
+          "logos.evidence.hypothesis-testable-prediction": "برای طراحی آزمون، پیش‌بینی و معیار شکست را قبل از دیدن نتیجه ثبت کن."
+        }
+      }
+    ],
+    "caveats": [
+      "ابطال‌پذیری تنها معیار علمی بودن نیست و ادعاهای آماری یا تاریخی می‌توانند به شکل‌های دیگری آزمون شوند.",
+      "ابطال‌پذیری ضعیف همیشه نقص نیست؛ گاهی فرضیه‌های کمکی آزمون‌پذیرند و همین کافی است، به شرط آنکه جداگانه بررسی شوند."
+    ],
+    "practiceExerciseId": "logos.exercise.evidence-scale-shift",
+    "sourceIds": [
+      "logos.source.popper-falsifiability",
+      "logos.source.duhem-theory-experiment",
+      "logos.source.openstax-research-methods"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.faith-vs-evidentialism",
+    "slug": "faith-vs-evidentialism",
+    "title": "ایمان و اعتماد در برابر شاهدگرایی دینی",
+    "description": "یکی می‌پرسد ایمان چه نوع اعتماد یا التزامی است؛ دیگری می‌پرسد باور دینی چه پشتوانهٔ شاهدی دارد. این دو می‌توانند هم‌زمان مطرح شوند، اما به یک پرسش پاسخ نمی‌دهند.",
+    "conceptIds": [
+      "logos.religion.faith-trust-belief",
+      "logos.religion.religious-evidentialism"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.religion.faith-trust-belief": "ایمان به‌عنوان باور گزاره‌ای، اعتماد به شخص یا التزام عملی چه معنایی دارد و کدام یک در کار است؟",
+          "logos.religion.religious-evidentialism": "آیا باور یا درجهٔ اطمینان به یک ادعای دینی با شواهد در دسترس شخص متناسب است؟"
+        }
+      },
+      {
+        "id": "object",
+        "label": "موضوع",
+        "cells": {
+          "logos.religion.faith-trust-belief": "می‌تواند شخص، نهاد، عمل یا گزاره باشد؛ «به او اعتماد دارم» با «به این ادعا باور دارم» یکی نیست.",
+          "logos.religion.religious-evidentialism": "یک گزاره یا مجموعهٔ گزاره‌های دینی و کیفیت شاهدهایی که شخص می‌تواند به آن‌ها دسترسی داشته باشد."
+        }
+      },
+      {
+        "id": "evidence-role",
+        "label": "نقش شاهد",
+        "cells": {
+          "logos.religion.faith-trust-belief": "اعتماد می‌تواند بر تجربهٔ رابطه یا سابقه استوار باشد و لزوماً با محاسبهٔ شاهد گزاره‌ای یکی نیست.",
+          "logos.religion.religious-evidentialism": "ارزش شاهد، دسترسی شخص و مسئولیت بررسی، وزن باور را تعیین می‌کنند؛ نبود شاهد دلیلی برای تعلیق است."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ اعتکاف",
+        "cells": {
+          "logos.religion.faith-trust-belief": "بپرس شهاب به چه کسی یا چه کاری اعتماد دارد و آیا این اعتماد به معنای تصدیق ادعای اثر ویژه است.",
+          "logos.religion.religious-evidentialism": "بپرس ادعای اثر ویژه با چه شاهد مستقلی پشتیبانی می‌شود و اگر شاهد کافی نیست، آیا باید داوری را معلق کرد."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "مرز بحث",
+        "cells": {
+          "logos.religion.faith-trust-belief": "این تحلیل دربارهٔ تعریف و نسبت ایمان است، نه دربارهٔ صدق یا کذب ادعای دینی.",
+          "logos.religion.religious-evidentialism": "شاهدگرایی دربارهٔ توجیه باور است؛ به‌تنهایی دربارهٔ درستی عمل یا ارزش تجربهٔ دینی حکم نمی‌دهد."
+        }
+      }
+    ],
+    "caveats": [
+      "ایمان را به «باور بی‌دلیل» فروکاسته نکن؛ سنت‌ها ایمان را اعتماد، التزام یا شناخت عملی هم می‌فهمند.",
+      "شاهدگرایی با خداناباوری یکی نیست؛ می‌توان شاهدگرا بود و باور دینی را موجه دانست، یا برعکس. این دو پرسش جدا هستند."
+    ],
+    "practiceExerciseId": "logos.exercise.faith-trust-belief-transfer",
+    "sourceIds": [
+      "logos.source.believe-faith",
+      "logos.source.clifford-inquiry",
+      "logos.source.sep-ethics-belief"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.hdi-vs-indicator-choice",
+    "slug": "hdi-vs-indicator-choice",
+    "title": "شاخص توسعهٔ انسانی در برابر انتخاب شاخص",
+    "description": "یکی یک نمرهٔ ترکیبی از سلامت، دانش و سطح زندگی می‌سازد؛ دیگری می‌پرسد کدام بُعد، شاخص، مقیاس و بازه را برای ادعای پیشرفت انتخاب کرده‌ای. نمرهٔ ترکیبی بخشی از پاسخ است، نه کل آن.",
+    "conceptIds": [
+      "logos.progress.human-development-index",
+      "logos.progress.progress-measurement-and-indicator-choice"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.progress.human-development-index": "در سه بُعد سلامت، دانش و سطح زندگی، کشور در چه سطحی قرار دارد؟",
+          "logos.progress.progress-measurement-and-indicator-choice": "ادعای پیشرفت دربارهٔ کدام بُعد، با کدام شاخص، در کدام مقیاس و بازه سنجیده شده است؟"
+        }
+      },
+      {
+        "id": "construction",
+        "label": "ساخت",
+        "cells": {
+          "logos.progress.human-development-index": "چهار نماگر نرمال‌شده و میانگین هندسی سه بُعد؛ ضعف شدید یک بُعد با قوت بُعد دیگر جبران نمی‌شود.",
+          "logos.progress.progress-measurement-and-indicator-choice": "انتخاب بُعد، شاخص، مقیاس و بازه؛ این انتخاب‌ها ارزش‌دارند و نتیجه را عوض می‌کنند."
+        }
+      },
+      {
+        "id": "captures",
+        "label": "چه چیزی را می‌بیند",
+        "cells": {
+          "logos.progress.human-development-index": "سطح کلی توانمندی‌های پایه؛ برای مقایسهٔ سطح بین کشورها مفید است.",
+          "logos.progress.progress-measurement-and-indicator-choice": "می‌تواند به ابعاد و مقیاس‌های گوناگون، از جمله توزیع، کیفیت و آزادی، گسترش یابد."
+        }
+      },
+      {
+        "id": "misses",
+        "label": "چه چیزی را نمی‌بیند",
+        "cells": {
+          "logos.progress.human-development-index": "نابرابری درون کشور، کیفیت آموزش، آزادی سیاسی و پایداری محیطی در نمرهٔ اصلی نیستند.",
+          "logos.progress.progress-measurement-and-indicator-choice": "یک شاخص تنها بخشی از تصویر را می‌بیند؛ ناسازگاری دو شاخص خودش یافتهٔ مهمی است."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ دو کشور با نمرهٔ یکسان",
+        "cells": {
+          "logos.progress.human-development-index": "نمرهٔ یکسان می‌تواند از ترکیب‌های متفاوت امید زندگی و درآمد سرانه ساخته شود؛ مؤلفه‌ها را جدا ببین.",
+          "logos.progress.progress-measurement-and-indicator-choice": "اگر پرسش دربارهٔ سلامت است، نماگر سلامت را جدا بخواه؛ نمرهٔ ترکیبی پاسخ همان پرسش نیست."
+        }
+      }
+    ],
+    "caveats": [
+      "شاخص توسعهٔ انسانی سنجهٔ رفاه کامل نیست و نسخه‌ها و سال‌های مختلف آن مستقیماً قابل مقایسه نیستند.",
+      "انتخاب شاخص همیشه ارزش‌دار است؛ پنهان‌کردن این انتخاب، ادعای پیشرفت را غیرقابل بررسی می‌کند."
+    ],
+    "practiceExerciseId": "logos.exercise.human-development-index-transfer",
+    "sourceIds": [
+      "logos.source.owid-human-development-index",
+      "logos.source.sep-capability-approach"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.charity-vs-disagreement",
+    "slug": "charity-vs-disagreement",
+    "title": "اصل خیرخواهی تفسیری در برابر اختلاف سازنده",
+    "description": "یکی می‌گوید پیش از نقد، گفتهٔ طرف را در بهترین خوانش معقول بازسازی کن؛ دیگری می‌گوید اختلاف را به پرسش قابل بررسی و تصمیم مشترک برگردان. اولی دربارهٔ فهم است، دومی دربارهٔ مسیر گفت‌وگو.",
+    "conceptIds": [
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement"
+    ],
+    "dimensions": [
+      {
+        "id": "goal",
+        "label": "هدف",
+        "cells": {
+          "logos.dialogue.charity": "فهم منصفانهٔ گفته و پرهیز از نقد نسخه‌ای که گوینده آن را نمی‌پذیرد.",
+          "logos.dialogue.disagreement": "پیش بردن اختلاف به سمت فهم مشترک، تصمیم یا روشن‌شدن نقطهٔ اختلاف."
+        }
+      },
+      {
+        "id": "object",
+        "label": "موضوع",
+        "cells": {
+          "logos.dialogue.charity": "یک گفته یا متن و تفسیر آن؛ هنوز ممکن است اختلافی در کار نباشد.",
+          "logos.dialogue.disagreement": "یک اختلاف واقعی میان دو یا چند موضع و مسیر ادارهٔ آن."
+        }
+      },
+      {
+        "id": "method",
+        "label": "روش",
+        "cells": {
+          "logos.dialogue.charity": "بهترین نسخهٔ معقول را بازسازی کن، برای تأیید عرضه کن و اصلاح بپذیر.",
+          "logos.dialogue.disagreement": "نگرانی‌ها را بازگو کن، نوع اختلاف را تفکیک کن و بر معیار تصمیم توافق کن."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ گفت‌وگوی خانوادگی",
+        "cells": {
+          "logos.dialogue.charity": "پیش از پاسخ به نگرانی دربارهٔ تقسیم مراقبت، بازسازی کن که طرف مقابل دقیقاً چه می‌خواهد و چه چیزی را نگران است.",
+          "logos.dialogue.disagreement": "سپس مشخص کن اختلاف بر سر واقعیت، پیش‌بینی، ارزش یا تعریف است و چه گامی می‌تواند آن را روشن کند."
+        }
+      },
+      {
+        "id": "limit",
+        "label": "محدودیت",
+        "cells": {
+          "logos.dialogue.charity": "خیرخواهی تفسیری به معنای موافقت یا نادیده‌گرفتن ابهام گفته نیست؛ می‌توان بازسازی کرد و همچنان نقد کرد.",
+          "logos.dialogue.disagreement": "اختلاف سازنده همیشه به توافق نمی‌رسد و جای مرزگذاری در برابر تهدید یا تحقیر را نمی‌گیرد."
+        }
+      }
+    ],
+    "caveats": [
+      "خیرخواهی تفسیری می‌تواند به توجیه بیش‌ازحد یا نادیده‌گرفتن سوءنیت بیانجامد؛ بازسازی را با پرسش و اصلاح همراه کن.",
+      "اختلاف سازنده با «لحن خوب» یکی نیست؛ می‌توان محکم و صریح بود، به شرط آنکه به استدلال واقعی پاسخ داد."
+    ],
+    "practiceExerciseId": "logos.exercise.scenario-01",
+    "sourceIds": [
+      "logos.source.sep-argument",
+      "logos.source.sep-fallacies"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.agi-vs-benchmark",
+    "slug": "agi-vs-benchmark",
+    "title": "معیار هوش مصنوعی عمومی در برابر اعتبار بنچمارک",
+    "description": "یکی می‌پرسد سامانه تا چه اندازه در پهنا و عمق توانمند است؛ دیگری می‌پرسد امتیاز یک آزمون چه استنتاجی را پشتیبانی می‌کند. ادعای «عمومی بودن» بدون پل اعتبار، از امتیاز جلوتر می‌رود.",
+    "conceptIds": [
+      "logos.ai.artificial-general-intelligence-and-capability-criteria",
+      "logos.ai.benchmark-validity"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.ai.artificial-general-intelligence-and-capability-criteria": "سامانه در چه گستره‌ای از تکالیف و با چه سطح عملکردی نسبت به کدام مرجع انسانی کار می‌کند؟",
+          "logos.ai.benchmark-validity": "امتیاز این آزمون چه ادعایی دربارهٔ توانایی را پشتیبانی می‌کند و چه چیزی را نمی‌سنجد؟"
+        }
+      },
+      {
+        "id": "evidence",
+        "label": "شاهد",
+        "cells": {
+          "logos.ai.artificial-general-intelligence-and-capability-criteria": "فهرست حوزه‌ها، آستانهٔ عملکرد، گروه مقایسه و استقلال عمل سامانه.",
+          "logos.ai.benchmark-validity": "نمونهٔ تکلیف، معیار نمره، شرایط آزمون، آلودگی داده و تنوع گروه‌های آزمون‌شده."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ ادعای اورین",
+        "cells": {
+          "logos.ai.artificial-general-intelligence-and-capability-criteria": "نمودار میانگین بالاتر از انسان به‌تنهایی پهنا و عمق را نشان نمی‌دهد؛ سطح و حوزه را مشخص کن.",
+          "logos.ai.benchmark-validity": "اگر آزمون ثابت و پاسخ‌هایش از پیش نوشته شده باشد، امتیاز بالا می‌تواند از دیده‌شدن نمونه‌ها بیاید."
+        }
+      },
+      {
+        "id": "failure",
+        "label": "شکست رایج",
+        "cells": {
+          "logos.ai.artificial-general-intelligence-and-capability-criteria": "«عمومی» را با «خودمختار» یکی گرفتن؛ توانمندی گسترده و تصمیم‌گیری بی‌نظارت دو پرسش‌اند.",
+          "logos.ai.benchmark-validity": "از امتیاز در یک آزمون به توانایی در محیط واقعی رفتن، بدون استدلال اعتبار و بدون بررسی افت توزیع."
+        }
+      },
+      {
+        "id": "decision",
+        "label": "کاربرد تصمیم",
+        "cells": {
+          "logos.ai.artificial-general-intelligence-and-capability-criteria": "پیش از پذیرش ادعا، دامنهٔ تکالیف، آستانه و گروه مقایسه را بخواه و دربارهٔ آن‌ها توافق کن.",
+          "logos.ai.benchmark-validity": "برای استفاده در یک کاربرد مشخص، آزمون متناسب با همان کاربرد و دادهٔ محلی بخواه."
+        }
+      }
+    ],
+    "caveats": [
+      "هیچ تعریف یکپارچه و پذیرفته‌شدهٔ جهانی برای هوش مصنوعی عمومی وجود ندارد؛ ادعا باید نسبت به یک چارچوب مشخص سنجیده شود.",
+      "امتیاز بنچمارک شاهد است، نه تعریف توانایی؛ حتی آزمون معتبر هم دربارهٔ محیط واقعی و گروه‌های دیگر حکم نمی‌دهد."
+    ],
+    "practiceExerciseId": "logos.exercise.artificial-general-intelligence-and-capability-criteria-transfer",
+    "sourceIds": [
+      "logos.source.arxiv-levels-of-agi",
+      "logos.source.arxiv-universal-intelligence",
+      "logos.source.nist-ai-600-1"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.expected-value-vs-utility",
+    "slug": "expected-value-vs-utility",
+    "title": "ارزش مورد انتظار در برابر مطلوبیت مورد انتظار",
+    "description": "یکی پیامدها را با ارزش عینی وزن می‌کند و دیگری با مطلوبیت ذهنی. وقتی پول برایت مطلوبیت نهایی کاهشی دارد، دو گزینه با ارزش انتظار یکسان می‌توانند انتخاب متفاوتی بسازند.",
+    "conceptIds": [
+      "logos.models.expected-value-decision-criterion",
+      "logos.models.expected-utility-and-risk-attitude"
+    ],
+    "dimensions": [
+      {
+        "id": "object",
+        "label": "آنچه وزن می‌شود",
+        "cells": {
+          "logos.models.expected-value-decision-criterion": "ارزش عینی پیامدها، معمولاً پول، زمان یا تعداد، با احتمال هر پیامد.",
+          "logos.models.expected-utility-and-risk-attitude": "مطلوبیت ذهنی هر پیامد با احتمال آن؛ مطلوبیت واحد پول نیست."
+        }
+      },
+      {
+        "id": "assumption",
+        "label": "فرض کلیدی",
+        "cells": {
+          "logos.models.expected-value-decision-criterion": "مقیاس کاردینالی قابل جمع و تصمیم‌گیرندهٔ خنثی نسبت به ریسک، یا تکرار مستقل تصمیم.",
+          "logos.models.expected-utility-and-risk-attitude": "تابع مطلوبیت می‌تواند مقعر، محدب یا خطی باشد؛ نگرش ریسک با معادل قطعی سنجیده می‌شود."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ ۱۰۰ واحد",
+        "cells": {
+          "logos.models.expected-value-decision-criterion": "ارزش انتظار بخت ۰٫۴×۴۰۰ برابر ۱۶۰ است، بیشتر از ۱۰۰ مطمئن؛ پس بخت برنده می‌شود.",
+          "logos.models.expected-utility-and-risk-attitude": "با مطلوبیت ریشه‌ای، مطلوبیت بخت ۸ و مطلوبیت ۱۰۰ مطمئن ۱۰ است؛ پس فرد ریسک‌گریز گزینهٔ مطمئن را می‌گیرد."
+        }
+      },
+      {
+        "id": "divergence",
+        "label": "کجا جدا می‌شوند",
+        "cells": {
+          "logos.models.expected-value-decision-criterion": "وقتی پیامدها غیرخطی یا زیان غیرقابل تحمل‌اند، یا وقتی تکرار مستقل وجود ندارد، تصمیم را به‌تنهایی تعیین نمی‌کند.",
+          "logos.models.expected-utility-and-risk-attitude": "وقتی مطلوبیت با ارزش خطی نیست؛ همان اعداد می‌توانند دو انتخاب متفاوت بدهند."
+        }
+      },
+      {
+        "id": "use",
+        "label": "کاربرد",
+        "cells": {
+          "logos.models.expected-value-decision-criterion": "برای مقایسهٔ سریع گزینه‌ها و نمایش شفاف محاسبه، وقتی مقیاس عینی معنا دارد.",
+          "logos.models.expected-utility-and-risk-attitude": "برای تصمیم‌های یک‌باره، زیان بزرگ یا وقتی نگرش ریسک و وضعیت ثروت مهم است."
+        }
+      }
+    ],
+    "caveats": [
+      "ارزش مورد انتظار همیشه معیار بدی نیست؛ در تصمیم‌های تکراری و مستقل با پیامدهای قابل تحمل می‌تواند معقول باشد.",
+      "مطلوبیت مورد انتظار به یک تابع مطلوبیت مشخص وابسته است؛ عددها فقط به‌اندازهٔ آن مدل معنا دارند."
+    ],
+    "practiceExerciseId": "logos.exercise.expected-utility-and-risk-attitude-transfer",
+    "sourceIds": [
+      "logos.source.sep-expected-utility",
+      "logos.source.sep-risk"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.compare.primary-vs-corroboration",
+    "slug": "primary-vs-corroboration",
+    "title": "منبع دست‌اول در برابر هم‌سنجی روایت‌ها",
+    "description": "یکی می‌پرسد سند از چه کسی، چه زمانی و در چه بافتی آمده؛ دیگری می‌پرسد چند روایت واقعاً مستقل یک ادعا را تأیید می‌کنند. نزدیکی به رخداد، جای استقلال شاهد را نمی‌گیرد.",
+    "conceptIds": [
+      "logos.history.primary-sources-historiography",
+      "logos.history.historical-corroboration"
+    ],
+    "dimensions": [
+      {
+        "id": "question",
+        "label": "پرسش",
+        "cells": {
+          "logos.history.primary-sources-historiography": "این سند چه کسی، چه زمان و با چه هدفی ساخته و چه چیزی را ثبت یا حذف کرده است؟",
+          "logos.history.historical-corroboration": "چند مسیر مستقل نقل، همین ادعا را تأیید می‌کنند و این مسیرها واقعاً از هم جدا هستند؟"
+        }
+      },
+      {
+        "id": "method",
+        "label": "روش",
+        "cells": {
+          "logos.history.primary-sources-historiography": "نویسنده، تاریخ، مخاطب، هدف، گونهٔ سند و فاصله از رخداد را ثبت کن.",
+          "logos.history.historical-corroboration": "شجرهٔ نقل را رسم کن، هم‌پوشانی منابع را پیدا کن و مسیرهای مستقل را بشمار."
+        }
+      },
+      {
+        "id": "case",
+        "label": "نمونهٔ آتش‌سوزی بازار",
+        "cells": {
+          "logos.history.primary-sources-historiography": "نامهٔ نگهبان دو روز بعد از رخداد، سندی نزدیک به زمان است اما ممکن است محدود و یک‌طرفه باشد.",
+          "logos.history.historical-corroboration": "خبر روزنامه و خاطرهٔ تاجر که همان جمله‌ها را تکرار می‌کند، دو مسیر مستقل نیستند؛ یک مسیرند."
+        }
+      },
+      {
+        "id": "error",
+        "label": "خطای رایج",
+        "cells": {
+          "logos.history.primary-sources-historiography": "دست‌اول بودن را با درست بودن یکی گرفتن؛ سند نزدیک هم می‌تواند اشتباه، مغرض یا ناقص باشد.",
+          "logos.history.historical-corroboration": "شمار زیاد روایت‌ها را با استقلال آن‌ها یکی گرفتن؛ تکرار یک منبع، شاهد تازه نمی‌سازد."
+        }
+      },
+      {
+        "id": "use",
+        "label": "کاربرد",
+        "cells": {
+          "logos.history.primary-sources-historiography": "برای فهم معنای یک ادعا در بافت خودش و برای دیدن چیزهایی که سند عمداً نگفته است.",
+          "logos.history.historical-corroboration": "برای سنجش اعتماد به یک روایت و برای جدا کردن تأیید مستقل از تکرار."
+        }
+      }
+    ],
+    "caveats": [
+      "منبع دست‌اول همیشه معتبرتر از منبع ثانویه نیست؛ پژوهش ثانویهٔ خوب می‌تواند اسناد را بهتر بفهمد.",
+      "هم‌سنجی، صدق را اثبات نمی‌کند؛ چند شاهد مستقل می‌توانند هم‌زمان در اشتباه باشند. هم‌سنجی وزن شاهد را بالا می‌برد، نه قطعیت را."
+    ],
+    "practiceExerciseId": "logos.exercise.historical-corroboration-transfer",
+    "sourceIds": [
+      "logos.source.nara-document-analysis",
+      "logos.source.dig-historical-thinking-chart",
+      "logos.source.sep-philosophy-history"
+    ],
+    "status": "published"
   }
 ]

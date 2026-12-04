@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.duty-to-aid-strangers-definition",
+    "kind": "definition",
+    "prompt": "تعهد یاری به بیگانگان چه چیزی را ادعا می‌کند و چرا با خیریهٔ معمولی یکی نیست؟",
+    "answer": "ادعا می‌کند نیازمندِ دور، اگر با هزینهٔ کم و بدون فداکردن چیز مهمی قابل نجات باشد، ادعای اخلاقی بر تو دارد؛ کمک در این نگاه بخشی از وظیفه است، نه لطفی فراتر از آن. اما سطح کمک با اصل به‌تنهایی تعیین نمی‌شود.",
+    "explanation": "تفاوت در جایگاه اخلاقی کمک است، نه در الزام حقوقی یا رسم اجتماعی.",
+    "conceptIds": ["logos.ethics.duty-to-aid-strangers"],
+    "sourceIds": ["logos.source.singer-famine-morality", "logos.source.sep-international-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.duty-to-aid-strangers-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو استدلال رایج برای کم‌کردن کمک را با اصل سینگر بسنج: «دور است، پس وظیفهٔ من نیست» و «دیگران هم کمک نمی‌کنند، پس سهم من کم است».",
+    "answer": "هیچ‌کدام به‌تنهایی. فاصله به‌خودی‌خود وظیفه را حذف نمی‌کند و کمک‌نکردن دیگران هم سهم را کم نمی‌کند، مگر اینکه کمک کافی از سوی دیگران واقعاً تضمین شده باشد. استدلال درست باید هزینهٔ کمک، احتمال رسیدن و تعهدهای ویژه را وارد کند.",
+    "explanation": "سینگر هر دو بهانه را نقد می‌کند، اما اصل را با واقعیت‌های تجربی جایگزین نمی‌کند.",
+    "conceptIds": ["logos.ethics.duty-to-aid-strangers"],
+    "sourceIds": ["logos.source.singer-famine-morality", "logos.source.sep-international-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.duty-to-aid-strangers-application",
+    "kind": "application",
+    "prompt": "برای تعیین سطح کمک ماهانه‌ات به یک نهاد غیرشخصی، سه پرسش لازم را نام ببر و بگو چرا «همه یا هیچ» کافی نیست.",
+    "answer": "زیانِ پیشگیری‌پذیر و شدت آن؛ هزینهٔ واقعی کمک برای خودت و خانواده‌ات؛ و شاهد رسیدن کمک و اثر اضافی آن. سطح باید با این‌ها و با بازبینی سنجیده شود، چون اصل به‌تنهایی عدد نمی‌دهد و کمکِ فرساینده می‌تواند نتیجه را بدتر کند.",
+    "explanation": "کاربرد اصل نیازمند قضاوت دربارهٔ هزینه، اثر و پایداری کمک است، نه انتخاب بین صفر و همه‌چیز.",
+    "conceptIds": ["logos.ethics.duty-to-aid-strangers"],
+    "sourceIds": ["logos.source.singer-famine-morality", "logos.source.sep-international-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.effective-altruism-definition",
+    "kind": "definition",
+    "prompt": "نیکوکاری اثربخش چه نوع پروژه‌ای است و چه چیزی نیست؟",
+    "answer": "پروژه‌ای است برای استفاده از شواهد و استدلال جهت فهم بهترین راه‌های سودرساندن به دیگران و اقدام بر همان اساس. یک ادعای هنجاری یکتا یا فهرست ثابتی از علت‌ها نیست؛ می‌تواند با دیدگاه‌های اخلاقی مختلف سازگار باشد.",
+    "explanation": "تعریف به روشِ جست‌وجو و اقدام اشاره دارد، نه به یک نظریهٔ اخلاقی خاص.",
+    "conceptIds": ["logos.ethics.effective-altruism"],
+    "sourceIds": ["logos.source.macaskill-2017", "logos.source.sep-consequentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.effective-altruism-discrimination",
+    "kind": "discrimination",
+    "prompt": "نهاد الف هزینهٔ اداری پایین دارد؛ نهاد ب هزینهٔ اداری بالاتر اما ارزیابی مستقل پیامد دارد. آیا هزینهٔ اداری پایین‌تر دلیل اثربخشی است؟",
+    "answer": "نه. نسبت هزینهٔ اداری به‌تنهایی اثر برنامه را نشان نمی‌دهد؛ هزینهٔ اداری می‌تواند اجرای درست را ممکن کند. باید پیامد، شاهد، زمینه، ظرفیت و اثر اضافی سنجیده شود.",
+    "explanation": "شفافیت و کم‌هزینه‌بودن به کار می‌آیند، اما جای شاهد پیامد را نمی‌گیرند.",
+    "conceptIds": ["logos.ethics.effective-altruism"],
+    "sourceIds": ["logos.source.macaskill-2017", "logos.source.sep-consequentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.effective-altruism-application",
+    "kind": "application",
+    "prompt": "برای مقایسهٔ دو برنامهٔ فرضی، سه اطلاعاتی را نام ببر که بدون آن‌ها مقایسه گمراه‌کننده است.",
+    "answer": "پیامد مورد انتظار و واحد سنجش؛ شاهد و نزدیکی آن به زمینه؛ و هزینهٔ حاشیه‌ای یا اثر اضافی در مقایسه با نبودِ کمک. توزیع سود و زیان و عدم‌قطعیت هم باید روشن شود.",
+    "explanation": "بدون واحد پیامد، زمینهٔ شاهد و مقایسهٔ ضدواقعی، عدد بزرگ‌تر لزوماً اثر بزرگ‌تر نیست.",
+    "conceptIds": ["logos.ethics.effective-altruism"],
+    "sourceIds": ["logos.source.macaskill-2017", "logos.source.sep-consequentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.animal-status-speciesism-definition",
+    "kind": "definition",
+    "prompt": "وضعیت اخلاقی حیوان چه معنایی دارد و چه چیزی آن را ثابت نمی‌کند؟",
+    "answer": "یعنی حیوان می‌تواند موضوع ظلم یا قربانیِ منفعت دیگری باشد و منافعش وزن اخلاقی دارد. هوش، توانایی سخن‌گفتن یا عضویت در گونه به‌تنهایی این وضعیت را ثابت یا نفی نمی‌کند؛ حساسیت یا توان رنج‌بردن یکی از معیارهای اصلی است.",
+    "explanation": "وضعیت اخلاقی دربارهٔ ورود به محاسبهٔ اخلاقی است، نه دربارهٔ یکسان‌بودن توانایی‌ها.",
+    "conceptIds": ["logos.ethics.animal-status-speciesism"],
+    "sourceIds": ["logos.source.sep-moral-animal"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.animal-status-speciesism-discrimination",
+    "kind": "discrimination",
+    "prompt": "«توجه اخلاقی برابر» با «رفتار یکسان» چه تفاوتی دارد؟ با یک مثال توضیح بده.",
+    "answer": "توجه برابر یعنی منافع دو موجود را با وزن برابر در نظر بگیری؛ رفتار یکسان یعنی دقیقاً یک کار را انجام دهی. چون نیازها متفاوت‌اند، رفتار می‌تواند متفاوت باشد. غذای کودک و سگ یکسان نیست، اما منفعت هر دو در نبود گرسنگی با وزن برابر لحاظ می‌شود.",
+    "explanation": "برابری در وزن منافع، نه یکسان‌سازی نیازها یا مقدار غذا.",
+    "conceptIds": ["logos.ethics.animal-status-speciesism"],
+    "sourceIds": ["logos.source.sep-moral-animal"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.animal-status-speciesism-application",
+    "kind": "application",
+    "prompt": "در انتخاب یک وعدهٔ خوراک، دو پرسش برای سنجش هزینهٔ رفاهی حیوان مطرح کن و بگو چه چیزی را نمی‌توان با اطمینان گفت.",
+    "answer": "چه نوع درد یا محرومیتی با چه شدت و مدت، و چه جایگزینی با چه هزینه‌ای برای انسان وجود دارد. بدون شاهد نمی‌توان میزان رنج گونه یا اثر حاشیه‌ای انتخاب را قطعی دانست؛ باید عدم‌قطعیت و احتیاط را وارد کرد.",
+    "explanation": "سنجش هزینهٔ رفاهی به شاهد دربارهٔ درد، جایگزین و اثر تقاضا نیاز دارد، نه به یک برچسب.",
+    "conceptIds": ["logos.ethics.animal-status-speciesism"],
+    "sourceIds": ["logos.source.sep-moral-animal"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.nonidentity-problem-definition",
+    "kind": "definition",
+    "prompt": "مسئلهٔ ناهم‌هویتی از کدام دو ایده ساخته می‌شود؟",
+    "answer": "از شهود شخص‌محور (خطا فقط وقتی است که به فرد معینی آسیب برسد یا وضعش را بدتر کند) و شکنندگی هویت (تغییرهای مهم پیش از تولد، فرد دیگری را به وجود می‌آورند). ترکیب آن‌ها باعث می‌شود تصمیم دیرپای بد هیچ فرد معینی را بدتر نکند و همچنان نادرست به نظر برسد.",
+    "explanation": "مسئله از برخورد یک ملاک اخلاقی با یک واقعیت مربوط به هویت ساخته می‌شود.",
+    "conceptIds": ["logos.ethics.nonidentity-problem"],
+    "sourceIds": ["logos.source.sep-nonidentity-problem"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.nonidentity-problem-discrimination",
+    "kind": "discrimination",
+    "prompt": "«آسیب به یک فرد معین» با «خطا نسبت به نسل آینده» چه تفاوتی دارد؟",
+    "answer": "در اولی وضع همان فرد در دو آینده مقایسه می‌شود. در دومی فردِ آینده ممکن است در گزینهٔ جایگزین اصلاً وجود نداشته باشد؛ پس نمی‌توان وضع او را با همان فرد در آیندهٔ دیگر مقایسه کرد. خطا ممکن است از ظلم، نقض حق یا بدیِ غیرمقایسه‌ای بیاید.",
+    "explanation": "مسئلهٔ ناهم‌هویتی نشان می‌دهد زبان آسیب فردی برای برخی خطاهای بین‌نسلی کافی نیست.",
+    "conceptIds": ["logos.ethics.nonidentity-problem"],
+    "sourceIds": ["logos.source.sep-nonidentity-problem"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.nonidentity-problem-application",
+    "kind": "application",
+    "prompt": "در یک تصمیم زیست‌محیطی دیرپا، چرا نمی‌توان گفت «چون هیچ فرد معینی بدتر نشد، تصمیم درست است»؟",
+    "answer": "چون ممکن است افرادِ آینده در گزینهٔ جایگزین هویت متفاوتی داشته باشند و مقایسهٔ فردی ممکن نباشد. این وضعیت نشان می‌دهد زبان آسیب فردی کافی نیست؛ باید حقوق، کیفیت زندگی، احتیاط و پیامدهای غیرشخصی را جداگانه سنجید.",
+    "explanation": "نبود آسیب قابل‌مقایسه به فرد معین، نبود خطای اخلاقی را نتیجه نمی‌دهد.",
+    "conceptIds": ["logos.ethics.nonidentity-problem"],
+    "sourceIds": ["logos.source.sep-nonidentity-problem"],
+    "status": "draft"
+  }
+]

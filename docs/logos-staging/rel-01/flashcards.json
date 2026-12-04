@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.religious-experience-as-evidence-definition",
+    "kind": "definition",
+    "prompt": "تجربهٔ دینی چه چیزی را برای صاحبش می‌نمایاند و چرا تعریف آن ادعای صدق نیست؟",
+    "answer": "تجربه‌ای را می‌نمایاند که گویای واقعیتی عینی با اهمیت دینی است و به سنت دینی وابسته است. تعریف، چگونگی نمود تجربه برای تجربه‌کننده را بیان می‌کند، نه وجود آن واقعیت را. تجربهٔ دینی از احساس دینی و از تجربهٔ عرفانی نیز جدا می‌شود.",
+    "explanation": "تعریف پدیدارشناختی دربارهٔ محتوای تجربه سخن می‌گوید؛ قدم بعدی، یعنی ادعای وجود مرجع تجربه، دلیل جداگانه می‌خواهد.",
+    "conceptIds": ["logos.religion.religious-experience-as-evidence"],
+    "sourceIds": ["logos.source.sep-religious-experience", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-experience-as-evidence-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید تجربه‌اش حضور خدا را اثبات می‌کند. سه لایهٔ ادعا را جدا کن و بگو چه چیزی هنوز اثبات نشده است.",
+    "answer": "لایهٔ گزارش پدیدارشناختی («برای من چنین می‌نمود»)، لایهٔ تفسیر («این حضور از خداست») و لایهٔ ادعای متافیزیکی («خدا وجود دارد»). تجربه ممکن است گزارش را موجه کند، اما تفسیر و ادعای وجود خدا دلیل جداگانه می‌خواهند؛ صدق تفسیر و رد بدیل‌های طبیعی اثبات نشده است.",
+    "explanation": "یک تجربهٔ صادقانه می‌تواند با تفسیر نادرست همراه باشد؛ یکی‌گرفتن این لایه‌ها بیشترین خطای رایج این بحث است.",
+    "conceptIds": ["logos.religion.religious-experience-as-evidence"],
+    "sourceIds": ["logos.source.sep-religious-experience", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-experience-as-evidence-application",
+    "kind": "application",
+    "prompt": "مینا تجربه‌ای دینی دارد و سعید فقط گزارش او را می‌شنود. برای هرکدام چه پرسشی می‌پرسی و چرا شاهدشان یکی نیست؟",
+    "answer": "برای مینا می‌پرسم آیا دلیل نقض‌کننده‌ای مانند تجربهٔ ناسازگار یا تبیین طبیعی مشخص وجود دارد و آیا تجربه محتوای مشخصی دارد. برای سعید می‌پرسم گزارش چگونه به او رسیده، آیا شاهد مستقل وجود دارد و چه بدیل‌هایی مطرح است. تجربه برای صاحبش دلیل اولیه است؛ برای شنونده، شهادت کانالی جداگانه با استانداردهای خودش است.",
+    "explanation": "انتقال تجربه از یک ذهن به ذهن دیگر، ویژگی‌های تازه‌ای مانند استقلال شاهد و زنجیرهٔ گزارش را وارد می‌کند.",
+    "conceptIds": ["logos.religion.religious-experience-as-evidence"],
+    "sourceIds": ["logos.source.sep-religious-experience", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.revelation-and-source-authentication-definition",
+    "kind": "definition",
+    "prompt": "ادعای وحی را با چه اجزایی بازسازی می‌کنی و چرا انتساب مبدأ از ارزیابی محتوا جدا است؟",
+    "answer": "با چهار جزء: منبع، محتوا، مخاطب و راه. انتساب مبدأ می‌پرسد آیا محتوا از خداست؛ ارزیابی محتوا می‌پرسد آیا محتوا سازگار و معنادار است. یکی می‌تواند درست و دیگری نادرست باشد، پس پاسخ یکی، پاسخ دیگری را تعیین نمی‌کند.",
+    "explanation": "این تفکیک جلوی استدلال دوری و یکی‌گرفتن اصالت منبع با خطاناپذیری محتوا را می‌گیرد.",
+    "conceptIds": ["logos.religion.revelation-and-source-authentication"],
+    "sourceIds": ["logos.source.sep-divine-revelation", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.revelation-and-source-authentication-discrimination",
+    "kind": "discrimination",
+    "prompt": "متنی خودش را کلام خدا می‌خواند. چرا این جمله به‌تنهایی احراز منبع نیست و چه چیزی آن را تقویت می‌کند؟",
+    "answer": "چون این جمله بخشی از محتوای همان ادعاست؛ اگر تنها شاهد انتساب باشد، استدلال دوری است. احراز منبع به شاهد بیرونی نیاز دارد: زنجیرهٔ انتقال روشن، نسخه‌های مستقل، شاهدان نزدیک به مبدأ یا نشانه‌ای که پذیرش آن به نتیجه وابسته نباشد.",
+    "explanation": "قدمت و شهرت یک متن فقط قدمت و شهرت یک باور را نشان می‌دهد، نه اصالت انتساب آن را.",
+    "conceptIds": ["logos.religion.revelation-and-source-authentication"],
+    "sourceIds": ["logos.source.sep-divine-revelation", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.revelation-and-source-authentication-application",
+    "kind": "application",
+    "prompt": "دو متن دینی با زنجیرهٔ انتقال متفاوت داری. چه مراحلی را برای سنجش ادعای وحی بودنشان جدا می‌کنی؟",
+    "answer": "نخست دامنهٔ ادعا و آنچه به چه کسی نسبت داده شده را روشن می‌کنم. سپس ضعیف‌ترین حلقهٔ زنجیرهٔ انتقال و شاهد مستقل آن را بررسی می‌کنم. بعد محتوا را با دانش دیگر و تفسیرهای رقیب می‌سنجم. در پایان می‌پرسم چه شاهدی این ادعا را تقویت یا تضعیف می‌کند و آیا آن شاهد مستقل است.",
+    "explanation": "این چهار گام، مبدأ، راه، محتوا و شاهد را از هم جدا نگه می‌دارد تا یک ویژگی خوب، ضعف حلقه‌های دیگر را نپوشاند.",
+    "conceptIds": ["logos.religion.revelation-and-source-authentication"],
+    "sourceIds": ["logos.source.sep-divine-revelation", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.miracles-and-historical-testimony-definition",
+    "kind": "definition",
+    "prompt": "در هر گزارش معجزه چه دو ادعایی نهفته است و کدام‌یک موضوع شهادت است؟",
+    "answer": "ادعای وقوع رخداد و ادعای اینکه علت آن ماورایی است. شهادت تاریخی می‌تواند دربارهٔ رخداد سخن بگوید؛ انتساب علت ماورایی از دل شهادت به‌تنهایی درنمی‌آید و به استدلال جداگانه نیاز دارد.",
+    "explanation": "این تفکیک از یک سو استدلال از جهل را مسدود می‌کند و از سوی دیگر ارزش شهادت معتبر دربارهٔ رخداد را انکار نمی‌کند.",
+    "conceptIds": ["logos.religion.miracles-and-historical-testimony"],
+    "sourceIds": ["logos.source.sep-miracles", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.miracles-and-historical-testimony-discrimination",
+    "kind": "discrimination",
+    "prompt": "سه نفر یک بهبود را گزارش می‌کنند. چه وقت اینها یک شاهدند و چه وقت سه شاهد مستقل؟",
+    "answer": "اگر هر سه از یک منبع مشترک شنیده باشند یا اعضای یک خانواده باشند که واقعه را از یک نفر نقل می‌کنند، یک شاهدند. اگر هر سه شاهد مستقیم و مستقل از هم باشند و جزئیات سازگار و متمایزی بدهند، سه شاهد مستقل‌اند.",
+    "explanation": "تعداد گزارش‌ها بدون استقلال منبع، شاهد تازه‌ای نمی‌سازد؛ همین نکته در ارزیابی هر ادعای تاریخی مهم است.",
+    "conceptIds": ["logos.religion.miracles-and-historical-testimony"],
+    "sourceIds": ["logos.source.sep-miracles", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.miracles-and-historical-testimony-application",
+    "kind": "application",
+    "prompt": "گزارشی از یک رخداد نادر می‌شنوی. چهار گامی که پیش از پذیرش یا رد آن برمی‌داری چیست؟",
+    "answer": "نخست رخداد دقیق و شاهدی مستقل از گزارش را روشن می‌کنم. دوم شمار و استقلال گزارش‌ها را بررسی می‌کنم. سوم بدیل‌های طبیعی شناخته‌شده را می‌سنجم. چهارم اگر رخداد تأیید شد، می‌پرسم چه استدلالی علت ماورایی را به آن نسبت می‌دهد.",
+    "explanation": "این ترتیب اجازه نمی‌دهد «نمی‌دانم چرا» یا «عجیب است» به‌عنوان نتیجهٔ ماورایی جا بزند.",
+    "conceptIds": ["logos.religion.miracles-and-historical-testimony"],
+    "sourceIds": ["logos.source.sep-miracles", "logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contingency-of-religious-belief-definition",
+    "kind": "definition",
+    "prompt": "استدلال وابستگی از چه مقدمه‌ای آغاز می‌شود و چه نتیجه‌ای می‌خواهد بگیرد؟",
+    "answer": "از این مقدمهٔ خلاف واقع که اگر در زمان یا مکان دیگری به دنیا آمده بودیم، به‌احتمال زیاد باورهای دینی دیگری داشتیم. نتیجهٔ مورد نظر این است که باورهای دینی ما حاصل تصادف‌اند و در نتیجه دانش یا توجیه کافی ندارند.",
+    "explanation": "این استدلال از یک واقعیت دربارهٔ شکل‌گیری باور به نتیجه‌ای دربارهٔ اعتبار یا صدق آن می‌رسد؛ همین گذار جای بررسی دارد.",
+    "conceptIds": ["logos.religion.contingency-of-religious-belief"],
+    "sourceIds": ["logos.source.bogardus-contingency"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contingency-of-religious-belief-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید «تو فقط چون در آنجا به دنیا آمدی این را باور داری». این جمله چه چیزی را تبیین می‌کند و چه نتیجه‌ای را مجاز نمی‌کند؟",
+    "answer": "می‌تواند بخشی از تبیین علّی باور را بدهد: تربیت، شهادت دیگران و محیط. اما به‌تنهایی نتیجه نمی‌دهد که باور کاذب یا غیرموجه است؛ برای آن باید قابلیت اعتماد سازوکار و شواهد مستقل دربارهٔ محتوا بررسی شود.",
+    "explanation": "این جمله ممکن است یک دلیل نقض‌کنندهٔ اولیه بسازد، اما از تبیین منشأ تا ابطال محتوا فاصله‌ای است که باید پر شود.",
+    "conceptIds": ["logos.religion.contingency-of-religious-belief"],
+    "sourceIds": ["logos.source.bogardus-contingency"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contingency-of-religious-belief-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی یک تبیین اجتماعی از باور دینی، سه گام و یک پرسش تقارنی بنویس.",
+    "answer": "نخست سازوکار ادعاشده را دقیق می‌کنم: تربیت، اقتدار، فشار اجتماعی یا تجربهٔ مشترک. دوم می‌سنجم آیا آن سازوکار قابل‌اعتماد است یا خطا تولید می‌کند. سوم شواهد مستقل و دلیل نقض‌کننده را بررسی می‌کنم. پرسش تقارنی این است: آیا همین استدلال را دربارهٔ باورهای خودم هم به کار می‌برم؟",
+    "explanation": "تقارن جلوی کاربرد گزینشی استدلال را می‌گیرد و سه گام، تبیین و ارزیابی را از هم جدا نگه می‌دارد.",
+    "conceptIds": ["logos.religion.contingency-of-religious-belief"],
+    "sourceIds": ["logos.source.bogardus-contingency"],
+    "status": "draft"
+  }
+]

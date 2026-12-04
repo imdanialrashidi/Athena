@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.loss-aversion-definition",
+    "kind": "definition",
+    "prompt": "زیان‌گریزی چه چیزی را نسبت به چه چیزی می‌سنجد و چرا نقطهٔ مرجع تعیین‌کننده است؟",
+    "answer": "وزن یا اهمیت زیان را نسبت به سود هم‌اندازه می‌سنجد، آن هم نسبت به یک نقطهٔ مرجع. همان تغییر عینی بسته به مرجع می‌تواند سود یا زیان باشد.",
+    "explanation": "بدون مشخص‌کردن مرجع، نمی‌توان گفت یک تغییر سود است یا زیان؛ زیان‌گریزی دربارهٔ همین عدم تقارن نسبی است.",
+    "conceptIds": ["logos.psychology.loss-aversion"],
+    "sourceIds": [
+      "logos.source.sep-bounded-rationality",
+      "logos.source.kahneman-knetsch-thaler-1991"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.loss-aversion-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی یک گزینهٔ مطمئن را بر یک گزینهٔ نامطمئن با ارزش انتظاری مشابه ترجیح می‌دهد. آیا این به‌تنهایی زیان‌گریزی است؟",
+    "answer": "نه؛ این می‌تواند ریسک‌گریزی باشد. برای زیان‌گریزی باید نشان دهی زیان نسبت به سود هم‌اندازه، نسبت به یک مرجع، وزن بیشتری دارد؛ این می‌تواند در انتخاب بدون ریسک هم دیده شود.",
+    "explanation": "ریسک‌گریزی به نگرش به عدم‌قطعیت مربوط است؛ زیان‌گریزی به علامت تغییر نسبت به مرجع. یکی را جای دیگری نگذار.",
+    "conceptIds": ["logos.psychology.loss-aversion"],
+    "sourceIds": [
+      "logos.source.sep-bounded-rationality",
+      "logos.source.kahneman-knetsch-thaler-1991"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.loss-aversion-application",
+    "kind": "application",
+    "prompt": "کارمندی وعدهٔ افزایش حقوق گرفته و لغو آن را «کاهش» می‌بیند. نقطهٔ مرجع کجاست و چه پرسشی برای جدا کردن زیان‌گریزی از ریسک‌گریزی می‌پرسی؟",
+    "answer": "مرجع، انتظار افزایش است. می‌پرسم آیا تغییر قطعی است و اگر همان مبلغ را نسبت به حقوق فعلی و به‌عنوان سود بازنویسی کنیم ترجیح عوض می‌شود؛ و آیا در یک انتخاب نامطمئن جداگانه، گزینهٔ مطمئن را ترجیح می‌دهد.",
+    "explanation": "تغییر قطعی و بازنویسی قالب، ریسک را حذف می‌کند؛ ترجیح نامطمئن جداگانه به نگرش به ریسک مربوط است.",
+    "conceptIds": ["logos.psychology.loss-aversion"],
+    "sourceIds": [
+      "logos.source.sep-bounded-rationality",
+      "logos.source.kahneman-knetsch-thaler-1991"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.status-quo-bias-definition",
+    "kind": "definition",
+    "prompt": "سوگیری وضع موجود چیست و چه تفاوتی با هر ماندن دارد؟",
+    "answer": "ترجیح وضعیت فعلی بر گزینه‌های بدیل است. هر ماندنی سوگیری نیست، چون هزینهٔ تغییر، خطر انتقال یا برتری واقعی گزینهٔ فعلی می‌توانند ماندن را موجه کنند.",
+    "explanation": "برای تشخیص، باید هزینه‌ها و گزینه‌ها را جدا از برچسب «وضع موجود» بررسی کرد.",
+    "conceptIds": ["logos.psychology.status-quo-bias"],
+    "sourceIds": ["logos.source.kahneman-knetsch-thaler-1991"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.status-quo-bias-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو گزینه با هزینهٔ تغییر و مزایای برابر داریم؛ در یک گروه الف پیش‌فرض است و در گروه دیگر ب. اگر انتخاب با پیش‌فرض عوض شود، چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "اثر پیش‌فرض را نشان می‌دهد؛ اما به‌تنهایی سوگیری وضع موجود یا دستکاری را ثابت نمی‌کند. باید دید چه کسی پیش‌فرض را تعیین کرده، امکان خروج چقدر آسان است و اطلاعات چگونه ارائه شده است.",
+    "explanation": "جابه‌جایی انتخاب با پیش‌فرض، اثر پیش‌فرض است؛ تفسیر اخلاقی و نهادی آن به زمینه و طراحی بستگی دارد.",
+    "conceptIds": ["logos.psychology.status-quo-bias"],
+    "sourceIds": ["logos.source.kahneman-knetsch-thaler-1991"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.status-quo-bias-application",
+    "kind": "application",
+    "prompt": "برای جدا کردن هزینهٔ تغییر از اثر پیش‌فرض در یک سازمان چه آزمونی پیشنهاد می‌کنی؟",
+    "answer": "گزینه‌ها و هزینه‌های تغییر را ثابت نگه دار و فقط پیش‌فرض را در دو گروه عوض کن؛ اگر انتخاب با پیش‌فرض تغییر کرد، اثر پیش‌فرض محتمل است. همچنین هزینهٔ تغییر را برآورد کن و ببین ماندن فراتر از آن ادامه دارد یا نه.",
+    "explanation": "ثابت‌نگه‌داشتن هزینه‌ها، توضیح «ماندن گران است» را کنار می‌گذارد و اثر برچسب پیش‌فرض را جدا می‌کند.",
+    "conceptIds": ["logos.psychology.status-quo-bias"],
+    "sourceIds": ["logos.source.kahneman-knetsch-thaler-1991"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measuring-cognitive-bias-definition",
+    "kind": "definition",
+    "prompt": "برای سنجش یک سوگیری، دست‌کم چه اجزایی را باید مشخص کنی؟",
+    "answer": "تعریف سوگیری، تکلیف، پاسخ و نمره‌گذاری، معیار مرجع، و گروه یا وضعیت مقایسه. همچنین باید بگویی نمره را چگونه تفسیر می‌کنی و چه تفسیرهای رقیبی وجود دارد.",
+    "explanation": "بدون معیار مرجع و مقایسه، یک پاسخ متفاوت را نمی‌توان به سوگیری نسبت داد.",
+    "conceptIds": ["logos.psychology.measuring-cognitive-bias"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measuring-cognitive-bias-discrimination",
+    "kind": "discrimination",
+    "prompt": "آزمونی می‌گوید ۷۰ درصد افراد سوگیری دارند چون پاسخشان با مدل بیزی متفاوت است. چه تفسیر دیگری ممکن است و چه شاهدی آن را بررسی می‌کند؟",
+    "answer": "ممکن است اطلاعات پایه به آنان داده نشده باشد، تکلیف را نفهمیده باشند یا هزینهٔ خطا برایشان نامتقارن بوده باشد. نسخهٔ آزمون با اطلاعات کامل، پرسش از فهم تکلیف و گروه کنترل این تفسیرها را جدا می‌کند.",
+    "explanation": "تفاوت با مدل مرجع، تا وقتی اطلاعات و فهم تکلیف روشن نشود، به‌تنهایی سوگیری را ثابت نمی‌کند.",
+    "conceptIds": ["logos.psychology.measuring-cognitive-bias"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measuring-cognitive-bias-application",
+    "kind": "application",
+    "prompt": "یک نمرهٔ آزمون سوگیری را در یک گزارش دیده‌ای؛ دو پرسش برای ارزیابی ادعای «این شخص سوگیری دارد» بنویس.",
+    "answer": "معیار مرجع و تکلیف چه بود؟ و آیا این نمره یک فرد را تشخیص می‌دهد یا فقط یک الگو در یک گروه و تکلیف را نشان می‌دهد؟ پرسش سوم می‌تواند تکرار و تفسیرهای بدیل باشد.",
+    "explanation": "نمرهٔ یک آزمون، تشخیص فردی نیست؛ باید معیار، تکلیف، تکرار و تفسیرهای رقیب را دید.",
+    "conceptIds": ["logos.psychology.measuring-cognitive-bias"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.debiasing-training-definition",
+    "kind": "definition",
+    "prompt": "آموزش کاهش سوگیری چه هدفی دارد و چه تفاوتی بین عملکرد آزمون و انتقال وجود دارد؟",
+    "answer": "می‌خواهد سوگیری را کاهش دهد. عملکرد آزمون، بهبود در همان تکلیف یا قالب آموزشی است؛ انتقال، به‌کاربردن قاعده در موقعیت یا قالب تازه و رفتار میدانی است.",
+    "explanation": "بهبود پس‌آزمون و انتقال دو معیار جدا هستند؛ یکی دیگری را تضمین نمی‌کند.",
+    "conceptIds": ["logos.psychology.debiasing-training"],
+    "sourceIds": ["logos.source.morewedge-2015-debiasing"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.debiasing-training-discrimination",
+    "kind": "discrimination",
+    "prompt": "تیمی در پس‌آزمون همان سناریوی کارگاه بهتر می‌شود اما در خرید واقعی همان خطا را تکرار می‌کند. چه چیزی تغییر کرده و چه چیزی نه؟",
+    "answer": "عملکرد آزمون یا دانش تغییر کرده؛ انتقال به موقعیت تازه یا رفتار میدانی نه. برای داوری به آزمون دور، پیگیری و گروه کنترل نیاز است.",
+    "explanation": "نمرهٔ پس‌آزمون، شاهد رفتار در موقعیت تازه نیست؛ آموزش‌دادن به آزمون می‌تواند بهبود کاذب بسازد.",
+    "conceptIds": ["logos.psychology.debiasing-training"],
+    "sourceIds": ["logos.source.morewedge-2015-debiasing"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.debiasing-training-application",
+    "kind": "application",
+    "prompt": "برای یک کارگاه کاهش سوگیری، یک آزمون نزدیک، یک آزمون دور و یک پیگیری رفتاری طراحی کن.",
+    "answer": "نزدیک: همان تکلیف با قالب مشابه. دور: زمینه و قالب متفاوت. پیگیری: یک تصمیم واقعی یا شبیه‌سازی‌شده با پیامد، پس از تأخیر و همراه با گروه کنترل.",
+    "explanation": "این سه اندازه‌گیری، عملکرد آموزشی، انتقال و رفتار را جدا می‌سنجند.",
+    "conceptIds": ["logos.psychology.debiasing-training"],
+    "sourceIds": ["logos.source.morewedge-2015-debiasing"],
+    "status": "draft"
+  }
+]

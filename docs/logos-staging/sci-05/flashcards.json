@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.corrections-retractions-and-versioning-definition",
+    "kind": "definition",
+    "prompt": "اصلاحیه، پس‌گرفتن و ابراز نگرانی چه تفاوتی دارند؟",
+    "answer": "اصلاحیه بخشی از مقاله را تصحیح یا تکمیل می‌کند؛ پس‌گرفتن مقاله را در کل یا بخشی پس می‌گیرد و می‌گوید نتیجه یا داده قابل اتکا نیست؛ ابراز نگرانی وضعیت موقت پیش از روشن‌شدن بررسی است. هر سه باید در اطلاعیهٔ رسمی خوانده شوند.",
+    "explanation": "این سه وضعیت یکسان نیستند و اثرشان بر ادعای تو متفاوت است.",
+    "conceptIds": ["logos.evidence.corrections-retractions-and-versioning"],
+    "sourceIds": ["logos.source.nlm-errata-retractions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.corrections-retractions-and-versioning-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا پس‌گرفتن یک مقاله ثابت می‌کند نویسندگان سوءرفتار کرده‌اند؟",
+    "answer": "نه. پس‌گرفتن می‌تواند از خطای فراگیر، دادهٔ تأییدنشده یا دادهٔ تکرارناپذیر هم بیاید. برای فهم علت باید متن اطلاعیه را خواند؛ برچسب «پس‌گرفته» به‌تنهایی انگیزه یا تقصیر را ثابت نمی‌کند.",
+    "explanation": "سیاست نمایه‌سازی میان خطای صادقانه و سوءرفتار تفکیک نمی‌کند؛ خواننده هم نباید از برچسب، حکم اخلاقی بسازد.",
+    "conceptIds": ["logos.evidence.corrections-retractions-and-versioning"],
+    "sourceIds": ["logos.source.nlm-errata-retractions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.corrections-retractions-and-versioning-application",
+    "kind": "application",
+    "prompt": "در صفحهٔ مقاله‌ای که می‌خواهی استناد کنی، برچسب «اصلاحیه» و «پس‌گرفتن» را می‌بینی. چه دو کاری می‌کنی؟",
+    "answer": "هر دو اطلاعیه را می‌خوانم تا ببینم چه بخشی عوض شده و دلیل رسمی چیست. سپس ادعای خودم را به بخش‌های مقاله گره می‌زنم؛ اگر به بخش اصلاح‌شده یا پس‌گرفته وابسته است، آن را بازنویسی یا کنار می‌گذارم و نسخهٔ درست را ذکر می‌کنم.",
+    "explanation": "اثر اطلاعیه به ادعای تو بستگی دارد؛ نه هر اصلاحیه کل مقاله را باطل می‌کند و نه هر پس‌گرفتن را می‌توان نادیده گرفت.",
+    "conceptIds": ["logos.evidence.corrections-retractions-and-versioning"],
+    "sourceIds": ["logos.source.nlm-errata-retractions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.science-communication-and-claim-inflation-definition",
+    "kind": "definition",
+    "prompt": "بزرگ‌نمایی ادعا در تیتر چه معنایی دارد و چهار جزء اصلی آن کدام‌اند؟",
+    "answer": "یعنی تیتر یا خلاصه از شاهدی که گزارش اصلی دارد قوی‌تر می‌شود. چهار جزء: فعل علّی در برابر همراهی، جمعیت مطالعه در برابر جمعیت تیتر، درجهٔ قطعیت، و دامنهٔ نتیجه. تغییر در هر کدام می‌تواند فاصله ایجاد کند.",
+    "explanation": "بزرگ‌نمایی همیشه با واژهٔ هیجانی ساخته نمی‌شود؛ یک فعل یا حذف یک قید کافی است.",
+    "conceptIds": ["logos.evidence.science-communication-and-claim-inflation"],
+    "sourceIds": ["logos.source.sumner-2014-exaggeration"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.science-communication-and-claim-inflation-discrimination",
+    "kind": "discrimination",
+    "prompt": "تیتر جذاب چه زمانی بزرگ‌نمایی است و چه زمانی فقط سبک رسانه‌ای؟",
+    "answer": "اگر جمعیت، فعل علّی، قطعیت یا دامنهٔ ادعا را نسبت به گزارش اصلی عوض کند، بزرگ‌نمایی است. اگر همان ادعا را با زبان ساده یا جذاب بیان کند و چیزی به آن اضافه نکند، فقط سبک است.",
+    "explanation": "معیار، وفاداری به ادعای منبع است، نه لحن یا کوتاهی تیتر.",
+    "conceptIds": ["logos.evidence.science-communication-and-claim-inflation"],
+    "sourceIds": ["logos.source.sumner-2014-exaggeration"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.science-communication-and-claim-inflation-application",
+    "kind": "application",
+    "prompt": "مقاله می‌گوید در موش‌ها یک مکمل با حافظهٔ بهتر همراه بود؛ تیتر می‌گوید «این مکمل حافظهٔ انسان را برمی‌گرداند». سه تغییر را نام ببر.",
+    "answer": "جمعیت از موش به انسان گسترش یافته؛ «همراه بود» به «برمی‌گرداند» و رابطهٔ علّی تبدیل شده؛ و یک آزمون خاص حافظه به «حافظهٔ انسان» به‌طور کلی تعمیم یافته است. هیچ‌کدام را مقاله پشتیبانی نمی‌کند.",
+    "explanation": "همین سه تغییر، فاصلهٔ یافته تا تیتر را می‌سازند.",
+    "conceptIds": ["logos.evidence.science-communication-and-claim-inflation"],
+    "sourceIds": ["logos.source.sumner-2014-exaggeration"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.n-of-1-trial-definition",
+    "kind": "definition",
+    "prompt": "آزمون تک‌موردی چه چیزی است و چه تفاوتی با حکایت شخصی دارد؟",
+    "answer": "آزمایشی تصادفی برای یک نفر است که دو یا چند گزینه را در دوره‌های متعدد و با ترتیب تصادفی مقایسه می‌کند. برخلاف حکایت شخصی، دوره‌ها تکرار می‌شوند، سنجه از پیش تعیین می‌شود و نتیجه در برابر توضیح‌های رقیب بررسی می‌شود.",
+    "explanation": "تصادفی‌سازی، تکرار دوره و سنجهٔ پیشین، سه تفاوت اصلی با «امتحان کردم و بهتر شدم» هستند.",
+    "conceptIds": ["logos.evidence.n-of-1-trial"],
+    "sourceIds": ["logos.source.samuel-2022-n-of-1-review"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.n-of-1-trial-discrimination",
+    "kind": "discrimination",
+    "prompt": "برای کدام انتخاب آزمون تک‌موردی مناسب‌تر است و برای کدام نه؟",
+    "answer": "برای انتخاب برگشت‌پذیر و کم‌خطر که اثرش نسبتاً سریع ظاهر و محو می‌شود مناسب است. برای وضعیت حاد، برگشت‌ناپذیر یا تصمیمی که تأخیر در آن خطر جدی دارد مناسب نیست؛ آنجا این طراحی می‌تواند جای درمان لازم را بگیرد.",
+    "explanation": "برگشت‌پذیری و سرعت اثر، دو شرط مهم برای این طراحی‌اند.",
+    "conceptIds": ["logos.evidence.n-of-1-trial"],
+    "sourceIds": ["logos.source.samuel-2022-n-of-1-review"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.n-of-1-trial-application",
+    "kind": "application",
+    "prompt": "می‌خواهی دو شیوهٔ کم‌خطر مرتب‌سازی کارها را در چند دوره مقایسه کنی. سه چیز را پیش از شروع تعیین کن.",
+    "answer": "سنجهٔ اصلی و معیار موفقیت را از پیش تعیین کن؛ طول دوره و ترتیب تصادفی را مشخص کن؛ و برای اثر انتقالی احتمالی، شست‌وشو یا فاصلهٔ کافی بگذار. همچنین باید بگویی چه چیزی آزمون را متوقف می‌کند.",
+    "explanation": "بدون سنجهٔ پیشین و مدیریت انتقال، نتیجه به انتظار یا عادت دورهٔ قبل نسبت داده می‌شود.",
+    "conceptIds": ["logos.evidence.n-of-1-trial"],
+    "sourceIds": ["logos.source.samuel-2022-n-of-1-review"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.group-polarization-definition",
+    "kind": "definition",
+    "prompt": "قطبی‌شدن گروهی چه تغییری را توصیف می‌کند و چه چیزی را شامل نمی‌شود؟",
+    "answer": "تغییر میانگین یا موضع گروه در همان جهت گرایش اولیه، پس از گفت‌وگو. این تغییر را نباید با حذف مخالفان یا با گروه‌اندیشی یکی گرفت؛ ممکن است اعضا تغییر نکنند و فقط ترکیب گروه عوض شود.",
+    "explanation": "معیار، مقایسهٔ موضع همان اعضا پیش و پس از گفت‌وگوست.",
+    "conceptIds": ["logos.psychology.group-polarization"],
+    "sourceIds": ["logos.source.noba-psychology-of-groups"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.group-polarization-discrimination",
+    "kind": "discrimination",
+    "prompt": "در گروهی، دو مخالف جلسه را ترک می‌کنند و میانگین موافقان بالا می‌رود. آیا این قطبی‌شدن گروهی است؟",
+    "answer": "نه لزوماً. اگر همان اعضای باقی‌مانده موضعشان را عوض نکرده باشند، تغییر میانگین از تغییر ترکیب گروه می‌آید. برای تشخیص، موضع همان افراد را پیش و پس از گفت‌وگو مقایسه کن.",
+    "explanation": "حذف مخالف و تغییر موضع دو سازوکار جدا هستند.",
+    "conceptIds": ["logos.psychology.group-polarization"],
+    "sourceIds": ["logos.source.noba-psychology-of-groups"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.group-polarization-application",
+    "kind": "application",
+    "prompt": "برای سنجش قطبی‌شدن در یک جلسه، چه دو اندازه‌گیری و چه یک ثبت زمینه‌ای لازم است؟",
+    "answer": "اندازه‌گیری بی‌نام موضع هر عضو پیش و پس از جلسه با همان مقیاس؛ و ثبت ترکیب گروه، حضور و غیاب، فرصت سخن گفتن و کسانی که قطع یا دعوت نشدند.",
+    "explanation": "بدون اندازه‌گیری فردی و ثبت ترکیب، تغییر میانگین قابل تفسیر نیست.",
+    "conceptIds": ["logos.psychology.group-polarization"],
+    "sourceIds": ["logos.source.noba-psychology-of-groups"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stereotyping-definition",
+    "kind": "definition",
+    "prompt": "کلیشه در قضاوت اجتماعی چیست و چه تفاوتی با پیش‌داوری و تبعیض دارد؟",
+    "answer": "باور بیش‌تعمیم‌یافته‌ای دربارهٔ اعضای یک گروه که به فرد نسبت داده می‌شود؛ شناختی است. پیش‌داوری واکنش عاطفی و تبعیض رفتار است.",
+    "explanation": "این سه می‌توانند همراه شوند، اما یکی نیستند.",
+    "conceptIds": ["logos.psychology.stereotyping"],
+    "sourceIds": ["logos.source.noba-prejudice-stereotyping"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stereotyping-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو ارزیاب یک نمونه‌کار یکسان را می‌بینند؛ یکی نمرهٔ پایین‌تر می‌دهد چون عضویت گروهی متقاضی را دلیل می‌آورد. چه چیزی این قضاوت را کلیشه‌ای می‌کند؟",
+    "answer": "جایگزینی شاهد فردی با باور گروهی؛ نمرهٔ پایین به‌خاطر برچسب گروه است، نه به‌خاطر کیفیت نمونه‌کار. اختلاف نظر دربارهٔ نمونه‌کار به‌تنهایی کلیشه نیست.",
+    "explanation": "پرسش کلیدی این است که داوری بر چه شاهدی استوار است.",
+    "conceptIds": ["logos.psychology.stereotyping"],
+    "sourceIds": ["logos.source.noba-prejudice-stereotyping"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stereotyping-application",
+    "kind": "application",
+    "prompt": "برای جدا کردن دادهٔ فردی از انتساب گروهی در یک ارزیابی، چه دو ستون و چه یک آزمون می‌سازی؟",
+    "answer": "ستون دادهٔ فردی (نمونه‌کار، رفتار مشاهده‌شده، توصیهٔ مستقل) و ستون انتساب گروهی (باور دربارهٔ گروه و منبع آن)؛ سپس آزمون حذف برچسب: اگر برچسب گروه را بردارم، آیا شاهد فردی همان داوری را حمایت می‌کند؟",
+    "explanation": "اگر داوری بدون برچسب فرو بریزد، احتمالاً کلیشه جای شاهد نشسته است.",
+    "conceptIds": ["logos.psychology.stereotyping"],
+    "sourceIds": ["logos.source.noba-prejudice-stereotyping"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.incidental-emotion-in-judgment-definition",
+    "kind": "definition",
+    "prompt": "هیجان حاشیه‌ای چه تفاوتی با هیجان مرتبط با موضوع دارد و چرا شدت هیجان معیار نیست؟",
+    "answer": "هیجان حاشیه‌ای از منبعی جدا از موضوع می‌آید؛ هیجان مرتبط از خود موضوع یا تعامل با آن. هر دو می‌توانند شدید باشند؛ معیار، منبع است نه شدت.",
+    "explanation": "هیجان شدید می‌تواند دربارهٔ موضوع باشد و هیجان خفیف می‌تواند از جای دیگری آمده باشد.",
+    "conceptIds": ["logos.psychology.incidental-emotion-in-judgment"],
+    "sourceIds": ["logos.source.nature-incidental-emotions", "logos.source.noba-social-cognition"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.incidental-emotion-in-judgment-discrimination",
+    "kind": "discrimination",
+    "prompt": "ارزیابی یک نامزد پس از یک جلسهٔ پرتنش دربارهٔ بودجه پایین می‌آید. چه دو پرسشی نشان می‌دهد این احتمالاً هیجان حاشیه‌ای است؟",
+    "answer": "اول، منبع حال را پیدا کن: آیا پیش از ارزیابی رویداد تنش‌زایی رخ داده؟ دوم، آزمون تعویض موضوع: اگر نامزد دیگری با همان شاهد فردی ارزیابی می‌شد، این حس می‌ماند؟ اگر پاسخ بله باشد، حال به موضوع مربوط نیست.",
+    "explanation": "تأخیر و ارزیابی مستقل هم می‌تواند نشانه را روشن‌تر کند.",
+    "conceptIds": ["logos.psychology.incidental-emotion-in-judgment"],
+    "sourceIds": ["logos.source.nature-incidental-emotions", "logos.source.noba-social-cognition"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.incidental-emotion-in-judgment-application",
+    "kind": "application",
+    "prompt": "برای کاهش اثر حال هیجانی بر یک تصمیم، سه تغییر در فرایند پیشنهاد کن.",
+    "answer": "به تعویق انداختن تصمیم تا فروکش حال، نوشتن معیارها پیش از ارزیابی، و افزودن ارزیاب مستقل یا داوری کور. تغییر محیط یا گرفتن وقفه هم گزینهٔ چهارم است.",
+    "explanation": "هدف، حذف هیجان نیست؛ جداکردن منبع هیجان از شاهد موضوع است.",
+    "conceptIds": ["logos.psychology.incidental-emotion-in-judgment"],
+    "sourceIds": ["logos.source.nature-incidental-emotions", "logos.source.noba-social-cognition"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.framing-effect-definition",
+    "kind": "definition",
+    "prompt": "اثر قاب‌بندی چیست و شرط هم‌ارزی در آن کدام است؟",
+    "answer": "تغییر ترجیح یا داوری وقتی دو توصیف از یک پیامد از نظر منطقی هم‌ارزند و فقط قالب بیان عوض شده است. شرط هم‌ارزی این است که مجموع، پیامدها و احتمال‌ها یکی باشند.",
+    "explanation": "اگر مجموع یا پیامدها متفاوت باشد، مقایسه اثر قاب‌بندی نیست.",
+    "conceptIds": ["logos.psychology.framing-effect"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.framing-effect-discrimination",
+    "kind": "discrimination",
+    "prompt": "«۲۰۰ نفر از ۶۰۰ نفر نجات می‌یابند» و «۴۰۰ نفر از ۶۰۰ نفر می‌میرند» چه زمانی هم‌ارزند و چه زمانی نه؟",
+    "answer": "وقتی کل ۶۰۰ نفر باشد و تنها دو حالت نجات و مرگ بررسی شود، هم‌ارزند. اگر کل متفاوت باشد، یا حالت سومی مثل آسیب دائمی وجود داشته باشد، دو گزارش هم‌ارز نیستند.",
+    "explanation": "هم‌ارزی را با حساب و پوشش کامل حالت‌ها بررسی کن، نه با شباهت جمله‌ها.",
+    "conceptIds": ["logos.psychology.framing-effect"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.framing-effect-application",
+    "kind": "application",
+    "prompt": "یک گزارش را چگونه به قالب مقابل ترجمه می‌کنی تا هم‌ارزی را بررسی کنی؟",
+    "answer": "کل و مخرج مشترک را بنویس، پیامدها را کامل فهرست کن، احتمال هر حالت را جدا بنویس و عددهای قالب مقابل را از همان‌ها حساب کن. اگر مجموع پیامدها به کل برسد، دو قالب هم‌ارزند.",
+    "explanation": "جدول پیامد و حساب میانگین مورد انتظار، آزمون عملی هم‌ارزی است.",
+    "conceptIds": ["logos.psychology.framing-effect"],
+    "sourceIds": ["logos.source.sep-bounded-rationality"],
+    "status": "draft"
+  }
+]

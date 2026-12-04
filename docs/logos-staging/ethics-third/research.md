@@ -1,0 +1,3 @@
+# Claim-to-source ledger: ETH-033
+
+- ETH-033. James Edwin Mahon, _The Definition of Lying and Deception_, Stanford Encyclopedia of Philosophy, Winter 2016, §§1, 1.5 and 3, https://plato.stanford.edu/archives/win2016/entries/lying-definition/. Inspected 2026-12-03. Traditional lying requires a statement believed false with intention to make the addressee believe it; rival definitions and nonverbal or true-statement deception are discussed. The seller and confidentiality examples are teaching applications; the entry explicitly confines itself to conceptual questions and does not settle their normative permissibility.

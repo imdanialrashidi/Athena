@@ -6,7 +6,8 @@ const features = {
   playbook: true,
   comparisons: true,
   scenarios: true,
-  challenges: true
+  challenges: true,
+  dossiers: true
 };
 
 function entry(status: string) {

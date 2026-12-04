@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.democratic-backsliding-definition",
+    "kind": "definition",
+    "prompt": "فرسایش دموکراتیک به چه تغییری اشاره می‌کند؟",
+    "answer": "تضعیف نهادها یا ویژگی‌های پشتیبان رقابت، حقوق سیاسی و مهار قدرت.",
+    "explanation": "پژوهشگران دربارهٔ دامنهٔ این اصطلاح اختلاف دارند.",
+    "conceptIds": ["logos.politics.democratic-backsliding"],
+    "sourceIds": ["logos.source.little-meng-backsliding"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.democratic-backsliding-application",
+    "kind": "application",
+    "prompt": "پیش از نتیجه‌گیری دربارهٔ قانون محدودکنندهٔ تبلیغ انتخاباتی چه باید دید؟",
+    "answer": "هدف اعلام‌شده، متن قانون، نحوهٔ اجرای آن، اثر بر رقیبان و امکان اعتراض.",
+    "explanation": "قانون روی کاغذ و اجرای واقعی دو نوع شاهد متفاوت‌اند.",
+    "conceptIds": ["logos.politics.democratic-backsliding"],
+    "sourceIds": ["logos.source.little-meng-backsliding"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.democratic-backsliding-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا هر سیاست نامطلوبی نشانهٔ فرسایش دموکراسی است؟",
+    "answer": "خیر؛ باید اثر آن بر رقابت سیاسی، حقوق یا نظارت نهادی بررسی شود.",
+    "explanation": "اختلاف بر سر یک بودجه به خودی خود نشان‌دهندهٔ تضعیف قواعد رقابت نیست.",
+    "conceptIds": ["logos.politics.democratic-backsliding"],
+    "sourceIds": ["logos.source.little-meng-backsliding"],
+    "status": "draft"
+  }
+]

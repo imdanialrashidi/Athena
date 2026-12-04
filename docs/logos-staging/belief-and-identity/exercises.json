@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.truth-vs-desirable-belief-transfer",
+    "title": "امید و موعد قرارداد",
+    "type": "free-response",
+    "prompt": "همکار می‌گوید «اگر گروه باور کند حامی مالی تمدید می‌کند، با انرژی کار می‌کند. پس بودجه را قطعی ببندیم.» یک پرسش برای سنجش صدق، یک راه برای کمک به روحیه و یک تصمیم تا موعد پاسخ پیشنهاد کن.",
+    "sampleAnswer": "برای برآورد تمدید، پیام رسمی، موعد و تعهد کتبی را می‌سنجم. اهداف قابل انجام تا موعد را روشن می‌کنم تا تیم برای کار خود دلیلی داشته باشد. قراردادهایی را که بازپس‌گیری ندارند تا زمان تأیید قطعی نمی‌بندم و سناریوی تمدید و عدم تمدید را جدا نگه می‌دارم.",
+    "rubric": [
+      "دلیل انگیزشی را از شاهدِ تمدید جدا کن.",
+      "راه عملیِ حفظ انگیزه بدون قطعیتِ ساختگی بیاور.",
+      "تصمیم موقت را به هزینهٔ خطا مربوط کن."
+    ],
+    "skillIds": ["logos.skill.epistemic-assessment"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "holdout": false,
+    "conceptIds": ["logos.epistemology.truth-vs-desirable-belief"],
+    "sourceIds": ["logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.exercise.thought-experiment-transfer",
+    "title": "قاعدهٔ تقسیم زمان",
+    "type": "free-response",
+    "prompt": "باشگاهی می‌خواهد بفهمد اولویت دادن به افراد باسابقه، مستقل از کیفیتِ طرح، برای اعضا منصفانه به نظر می‌رسد یا نه. دو حالت بساز که تنها در سابقه فرق کنند. سپس یک تغییرِ اضافی را بنویس که نتیجه‌گیری تو را مبهم می‌کند.",
+    "sampleAnswer": "در هر دو حالت طرح، اندازهٔ گروه، مهلت و هزینهٔ تأخیر یکسان است. فقط در یکی متقاضی پیشینهٔ طولانی دارد. اگر هم‌زمان در حالت دوم گروه فوراً به فضا نیاز داشته باشد، تغییرِ نظر می‌تواند از فوریت آمده باشد. نتیجهٔ آزمایش دربارهٔ داوری تحت فرض‌هاست و به‌تنهایی اثر واقعی قاعده را پیش‌بینی نمی‌کند.",
+    "rubric": [
+      "دقیق بگو کدام متغیر تغییر می‌کند.",
+      "موقعیتی بساز که یک تغییرِ اضافی پاسخ را مخدوش کند.",
+      "محدودیتِ نتیجه را روشن بیان کن."
+    ],
+    "skillIds": ["logos.skill.epistemic-assessment"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "holdout": false,
+    "conceptIds": ["logos.epistemology.thought-experiment"],
+    "sourceIds": ["logos.source.sep-thought-method", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.exercise.diachronic-personal-identity-transfer",
+    "title": "ادامهٔ داستانِ یک نویسنده",
+    "type": "free-response",
+    "prompt": "در داستانی فرضی یک نویسنده قرارداد تحویل متن بسته است. چند سال بعد جاندارِ او زنده است و طرحِ رمان را از دست داده، اما خاطرات و طرح‌ها با زنجیرهٔ فرضیِ مناسب در فرد دیگری ادامه دارند. هر نظریه چه کسی را همان نویسنده می‌داند و چرا مسئلهٔ تکلیفِ تحویل هنوز باقی است؟",
+    "sampleAnswer": "در معیارِ تداوم جاندار، صاحب بدنِ پیشین همان نویسنده است. در تقریری ساده از تداوم روانی، در نبود شاخهٔ رقیب ویژگی‌ها فرد دوم را نامزد می‌کنند. حتی اگر هویت را تعیین کنیم، پرسش دربارهٔ تعهد به امکانِ عمل، رضایت طرف قرارداد و شرایطی که برای تغییر قرارداد نهاده‌اند وابسته است.",
+    "rubric": [
+      "هر دو معیار را روی همان وضعیت به کار ببر.",
+      "مسئلهٔ شاخهٔ رقیب یا شرط تداوم را مشخص کن.",
+      "از نتیجهٔ متافیزیکی مستقیم به مسئولیت قراردادی نپر."
+    ],
+    "skillIds": ["logos.skill.epistemic-assessment"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "holdout": false,
+    "conceptIds": ["logos.epistemology.diachronic-personal-identity"],
+    "sourceIds": ["logos.source.yale-identity-kagan"],
+    "status": "draft"
+  }
+]

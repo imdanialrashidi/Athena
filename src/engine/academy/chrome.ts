@@ -11,6 +11,7 @@ export type AcademySection =
   | 'evidence'
   | 'playbook'
   | 'challenges'
+  | 'dossiers'
   | 'search'
   | 'settings';
 
@@ -41,6 +42,7 @@ export interface AcademyChrome {
     evidence: string;
     playbook: string;
     challenges: string;
+    dossiers: string;
     search: string;
     settings: string;
   };
@@ -74,6 +76,7 @@ export function academyChrome(
     evidence: academy.labels.evidence ?? 'منابع',
     playbook: academy.labels.playbook ?? 'تاکتیک‌ها',
     challenges: academy.labels.challenges ?? 'چالش‌ها',
+    dossiers: academy.labels.dossiers ?? 'پرونده‌های مناظره',
     search: 'جست‌وجو',
     settings: 'تنظیمات و پشتیبان'
   };
@@ -99,6 +102,9 @@ export function academyChrome(
       : []),
     ...(academy.features.challenges
       ? [item(academyUrl(academy.slug, 'challenges'), labels.challenges, 'flag')]
+      : []),
+    ...(academy.features.dossiers
+      ? [item(academyUrl(academy.slug, 'dossier'), labels.dossiers, 'layers')]
       : [])
   ];
 

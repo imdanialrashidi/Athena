@@ -1,0 +1,62 @@
+[
+  {
+    "id": "logos.card.closing-a-critical-discussion-definition",
+    "kind": "definition",
+    "prompt": "پایان دادن به بحث چه سه چیزی را ثبت می‌کند و چرا با برنده شدن یکی نیست؟",
+    "answer": "نتیجه و مبنای پذیرش آن، اختلاف باقی‌مانده به‌صورت گزاره‌ای قابل بررسی، و اقدام بعدی با مسئول و زمان. برنده شدن به ارزیابی طرف‌ها مربوط است؛ بستن، وضعیت اختلاف و گام بعد را ثبت می‌کند و می‌تواند با اختلاف حل‌نشده پایان یابد.",
+    "explanation": "بستن یک تصمیم رویه‌ای است و حل اختلاف یک نتیجه؛ یکی‌گرفتن این دو باعث می‌شود وضعیت واقعی اختلاف پنهان بماند.",
+    "conceptIds": ["logos.dialogue.closing-a-critical-discussion"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.closing-a-critical-discussion-discrimination",
+    "kind": "discrimination",
+    "prompt": "بستن رویه‌ای را از حل اختلاف با یک نشانهٔ مشخص جدا کن.",
+    "answer": "بستن رویه‌ای یعنی رشتهٔ گفت‌وگو با ثبت نتیجه، اختلاف باقی‌مانده و اقدام بعدی تمام می‌شود. حل اختلاف یعنی گزارهٔ مورد نزاع با دلیل یا شاهد پذیرفته می‌شود. جلسه می‌تواند بسته شود و اختلاف باقی بماند.",
+    "explanation": "اگر پس از بستن هنوز نتوانی بگویی چه چیزی حل شد و چه چیزی باز ماند، بستن وضعیت را ثبت نکرده است.",
+    "conceptIds": ["logos.dialogue.closing-a-critical-discussion"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.closing-a-critical-discussion-application",
+    "kind": "application",
+    "prompt": "در گفت‌وگویی دربارهٔ زمان انتشار یک محصول، چه نشانه‌ای می‌گوید بحث زودهنگام بسته شده و چه کاری جای آن را می‌گیرد؟",
+    "answer": "نشانه: توافق دربارهٔ یک موضوع کلی، مثل مهم‌بودن انتشار، جای توافق دربارهٔ زمان و شرط‌های آن گذاشته شود، یا بحث بدون ثبت اختلاف رها شود. جای آن: نوشتن نتیجهٔ مشروط، بازنویسی اختلاف به‌صورت گزارهٔ قابل آزمون، و تعیین شاهد، مسئول و زمان بازبینی.",
+    "explanation": "توافق بر سر اهمیت یک موضوع با توافق بر سر تصمیم یکی نیست؛ ثبت شرط و شاهد، اختلاف را قابل بررسی می‌کند.",
+    "conceptIds": ["logos.dialogue.closing-a-critical-discussion"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argumentation-debrief-definition",
+    "kind": "definition",
+    "prompt": "بازبینی گفت‌وگو چه سه معیاری دارد و چه چیزی را بازنویسی می‌کند؟",
+    "answer": "سه معیار: وفاداری در بازگویی ادعا و اعتراض، ربط دلیل و شاهد به محل اختلاف، و پاسخ به قوی‌ترین اعتراض. بازبینی یک پاسخ مشخص را بازنویسی می‌کند، نه شخصیت طرف‌ها یا کل گفت‌وگو را داوری می‌کند.",
+    "explanation": "بازبینی برای اصلاح یک پاسخ و کالیبره کردن آن است؛ اگر به داوری دربارهٔ افراد تبدیل شود، از هدف خود دور می‌افتد.",
+    "conceptIds": ["logos.dialogue.argumentation-debrief"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argumentation-debrief-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت بازبینی و توجیه خود را با یک نشانهٔ رفتاری بیان کن.",
+    "answer": "بازبینی با پرسش «چه چیزی را نادیده گرفتم یا اشتباه بازگو کردم؟» شروع می‌شود و به تغییری مشخص در ادعا، شرط یا پاسخ به اعتراض می‌رسد. توجیه خود با پرسش «چرا حق داشتم؟» شروع می‌شود و به همان پاسخ قبلی با دلیل‌های تازه می‌رسد.",
+    "explanation": "نشانهٔ عملی بازبینی این است که دست‌کم یک جزء پاسخ تغییر کند؛ اگر هیچ چیز تغییر نکرد، احتمالاً دفاعیه نوشته شده است.",
+    "conceptIds": ["logos.dialogue.argumentation-debrief"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argumentation-debrief-application",
+    "kind": "application",
+    "prompt": "وقتی طرف مقابل می‌گوید با هدف تو مخالف نیست اما با روش تو مشکل دارد، در پاسخ سی‌ثانیه‌ای این را چگونه لحاظ می‌کنی؟",
+    "answer": "هدف مشترک را تصدیق می‌کنم، اختلاف را از هدف به روش منتقل می‌کنم، روش را به یک شرط قابل بررسی گره می‌زنم و می‌گویم اگر شرط برقرار نشد جایگزین چیست. مثلاً: هدف مشترک ایمنی است؛ روش من فقط با اصلاح خط دید کار می‌کند؛ اگر کارشناس آن را رد کند، جایگزین من چراغ هشدار است.",
+    "explanation": "این ساختار اعتراض واقعی را حفظ می‌کند و پاسخ را از رد کردن یا نادیده‌گرفتن هدف طرف مقابل جدا می‌کند.",
+    "conceptIds": ["logos.dialogue.argumentation-debrief"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  }
+]

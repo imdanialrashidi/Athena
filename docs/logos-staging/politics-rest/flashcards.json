@@ -1,0 +1,191 @@
+[
+  {
+    "id": "logos.card.rule-of-law-definition",
+    "kind": "definition",
+    "prompt": "حاکمیت قانون دربارهٔ اختیار مقام عمومی چه می‌طلبد؟",
+    "answer": "اختیار باید در چارچوب قواعد عمومی و محدودیت‌های قابل بررسی اعمال شود.",
+    "explanation": "قواعد روشن و اعلام‌شده و دسترسی به مرجع رسیدگی از مؤلفه‌های مورد بحث‌اند.",
+    "conceptIds": ["logos.politics.rule-of-law"],
+    "sourceIds": ["logos.source.sep-rule-of-law"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.rule-of-law-application",
+    "kind": "application",
+    "prompt": "اداره‌ای عوارض را بعد از ثبت هر درخواست بدون معیار اعلام‌شده تعیین می‌کند. کدام ویژگی را باید بررسی کرد؟",
+    "answer": "آیا معیار عمومی و پیشاپیش قابل دسترسی وجود دارد و تصمیم قابل اعتراض است؟",
+    "explanation": "ثبت قاعده پس از تصمیم فردی، امکان پیش‌بینی پیش از اقدام را فراهم نمی‌کند.",
+    "conceptIds": ["logos.politics.rule-of-law"],
+    "sourceIds": ["logos.source.sep-rule-of-law"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.rule-of-law-discrimination",
+    "kind": "discrimination",
+    "prompt": "وجود دستورهای قانونی برای شهروندان چه چیزی را دربارهٔ محدودیت مقام ثابت نمی‌کند؟",
+    "answer": "ثابت نمی‌کند مقام نیز تابع محدودیت و رسیدگی قانونی مؤثر است.",
+    "explanation": "بررسی کن چه کسی می‌تواند تخلف مقام را به مرجع صلاحیت‌دار ببرد و چه ضمانت اجرایی وجود دارد.",
+    "conceptIds": ["logos.politics.rule-of-law"],
+    "sourceIds": ["logos.source.sep-rule-of-law"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.due-process-definition",
+    "kind": "definition",
+    "prompt": "آیا تصمیم نهاییِ درست نشان می‌دهد رسیدگی هم منصفانه بوده است؟",
+    "answer": "خیر. باید فرصت آگاهی و پاسخ و بی‌طرفی مرجع را نیز سنجید.",
+    "explanation": "درستی نتیجه به‌تنهایی نشان نمی‌دهد فرد فرصت پاسخ داشته یا تصمیم‌گیر بی‌طرف بوده است.",
+    "conceptIds": ["logos.politics.due-process"],
+    "sourceIds": ["logos.source.un-iccpr-1966"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.due-process-application",
+    "kind": "application",
+    "prompt": "مرجعی ادعای تعلیق را بدون ارائهٔ مستندات به شخص بررسی می‌کند. چه چیزی کم است؟",
+    "answer": "شخص باید بتواند موضوع و مبنای ادعا را بشناسد و پاسخی معنادار ارائه کند.",
+    "explanation": "فرصت پاسخ وقتی معنا دارد که فرد بداند به کدام ادعا و مستندات باید پاسخ دهد.",
+    "conceptIds": ["logos.politics.due-process"],
+    "sourceIds": ["logos.source.un-iccpr-1966"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.due-process-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا مرجع دوم که فقط فرم اعتراض را می‌گیرد ولی اختیار تغییر تصمیم ندارد کافی نیست؟",
+    "answer": "چون دریافت فرم به‌تنهایی بازبینی مؤثرِ تصمیم را برقرار نمی‌کند.",
+    "explanation": "حق اعتراض زمانی عملی است که مرجع بازبینی بتواند خطا را بررسی و در صورت لزوم اصلاح کند.",
+    "conceptIds": ["logos.politics.due-process"],
+    "sourceIds": ["logos.source.un-iccpr-1966"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.constitution-constitutionalism-definition",
+    "kind": "definition",
+    "prompt": "مشروطیت به چه پرسشی دربارهٔ قدرت حکومت مربوط است؟",
+    "answer": "به وجود محدودیت‌های مؤثر بر اعمال قدرت و پایبندی حکومت به آن محدودیت‌ها.",
+    "explanation": "مشروطیت به محدود کردن قدرت در عمل توجه دارد، حتی اگر دربارهٔ شکل دقیق آن اختلاف باشد.",
+    "conceptIds": ["logos.politics.constitution-constitutionalism"],
+    "sourceIds": [
+      "logos.source.sep-constitutionalism",
+      "logos.source.iran-constitutional-supplement"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.constitution-constitutionalism-application",
+    "kind": "application",
+    "prompt": "اصل ۲۸ متمم مشروطه دربارهٔ تفکیک قوا چه نوع شاهدی است؟",
+    "answer": "شاهدی دربارهٔ متن قاعده است. اجرای آن به شواهد تاریخی مستقل نیاز دارد.",
+    "explanation": "متن تاریخی از آنچه تصویب شده خبر می‌دهد؛ برای سنجش اجرا باید رفتار نهادها و رخدادها را جداگانه بررسی کرد.",
+    "conceptIds": ["logos.politics.constitution-constitutionalism"],
+    "sourceIds": [
+      "logos.source.sep-constitutionalism",
+      "logos.source.iran-constitutional-supplement"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.constitution-constitutionalism-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا داشتن متن مصوب برای ارزیابی محدودیت مؤثر کافی نیست؟",
+    "answer": "باید راه اجرای محدودیت، رسیدگی و امکان اصلاح تصمیم بررسی شود.",
+    "explanation": "وجود ضمانت اجرا و دسترسی به مرجع رسیدگی می‌تواند نشان دهد محدودیت مکتوب چگونه اثر می‌گذارد.",
+    "conceptIds": ["logos.politics.constitution-constitutionalism"],
+    "sourceIds": [
+      "logos.source.sep-constitutionalism",
+      "logos.source.iran-constitutional-supplement"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.separation-powers-checks-definition",
+    "kind": "definition",
+    "prompt": "فرق تقسیم وظایف و مهار متقابل چیست؟",
+    "answer": "تقسیم وظایف محل انجام کار را روشن می‌کند. مهار متقابل اختیار بررسی یا محدود کردن کار نهاد دیگر است.",
+    "explanation": "ممکن است دو نهاد وظایف جدا داشته باشند، اما هیچ‌یک اختیار نظارت مؤثر بر دیگری نداشته باشد.",
+    "conceptIds": ["logos.politics.separation-powers-checks"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.separation-powers-checks-application",
+    "kind": "application",
+    "prompt": "اگر هیئت اعتراض فقط گزارش دهد و اختیار توقف یا اصلاح نداشته باشد، چه می‌پرسی؟",
+    "answer": "چه مرجعی می‌تواند تصمیم را تغییر دهد و آیا گزارش اثری در زمان مناسب دارد؟",
+    "explanation": "گزارش نظارتی بدون پیامد یا رسیدگی به‌موقع ممکن است نتواند خطا را پیش از وقوع زیان اصلاح کند.",
+    "conceptIds": ["logos.politics.separation-powers-checks"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.separation-powers-checks-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا نام‌های متفاوت سه اداره به‌تنهایی استقلال واقعی آنها را نشان می‌دهد؟",
+    "answer": "خیر. انتصاب، اختیار، بودجه و امکان دخالت را باید بررسی کرد.",
+    "explanation": "نحوهٔ انتصاب و کنترل منابع ممکن است نهادهایی را که در ظاهر جدا هستند به یکدیگر وابسته کند.",
+    "conceptIds": ["logos.politics.separation-powers-checks"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-independence-definition",
+    "kind": "definition",
+    "prompt": "استقلال قضایی از چه چیزی در رسیدگی محافظت می‌کند؟",
+    "answer": "از تصمیم‌گیری بر پایهٔ قانون و شواهد در برابر فشار ناموجه بر قاضی یا دادگاه.",
+    "explanation": "استقلال از فشار ناموجه با پاسخ‌گویی قانونی و رسیدگی منصفانه به تخلف سازگار است.",
+    "conceptIds": ["logos.politics.judicial-independence"],
+    "sourceIds": ["logos.source.hrc-general-comment-32"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-independence-application",
+    "kind": "application",
+    "prompt": "اگر ادارهٔ طرف دعوا بتواند قاضی را پس از رأی نامطلوب عزل کند، چه خطری پدید می‌آید؟",
+    "answer": "ترس از برکناری ممکن است بر تصمیم مستقل قاضی اثر بگذارد.",
+    "explanation": "امنیت شغلی می‌تواند قاضی را از تهدید عزل به سبب نتیجهٔ یک پرونده محافظت کند.",
+    "conceptIds": ["logos.politics.judicial-independence"],
+    "sourceIds": ["logos.source.hrc-general-comment-32"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-independence-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا تجدیدنظر قانونی همان دخالت ناموجه در استقلال نیست؟",
+    "answer": "تجدیدنظر می‌تواند طبق قاعده در مرجع بی‌طرف انجام شود، بدون مجازات شخص قاضی برای رأی.",
+    "explanation": "مرجع تجدیدنظر رأی را با روش قانونی بررسی می‌کند؛ فشار شخصی برای تغییر نتیجه موضوع دیگری است.",
+    "conceptIds": ["logos.politics.judicial-independence"],
+    "sourceIds": ["logos.source.hrc-general-comment-32"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-review-definition",
+    "kind": "definition",
+    "prompt": "فرق استقلال قضایی و اختیار بازبینی قضایی چیست؟",
+    "answer": "استقلال به شرایط تصمیم‌گیری مربوط است. بازبینی به صلاحیت دادگاه برای سنجش تصمیم یا قاعده با معیار قانونی.",
+    "explanation": "دادگاه ممکن است اختیار بررسی یک تصمیم را داشته باشد، ولی در اعمال آن با فشار ناموجه روبه‌رو شود.",
+    "conceptIds": ["logos.politics.judicial-review"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-review-application",
+    "kind": "application",
+    "prompt": "در شکایت از آیین‌نامه، پیش از ادعای ابطال باید چه چیز را بدانی؟",
+    "answer": "صلاحیت مرجع، معیار سنجش و اثر قانونیِ رأی در همان نظام.",
+    "explanation": "اثر رأی و اینکه چه کسی حق طرح دعوا دارد به قواعد صلاحیت و آیین همان نظام بستگی دارد.",
+    "conceptIds": ["logos.politics.judicial-review"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.judicial-review-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا اختیار مکتوب بازبینی ثابت نمی‌کند قاضی مستقل است؟",
+    "answer": "ممکن است قاضی هنگام تصمیم در معرض فشار یا تهدید ناموجه قرار گیرد.",
+    "explanation": "اختیار بازبینی یک صلاحیت است؛ استقلال به شرایطی مربوط است که این صلاحیت در آن اعمال می‌شود.",
+    "conceptIds": ["logos.politics.judicial-review"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  }
+]

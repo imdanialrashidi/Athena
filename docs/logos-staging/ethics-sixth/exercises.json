@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.whistleblowing-transfer",
+    "title": "نقص هشدار",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.whistleblowing"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-business-ethics", "logos.source.acm-ethics-reporting"],
+    "prompt": "دو آزمایش نشان می‌دهد هشدار یک سامانه گاهی ظاهر نمی‌شود. مسئول مستقیم تاکنون پاسخ نداده است و معلوم نیست چند دستگاه درگیرند. طرحی برای گزارش بنویس که خطر، شواهد، گیرنده و محدودیت افشا را مشخص کند.",
+    "sampleAnswer": "نتایج دو آزمایش و عدم قطعیت دربارهٔ گستره را ثبت می‌کنم، خطر احتمالی را به مسئول ایمنی یا مرجع صلاحیت‌دار منتقل می‌کنم و فقط اطلاعات لازم را می‌دهم. اگر خطر فوری یا رسیدگی نامؤثر باشد، گزینهٔ گزارش دیگر را با توجه به ایمنی و قواعد مرتبط بررسی می‌کنم. همچنین خطر تلافی و امکان استفاده از کانال امن گزارش را بررسی می‌کنم.",
+    "rubric": [
+      "شواهد و عدم قطعیت را جدا کن.",
+      "شدت و فوریت و گیرندهٔ مؤثر را بسنج.",
+      "دامنهٔ افشا و خطر گزارش‌دهنده را لحاظ کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.conflict-of-interest-transfer",
+    "title": "داور و شرکت",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.conflict-of-interest"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.acm-ethics-reporting"],
+    "prompt": "داوری برای یک طرح انتخاب شده و از شرکت مجری همان طرح دستمزد مشاوره می‌گیرد. وظیفهٔ اصلی، منفعت ثانویه و یک راهکار متناسب را نام ببر.",
+    "sampleAnswer": "وظیفهٔ اصلی داوری منصفانه است؛ دستمزد از مجری منفعت ثانویه ایجاد می‌کند. رابطه باید اعلام شود و به دلیل پیوند مالی مستقیم، واگذاری داوری به فرد مستقل بررسی شود.",
+    "rubric": [
+      "نقش اصلی را مشخص کن.",
+      "منفعت و ارتباطش با نتیجه را بیان کن.",
+      "راهکار متناسب را توضیح بده."
+    ]
+  },
+  {
+    "id": "logos.exercise.persuasive-advertising-transfer",
+    "title": "اعتبار با قسط کم",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.persuasive-advertising"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "prompt": "تبلیغی قسط کم را برجسته می‌کند ولی تعداد اقساط و کارمزد را با فونت کم‌رنگ نشان می‌دهد. دو پرسش برای ارزیابی و یک اصلاح در طراحی پیشنهاد کن.",
+    "sampleAnswer": "باید هزینهٔ کل و برداشت مخاطب از تعداد اقساط را سنجید. کارمزد و تعداد اقساط را خوانا و کنار قسط ماهانه نمایش می‌دهم؛ برای قضاوت دربارهٔ اثر واقعی، فهم مخاطبان را بررسی می‌کنم. قصد تبلیغ‌کننده بدون شواهد معلوم نیست و از فهم مخاطب جداگانه بررسی می‌شود.",
+    "rubric": [
+      "هزینهٔ کل و ارائهٔ شرط را بررسی کن.",
+      "برداشت مخاطب را از قصد تبلیغ‌کننده جدا کن.",
+      "یک تغییر مشخص پیشنهاد بده."
+    ]
+  }
+]

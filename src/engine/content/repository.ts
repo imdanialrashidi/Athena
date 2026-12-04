@@ -5,6 +5,7 @@ import type {
   Challenge,
   ComparisonContent,
   ConceptFrontmatter,
+  Dossier,
   EvidenceFrontmatter,
   Exercise,
   Flashcard,
@@ -45,6 +46,7 @@ export interface AcademyContent {
   evidence: MarkdownRecord<EvidenceFrontmatter>[];
   playbooks: MarkdownRecord<PlaybookFrontmatter>[];
   challenges: Challenge[];
+  dossiers: Dossier[];
 }
 
 const cache = new Map<string, Promise<AcademyContent>>();
@@ -97,7 +99,8 @@ async function loadAcademyContentUncached(slug: string): Promise<AcademyContent>
     pathEntries,
     evidenceEntries,
     playbookEntries,
-    challengeEntries
+    challengeEntries,
+    dossierEntries
   ] = await Promise.all([
     readCollection(academy.id, 'categories'),
     readCollection(academy.id, 'skills'),
@@ -109,7 +112,8 @@ async function loadAcademyContentUncached(slug: string): Promise<AcademyContent>
     readCollection(academy.id, 'paths'),
     readCollection(academy.id, 'evidence'),
     readCollection(academy.id, 'playbooks'),
-    readCollection(academy.id, 'challenges')
+    readCollection(academy.id, 'challenges'),
+    readCollection(academy.id, 'dossiers')
   ]);
 
   const selected = selectPublished(
@@ -124,7 +128,8 @@ async function loadAcademyContentUncached(slug: string): Promise<AcademyContent>
       paths: pathEntries.map((entry) => entry.data as LearningPath),
       evidence: evidenceEntries.map(toMarkdownRecord<EvidenceFrontmatter>),
       playbooks: playbookEntries.map(toMarkdownRecord<PlaybookFrontmatter>),
-      challenges: challengeEntries.map((entry) => entry.data as Challenge)
+      challenges: challengeEntries.map((entry) => entry.data as Challenge),
+      dossiers: dossierEntries.map((entry) => entry.data as Dossier)
     },
     academy
   );
@@ -142,6 +147,7 @@ async function loadAcademyContentUncached(slug: string): Promise<AcademyContent>
   );
   const playbooks = [...selected.playbooks].sort((a, b) => byText(a.data, b.data));
   const challenges = [...selected.challenges].sort(byText);
+  const dossiers = [...selected.dossiers].sort(byText);
 
   return {
     academy,
@@ -156,7 +162,8 @@ async function loadAcademyContentUncached(slug: string): Promise<AcademyContent>
     paths,
     evidence,
     playbooks,
-    challenges
+    challenges,
+    dossiers
   };
 }
 

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.truth-vs-desirable-belief-definition",
+    "kind": "definition",
+    "prompt": "خبرِ خوب بودنِ یک باور و دلیلِ درست بودنِ آن چه تفاوتی دارند؟",
+    "answer": "اولی دربارهٔ پیامد داشتن باور است. دومی دربارهٔ واقعیتی است که باور توصیف می‌کند.",
+    "explanation": "کمک به آرامش یا انگیزه به‌تنهایی وقوع رویداد را نشان نمی‌دهد.",
+    "conceptIds": ["logos.epistemology.truth-vs-desirable-belief"],
+    "sourceIds": ["logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.truth-vs-desirable-belief-application",
+    "kind": "application",
+    "prompt": "فروشنده می‌گوید پذیرفتن پیش‌بینی فروش روحیهٔ گروه را بالا می‌برد. برای سنجش خودِ پیش‌بینی چه می‌خواهی؟",
+    "answer": "شاخص‌های مربوط به فروش، شرایط برآورد و آزمون آن در دوره‌ای قابل مقایسه.",
+    "explanation": "اثرِ باور بر روحیه را می‌توان با شواهد جداگانه سنجید.",
+    "conceptIds": ["logos.epistemology.truth-vs-desirable-belief"],
+    "sourceIds": ["logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.truth-vs-desirable-belief-discrimination",
+    "kind": "discrimination",
+    "prompt": "امید به موفقیت چگونه ممکن است بدون اثبات موفقیت، هنوز در تصمیم مربوط باشد؟",
+    "answer": "ممکن است تلاش را بیشتر کند و تلاش در برخی شرایط احتمال نتیجه را بالا ببرد.",
+    "explanation": "این زنجیره به شاهد نیاز دارد و احتمال را با قطعیت برابر نمی‌کند.",
+    "conceptIds": ["logos.epistemology.truth-vs-desirable-belief"],
+    "sourceIds": ["logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.thought-experiment-definition",
+    "kind": "definition",
+    "prompt": "در یک آزمایش فکریِ دوحالته چرا یک شرط را تغییر می‌دهیم؟",
+    "answer": "برای روشن شدن اینکه تفاوتِ داوری می‌تواند به همان شرط وابسته باشد.",
+    "explanation": "متغیرهای دیگری که قضاوت را عوض می‌کنند باید جدا بررسی شوند.",
+    "conceptIds": ["logos.epistemology.thought-experiment"],
+    "sourceIds": ["logos.source.sep-thought-method", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.thought-experiment-application",
+    "kind": "application",
+    "prompt": "دو روایت دربارهٔ قاعدهٔ صف هم هویت افراد و هم تعداد افراد منتظر را تغییر می‌دهند. مقایسه را چگونه اصلاح می‌کنی؟",
+    "answer": "تعداد افراد را ثابت نگه می‌دارم و فقط اطلاعات مربوط به هویت را تغییر می‌دهم.",
+    "explanation": "ابتدا تعیین می‌کنم قاعده از نظر کدام ویژگی در حال بررسی است.",
+    "conceptIds": ["logos.epistemology.thought-experiment"],
+    "sourceIds": ["logos.source.sep-thought-method", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.thought-experiment-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا موافقت با نتیجهٔ آزمایش فکری اندازهٔ اثر واقعی یک سیاست را معلوم می‌کند؟",
+    "answer": "خیر. مثال یک رابطه یا حکم را تحت شرایط فرضی می‌آزماید.",
+    "explanation": "برآورد اندازهٔ اثر به داده و روش جداگانه نیاز دارد.",
+    "conceptIds": ["logos.epistemology.thought-experiment"],
+    "sourceIds": ["logos.source.sep-thought-method", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diachronic-personal-identity-definition",
+    "kind": "definition",
+    "prompt": "مسئلهٔ هویت در طول زمان چه می‌پرسد؟",
+    "answer": "چه چیزی باعث می‌شود فردِ یک زمان همان شخصِ زمان دیگری باشد.",
+    "explanation": "شباهت در یک زمان برای پاسخ کافی نیست.",
+    "conceptIds": ["logos.epistemology.diachronic-personal-identity"],
+    "sourceIds": ["logos.source.yale-identity-kagan"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diachronic-personal-identity-application",
+    "kind": "application",
+    "prompt": "اگر جاندارِ پیشین باقی بماند و خاطرات به بدن دیگری منتقل شوند، چرا نظریه‌ها می‌توانند اختلاف داشته باشند؟",
+    "answer": "یک معیار تداوم جاندار و معیار دیگر پیوند روانیِ مناسب را دنبال می‌کند.",
+    "explanation": "مثال باید سازگاری و چگونگیِ انتقال فرضی را روشن کند.",
+    "conceptIds": ["logos.epistemology.diachronic-personal-identity"],
+    "sourceIds": ["logos.source.yale-identity-kagan"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diachronic-personal-identity-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر دو فرد مجزا نسخه‌های روانیِ هم‌ارزی از یک فرد باشند، اصل مسئله چیست؟",
+    "answer": "نمی‌توان هر دو را با همان فرد واحد یکی دانست و در عین حال آن‌ها را دو شخص جدا نگه داشت.",
+    "explanation": "قیدِ نبود شاخهٔ رقیب یک پاسخ مورد بحث است.",
+    "conceptIds": ["logos.epistemology.diachronic-personal-identity"],
+    "sourceIds": ["logos.source.yale-identity-kagan"],
+    "status": "draft"
+  }
+]

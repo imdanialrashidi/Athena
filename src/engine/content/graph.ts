@@ -3,6 +3,7 @@ import type {
   Challenge,
   ComparisonContent,
   ConceptFrontmatter,
+  Dossier,
   EvidenceFrontmatter,
   Exercise,
   Flashcard,
@@ -24,7 +25,8 @@ export type ContentKind =
   | 'path'
   | 'evidence'
   | 'playbook'
-  | 'challenge';
+  | 'challenge'
+  | 'dossier';
 
 export interface ContentKindMap {
   category: Category;
@@ -38,6 +40,7 @@ export interface ContentKindMap {
   evidence: MarkdownRecord<EvidenceFrontmatter>;
   playbook: MarkdownRecord<PlaybookFrontmatter>;
   challenge: Challenge;
+  dossier: Dossier;
 }
 
 export type ContentEntry = ContentKindMap[ContentKind];
@@ -54,7 +57,8 @@ const KINDS: ContentKind[] = [
   'path',
   'evidence',
   'playbook',
-  'challenge'
+  'challenge',
+  'dossier'
 ];
 
 const LISTS: { [K in ContentKind]: (content: AcademyContent) => ContentKindMap[K][] } = {
@@ -68,7 +72,8 @@ const LISTS: { [K in ContentKind]: (content: AcademyContent) => ContentKindMap[K
   path: (content) => content.paths,
   evidence: (content) => content.evidence,
   playbook: (content) => content.playbooks,
-  challenge: (content) => content.challenges
+  challenge: (content) => content.challenges,
+  dossier: (content) => content.dossiers
 };
 
 function payload(entry: ContentEntry): { id?: string; slug?: string } {
@@ -106,6 +111,8 @@ export interface ContentGraph {
   conceptsForComparison(comparison: ComparisonContent): MarkdownRecord<ConceptFrontmatter>[];
   conceptsForScenario(scenario: ScenarioContent): MarkdownRecord<ConceptFrontmatter>[];
   conceptsForChallenge(challenge: Challenge): MarkdownRecord<ConceptFrontmatter>[];
+  conceptsForDossier(dossier: Dossier): MarkdownRecord<ConceptFrontmatter>[];
+  sourcesForDossier(dossier: Dossier): MarkdownRecord<EvidenceFrontmatter>[];
 }
 
 const cache = new WeakMap<AcademyContent, ContentGraph>();
@@ -222,7 +229,15 @@ export function buildContentGraph(content: AcademyContent): ContentGraph {
     conceptsForChallenge: (challenge) =>
       challenge.conceptIds
         .map((id) => get('concept', { id }))
-        .filter((concept): concept is MarkdownRecord<ConceptFrontmatter> => concept !== undefined)
+        .filter((concept): concept is MarkdownRecord<ConceptFrontmatter> => concept !== undefined),
+    conceptsForDossier: (dossier) =>
+      dossier.conceptIds
+        .map((id) => get('concept', { id }))
+        .filter((concept): concept is MarkdownRecord<ConceptFrontmatter> => concept !== undefined),
+    sourcesForDossier: (dossier) =>
+      dossier.evidenceIds
+        .map((id) => get('evidence', { id }))
+        .filter((source): source is MarkdownRecord<EvidenceFrontmatter> => source !== undefined)
   };
 
   cache.set(content, graph);

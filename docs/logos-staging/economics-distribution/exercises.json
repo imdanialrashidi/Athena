@@ -1,0 +1,70 @@
+[
+  {
+    "id": "logos.exercise.income-wealth-inequality-case",
+    "title": "میانگین یکسان و توزیع متفاوت",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.income-wealth-inequality"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-distribution"],
+    "prompt": "چهار درآمد الف ۱۰، ۱۰، ۱۰، ۱۰ و ب ۴، ۶، ۱۰، ۲۰ است. میانگین و سهم نیمهٔ کم‌درآمد را در هر جامعه حساب کن. آیا می‌توان ثروت خالص را از این اعداد دانست؟",
+    "sampleAnswer": "میانگین هر دو ۱۰ است. نیمهٔ کم‌درآمد در الف ۲۰ از ۴۰، یعنی ۵۰ درصد، و در ب ۱۰ از ۴۰، یعنی ۲۵ درصد، دریافت می‌کند. دارایی و بدهی برای تعیین ثروت لازم‌اند.",
+    "rubric": ["میانگین و دو سهم را حساب کن.", "درآمد را از ثروت خالص جدا کن."]
+  },
+  {
+    "id": "logos.exercise.poverty-lines-case",
+    "title": "دو آستانه و یک جمعیت",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.poverty-lines"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.oecd-relative-poverty"],
+    "prompt": "چهار درآمد ۴، ۶، ۸، ۱۲ است. نسبت افراد زیر خط ۵ و سپس خط ۷ را حساب کن. آیا تفاوت نرخ ثابت می‌کند درآمد افراد تغییر کرده است؟",
+    "sampleAnswer": "زیر خط ۵ یک نفر یعنی ۲۵ درصد و زیر خط ۷ دو نفر یعنی ۵۰ درصدند. درآمدها ثابت‌اند و تفاوت فقط از تغییر خط ناشی است.",
+    "rubric": ["دو تعداد و نرخ را حساب کن.", "تغییر سنجه را از تغییر درآمد جدا کن."]
+  },
+  {
+    "id": "logos.exercise.social-insurance-assistance-case",
+    "title": "شکاف در پوشش",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.social-insurance-assistance"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.ilo-contributory-assistance"],
+    "prompt": "طرح الف دوازده ماه سابقهٔ مشارکت می‌خواهد و طرح ب خانوار زیر آستانهٔ درآمد را پوشش می‌دهد. کارگری با شش ماه سابقه و درآمد پایین چه مسیری دارد و چه دو سؤال عملی باید پرسید؟",
+    "sampleAnswer": "او با فرض‌های داده‌شده شرط سابقهٔ الف را ندارد و ممکن است واجد ب باشد. باید تعریف درآمد خانوار و مدارک و دسترسی به ثبت درخواست را پرسید.",
+    "rubric": [
+      "دو شرط استحقاق را مقایسه کن.",
+      "واجد بودن برای کمک را بدون بررسی جزئیات قطعی فرض نکن.",
+      "دو سؤال عملی برای دسترسی مطرح کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.marginal-average-tax-case",
+    "title": "اضافه‌کاری و پلهٔ مالیاتی",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.marginal-average-tax"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.irs-tax-brackets-example"],
+    "prompt": "در جدول فرضی، ۱۰۰ واحد اول با ۱۰ درصد و بقیه با ۲۰ درصد مشمول مالیات است. مالیات و نرخ متوسط بر درآمد ۱۵۰ و افزایش درآمد خالص ناشی از ۱۰ واحد اضافه را حساب کن.",
+    "sampleAnswer": "مالیات ۱۰ به‌علاوهٔ ۱۰ یعنی ۲۰ است؛ متوسط نسبت به ۱۵۰ حدود ۱۳٫۳ درصد است. ده واحد اضافه دو واحد مالیات دارد و خالص را هشت واحد بالا می‌برد، با فرض نبود کسور یا تغییر مزایا.",
+    "rubric": [
+      "مالیات هر پله را جدا حساب کن.",
+      "مخرج نرخ متوسط را مشخص کن.",
+      "فرض‌های محاسبهٔ تغییر خالص را بگو."
+    ]
+  }
+]

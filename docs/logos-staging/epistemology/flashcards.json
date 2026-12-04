@@ -1,0 +1,281 @@
+[
+  {
+    "id": "logos.card.knowledge-true-belief-01",
+    "conceptIds": ["logos.epistemology.knowledge-true-belief"],
+    "kind": "definition",
+    "prompt": "برای اینکه جملهٔ «می‌دانم قطار رسیده» در تحلیل سنتی دانش باشد، چه سه شرطی را جداگانه بررسی می‌کنی؟",
+    "answer": "گوینده باور دارد قطار رسیده، قطار واقعاً رسیده و باور گوینده توجیه دارد.",
+    "explanation": "وجود این شرایط به‌تنهایی همهٔ موارد بخت معرفتی را کنار نمی‌زند.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.knowledge-true-belief-02",
+    "conceptIds": ["logos.epistemology.knowledge-true-belief"],
+    "kind": "discrimination",
+    "prompt": "شخص روز تحویل را درست پیش‌بینی کرده ولی تاریخ را حدس زده است. چرا صدق و توجیه اینجا از هم جدا می‌شوند؟",
+    "answer": "تاریخ با واقعیت سازگار است و بنابراین باور صادق است. حدس ناموجه هنوز منشأ قابل دفاعی برای باور فراهم نکرده است.",
+    "explanation": "درستی خبری که شخص می‌دهد و کیفیت روشی که به خبر رسیده دو چیز متفاوت‌اند.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.knowledge-true-belief-03",
+    "conceptIds": ["logos.epistemology.knowledge-true-belief"],
+    "kind": "application",
+    "prompt": "همکارت موعد را از یک قرارداد ظاهراً معتبر خوانده است. کدام بررسی دربارهٔ ارتباطِ دلیل و نتیجه مهم‌تر است؟",
+    "answer": "شمارهٔ سفارش و نسخهٔ جاریِ قرارداد را تطبیق می‌دهم و می‌بینم تاریخ از سند همین سفارش آمده یا نه.",
+    "explanation": "رسمی بودن سند به‌تنهایی تضمین نمی‌کند دادهٔ این سفارش را نشان دهد.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.gettier-epistemic-luck-01",
+    "conceptIds": ["logos.epistemology.gettier-epistemic-luck"],
+    "kind": "definition",
+    "prompt": "چه ویژگی‌ای باور موجهِ صادقِ گتیه‌ای را از یک مورد معمولِ دانش متمایز می‌کند؟",
+    "answer": "دلیل شخص قابل‌دفاع است، اما گزاره به سبب وضعیتی درست است که ارتباط مناسبی با دلیل واقعیِ شخص ندارد.",
+    "explanation": "بخت، میان دلیل و آنچه نتیجه را درست کرده فاصله می‌اندازد.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.gettier-epistemic-luck-02",
+    "conceptIds": ["logos.epistemology.gettier-epistemic-luck"],
+    "kind": "discrimination",
+    "prompt": "حدس بی‌دلیلِ درست با نمونهٔ کلاسیک گتیه چه تفاوتی دارد؟",
+    "answer": "در حدسِ بی‌دلیل توجیهی نداریم. گتیه مثال‌هایی می‌سازد که توجیه و صدق موجودند، اما بخت در صدقِ باور نقش اساسی دارد.",
+    "explanation": "برای ضدنمونهٔ سه‌شرطی باید هر سه شرط را در مثال حفظ کرد.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.gettier-epistemic-luck-03",
+    "conceptIds": ["logos.epistemology.gettier-epistemic-luck"],
+    "kind": "application",
+    "prompt": "کسی از مشعل خاموش‌شده دود می‌بیند و می‌گوید آتشی هنوز روشن است. مشعل خاموش است، ولی پشت دیوار آتشی هست که او ندیده. چه چیزهایی را باید از هم جدا کرد؟",
+    "answer": "آنچه او را به نتیجه رساند دودِ مشعل بود. آنچه نتیجهٔ کلی را درست کرد آتش پشت دیوار بود. باید سنجید آیا دیدن دود هنوز توجیهی معقول به او داده است.",
+    "explanation": "اگر ادعا فقط دربارهٔ روشن بودن همان مشعل بود، نتیجه کاذب بود و نمونهٔ صدقِ اتفاقی نداشتیم.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.gettier-justified-true-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-justification-01",
+    "conceptIds": ["logos.epistemology.epistemic-justification"],
+    "kind": "definition",
+    "prompt": "توجیه معرفتی در سنجش یک ادعا به چه می‌پردازد؟",
+    "answer": "به موجه بودنِ باور یا موضع فرد از حیث شناخت. در تقریر شاهدگرایانه، می‌پرسیم موضع با شواهد در اختیار او تناسب دارد یا نه.",
+    "explanation": "ممکن است باوری موجه باشد و بعد معلوم شود صادق نبوده است.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.feldman-conee-evidentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-justification-02",
+    "conceptIds": ["logos.epistemology.epistemic-justification"],
+    "kind": "discrimination",
+    "prompt": "چگونه شاهد مناسب می‌تواند در دسترس باشد ولی باور شخص بر آن استوار نباشد؟",
+    "answer": "ممکن است فرد تأییدیهٔ معتبر را در اختیار داشته باشد و با این حال فقط از روی علاقه یا حدس همان خبر را باور کند.",
+    "explanation": "در ارزیابی، آنچه می‌توانست از باور پشتیبانی کند را از دلیلِ واقعیِ همان شخص جدا کن.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.feldman-conee-evidentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-justification-03",
+    "conceptIds": ["logos.epistemology.epistemic-justification"],
+    "kind": "application",
+    "prompt": "برای خبر قطع آب، پیام همسایه به هفتهٔ گذشته مربوط است و اطلاعیهٔ آدرس‌دار تاریخ فردا را دارد. چه چیزی اطلاعیه را به دلیل قوی‌تر تبدیل می‌کند؟",
+    "answer": "تاریخ و آدرس به ادعای مورد بحث مربوط‌اند و باید نسخهٔ جاری اطلاعیه را نیز احراز کرد. پیام قدیمی می‌تواند به رویداد دیگری مربوط باشد.",
+    "explanation": "نام رسمیِ منبع مفید است، اما ارتباطِ شاهد با همان زمان و مکان نیز لازم است.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.feldman-conee-evidentialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-defeater-01",
+    "conceptIds": ["logos.epistemology.epistemic-defeater"],
+    "kind": "definition",
+    "prompt": "ناقض ردکننده و ناقض تضعیف‌کننده هرکدام کدام بخش استدلال را هدف می‌گیرند؟",
+    "answer": "اولی دلیلی علیه خودِ نتیجه می‌آورد و دومی رابطهٔ دلیلِ اولیه با نتیجه را در این مورد تضعیف می‌کند.",
+    "explanation": "این تقسیم بر اساس نقشِ شاهد است، و یک شاهد می‌تواند در موردی بیش از یک نقش داشته باشد.",
+    "sourceIds": ["logos.source.pollock-defeasible-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-defeater-02",
+    "conceptIds": ["logos.epistemology.epistemic-defeater"],
+    "kind": "discrimination",
+    "prompt": "اگر معلوم شود تاریخ عکسی را بعداً بدون سند روی آن نوشته‌اند، آیا این خودش رویدادِ عکس را در روز دیگری ثابت می‌کند؟",
+    "answer": "خیر. استناد به عکس برای تاریخ ضعیف شده است، ولی هنوز دلیلی مستقل برای تاریخ دیگری نداریم.",
+    "explanation": "از دست رفتنِ پشتیبانی یک دلیل را با ثابت شدن نقیضِ نتیجه یکی نگیر.",
+    "sourceIds": ["logos.source.pollock-defeasible-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-defeater-03",
+    "conceptIds": ["logos.epistemology.epistemic-defeater"],
+    "kind": "application",
+    "prompt": "برای ادعای «درِ انبار دوشنبه قفل بود»، عکس نشان‌دهندهٔ قفل شناخته می‌شد. صورت‌جلسهٔ بازرسی می‌گوید درِ همان انبار دوشنبه باز بود. این سند چه نقشی دارد؟",
+    "answer": "اگر صورت‌جلسه معتبر و دربارهٔ همان زمان باشد، شاهد مستقیمی علیه قفل بودن می‌دهد و نقش ردکننده دارد.",
+    "explanation": "اگر فقط می‌گفت دوربین تصویرهایش را با تأخیر ذخیره می‌کند، بیشتر به اعتبار دلیل تصویری مربوط بود.",
+    "sourceIds": ["logos.source.pollock-defeasible-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.suspension-of-judgment-01",
+    "conceptIds": ["logos.epistemology.suspension-of-judgment"],
+    "kind": "definition",
+    "prompt": "تعلیق داوری دربارهٔ یک ادعا چه موضعی است؟",
+    "answer": "فرد فعلاً خودِ ادعا یا نقیض آن را نمی‌پذیرد. می‌تواند در عین حال دنبال اطلاعات بیشتر باشد.",
+    "explanation": "نپذیرفتن یک پاسخ با پذیرفتن پاسخ مقابل فرق دارد.",
+    "sourceIds": [
+      "logos.source.friedman-suspend-judging",
+      "logos.source.feldman-conee-evidentialism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.suspension-of-judgment-02",
+    "conceptIds": ["logos.epistemology.suspension-of-judgment"],
+    "kind": "discrimination",
+    "prompt": "چرا متوقف کردن موقت ارسال الزاماً باور به نبودِ مجوز را نشان نمی‌دهد؟",
+    "answer": "می‌توان بر اساس هزینهٔ یک ارسال اشتباه تصمیم موقت گرفت و هنوز دربارهٔ وجود مجوز حکم نکرد.",
+    "explanation": "در یک گزارش بنویس کدام تصمیم عملی گرفته شده و کدام پرسش باز مانده است.",
+    "sourceIds": [
+      "logos.source.friedman-suspend-judging",
+      "logos.source.feldman-conee-evidentialism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.suspension-of-judgment-03",
+    "conceptIds": ["logos.epistemology.suspension-of-judgment"],
+    "kind": "application",
+    "prompt": "دو نفر دربارهٔ اینکه یک فایل تحویل شده اختلاف دارند. چگونه هم داوری را باز نگه می‌داری و هم کار را پیش می‌بری؟",
+    "answer": "بگو هنوز تحویل احراز نشده، رسید ارسال یا نسخهٔ ثبت‌شده را بخواه و زمان مشخصی برای تصمیم موقت بگذار.",
+    "explanation": "اقدام مناسب به مهلت و هزینهٔ تکرار کار وابسته است و پرسش باید قابل پیگیری بماند.",
+    "sourceIds": [
+      "logos.source.friedman-suspend-judging",
+      "logos.source.feldman-conee-evidentialism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidentialism-01",
+    "conceptIds": ["logos.epistemology.evidentialism"],
+    "kind": "definition",
+    "prompt": "در شاهدگرایی معرفتی، باور یا تعلیق داوری چه زمانی موجه است؟",
+    "answer": "وقتی موضع شخص با شواهدی که در آن زمان در اختیار دارد متناسب باشد.",
+    "explanation": "از این اصل فرمولی عددی برای همهٔ موارد به دست نمی‌آید.",
+    "sourceIds": ["logos.source.feldman-conee-evidentialism", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidentialism-02",
+    "conceptIds": ["logos.epistemology.evidentialism"],
+    "kind": "discrimination",
+    "prompt": "اگر داشتن یک باور به نفع تو باشد، آیا این منفعت نشان می‌دهد باور مطابق شواهد است؟",
+    "answer": "فایدهٔ باور ممکن است در تصمیم اثر داشته باشد. برای تأییدِ صدقِ باور باید مشخص کنی چه چیزی به سودِ خود گزاره شاهد است.",
+    "explanation": "دلیلِ عمل و دلیلِ پذیرش یک گزارش کار یکسانی نمی‌کنند.",
+    "sourceIds": ["logos.source.feldman-conee-evidentialism", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evidentialism-03",
+    "conceptIds": ["logos.epistemology.evidentialism"],
+    "kind": "application",
+    "prompt": "فاکتور و کالای دریافتی با هم نمی‌خوانند. فرقِ شاهد لازم برای «کالا مغایر است» و «ارسال‌کننده عمداً آن را عوض کرد» چیست؟",
+    "answer": "برای مغایرت، مقایسهٔ فاکتور و مشخصات کالا مربوط است. برای عمد باید شاهدی دربارهٔ اطلاع و تصمیم ارسال‌کننده هم به دست بیاید.",
+    "explanation": "اگر شواهد فقط مغایرت را نشان می‌دهند، گزارش همان ادعای محدودتر را بیان می‌کند.",
+    "sourceIds": ["logos.source.feldman-conee-evidentialism", "logos.source.sep-ethics-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.process-reliabilism-01",
+    "conceptIds": ["logos.epistemology.process-reliabilism"],
+    "kind": "definition",
+    "prompt": "اعتمادپذیری در تقریر نخست گلدمن چه ویژگیِ یک فرایند است؟",
+    "answer": "گرایش به تولید باور صادق به‌جای باور کاذب، در نمونه‌های مربوط به همان نوع فرایند.",
+    "explanation": "توجیه یک باور به روشی که آن را پدید آورده مربوط می‌شود.",
+    "sourceIds": ["logos.source.goldman-justified-belief", "logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.process-reliabilism-02",
+    "conceptIds": ["logos.epistemology.process-reliabilism"],
+    "kind": "discrimination",
+    "prompt": "چرا پاسخ درستِ یک برنامهٔ ناآزموده برای اعتماد به آن روی اسناد تار کافی نیست؟",
+    "answer": "آن خروجی می‌تواند درست باشد، ولی از یک مورد سابقهٔ موفقیتِ روش روی نوع سند مورد بحث معلوم نمی‌شود.",
+    "explanation": "بهترین سؤال بعدی دربارهٔ مجموعه‌ای از نمونه‌ها و معیار مستقل برای پاسخ‌هاست.",
+    "sourceIds": ["logos.source.goldman-justified-belief", "logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.process-reliabilism-03",
+    "conceptIds": ["logos.epistemology.process-reliabilism"],
+    "kind": "application",
+    "prompt": "دو روش روی سندهای اسکن‌شده خوب‌اند، ولی یکی رقم‌های دست‌نویس را بیشتر اشتباه می‌خواند. برای آرشیو دست‌نویس چه مقایسه‌ای مهم است؟",
+    "answer": "درصد خطا را در سندهای دست‌نویسِ مشابه با آرشیو و با پاسخِ مستقل مقایسه کن.",
+    "explanation": "دقت کلیِ مجموعه اگر بیشتر از سندهای چاپی تشکیل شده باشد، خطای اسناد دست‌نویس را پنهان می‌کند.",
+    "sourceIds": ["logos.source.goldman-justified-belief", "logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internalism-externalism-01",
+    "conceptIds": ["logos.epistemology.internalism-externalism"],
+    "kind": "definition",
+    "prompt": "درون‌گراییِ دسترسی‌محور در توجیه چه شرطی را مطرح می‌کند؟",
+    "answer": "برخی عوامل تعیین‌کنندهٔ توجیه باید در اصل از راه تأمل برای شخص دسترس‌پذیر باشند.",
+    "explanation": "صورت ذهن‌گرای درون‌گرایی از وابستگی توجیه به حالت‌های ذهنی حرف می‌زند و این دو تلقی را باید جدا نگه داشت.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.goldman-justified-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internalism-externalism-02",
+    "conceptIds": ["logos.epistemology.internalism-externalism"],
+    "kind": "discrimination",
+    "prompt": "چرا برون‌گرایی لزوماً شواهد آشکار را برای توجیه بی‌اهمیت نمی‌داند؟",
+    "answer": "صرفاً اجازه می‌دهد عوامل بیرون از دید تأملیِ شخص، مثل اعتمادپذیری فرایند، در توجیه نقش داشته باشند. شواهد آشکار هم ممکن است مؤثر باشند.",
+    "explanation": "اختلاف دربارهٔ انحصار توجیه به عوامل درونی است.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.goldman-justified-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.internalism-externalism-03",
+    "conceptIds": ["logos.epistemology.internalism-externalism"],
+    "kind": "application",
+    "prompt": "دو نفر دادهٔ ظاهراً یکسانی می‌بینند ولی دستگاه یکی خراب است و از خرابی آن خبر ندارد. برون‌گرا چه تفاوتی را جدی می‌گیرد؟",
+    "answer": "ممکن است قابلیت اعتماد روشِ تولید باور پایین‌تر باشد و این فرق روی توجیه اثر بگذارد، حتی اگر دو نفر به گزارش خرابی دسترسی نداشته باشند.",
+    "explanation": "برای پاسخ درون‌گرایانه اول فرض یکسان بودن عوامل درونیِ مرتبط را وارسی کن.",
+    "sourceIds": ["logos.source.sep-epistemology", "logos.source.goldman-justified-belief"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-foundationalism-01",
+    "conceptIds": ["logos.epistemology.epistemic-foundationalism"],
+    "kind": "definition",
+    "prompt": "باور پایه در تقریر تجربیِ بنیان‌گرایی چگونه موجه می‌شود؟",
+    "answer": "در این تقریر می‌تواند از تجربه‌ای مثل دیدن توجیه بگیرد، بدون اینکه توجیهش را از باور دیگری بگیرد.",
+    "explanation": "خود تجربهٔ دیدن را باید از باور فرد دربارهٔ چیزی که دیده جدا نگه داشت.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-foundationalism-02",
+    "conceptIds": ["logos.epistemology.epistemic-foundationalism"],
+    "kind": "discrimination",
+    "prompt": "چرا پایه بودنِ باور حتماً به معنای خطاناپذیری نیست؟",
+    "answer": "تقریر تجربه‌گرا می‌تواند برای باور مشاهده‌ای توجیه آغازین قائل شود و در صورت پیدا شدن دلیل تازه همان توجیه را بازبینی کند.",
+    "explanation": "برخی بنیان‌گرایان برای باورهای پایه شروط سخت‌گیرانه‌تری دارند.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-foundationalism-03",
+    "conceptIds": ["logos.epistemology.epistemic-foundationalism"],
+    "kind": "application",
+    "prompt": "خبر می‌گوید چند فروشگاه تعطیل‌اند و یک شاهد می‌گوید کرکرهٔ یکی را پایین دیده است. باورِ پایهٔ نامزد و نتیجهٔ استنباطی چیست؟",
+    "answer": "باور شاهد به پایین بودن کرکره نامزد باور مشاهده‌ایِ پایه است. تعطیلی چند فروشگاه نیازمند استنباط و مشاهده‌های دیگری است.",
+    "explanation": "اصل گزارش شاهد با گسترهٔ تعبیرِ خبر یکسان نیست.",
+    "sourceIds": ["logos.source.sep-epistemology"],
+    "status": "draft"
+  }
+]

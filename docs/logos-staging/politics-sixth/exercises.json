@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.direct-democracy-transfer",
+    "title": "گذرگاه شهری",
+    "type": "free-response",
+    "conceptIds": ["logos.politics.direct-democracy"],
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.idea-direct-democracy"],
+    "prompt": "شورای فرضی ساخت گذرگاهی با بودجهٔ مشخص را به رأی آری یا نه گذاشته است. مزیت رأی مستقیم، محدودیت آن برای شهروند موافقِ اصل طرح و مخالف هزینه، و دو اطلاعات لازم پیش از رأی را بنویس.",
+    "sampleAnswer": "شهروندان دربارهٔ طرح مستقیماً تصمیم می‌گیرند، اما رأی دوگزینه‌ای امکان اصلاح جداگانهٔ هزینه را نمی‌دهد. متن و هزینهٔ طرح و پیامد رأی منفی را می‌خواهم؛ همچنین می‌پرسم نتیجه الزام‌آور است یا مشورتی.",
+    "rubric": [
+      "مزیت مشارکت مستقیم را توضیح بده.",
+      "محدودیت رأی دوگزینه‌ای را نشان بده.",
+      "دو اطلاعات لازم را مشخص کن."
+    ]
+  }
+]

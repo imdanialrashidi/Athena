@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.totalitarianism-definition",
+    "kind": "definition",
+    "prompt": "برای بررسی تمامیت‌خواهی، افزون بر انتخابات چه محورهایی اهمیت دارد؟",
+    "answer": "کنترل نهادهای مستقل، نفوذ به فرهنگ و بسیج اجتماعی را نیز باید سنجید.",
+    "explanation": "نبود رقابت انتخاباتی به تنهایی دامنهٔ نفوذ اجتماعی را مشخص نمی‌کند.",
+    "conceptIds": ["logos.politics.totalitarianism"],
+    "sourceIds": ["logos.source.ushmm-nazi-rule", "logos.source.loc-soviet-study"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.totalitarianism-application",
+    "kind": "application",
+    "prompt": "برای مقایسهٔ اتحادیه‌ها در آلمان نازی و شوروی دههٔ ۱۹۳۰ چه باید پرسید؟",
+    "answer": "در هر مورد میزان استقلال، وابستگی به حکومت و شواهد دورهٔ مورد نظر را بررسی می‌کنم.",
+    "explanation": "شباهت در یک محور به معنای یکسانی کامل دو نظام نیست.",
+    "conceptIds": ["logos.politics.totalitarianism"],
+    "sourceIds": ["logos.source.ushmm-nazi-rule", "logos.source.loc-soviet-study"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.totalitarianism-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا هدف حکومت برای کنترل زندگی اجتماعی ثابت می‌کند کنترل کامل تحقق یافته است؟",
+    "answer": "خیر؛ باید میزان اجرای واقعی و تفاوت تجربه‌ها را با شواهد جداگانه بررسی کرد.",
+    "explanation": "تمایز طرح حکومت و نتیجهٔ آن از تعمیم ناروا جلوگیری می‌کند.",
+    "conceptIds": ["logos.politics.totalitarianism"],
+    "sourceIds": ["logos.source.ushmm-nazi-rule", "logos.source.loc-soviet-study"],
+    "status": "draft"
+  }
+]

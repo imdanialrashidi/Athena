@@ -1,0 +1,125 @@
+[
+  {
+    "id": "logos.card.clientelism-definition",
+    "kind": "definition",
+    "prompt": "حامی‌پروری چه نوع مبادله‌ای است و چه چیزی آن را از کمک معمولی جدا می‌کند؟",
+    "answer": "مبادلهٔ گزینشی و مشروط منفعت در ازای حمایت سیاسی، در یک رابطهٔ شخصی و نابرابر. شرط حمایت سیاسی، نه شهروندی یا نیاز صرف، آن را از کمک معمولی جدا می‌کند.",
+    "explanation": "تداوم رابطه و رودررو بودن نیز در تعریف اهمیت دارند؛ یک کمک یک‌باره لزوماً حامی‌پروری نیست.",
+    "conceptIds": ["logos.politics.clientelism"],
+    "sourceIds": ["logos.source.hilgers-clientelism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.clientelism-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر شهری کمکی را به همهٔ خانوارهای زیر یک خط درآمدی بدهد، آیا این حامی‌پروری است؟",
+    "answer": "نه به‌تنهایی؛ معیار انتخاب، نیاز و قاعده‌ای عمومی است. حامی‌پروری وقتی مطرح می‌شود که دسترسی به منفعت به حمایت سیاسی یا وفاداری مشروط شود.",
+    "explanation": "هدف‌گیری بر اساس نیاز با گزینش بر اساس حمایت سیاسی فرق دارد، هرچند اجرای نادرست می‌تواند مرزها را مخدوش کند.",
+    "conceptIds": ["logos.politics.clientelism"],
+    "sourceIds": ["logos.source.hilgers-clientelism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.clientelism-application",
+    "kind": "application",
+    "prompt": "برای بررسی یک برنامهٔ «توزیع هدفمند» چه دو پرسشی را اول می‌پرسی؟",
+    "answer": "نخست می‌پرسم معیار انتخاب چیست: قاعدهٔ عمومی، نیاز سنجیده‌شده یا حمایت سیاسی؟ دوم می‌پرسم آیا دریافت منفعت به رأی، حضور یا وفاداری مشروط است؟",
+    "explanation": "پس از این دو، ناظر دسترسی، ثبت انتخاب و امکان اعتراض را بررسی کن.",
+    "conceptIds": ["logos.politics.clientelism"],
+    "sourceIds": ["logos.source.hilgers-clientelism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-accountability-definition",
+    "kind": "definition",
+    "prompt": "پاسخ‌گویی سیاسی چه رابطه‌ای است و چه سه مرحله‌ای دارد؟",
+    "answer": "رابطه‌ای میان کنشگر و ناظر که در آن کنشگر مکلف به توضیح و توجیه است، ناظر می‌تواند بپرسد و داوری کند، و کنشگر ممکن است با پیامد روبه‌رو شود.",
+    "explanation": "شفافیت به‌تنهایی، اگر ناظر دارای اختیار پرسش و پیامد نباشد، پاسخ‌گویی کامل نیست.",
+    "conceptIds": ["logos.politics.political-accountability"],
+    "sourceIds": ["logos.source.bovens-accountability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-accountability-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت «الزام به توضیح» و «امکان اعمال پیامد» را با یک مثال بگو.",
+    "answer": "الزام به توضیح یعنی ناظر حق پرسیدن و دریافت دلیل دارد؛ امکان پیامد یعنی ناظر می‌تواند داوری کند و پاداش یا هزینه اعمال کند. گزارش بدون پرسش، و تنبیه بدون توضیح، هیچ‌کدام پاسخ‌گویی کامل نیست.",
+    "explanation": "هر دو جزء برای رابطهٔ پاسخ‌گویی لازم‌اند؛ یکی بدون دیگری یا تشریفاتی است یا دلبخواهی.",
+    "conceptIds": ["logos.politics.political-accountability"],
+    "sourceIds": ["logos.source.bovens-accountability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-accountability-application",
+    "kind": "application",
+    "prompt": "برای یک تصمیم شهری، ناظر سیاسی، حقوقی و انتخاباتی را نام ببر و پیامد هرکدام را بگو.",
+    "answer": "کمیسیون شورا ناظر سیاسی است و می‌تواند بپرسد و بودجه را مشروط کند یا به استعفا فشار بیاورد. دادگاه ناظر حقوقی است و می‌تواند تصمیم ناقض قانون را ابطال کند. رأی‌دهندگان ناظر انتخاباتی‌اند و می‌توانند مقام را در انتخابات بعدی کنار بگذارند.",
+    "explanation": "هر ناظر معیار، اختیار و دامنهٔ متفاوتی دارد؛ هیچ‌کدام همهٔ کارها را انجام نمی‌دهد.",
+    "conceptIds": ["logos.politics.political-accountability"],
+    "sourceIds": ["logos.source.bovens-accountability", "logos.source.sep-rule-of-law"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.credible-commitment-definition",
+    "kind": "definition",
+    "prompt": "تعهد معتبر چه وعده‌ای است و چرا صداقت امروز برای آن کافی نیست؟",
+    "answer": "وعده‌ای که طرف مقابل بتواند با اطمینان معقول به آن تکیه کند، چون برگشت از آن برای وعده‌دهنده در آینده پرهزینه است. صداقت امروز کافی نیست، زیرا انگیزه‌های فردا می‌توانند همان وعده‌دهنده را به تغییر سیاست وسوسه کنند.",
+    "explanation": "طرف مقابل رفتار امروز خود را بر پایهٔ انتظار از رفتار فردا تنظیم می‌کند.",
+    "conceptIds": ["logos.politics.credible-commitment"],
+    "sourceIds": ["logos.source.stasavage-credible-commitment"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.credible-commitment-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا وجود یک قانون به‌تنهایی تعهد دولت را معتبر می‌کند؟",
+    "answer": "نه لزوماً؛ اگر اکثریت بعدی بتواند قانون را با هزینهٔ کم تغییر دهد یا نهاد ناظر را کنترل کند، قانون به‌تنهایی تضمین نیست. باید هزینهٔ واقعی برگشت و کنترل نهاد را سنجید.",
+    "explanation": "قانون نوشته‌شده با تعهدی که در عمل پرهزینه است یکی نیست.",
+    "conceptIds": ["logos.politics.credible-commitment"],
+    "sourceIds": [
+      "logos.source.stasavage-credible-commitment",
+      "logos.source.sep-constitutionalism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.credible-commitment-application",
+    "kind": "application",
+    "prompt": "برای یک قرارداد بلندمدت شهری، دو نهاد یا سازوکار که هزینهٔ برگشت را بالا می‌برد نام ببر.",
+    "answer": "قرارداد با داوری مستقل و شرط جبران خسارت؛ و قاعده‌ای که تغییرش را به اکثریت ویژه یا تأیید نهاد مستقل وابسته می‌کند.",
+    "explanation": "هیچ‌کدام تضمین کامل نیست؛ باید اختیار، استقلال و بودجهٔ واقعی نهاد را دید.",
+    "conceptIds": ["logos.politics.credible-commitment"],
+    "sourceIds": ["logos.source.stasavage-credible-commitment"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.implementation-gap-definition",
+    "kind": "definition",
+    "prompt": "شکاف طرح و اجرا چه سه لایه‌ای را از هم جدا می‌کند؟",
+    "answer": "طراحی (هدف، گروه هدف، ابزار و منابع)، پوشش اجرایی (چه کسانی واقعاً خدمت می‌گیرند) و پیامد (تغییر مشاهده‌شده و نسبت آن به سیاست).",
+    "explanation": "این سه لایه را نباید با یک عدد یا یک اتهام یکی کرد.",
+    "conceptIds": ["logos.politics.implementation-gap"],
+    "sourceIds": ["logos.source.hudson-implementation-gap"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.implementation-gap-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا هر تفاوت محلی در اجرای یک سیاست شکاف یا فساد است؟",
+    "answer": "نه؛ برخی تفاوت‌ها انطباق لازم با زمینهٔ محلی‌اند. شکاف وقتی مهم است که پوشش یا پیامد با وعدهٔ طراحی فاصلهٔ نظام‌مند پیدا کند و این فاصله پنهان بماند.",
+    "explanation": "انطباق و سوگیری را با شواهد پوشش، قاعده و امکان اعتراض بسنج.",
+    "conceptIds": ["logos.politics.implementation-gap"],
+    "sourceIds": ["logos.source.hudson-implementation-gap"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.implementation-gap-application",
+    "kind": "application",
+    "prompt": "برای داوری دربارهٔ یک برنامهٔ آموزشی، چه سه دسته شاهد را جدا می‌خواهی؟",
+    "answer": "متن طراحی و قاعدهٔ واجد شرایط بودن؛ دادهٔ پوشش به تفکیک گروه و منطقه؛ و ارزیابی پیامد با مقایسه و بررسی عوامل هم‌زمان.",
+    "explanation": "بدون این سه، موفقیت یا شکست را نمی‌توان به سیاست نسبت داد.",
+    "conceptIds": ["logos.politics.implementation-gap"],
+    "sourceIds": ["logos.source.hudson-implementation-gap"],
+    "status": "draft"
+  }
+]

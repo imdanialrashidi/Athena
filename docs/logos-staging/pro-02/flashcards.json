@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.under-five-mortality-definition",
+    "kind": "definition",
+    "prompt": "نرخ مرگ زیر پنج سال چه چیزی را می‌سنجد و چرا مخرجش تولد زنده است نه جمعیت؟",
+    "answer": "احتمال مرگ کودک از تولد تا پیش از پنج سالگی را با فرض نرخ‌های مرگ سنی همان دوره می‌سنجد و به‌ازای هزار تولد زنده گزارش می‌کند. مخرج تولد زنده است چون خطر مرگ را نسبت به یک تولد نشان می‌دهد، نه نسبت به کل جمعیت در یک لحظه.",
+    "explanation": "این شاخص از جدول عمر به دست می‌آید و به معنای دقیق کلمه «نرخ» نیست؛ به همین دلیل واحد آن مرگ به‌ازای هزار تولد زنده است.",
+    "conceptIds": ["logos.progress.under-five-mortality"],
+    "sourceIds": ["logos.source.un-sdg-3-2-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.under-five-mortality-discrimination",
+    "kind": "discrimination",
+    "prompt": "کشور الف نرخ ۱۰ با یک میلیون تولد دارد و کشور ب نرخ ۵۰ با صد هزار تولد. برای «خطر هر کودک» و «بار کلی مرگ» کدام عدد را انتخاب می‌کنی؟",
+    "answer": "برای خطر هر کودک، نرخ‌ها را مقایسه می‌کنم؛ کشور ب خطر بیشتری دارد. برای بار کلی، شمار مرگ برآوردی را حساب می‌کنم؛ کشور الف با حدود ۱۰ هزار مرگ از کشور ب با حدود ۵ هزار مرگ بیشتر است.",
+    "explanation": "نرخ و شمار دو پرسش متفاوت‌اند. نرخ خطر را برای هر تولد می‌گوید و شمار، بار کلی مرگ را در جمعیت.",
+    "conceptIds": ["logos.progress.under-five-mortality"],
+    "sourceIds": ["logos.source.un-sdg-3-2-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.under-five-mortality-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید نرخ مرگ نصف شد اما شمار مرگ ثابت ماند. چه ترکیبی چنین نتیجه‌ای می‌سازد و چه پرسشی می‌پرسی؟",
+    "answer": "اگر نرخ نصف شود و شمار تولدها دو برابر شود، شمار مرگ تقریباً ثابت می‌ماند. می‌پرسم مخرج کدام است، بازه چیست و آیا منبع و نسخهٔ برآورد در دو سال یکسان‌اند.",
+    "explanation": "شمار مرگ حاصل ضرب نرخ در شمار تولدها است؛ تغییر تولدها می‌تواند کاهش نرخ را در شمار پنهان کند.",
+    "conceptIds": ["logos.progress.under-five-mortality"],
+    "sourceIds": ["logos.source.un-sdg-3-2-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.maternal-mortality-and-access-to-care-definition",
+    "kind": "definition",
+    "prompt": "نسبت مرگ مادری چه صورت و مخرجی دارد و بازهٔ ۴۲ روز چه چیزی را شامل می‌شود؟",
+    "answer": "صورت، شمار مرگ مادران از علتی مرتبط با بارداری یا تشدیدشده به‌وسیلهٔ آن است و مخرج، ۱۰۰ هزار تولد زنده در همان دوره. بازهٔ ۴۲ روز پس از پایان بارداری نیز در تعریف می‌گنجد، اما مرگ تصادفی و غیرمرتبط نه.",
+    "explanation": "مخرج تولد زنده است؛ به همین دلیل این شاخص خطر مرگ مادری را نسبت به یک تولد می‌سنجد، نه نسبت به همهٔ زنان در سن باروری.",
+    "conceptIds": ["logos.progress.maternal-mortality-and-access-to-care"],
+    "sourceIds": ["logos.source.un-sdg-3-1-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.maternal-mortality-and-access-to-care-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو کشور نسبت مرگ مادری ۵۰ دارند اما پوشش زایمان ماهر یکی ۹۵ و دیگری ۶۰ درصد است. این تفاوت چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "نشان می‌دهد مسیر رسیدن به پیامد یکسان متفاوت است: ممکن است یکی مشکل کیفیت و مراقبت اضطراری داشته باشد و دیگری مشکل دسترسی و پوشش. اما به‌تنهایی علت مرگ یا کیفیت مراقبت را ثابت نمی‌کند.",
+    "explanation": "پوشش، تماس با خدمت را می‌سنجد؛ پیامد، نتیجهٔ کیفیت، زمان و دسترسی است. این دو سنجه را نباید جای هم گرفت.",
+    "conceptIds": ["logos.progress.maternal-mortality-and-access-to-care"],
+    "sourceIds": ["logos.source.who-maternal-mortality", "logos.source.un-sdg-3-1-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.maternal-mortality-and-access-to-care-application",
+    "kind": "application",
+    "prompt": "عدد ۵۰ در ۱۰۰ هزار تولد را دیده‌ای. سه پرسش برای فهم تعریف، منبع و عدم‌قطعیت آن بنویس.",
+    "answer": "نخست می‌پرسم صورت و مخرج چیست و آیا ۴۲ روز پس از بارداری لحاظ شده است. دوم می‌پرسم عدد از ثبت احوال، پیمایش یا مدل بین‌المللی آمده و کدام نسخه است. سوم می‌پرسم بازهٔ اطمینان چقدر است و آیا تفاوت با عدد دیگر از نظر آماری معنادار است.",
+    "explanation": "بدون تعریف، منبع و بازهٔ اطمینان، یک عدد نسبت مرگ مادری قابل مقایسه یا تفسیر نیست.",
+    "conceptIds": ["logos.progress.maternal-mortality-and-access-to-care"],
+    "sourceIds": ["logos.source.un-sdg-3-1-1-metadata", "logos.source.who-maternal-mortality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.demographic-transition-and-population-aging-definition",
+    "kind": "definition",
+    "prompt": "گذار جمعیتی چه مرحله‌هایی دارد و چرا کاهش مرگ معمولاً پیش از کاهش باروری رخ می‌دهد؟",
+    "answer": "گذار از مرگ بالا و باروری بالا به مرگ پایین و باروری پایین می‌رود: نخست مرگ کاهش می‌یابد و جمعیت با باروری بالای باقی‌مانده رشد می‌کند؛ سپس باروری هم کم می‌شود و رشد آرام می‌گیرد. کاهش مرگ زودتر می‌آید چون بهبود بهداشت و بقا سریع‌تر از تغییر الگوی باروری اثر می‌گذارد.",
+    "explanation": "فاصلهٔ زمانی میان کاهش مرگ و کاهش باروری، موتور رشد جمعیت و سپس تغییر ترکیب سنی است.",
+    "conceptIds": ["logos.progress.demographic-transition-and-population-aging"],
+    "sourceIds": ["logos.source.un-wpp-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.demographic-transition-and-population-aging-discrimination",
+    "kind": "discrimination",
+    "prompt": "نرخ مرگ خام در یک کشور بالا رفته اما نرخ مرگ در هر سن کم شده است. کدام توضیح با ترکیب سنی سازگار است؟",
+    "answer": "پیرشدن جمعیت. اگر سهم سالمندان زیاد شود، شمار مرگ و نرخ خام می‌تواند بالا برود، حتی وقتی خطر مرگ در هر سن پایین آمده است. این افزایش، شاهد بدترشدن سلامت در هر سن نیست.",
+    "explanation": "نرخ خام به ترکیب سنی وابسته است؛ برای مقایسهٔ خطر واقعی، نرخ‌های سنی یا نرخ استانداردشده لازم است.",
+    "conceptIds": ["logos.progress.demographic-transition-and-population-aging"],
+    "sourceIds": ["logos.source.un-wpp-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.demographic-transition-and-population-aging-application",
+    "kind": "application",
+    "prompt": "برای برنامه‌ریزی مدرسه و مراقبت سالمندان، دو روند جمعیتی را چگونه از هم جدا می‌کنی؟",
+    "answer": "تقاضای مدرسه را به شمار کودکان در سن مدرسه پیوند می‌زنم و تقاضای مراقبت را به شمار و سهم سالمندان. سپس بررسی می‌کنم کدام‌یک در افق برنامه رشد یا کاهش می‌یابد و آیا مهاجرت یا تغییر باروری این تصویر را عوض می‌کند.",
+    "explanation": "جمعیت یک عدد واحد نیست؛ ترکیب سنی تعیین می‌کند کدام نیاز رشد کند و کدام کاهش یابد.",
+    "conceptIds": ["logos.progress.demographic-transition-and-population-aging"],
+    "sourceIds": ["logos.source.un-wpp-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-headcount-and-purchasing-power-parity-definition",
+    "kind": "definition",
+    "prompt": "برای تفسیر نرخ فقر، آستانه و سال پایهٔ `PPP` را چگونه تعریف می‌کنی؟",
+    "answer": "آستانه، مقداری است که زیر آن فرد فقیر شمرده می‌شود و باید بگویی بر پایهٔ کدام سال قیمت و سبد تعریف شده است. سال پایهٔ `PPP` هم می‌گوید تبدیل قیمت‌ها بر پایهٔ کدام دور گردآوری داده انجام شده است.",
+    "explanation": "بدون این دو، عدد نرخ فقر قابل مقایسه در زمان و مکان نیست؛ هر دو مؤلفه بخشی از تعریف معیارند.",
+    "conceptIds": ["logos.progress.poverty-headcount-and-purchasing-power-parity"],
+    "sourceIds": ["logos.source.un-sdg-1-1-1-metadata"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-headcount-and-purchasing-power-parity-discrimination",
+    "kind": "discrimination",
+    "prompt": "نرخ فقر از ۲۰ به ۳۰ درصد رسیده اما مصرف مردم تغییر نکرده است. کدام تغییر معیار می‌تواند این جهش را بسازد؟",
+    "answer": "بالارفتن آستانه یا تغییر سال پایهٔ `PPP` می‌تواند نرخ را جابه‌جا کند، بی‌آنکه مصرف کسی تغییر کند. برای تشخیص، باید بگویی خط فقر و نسخهٔ داده در دو سال یکسان بوده‌اند یا نه.",
+    "explanation": "نرخ فقر نسبت به یک آستانه تعریف می‌شود؛ تغییر آستانه، مخرج یا نسخهٔ تبدیل، جهش مصنوعی می‌سازد.",
+    "conceptIds": ["logos.progress.poverty-headcount-and-purchasing-power-parity"],
+    "sourceIds": [
+      "logos.source.un-sdg-1-1-1-metadata",
+      "logos.source.world-bank-measuring-poverty"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-headcount-and-purchasing-power-parity-application",
+    "kind": "application",
+    "prompt": "سری زمانی فقر در یک سال جهش دارد. چه بررسی‌هایی می‌کنی تا جهش واقعی را از مصنوعی جدا کنی؟",
+    "answer": "بررسی می‌کنم آیا آستانه، سال پایهٔ `PPP` یا نسخهٔ سکوی فقر عوض شده است؛ آیا پوشش کشور و سال کامل است؛ آیا تعریف مصرف یا پیمایش تغییر کرده؛ و آیا رشد جمعیت شمار فقرا را جدا از نرخ جابه‌جا کرده است.",
+    "explanation": "جهش سال مرز اغلب از تغییر معیار یا سری می‌آید، نه از تغییر رفاه؛ باید قبل از تفسیر، سازگاری سری بررسی شود.",
+    "conceptIds": ["logos.progress.poverty-headcount-and-purchasing-power-parity"],
+    "sourceIds": [
+      "logos.source.un-sdg-1-1-1-metadata",
+      "logos.source.world-bank-measuring-poverty"
+    ],
+    "status": "draft"
+  }
+]

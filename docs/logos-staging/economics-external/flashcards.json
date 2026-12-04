@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.inflation-expectations-definition",
+    "kind": "definition",
+    "prompt": "انتظار تورمی با تورم تحقق‌یافته چه تفاوتی دارد؟",
+    "answer": "اولی برداشت دربارهٔ افزایش آیندهٔ سطح قیمت‌هاست؛ دومی تغییر اندازه‌گیری‌شده در دوره‌ای گذشته است.",
+    "explanation": "افق و گروه پاسخ‌دهنده اهمیت دارد.",
+    "conceptIds": ["logos.economics.inflation-expectations"],
+    "sourceIds": ["logos.source.fed-inflation-expectations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inflation-expectations-application",
+    "kind": "application",
+    "prompt": "با قیمت اسمی ثابت ۱۰۰ و رشد فرضی سطح قیمت ۱۰ درصد، ارزش واقعی پایان دوره نسبت به آغاز چقدر است؟",
+    "answer": "حدود ۹۰٫۹ واحد، برابر ۱۰۰ تقسیم بر ۱٫۱۰.",
+    "explanation": "این محاسبه فقط تغییر سطح عمومی قیمت را لحاظ می‌کند.",
+    "conceptIds": ["logos.economics.inflation-expectations"],
+    "sourceIds": ["logos.source.fed-inflation-expectations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inflation-expectations-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا اعلام هدف تورم به‌تنهایی اعتماد به سیاست‌گذار را ثابت می‌کند؟",
+    "answer": "خیر؛ انتظارات گروه‌ها و شواهد مربوط به رفتارشان باید بررسی شود.",
+    "explanation": "انتظار می‌تواند میان گروه‌ها و افق‌ها متفاوت باشد.",
+    "conceptIds": ["logos.economics.inflation-expectations"],
+    "sourceIds": ["logos.source.fed-inflation-expectations"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.current-account-balance-definition",
+    "kind": "definition",
+    "prompt": "حساب جاری افزون بر تراز کالا و خدمات چه اجزایی دارد؟",
+    "answer": "درآمد اولیهٔ خالص و انتقالات جاری خالص.",
+    "explanation": "هر جزء جریان یک دوره است.",
+    "conceptIds": ["logos.economics.current-account-balance"],
+    "sourceIds": ["logos.source.imf-current-account"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.current-account-balance-application",
+    "kind": "application",
+    "prompt": "تراز تجارت منفی ۲۰، درآمد اولیهٔ خالص ۵ و انتقالات خالص ۷ است. حساب جاری چقدر است؟",
+    "answer": "منفی ۸ واحد؛ منفی ۲۰ به‌علاوهٔ ۵ و ۷.",
+    "explanation": "دریافت خالص مثبت به تراز اضافه می‌شود.",
+    "conceptIds": ["logos.economics.current-account-balance"],
+    "sourceIds": ["logos.source.imf-current-account"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.current-account-balance-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا کسری جاری ۸ واحدی به معنی بدهی خارجی ۸ واحدی است؟",
+    "answer": "خیر؛ کسری جریان یک دوره و بدهی موجودی تعهدات در یک زمان است.",
+    "explanation": "تأمین مالی و تغییر ارزش‌گذاری را هم باید بررسی کرد.",
+    "conceptIds": ["logos.economics.current-account-balance"],
+    "sourceIds": ["logos.source.imf-current-account"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.tariff-distribution-definition",
+    "kind": "definition",
+    "prompt": "تعرفه چیست و بار آن را چگونه باید سنجید؟",
+    "answer": "مالیات بر واردات معین است و تقسیم بار به تغییر قیمت و واکنش بازار وابسته است.",
+    "explanation": "پرداخت‌کنندهٔ رسمی الزاماً تنها تحمل‌کنندهٔ هزینه نیست.",
+    "conceptIds": ["logos.economics.tariff-distribution"],
+    "sourceIds": ["logos.source.openstax-tariffs"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.tariff-distribution-application",
+    "kind": "application",
+    "prompt": "تعرفهٔ هر قطعه ۱۰ واحد و مقدار واردات پس از آن ۵ قطعه است. درآمد تعرفه‌ای چقدر است؟",
+    "answer": "۵۰ واحد با فرض وصول کامل تعرفه بر هر قطعه.",
+    "explanation": "از مقدار واردات پس از تعرفه استفاده کن.",
+    "conceptIds": ["logos.economics.tariff-distribution"],
+    "sourceIds": ["logos.source.openstax-tariffs"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.tariff-distribution-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا تعرفهٔ ۱۰ واحدی لزوماً قیمت داخلی را دقیقاً ۱۰ واحد بالا می‌برد؟",
+    "answer": "خیر؛ بخشی از بار ممکن است به صادرکننده یا واردکننده منتقل شود.",
+    "explanation": "میزان انتقال به شرایط بازار بستگی دارد.",
+    "conceptIds": ["logos.economics.tariff-distribution"],
+    "sourceIds": ["logos.source.openstax-tariffs"],
+    "status": "draft"
+  }
+]

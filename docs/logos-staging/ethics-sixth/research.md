@@ -1,0 +1,7 @@
+# Claim-to-source ledger: ETH-037–039
+
+Inspected 2026-12-03. Examples are hypothetical and are not legal or empirical claims.
+
+- ETH-037. Jeffrey Moriarty, _Business Ethics_, Stanford Encyclopedia of Philosophy, Fall 2021, §6.4, https://plato.stanford.edu/archives/fall2021/entries/ethics-business/. Compares definitions and justifications of whistleblowing, including harm prevention, complicity, loyalty, effectiveness, and costs to the reporter. Association for Computing Machinery, _ACM Code of Ethics and Professional Conduct_ (2018), §1.2, https://acm.org/binaries/content/assets/about/acm-code-of-ethics-booklet.pdf: report system risks, assess context carefully, and recognize reporting may cause harm. Staged escalation and confidentiality are teaching applications, not a mandated universal sequence.
+- ETH-038. ACM Code, §1.3, same URL: disclose circumstances giving rise to actual or perceived conflicts and undermining independent judgment. Disclosure, recusal and independent review are practical options, not claims that the code mandates a particular choice in every case.
+- ETH-039. Moriarty, _Business Ethics_, §5.3, same archived URL: distinguishes informational and persuasive advertising, discusses reasonable audience belief and disagreement about effects on desire and autonomy. The credit advertisement and audience-testing proposal are constructed applications, not observed effects or legal determinations.

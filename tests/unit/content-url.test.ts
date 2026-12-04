@@ -18,6 +18,7 @@ describe('content paths and URLs', () => {
     expect(contentPath('logos', 'path', 'reasoning')).toBe('logos/learn/path/reasoning/');
     expect(contentPath('logos', 'evidence', 'sep-argument')).toBe('logos/evidence/sep-argument/');
     expect(contentPath('logos', 'challenge')).toBe('logos/challenges/');
+    expect(contentPath('logos', 'dossier', 'ai-risk')).toBe('logos/dossier/ai-risk/');
   });
 
   it('encodes refs and strips stray slashes', () => {

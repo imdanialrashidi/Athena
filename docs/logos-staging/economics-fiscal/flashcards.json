@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.fiscal-policy-definition",
+    "kind": "definition",
+    "prompt": "سیاست مالی به چه تصمیم‌هایی مربوط است؟",
+    "answer": "به مخارج، مالیات و تأمین مالی دولت.",
+    "explanation": "اثر نهایی به شرایط و رفتار نیز وابسته است.",
+    "conceptIds": ["logos.economics.fiscal-policy"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fiscal-policy-application",
+    "kind": "application",
+    "prompt": "پیش از ارزیابی پروژهٔ عمرانی در رکود چه دو شرطی را بررسی می‌کنی؟",
+    "answer": "ظرفیت بیکار و زمان اجرای طرح، همراه با روش تأمین مالی.",
+    "explanation": "اثر ایمنی پروژه را نیز جدا بسنج.",
+    "conceptIds": ["logos.economics.fiscal-policy"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fiscal-policy-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا مبلغ بودجهٔ پروژه برابر افزایش قطعی تولید است؟",
+    "answer": "خیر؛ واکنش اشخاص، ظرفیت و هزینه‌های فرصت اثر دارند.",
+    "explanation": "برای اندازهٔ اثر به شواهد نیاز است.",
+    "conceptIds": ["logos.economics.fiscal-policy"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.budget-deficit-public-debt-definition",
+    "kind": "definition",
+    "prompt": "کسری بودجه و بدهی عمومی چه تفاوتی دارند؟",
+    "answer": "کسری جریان یک دوره است؛ بدهی موجودی تعهدات در یک زمان است.",
+    "explanation": "واحد زمانی و پوشش دولت را بررسی کن.",
+    "conceptIds": ["logos.economics.budget-deficit-public-debt"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.budget-deficit-public-debt-application",
+    "kind": "application",
+    "prompt": "بدهی ۱۲۰ است و کسری بعدی ۱۰؛ با تأمین کامل از وام و نبود تغییر دیگر بدهی چقدر می‌شود؟",
+    "answer": "بدهی به ۱۳۰ واحد می‌رسد.",
+    "explanation": "کاهش کسری الزاماً کاهش بدهی نیست.",
+    "conceptIds": ["logos.economics.budget-deficit-public-debt"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.budget-deficit-public-debt-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا افزایش بدهی اسمی لزوماً نسبت بدهی به تولید را افزایش می‌دهد؟",
+    "answer": "خیر؛ اگر تولید اسمی به نسبت بیشتری رشد کند، نسبت می‌تواند کاهش یابد.",
+    "explanation": "صورت و مخرج را با هم مقایسه کن.",
+    "conceptIds": ["logos.economics.budget-deficit-public-debt"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automatic-stabilizers-definition",
+    "kind": "definition",
+    "prompt": "تثبیت‌کنندهٔ خودکار چه ویژگی زمانی دارد؟",
+    "answer": "طبق قواعد موجود با شرایط اقتصاد تغییر می‌کند و برای هر نوسان قانون تازه نمی‌خواهد.",
+    "explanation": "افزایش تعداد دریافت‌کنندگان را از تغییر قانون جدا کن.",
+    "conceptIds": ["logos.economics.automatic-stabilizers"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automatic-stabilizers-application",
+    "kind": "application",
+    "prompt": "درآمد فرد از ۱۰۰ به صفر می‌رسد و مزایای واجد شرایط ۴۰ است. درآمد سادهٔ پس از شوک چقدر است؟",
+    "answer": "۴۰ واحد، با فرض نبود مالیات و سایر درآمدها.",
+    "explanation": "اثر مخارج واقعی نیاز به اطلاعات بیشتر دارد.",
+    "conceptIds": ["logos.economics.automatic-stabilizers"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automatic-stabilizers-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا خودکار بودن به معنای پوشش همهٔ بیکاران است؟",
+    "answer": "خیر؛ شرط سابقه، مدت و دسترسی می‌تواند افراد را بیرون پوشش بگذارد.",
+    "explanation": "قواعد و اجرای طرح را بررسی کن.",
+    "conceptIds": ["logos.economics.automatic-stabilizers"],
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "status": "draft"
+  }
+]

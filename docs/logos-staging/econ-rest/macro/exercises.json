@@ -1,0 +1,104 @@
+[
+  {
+    "id": "logos.exercise.gross-domestic-product-case",
+    "title": "نان و ارزش افزوده",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.gross-domestic-product"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "prompt": "آسیاب بدون ورودی واسطه‌ای آرد را ۳۰ و نانوایی نان نهایی را ۹۰ می‌فروشد. ارزش افزودهٔ هر مرحله و مجموع را محاسبه کن. چرا ۱۲۰ پاسخ مناسبی نیست؟",
+    "sampleAnswer": "آسیاب ۳۰ و نانوایی ۶۰ ارزش افزوده دارند؛ جمع ۹۰ است. جمع ۳۰ و ۹۰ ارزش آرد را دوباره حساب می‌کند.",
+    "rubric": ["ارزش افزودهٔ هر مرحله را حساب کن.", "شمارش مضاعف را توضیح بده."]
+  },
+  {
+    "id": "logos.exercise.growth-per-capita-case",
+    "title": "رشد و جمعیت",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.growth-per-capita"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "prompt": "تولید واقعی از ۱۰۰۰ به ۱۱۰۰ و جمعیت از ۱۰۰ به ۱۱۰ افزایش یافته است. رشد کل و تغییر تولید سرانه را حساب کن و محدودیت آن را بنویس.",
+    "sampleAnswer": "تولید کل ۱۰ درصد رشد دارد اما سرانه در هر دو دوره ۱۰ است و تغییری ندارد. میانگین به‌تنهایی توزیع تغییرات را نشان نمی‌دهد.",
+    "rubric": ["رشد کل و سرانه را جدا حساب کن.", "یک محدودیت شاخص را توضیح بده."]
+  },
+  {
+    "id": "logos.exercise.business-cycle-recession-case",
+    "title": "خواندن خبر رکود",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.business-cycle-recession"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.nber-business-cycle"],
+    "prompt": "خبر فقط از کاهش یک شاخص در یک ماه نتیجه می‌گیرد که کمیتهٔ NBER رسماً رکود اعلام کرده است. دو نقص استدلال و یک راه بررسی نام ببر.",
+    "sampleAnswer": "یک شاخص و یک ماه برای نتیجه‌گیری دربارهٔ عمق، گستردگی و مدت کافی نیستند؛ اعلام رسمی را باید در اطلاعیهٔ کمیته دید.",
+    "rubric": ["دامنه و مدت شواهد را بررسی کن.", "منبع اعلام رسمی را مشخص کن."]
+  },
+  {
+    "id": "logos.exercise.unemployment-participation-case",
+    "title": "مخرج متغیر",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.unemployment-participation"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.bls-cps-definitions"],
+    "prompt": "جمعیت ۱۰۰۰، شاغلان ۵۴۰ و بیکاران ۶۰ نفرند. ۲۰ بیکار جست‌وجو را متوقف می‌کنند و شغلی نمی‌یابند. نرخ بیکاری و مشارکت جدید را حساب کن.",
+    "sampleAnswer": "نیروی کار ۵۸۰ و بیکاران ۴۰ نفر می‌شوند. نرخ بیکاری حدود ۶٫۹ درصد و مشارکت ۵۸ درصد است؛ اشتغال تغییری نکرده است.",
+    "rubric": [
+      "مخرج جدید نیروی کار را حساب کن.",
+      "دو نرخ را با مخرج درست به دست آور.",
+      "تغییر نرخ را با تغییر اشتغال اشتباه نگیر."
+    ]
+  },
+  {
+    "id": "logos.exercise.types-unemployment-case",
+    "title": "تشخیص چندعلتی",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.types-unemployment"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "prompt": "کارخانه‌ای در رکود تعطیل می‌شود و هم‌زمان فناوری مهارت‌های موردنیاز را تغییر می‌دهد. دو توضیح ممکن و یک داده برای تمایز آن‌ها بده.",
+    "sampleAnswer": "افت تقاضای کل توضیح ادواری است و ناسازگاری مهارت توضیح ساختاری. آگهی‌های استخدام و مهارت‌های موردنیاز پس از بهبود تقاضا می‌تواند به تشخیص کمک کند؛ هر دو ممکن‌اند.",
+    "rubric": [
+      "دو سازوکار را بیان کن.",
+      "داده‌ای برای تفکیک پیشنهاد بده.",
+      "امکان هم‌زمانی را حفظ کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.human-capital-education-case",
+    "title": "انتخاب دورهٔ آموزشی",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.human-capital-education"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "prompt": "شهریهٔ یک دوره ۲۰ و درآمد ازدست‌رفته ۴۰ است. افزایش درآمد سالانه برای چهار سال ۲۰ یا برای دو سال ۲۰ است. مازاد سادهٔ هر حالت و دو عامل حذف‌شده را بیان کن.",
+    "sampleAnswer": "هزینه ۶۰ است. در حالت اول درآمد اضافی ۸۰ و مازاد ۲۰؛ در حالت دوم درآمد اضافی ۴۰ و مازاد منفی ۲۰ است. احتمال تحقق و ارزش زمانی پول لحاظ نشده‌اند.",
+    "rubric": [
+      "هزینهٔ فرصت را وارد کن.",
+      "هر دو حالت را جدا حساب کن.",
+      "دو محدودیت محاسبه را نام ببر."
+    ]
+  }
+]

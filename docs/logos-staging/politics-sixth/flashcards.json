@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.direct-democracy-definition",
+    "kind": "definition",
+    "prompt": "تفاوت رایج همه‌پرسی و ابتکار شهروندی در چیست؟",
+    "answer": "در همه‌پرسی ممکن است نهاد حکومتی طرح را ارجاع دهد؛ در ابتکار شهروندی مردم با شرایط معین آن را آغاز می‌کنند.",
+    "explanation": "در بعضی نظام‌ها مرز این سازوکارها روشن نیست.",
+    "conceptIds": ["logos.politics.direct-democracy"],
+    "sourceIds": ["logos.source.idea-direct-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.direct-democracy-application",
+    "kind": "application",
+    "prompt": "رأی‌دهنده‌ای اصل طرح را می‌خواهد اما با هزینه مخالف است؛ رأی آری یا نه چه محدودیتی دارد؟",
+    "answer": "رأی او نمی‌تواند به تنهایی هزینهٔ پیشنهادی را اصلاح کند.",
+    "explanation": "متن پرسش و گزینهٔ رد طرح بر معنای رأی اثر دارند.",
+    "conceptIds": ["logos.politics.direct-democracy"],
+    "sourceIds": ["logos.source.idea-direct-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.direct-democracy-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا نتیجهٔ همه‌پرسی همیشه الزام‌آور است؟",
+    "answer": "خیر؛ بسته به قواعد می‌تواند مشورتی یا الزام‌آور باشد.",
+    "explanation": "پیش از رأی دادن اثر حقوقی نتیجه را بررسی کن.",
+    "conceptIds": ["logos.politics.direct-democracy"],
+    "sourceIds": ["logos.source.idea-direct-democracy"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "logos.card.confounding-stratified-definition",
+    "kind": "definition",
+    "prompt": "مخدوش‌گری در یک جدول طبقه‌بندی‌شده چه معنایی دارد و چرا نرخ خام با نرخ‌های طبقه‌ای تفاوت می‌کند؟",
+    "answer": "یک عامل مشترک هم انتخاب گروه و هم پیامد را تحت تأثیر قرار می‌دهد؛ نرخ خام میانگین وزنی نرخ‌های طبقه‌ای با وزن سهم هر طبقه است. اگر ترکیب دو گروه متفاوت باشد، نرخ خام می‌تواند اثری را نشان بدهد که در هیچ طبقه‌ای دیده نمی‌شود.",
+    "explanation": "تفاوت از حساب وزن‌ها می‌آید، نه از خطای جمع؛ همین است که نرخ خام و نرخ استانداردشده دو پرسش متفاوت را پاسخ می‌دهند.",
+    "conceptIds": ["logos.evidence.confounding-stratified"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confounding-stratified-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه مخدوش‌گر را از واسطه و برخوردگاه جدا می‌کنی؟",
+    "answer": "مخدوش‌گر پیش از مداخله اندازه‌گیری می‌شود و علت مشترک گروه و پیامد است. واسطه پس از مداخله می‌آید و روی مسیر اثر قرار دارد. برخوردگاه معلول مشترک چند عامل است و طبقه‌بندی بر آن می‌تواند ارتباط کاذب بسازد.",
+    "explanation": "ترتیب زمانی و ساختار علّی ملاک است، نه صرف همبستگی با پیامد.",
+    "conceptIds": ["logos.evidence.confounding-stratified"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confounding-stratified-application",
+    "kind": "application",
+    "prompt": "در مقایسهٔ دو آموزشگاه، نرخ خام ۷۰ در برابر ۵۰ درصد است. دو کار بعدی‌ات چیست؟",
+    "answer": "نرخ‌ها را در طبقه‌های پیش‌زمینه حساب می‌کنم، سهم هر طبقه را می‌نویسم و با وزن مشترک استاندارد می‌کنم. بعد می‌گویم چه مخدوش‌گر دیگری اندازه‌گیری نشده و نتیجه چقدر به فرض تبادل‌پذیری وابسته است.",
+    "explanation": "نرخ خام بدون وزن و بدون فرض تبادل‌پذیری، ادعای علّی نیست.",
+    "conceptIds": ["logos.evidence.confounding-stratified"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.simpsons-paradox-definition",
+    "kind": "definition",
+    "prompt": "پارادوکس سیمپسون دقیقاً چه چیزی را نشان می‌دهد و چرا تناقض منطقی نیست؟",
+    "answer": "جهت مقایسه در دادهٔ تجمیعی با جهت مقایسه در زیرگروه‌ها مخالف می‌شود. هر دو جدول می‌توانند درست باشند، چون نرخ تجمیعی میانگین وزنی نرخ‌های زیرگروهی است و وزن‌ها در دو گروه متفاوت‌اند.",
+    "explanation": "جمع‌زدن، وزن‌ها را پنهان می‌کند؛ وارونگی از تفاوت وزن‌ها می‌آید.",
+    "conceptIds": ["logos.evidence.simpsons-paradox"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.simpsons-paradox-discrimination",
+    "kind": "discrimination",
+    "prompt": "در یک وارونگی، چگونه تشخیص می‌دهی که مقایسهٔ طبقه‌ای یا تجمیعی با پرسش هم‌خوان است؟",
+    "answer": "پرسش را مشخص می‌کنم: تصمیم برای ترکیب فعلی جمعیت (تجمیع) یا اثر برای همان نوع افراد (طبقه‌ای یا استانداردشده). بعد ساختار علّی متغیر طبقه‌بندی را بررسی می‌کنم و وزن‌ها را از پیش تعیین می‌کنم.",
+    "explanation": "عدد بزرگ‌تر ملاک نیست؛ پرسش، جمعیت مرجع و وزن‌ها ملاک‌اند.",
+    "conceptIds": ["logos.evidence.simpsons-paradox"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.simpsons-paradox-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید روش ب در کل بهتر است، اما در هر دو طبقه بدتر است. چه می‌پرسی؟",
+    "answer": "سهم طبقه‌ها در دو گروه، وزن‌های استانداردشده، ساختار علّی متغیر طبقه‌بندی و اینکه آیا زیرگروه‌ها پیش از دیدن داده انتخاب شده‌اند. بعد می‌گویم کدام مقایسه به پرسش تصمیم پاسخ می‌دهد و کدام یک فقط ترکیب را نشان می‌دهد.",
+    "explanation": "وارونگی می‌تواند از ترکیب، اثر متقابل یا انتخاب بیاید و هر کدام پاسخ متفاوتی می‌خواهد.",
+    "conceptIds": ["logos.evidence.simpsons-paradox"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-to-mean-definition",
+    "kind": "definition",
+    "prompt": "بازگشت به میانگین چیست و چرا با یک نیروی علّی اشتباه گرفته می‌شود؟",
+    "answer": "گرایش اندازه‌گیری‌های بسیار دور از میانگین به نزدیک‌شدن به میانگین در اندازه‌گیری دوم است، وقتی گروه بر پایهٔ همان اندازه‌گیری انتخاب شده باشد. علّی نیست؛ نوسانی که در انتخاب نقش داشته در اندازه‌گیری دوم تکرار نمی‌شود.",
+    "explanation": "بهبود ظاهری پس از انتخاب بدترین‌ها می‌تواند نتیجهٔ انتخاب باشد، نه مداخله.",
+    "conceptIds": ["logos.evidence.regression-to-mean"],
+    "sourceIds": ["logos.source.barnett-regression-to-mean"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-to-mean-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه بازگشت به میانگین را از اثر واقعی یک برنامه جدا می‌کنی؟",
+    "answer": "با گروه مقایسه که به همان شکل انتخاب شده، چند اندازه‌گیری پایه، و محاسبهٔ انتظار بازگشت از میانگین و پایایی. اگر تغییر فراتر از انتظار بازگشت باشد و در گروه مقایسه هم دیده نشود، شاهد اثر قوی‌تر است.",
+    "explanation": "مقایسهٔ سادهٔ قبل و بعد، بازگشت به میانگین را از اثر جدا نمی‌کند.",
+    "conceptIds": ["logos.evidence.regression-to-mean"],
+    "sourceIds": ["logos.source.barnett-regression-to-mean"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-to-mean-application",
+    "kind": "application",
+    "prompt": "مدیریتی می‌گوید بدترین واحدها را به آموزش فرستادیم و میانگینشان ۸ نمره بالا رفت. چه پاسخی می‌دهی؟",
+    "answer": "می‌پرسم میانگین کل و پایایی اندازه‌گیری چقدر بود، انتظار بازگشت را حساب می‌کنم، گروه مقایسه می‌خواهم و می‌گویم بخشی از بهبود می‌تواند بازگشت به میانگین باشد؛ بدون این شاهدها، ادعای اثر قطعی نیست.",
+    "explanation": "باید فاصلهٔ تغییر از انتظار بازگشت گزارش شود، نه فقط اختلاف قبل و بعد.",
+    "conceptIds": ["logos.evidence.regression-to-mean"],
+    "sourceIds": ["logos.source.barnett-regression-to-mean"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-extrapolation-definition",
+    "kind": "definition",
+    "prompt": "برون‌یابی در رگرسیون چه فرضی را اضافه می‌کند که درون‌یابی لازم ندارد؟",
+    "answer": "فرض اینکه شکل رابطه و شیب آن در بیرون بازهٔ مشاهده هم پایدار است. خط فقط در بازهٔ داده برازش شده و ادامهٔ آن یک ادعای ساختاری است، نه نتیجهٔ مستقیم داده.",
+    "explanation": "بازهٔ پیش‌بینی مدل، عدم‌قطعیت ساختاری را پوشش نمی‌دهد.",
+    "conceptIds": ["logos.evidence.regression-extrapolation"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-extrapolation-discrimination",
+    "kind": "discrimination",
+    "prompt": "چه زمانی پیش‌بینی بیرون از بازه پذیرفتنی است و چه زمانی نه؟",
+    "answer": "وقتی بازهٔ مشاهده، فرض ساختاری و یک پیش‌بینی آزمون‌پذیر صریح باشد و هزینهٔ خطا با بازهٔ گسترده پوشش داده شود. وقتی خط را بی‌قید تا هر مقدار ادامه بدهیم یا بازهٔ مدل را دقت قطعی بگیریم، پذیرفتنی نیست.",
+    "explanation": "مسئله ممنوعیت نیست؛ شفافیت فرض و عدم‌قطعیت است.",
+    "conceptIds": ["logos.evidence.regression-extrapolation"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.regression-extrapolation-application",
+    "kind": "application",
+    "prompt": "خط فروش بر پایهٔ تبلیغات ۱ تا ۵ هزار تومان برازش شده؛ می‌خواهی برای ۹ هزار تومان پیش‌بینی کنی. چه می‌نویسی؟",
+    "answer": "بازهٔ مشاهدهٔ ۱ تا ۵ را می‌نویسم، پیش‌بینی را با برچسب «بیرون بازه و به شرط پایداری خط» می‌آورم، یک بازهٔ گسترده و سه سناریو می‌دهم و می‌گویم چه داده‌ای در ۶ یا ۷ هزار تومان این فرض را آزمون می‌کند.",
+    "explanation": "یک عدد قطعی برای ۹ هزار تومان، عدم‌قطعیت ساختاری را پنهان می‌کند.",
+    "conceptIds": ["logos.evidence.regression-extrapolation"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multiple-comparisons-definition",
+    "kind": "definition",
+    "prompt": "مقایسه‌های چندگانه چه خطری را توصیف می‌کند و چرا با یک آزمون تنها تفاوت دارد؟",
+    "answer": "وقتی چند آزمون در یک خانواده انجام شود، احتمال دست‌کم یک مثبت کاذب بالا می‌رود، حتی اگر هر آزمون جدا سطح ۰٫۰۵ را رعایت کند. انتخاب نتیجه پس از دیدن داده هم تفسیر را تغییر می‌دهد.",
+    "explanation": "نرخ خطای خانواده با شمار آزمون‌ها بالا می‌رود؛ معناداری یک آزمون منفرد این را نشان نمی‌دهد.",
+    "conceptIds": ["logos.evidence.multiple-comparisons"],
+    "sourceIds": [
+      "logos.source.asa-p-value-statement",
+      "logos.source.cochrane-multiple-comparisons"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multiple-comparisons-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه یک یافتهٔ معنادار از میان چند آزمون را از یک آزمون از پیش تعیین‌شده جدا می‌کنی؟",
+    "answer": "می‌پرسم معیار اصلی پیش از دیدن داده چه بود، چند آزمون انجام شد، آیا نتیجه پس از دیدن داده انتخاب شد و آیا در نمونهٔ مستقل تکرار شد. آزمون از پیش تعیین‌شده این انتخاب را ندارد.",
+    "explanation": "شفافیت ترتیب تحلیل مهم است، نه فقط مقدار پی.",
+    "conceptIds": ["logos.evidence.multiple-comparisons"],
+    "sourceIds": [
+      "logos.source.asa-p-value-statement",
+      "logos.source.cochrane-multiple-comparisons"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multiple-comparisons-application",
+    "kind": "application",
+    "prompt": "تبلیغی می‌گوید «یکی از ده معیار با مقدار پی ۰٫۰۱ معنادار شد». چه فهرستی می‌خواهی و چگونه عدم‌قطعیت را گزارش می‌کنی؟",
+    "answer": "فهرست کامل ده معیار، معیار اصلی، شمار آزمون‌ها، اندازهٔ اثر و بازه، و شاهد تکرار مستقل. در گزارش می‌نویسم که این یافته از میان ده آزمون انتخاب شده و یک فرضیه است، نه نتیجهٔ قطعی.",
+    "explanation": "بدون تعداد آزمون‌ها و تکرار، گزارش دقت کاذب می‌سازد.",
+    "conceptIds": ["logos.evidence.multiple-comparisons"],
+    "sourceIds": [
+      "logos.source.asa-p-value-statement",
+      "logos.source.cochrane-multiple-comparisons"
+    ],
+    "status": "draft"
+  }
+]

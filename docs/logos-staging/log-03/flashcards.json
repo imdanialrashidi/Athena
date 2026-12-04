@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.modus-tollens-definition",
+    "kind": "definition",
+    "prompt": "صورت استدلال رفع تالی چیست و چرا این صورت معتبر است؟",
+    "answer": "صورت آن چنین است: اگر P آنگاه Q؛ Q نیست؛ پس P نیست. معتبر است چون در شرطی، Q شرط لازم P است؛ اگر Q برقرار نباشد، P نمی‌تواند برقرار باشد. در جدول ارزش هیچ سطری نیست که هر دو مقدمه درست باشند و نتیجه نادرست باشد.",
+    "explanation": "اعتبار صورت به رابطهٔ ارزشی مقدمه‌ها و نتیجه مربوط است، نه به درستی واقعی مقدمه‌ها.",
+    "conceptIds": ["logos.logic.modus-tollens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modus-tollens-discrimination",
+    "kind": "discrimination",
+    "prompt": "رفع تالی را از انکار مقدم با یک مثال جدا کن: کدام معتبر است و چرا؟",
+    "answer": "رفع تالی: «اگر باران ببارد، زمین خیس است. زمین خیس نیست. پس باران نباریده است» معتبر است. انکار مقدم: «باران نمی‌بارد. پس زمین خیس نیست» نامعتبر است، چون زمین می‌تواند به دلیل آب‌پاش خیس باشد. رفع تالی نبود تالی را به نبود مقدم می‌رساند؛ انکار مقدم نبود مقدم را به نبود تالی.",
+    "explanation": "جهت استنتاج تفاوت اصلی است: نفی تالی در برابر نفی مقدم.",
+    "conceptIds": ["logos.logic.modus-tollens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.modus-tollens-application",
+    "kind": "application",
+    "prompt": "قاعده‌ای می‌گوید «اگر رویداد رخ داده باشد، اعلان ارسال می‌شود» و اعلان ارسال نشده است. چگونه نتیجه بگیریم رویداد رخ نداده است و چه چیزی را باید بررسی کنی؟",
+    "answer": "صورت استدلال رفع تالی است: شرطی، سپس نبود تالی، پس نبود مقدم. باید بررسی کنم قاعده واقعاً بی‌استثنا برقرار است و نبود اعلان با شاهد اثبات شده است. اگر اعلان می‌تواند به دلیل خرابی سامانه ارسال نشود، نتیجه فقط مشروط است، نه قطعی.",
+    "explanation": "اعتبار صورت، درستی شرطی و اثبات نبود تالی را تضمین نمی‌کند.",
+    "conceptIds": ["logos.logic.modus-tollens"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affirming-the-consequent-definition",
+    "kind": "definition",
+    "prompt": "صورت استدلال اثبات تالی چیست و چرا نامعتبر است؟",
+    "answer": "صورت آن چنین است: اگر P آنگاه Q؛ Q؛ پس P. نامعتبر است چون Q شرط لازم P است، نه شرط کافی آن؛ Q می‌تواند از راه دیگری هم درست باشد. در جدول ارزش سطری وجود دارد که هر دو مقدمه درست‌اند و نتیجه نادرست است.",
+    "explanation": "تأیید تالی، تأیید مقدم را نتیجه نمی‌دهد؛ درستی یک شرط لازم برای اثبات شرط کافی کافی نیست.",
+    "conceptIds": ["logos.logic.affirming-the-consequent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affirming-the-consequent-discrimination",
+    "kind": "discrimination",
+    "prompt": "اثبات تالی را از اثبات مقدم جدا کن و بگو اگر شرطی دوطرفه باشد چه تغییری می‌کند.",
+    "answer": "در اثبات مقدم، مقدمهٔ دوم خود P است: P؛ پس Q. در اثبات تالی، مقدمهٔ دوم Q است: Q؛ پس P. فقط اگر شرطی دوطرفه باشد، یعنی P اگر و تنها اگر Q، استنتاج از Q به P معتبر می‌شود؛ اما این یک مقدمهٔ اضافی است.",
+    "explanation": "تفاوت در این است که کدام جزء شرطی تأیید می‌شود؛ دوطرفه بودن باید جدا اثبات شود.",
+    "conceptIds": ["logos.logic.affirming-the-consequent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.affirming-the-consequent-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «کد رهگیری صادر شده است، پس بسته ارسال شده است». چگونه با یافتن منبع دیگری برای تالی، نامعتبر بودن را نشان می‌دهی؟",
+    "answer": "قاعده را می‌نویسم: اگر بسته ارسال شده باشد، کد رهگیری صادر می‌شود. سپس وضعی می‌سازم که کد هنگام چاپ برچسب و پیش از تحویل به پست صادر شده باشد: کد درست است، ارسال نادرست. پس مقدمه‌ها درست‌اند و نتیجه نادرست؛ صورت نامعتبر است.",
+    "explanation": "یک منبع جایگزین برای تالی کافی است تا نشان دهد تالی، مقدم را تضمین نمی‌کند.",
+    "conceptIds": ["logos.logic.affirming-the-consequent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.denying-the-antecedent-definition",
+    "kind": "definition",
+    "prompt": "صورت استدلال انکار مقدم چیست و چرا نامعتبر است؟",
+    "answer": "صورت آن چنین است: اگر P آنگاه Q؛ P نیست؛ پس Q نیست. نامعتبر است چون P شرط کافی برای Q است، نه شرط لازم؛ Q می‌تواند از راه دیگری هم درست باشد. در جدول ارزش سطری وجود دارد که P نادرست و Q درست است و هر دو مقدمه درست‌اند.",
+    "explanation": "نبود یک راه به Q، نبود همهٔ راه‌های رسیدن به Q نیست.",
+    "conceptIds": ["logos.logic.denying-the-antecedent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.denying-the-antecedent-discrimination",
+    "kind": "discrimination",
+    "prompt": "انکار مقدم را از رفع تالی با مثال باران و زمین خیس جدا کن.",
+    "answer": "رفع تالی: «زمین خیس نیست، پس باران نباریده است» معتبر است. انکار مقدم: «باران نمی‌بارد، پس زمین خیس نیست» نامعتبر است، چون آب‌پاش می‌تواند زمین را خیس کند. رفع تالی نبود تالی را به نبود مقدم می‌رساند؛ انکار مقدم نبود مقدم را به نبود تالی.",
+    "explanation": "در یکی نفی تالی مقدمه است و در دیگری نفی مقدم؛ فقط اولی معتبر است.",
+    "conceptIds": ["logos.logic.denying-the-antecedent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.denying-the-antecedent-application",
+    "kind": "application",
+    "prompt": "مشتری عضویت طلایی ندارد و نتیجه می‌گیرد هیچ تخفیفی نمی‌گیرد. چگونه نادرستی این نتیجه را نشان می‌دهی؟",
+    "answer": "شرطی را می‌نویسم: اگر عضویت طلایی داشته باشی، تخفیف می‌گیری. سپس وضعی می‌سازم که مشتری عضویت طلایی ندارد اما تخفیف دانشجویی یا کوپن خرید اول دارد. در این وضعیت P نادرست و Q درست است؛ پس مقدمه‌ها درست‌اند و نتیجه نادرست.",
+    "explanation": "وجود یک راه جایگزین برای تخفیف کافی است تا نبود عضویت طلایی، نبود تخفیف را نتیجه ندهد.",
+    "conceptIds": ["logos.logic.denying-the-antecedent"],
+    "sourceIds": ["logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conjunction-definition",
+    "kind": "definition",
+    "prompt": "عطف دو گزاره چه زمانی درست است و دو قاعدهٔ استنتاج مربوط به آن کدام‌اند؟",
+    "answer": "عطف P و Q تنها وقتی درست است که هر دو جزء درست باشند؛ اگر یکی نادرست باشد، کل عطف نادرست است. قاعدهٔ عطف می‌گوید اگر P و Q هر دو جدا اثبات شده باشند، می‌توان عطف آن‌ها `P ∧ Q` را نتیجه گرفت. ساده‌سازی می‌گوید از `P ∧ Q` می‌توان هر یک از دو جزء را نتیجه گرفت.",
+    "explanation": "عطف در معرفی از اجزا به کل می‌رسد و در ساده‌سازی از کل به اجزا.",
+    "conceptIds": ["logos.logic.conjunction"],
+    "sourceIds": ["logos.source.van-cleave-conjunction"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conjunction-discrimination",
+    "kind": "discrimination",
+    "prompt": "«مدرک الف و مدرک ب» را از «مدرک الف یا مدرک ب» جدا کن: در هر کدام چه چیزی برای واجد شرایط بودن لازم است؟",
+    "answer": "در «الف و ب»، هر دو مدرک با هم لازم‌اند؛ اگر یکی نباشد، شرط برقرار نیست. در «الف یا ب»، وجود یکی کافی است. این دو را نباید یکی گرفت، چون عطف همهٔ اجزا را می‌خواهد و فصل یکی از آن‌ها را.",
+    "explanation": "تفاوت «و» و «یا» در تعداد شرط‌های لازم برای درستی کل است.",
+    "conceptIds": ["logos.logic.conjunction"],
+    "sourceIds": ["logos.source.van-cleave-conjunction"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conjunction-application",
+    "kind": "application",
+    "prompt": "قاعدهٔ وام آموزشی سه شرط دارد: دانشجو بودن، ثبت‌نام در ترم جاری و نداشتن بدهی معوق. متقاضی دو شرط اول را دارد اما بدهی معوق دارد. چگونه قاعده را به شکل عطفی می‌نویسی و نتیجه می‌گیری؟",
+    "answer": "قاعده را می‌نویسم: دانشجو است و در ترم جاری ثبت‌نام کرده است و بدهی معوق ندارد. دو جزء اول درست‌اند و جزء سوم نادرست است؛ بنابراین عطف سه‌جزئی نادرست می‌شود و متقاضی واجد شرایط نیست. از درستی دو شرط نمی‌توان درستی شرط سوم را نتیجه گرفت.",
+    "explanation": "در عطف، یک جزء نادرست برای نادرست کردن کل کافی است.",
+    "conceptIds": ["logos.logic.conjunction"],
+    "sourceIds": ["logos.source.van-cleave-conjunction"],
+    "status": "draft"
+  }
+]

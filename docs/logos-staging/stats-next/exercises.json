@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.correlation-association-shape-transfer",
+    "title": "نمودار دما و مصرف",
+    "type": "free-response",
+    "prompt": "در پنج روز فرضی، دمای نسبی منفی ۲، منفی ۱، صفر، ۱ و ۲ و مصرف متناظر ۴، ۱، صفر، ۱ و ۴ واحد است. نقاط را تصور یا رسم کن. آیا ضریب همبستگی خطی صفر نبود رابطه را ثابت می‌کند؟ یک عامل دیگر برای بررسی نام ببر.",
+    "sampleAnswer": "خیر؛ نقاط رابطهٔ U شکل دارند: مصرف در دو طرف صفر افزایش می‌یابد. فصل یا تعداد افراد و سایر ویژگی‌های ساختمان هم باید بررسی شوند.",
+    "rubric": [
+      "الگوی دو سوی صفر را بیان کن.",
+      "رابطهٔ غیرخطی را از همبستگی خطی جدا کن.",
+      "یک عامل مرتبط دیگر نام ببر."
+    ],
+    "skillIds": ["logos.skill.evidence"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "holdout": false,
+    "conceptIds": ["logos.evidence.correlation-association-shape"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  }
+]

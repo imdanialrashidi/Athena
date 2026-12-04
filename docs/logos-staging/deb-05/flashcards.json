@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.empirical-normative-and-predictive-disagreement-definition",
+    "kind": "definition",
+    "prompt": "سه نوع ادعایی که یک موضع ترکیبی را می‌سازند کدام‌اند و هر کدام با چه چیزی بررسی می‌شود؟",
+    "answer": "ادعای تجربی دربارهٔ چیزی است که هست و با مشاهده یا سند بررسی می‌شود؛ ادعای ارزشی دربارهٔ آنچه باید باشد و با دلیل ارزشی سنجیده می‌شود؛ ادعای پیش‌بینی دربارهٔ آینده یا نادیده و با مدل، شاهد مشابه و آزمون بررسی می‌شود.",
+    "explanation": "این سه، سه نوع اختلاف هم می‌سازند؛ پاسخ یکی، پاسخ آن دو دیگر را تضمین نمی‌کند.",
+    "conceptIds": ["logos.dialogue.empirical-normative-and-predictive-disagreement"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.openstax-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.empirical-normative-and-predictive-disagreement-discrimination",
+    "kind": "discrimination",
+    "prompt": "جملهٔ «افزایش ساعت کتابخانه بازدید را ۲۰ درصد بالا می‌برد» از کدام نوع است و چرا نباید آن را شاهد فعلی گرفت؟",
+    "answer": "پیش‌بینی است، نه گزارش مشاهده؛ دربارهٔ آینده یا شرایطی نادیده حرف می‌زند و به مدل و فرض نیاز دارد. حتی اگر عدد از دادهٔ گذشته الهام گرفته باشد، خودش شاهد رخداد آینده نیست.",
+    "explanation": "پیش‌بینی را می‌توان با شاهد مشابه و آزمون کوچک بررسی کرد، اما با تکرار جمله یا رأی اثبات نمی‌شود.",
+    "conceptIds": ["logos.dialogue.empirical-normative-and-predictive-disagreement"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.empirical-normative-and-predictive-disagreement-application",
+    "kind": "application",
+    "prompt": "دو نفر بر سر یک سیاست شهری اختلاف دارند؛ یکی داده می‌خواهد و دیگری می‌گوید «اصلاً ارزشش را ندارد». چه پرسشی برای جدا کردن اختلاف پیشنهاد می‌کنی؟",
+    "answer": "می‌پرسم اختلاف بر سر چه چیزی است: بر سر آنچه رخ داده و قابل اندازه‌گیری، بر سر آنچه رخ خواهد داد، یا بر سر اینکه چه چیزی مهم است. بعد برای هر جزء شاهد یا دلیل جدا می‌خواهم.",
+    "explanation": "پرسش از نوع اختلاف، از رد و بدل کردن داده و ارزش به‌صورت مخلوط جلوگیری می‌کند.",
+    "conceptIds": ["logos.dialogue.empirical-normative-and-predictive-disagreement"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.openstax-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.context-sensitive-argument-evaluation-definition",
+    "kind": "definition",
+    "prompt": "ارزیابی وابسته به زمینه چه چیزی را در داوری یک حرکت گفت‌وگویی وارد می‌کند؟",
+    "answer": "مقصود گفت‌وگو، مرحلهٔ بحث، نقش‌ها و قاعدهٔ تصمیم، و معیار شاهد را وارد می‌کند. یک حرکت می‌تواند در زمینهٔ تصمیم رویهٔ درست و در زمینهٔ پژوهش جانشین نادرست شاهد باشد.",
+    "explanation": "زمینه معیار می‌دهد، نه مجوز «هر چیزی مجاز است».",
+    "conceptIds": ["logos.dialogue.context-sensitive-argument-evaluation"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.context-sensitive-argument-evaluation-discrimination",
+    "kind": "discrimination",
+    "prompt": "درخواست رأی در جلسهٔ تصمیم و در جلسهٔ بررسی علت حادثه چه تفاوتی دارد؟",
+    "answer": "در جلسهٔ تصمیم، رأی رویهٔ مشروع برای انتخاب است؛ در جلسهٔ بررسی علت، رأی شاهد علت نیست و فقط می‌تواند دربارهٔ ادامهٔ بررسی تصمیم بگیرد. حرکت یکی است، کارکرد و معیارش متفاوت است.",
+    "explanation": "خطا وقتی رخ می‌دهد که رویهٔ تصمیم به‌جای شاهد درستی یا علت گذاشته شود.",
+    "conceptIds": ["logos.dialogue.context-sensitive-argument-evaluation"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.context-sensitive-argument-evaluation-application",
+    "kind": "application",
+    "prompt": "کسی در یک جلسه می‌گوید «این حرکت به زمینه بستگی دارد» و از توضیح بیشتر فرار می‌کند. چه می‌پرسی؟",
+    "answer": "می‌پرسم مقصود اصلی جلسه چیست، در چه مرحله‌ای هستیم، قاعدهٔ تصمیم چیست و چه شاهدی در این زمینه کافی است. بدون نام‌بردن این‌ها، «زمینه» بهانه است.",
+    "explanation": "ارزیابی زمینه‌ای باید معیار را صریح کند، وگرنه به نسبی‌گرایی عملی تبدیل می‌شود.",
+    "conceptIds": ["logos.dialogue.context-sensitive-argument-evaluation"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-shifting-definition",
+    "kind": "definition",
+    "prompt": "جابه‌جایی موضع چه تفاوتی با محدودکردن صریح ادعا دارد؟",
+    "answer": "در جابه‌جایی، دامنه، قوت، معیار یا بار اثبات عوض می‌شود اما تغییر اعلام نمی‌شود و ادعا طوری ارائه می‌شود که گویی ثابت بوده است. در محدودکردن صریح، تغییر اعلام و توجیه می‌شود و نسخهٔ قبلی هم روی میز می‌ماند.",
+    "explanation": "مشکل، تغییر نظر نیست؛ پنهان‌کردن تغییر و منتقل‌کردن هزینهٔ آن به طرف مقابل است.",
+    "conceptIds": ["logos.dialogue.standpoint-shifting"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-shifting-discrimination",
+    "kind": "discrimination",
+    "prompt": "فروشنده‌ای پس از تأخیر می‌گوید «منظورم ماژول اصلی بود، نه سیستم کامل». برای تشخیص روشن‌سازی از جابه‌جایی چه چیزی را بررسی می‌کنی؟",
+    "answer": "می‌بینم در قرارداد یا پیام اولیه «ماژول اصلی» و «مرحلهٔ بعد» ذکر شده بود یا نه، آیا معیار آماده‌بودن از ابتدا تعریف شده بود، و آیا تغییر اعلام و توجیه شد. اگر دامنه بعد از مثال نقض و بدون اعلام باریک شده باشد، جابه‌جایی است.",
+    "explanation": "سند اولیه و اعلام تغییر، نه لحن گفت‌وگو، ملاک است.",
+    "conceptIds": ["logos.dialogue.standpoint-shifting"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-shifting-application",
+    "kind": "application",
+    "prompt": "در پایان یک مذاکره، چه دو کاری می‌کنی تا دو نسخهٔ یک وعده با هم مقایسه شوند؟",
+    "answer": "نسخهٔ اول و آخر را با تاریخ، دامنه، معیار و بار اثبات در یک دفتر تعهد کنار هم می‌گذارم و می‌پرسم کدام نسخه روی میز است و چه چیزی تغییر را توجیه می‌کند. اگر خودم تغییر کرده‌ام، صریح اعلام می‌کنم.",
+    "explanation": "ثبت نسخه‌ها، هم از فراموشی جلوگیری می‌کند و هم اتهام بی‌پایهٔ جابه‌جایی را کم می‌کند.",
+    "conceptIds": ["logos.dialogue.standpoint-shifting"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.audience-adaptation-in-argument-definition",
+    "kind": "definition",
+    "prompt": "سازگاری با مخاطب چه چیزهایی را عوض می‌کند و چه چیزهایی را باید ثابت نگه دارد؟",
+    "answer": "واژه‌ها، مثال‌ها، ترتیب، سطح جزئیات و رسانه را عوض می‌کند؛ ادعا، دلیل، پیوند استنتاجی و مفروضات کلیدی را ثابت نگه می‌دارد. اگر ادعا یا شاهد عوض شود، سازگاری نیست.",
+    "explanation": "آزمون ثبات، مرز سازگاری با دستکاری را نشان می‌دهد.",
+    "conceptIds": ["logos.dialogue.audience-adaptation-in-argument"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.audience-adaptation-in-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "به هیئت‌مدیره گفته می‌شود «آزمون‌ها مشکلی ندارند» و به کاربران «خطر جدی است». این سازگاری است یا دستکاری؟",
+    "answer": "دستکاری است، چون ادعا و شاهد برای دو مخاطب متناقض شده‌اند. سازگاری می‌توانست همان خطر را با جزئیات و مثال متفاوت بیان کند، بدون اینکه یکی از دو روایت نادرست باشد.",
+    "explanation": "تفاوت در سطح جزئیات مجاز است؛ تفاوت در واقعیت‌های بنیادی و جهت نتیجه، نه.",
+    "conceptIds": ["logos.dialogue.audience-adaptation-in-argument"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.audience-adaptation-in-argument-application",
+    "kind": "application",
+    "prompt": "می‌خواهی یک تصمیم فنی را برای گروه اجرایی توضیح بدهی. چهار گام بازنویسی منصفانه را بگو.",
+    "answer": "استدلال را در صورت استاندارد می‌نویسم؛ مخاطب و نیازش را توصیف می‌کنم؛ واژه و مثال را ترجمه می‌کنم بدون تغییر ادعا و پیوند؛ و آزمون ثبات را اجرا می‌کنم. اگر مقدمه‌ای پنهان شده یا ادعا عوض شده، آن را آشکار یا علنی اصلاح می‌کنم.",
+    "explanation": "سازگاری، دسترسی به دلیل را بیشتر می‌کند، نه اینکه به‌جای دلیل، احساس یا اقتدار بگذارد.",
+    "conceptIds": ["logos.dialogue.audience-adaptation-in-argument"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-eemeren-garssen-2023"],
+    "status": "draft"
+  }
+]

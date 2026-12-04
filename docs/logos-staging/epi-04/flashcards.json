@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.underdetermination-of-scientific-theory-definition",
+    "kind": "definition",
+    "prompt": "تعین‌ناپذیری نظریه با شواهد چه نسبتی میان شواهد و نظریه برقرار می‌کند، و چرا با «هر نظریه‌ای به یک اندازه خوب است» یکی نیست؟",
+    "answer": "می‌گوید شواهد در دسترس، به‌تنهایی تعیین نمی‌کند کدام نظریه را بپذیریم؛ ممکن است چند نظریه با همان داده سازگار باشند یا شکست یک پیش‌بینی فرض مسئول را مشخص نکند. اما شواهد هنوز بسیاری از گزینه‌ها را حذف می‌کند و برخی اختلاف‌ها با آزمون تازه قابل حل‌اند.",
+    "explanation": "تعین‌ناپذیری ادعایی محلی دربارهٔ رابطهٔ شواهد و نظریه است، نه مجوزی برای یکسان‌دانستن همهٔ نظریه‌ها.",
+    "conceptIds": ["logos.philosophy.underdetermination-of-scientific-theory"],
+    "sourceIds": ["logos.source.sep-scientific-underdetermination"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.underdetermination-of-scientific-theory-discrimination",
+    "kind": "discrimination",
+    "prompt": "تعین‌ناپذیری گذرا و پایدار را با یک نشانهٔ مشخص از هم جدا کن.",
+    "answer": "گذرا یعنی با شواهد کنونی نمی‌توان تصمیم گرفت، ولی آزمون آینده ممکن است فرق را نشان دهد. پایدار یعنی هیچ مشاهدهٔ ممکنی، حتی در اصل، میان دو نظریه فرق نمی‌گذارد. نشانهٔ عملی این است که بپرسی چه مشاهده‌ای می‌تواند نظرت را عوض کند.",
+    "explanation": "نبود آزمون کنونی با نبود امکان آزمون یکی نیست؛ این تفاوت پیامدهای عملی متفاوتی دارد.",
+    "conceptIds": ["logos.philosophy.underdetermination-of-scientific-theory"],
+    "sourceIds": ["logos.source.sep-scientific-underdetermination"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.underdetermination-of-scientific-theory-application",
+    "kind": "application",
+    "prompt": "دو مدل با دادهٔ یکسان دربارهٔ یک بلور فرضی سازگارند. چه آزمونی پیشنهاد می‌کنی و اگر آزمون هم فرقی نشان نداد، چه می‌گویی؟",
+    "answer": "آزمونی پیشنهاد می‌کنم که پیش‌بینی‌ها در آن جدا شوند: تغییر ناخالصی در بازه‌ای که یکی کاهش پیوسته و دیگری جهش پیش‌بینی می‌کند، یا بررسی مستقل ریزساختار. اگر آزمون فرقی نشان نداد، می‌گویم فعلاً تعین‌ناپذیری گذرا داریم؛ انتخاب را به شاهد بیشتر یا معیارهای غیرتجربی مثل سادگی موکول می‌کنم و آن‌ها را شاهد تجربی نمی‌نامم.",
+    "explanation": "پیشنهاد آزمون متمایزکننده، تعین‌ناپذیری را از بی‌تفاوتی تجربی جدا می‌کند.",
+    "conceptIds": ["logos.philosophy.underdetermination-of-scientific-theory"],
+    "sourceIds": [
+      "logos.source.sep-scientific-underdetermination",
+      "logos.source.duhem-theory-experiment"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scientific-realism-and-constructive-empiricism-definition",
+    "kind": "definition",
+    "prompt": "واقع‌گرایی علمی چه نگرشی است و سه بُعد آن کدام‌اند؟",
+    "answer": "نگرشی معرفتی مثبت به محتوای بهترین نظریه‌های علمی، شامل مشاهده‌پذیر و مشاهده‌ناپذیر. سه بُعد: متافیزیکی (جهان مستقل از ذهن)، معنایی (خواندن تحت‌اللفظی گزاره‌ها) و معرفتی (نظریه‌های موفق دربارهٔ مشاهده‌ناپذیرها دانش می‌دهند).",
+    "explanation": "این سه بُعد به هم پیوسته‌اند، اما یکی‌شدنشان با یک ادعای ساده دربارهٔ «وجود» اشتباه رایجی است.",
+    "conceptIds": ["logos.philosophy.scientific-realism-and-constructive-empiricism"],
+    "sourceIds": ["logos.source.sep-scientific-realism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scientific-realism-and-constructive-empiricism-discrimination",
+    "kind": "discrimination",
+    "prompt": "تجربه‌گرایی سازنده را از ابزارگرایی و از واقع‌گرایی جدا کن.",
+    "answer": "با واقع‌گرایی: هر دو نظریه را تحت‌اللفظی می‌خوانند، اما تجربه‌گرای سازنده فقط به کفایت تجربی باور دارد و دربارهٔ مشاهده‌ناپذیرها تعلیق می‌کند. با ابزارگرایی: ابزارگرایی معنای گزاره‌های مشاهده‌ناپذیر را کنار می‌گذارد؛ تجربه‌گرای سازنده آن‌ها را صادق یا کاذب می‌داند.",
+    "explanation": "تفاوت اصلی در دامنهٔ باور است، نه در انکار معناداری یا انکار وجود.",
+    "conceptIds": ["logos.philosophy.scientific-realism-and-constructive-empiricism"],
+    "sourceIds": [
+      "logos.source.sep-scientific-realism",
+      "logos.source.sep-constructive-empiricism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.scientific-realism-and-constructive-empiricism-application",
+    "kind": "application",
+    "prompt": "یک مدل علمی پیش‌بینی‌های مشاهده‌پذیر دقیق می‌دهد و موجودیتی مشاهده‌ناپذیر فرض می‌کند. برای تصمیم دربارهٔ استفاده از مدل، چه چیزی را جدا می‌کنی؟",
+    "answer": "پیش‌بینی‌های مشاهده‌پذیر و کاربرد عملی را از فرض وجود موجودیت مشاهده‌ناپذیر جدا می‌کنم. اگر تصمیم فقط به پیش‌بینی‌ها وابسته است، می‌توانم مدل را بپذیرم و دربارهٔ وجود آن موجودیت تعلیق کنم. اگر ادعای وجود مطرح است، می‌پرسم چه شاهد مستقلی آن را پشتیبانی می‌کند.",
+    "explanation": "پذیرش کفایت تجربی و باور به هستی‌شناسی مشاهده‌ناپذیر دو تعهد جدا هستند.",
+    "conceptIds": ["logos.philosophy.scientific-realism-and-constructive-empiricism"],
+    "sourceIds": [
+      "logos.source.sep-scientific-realism",
+      "logos.source.sep-constructive-empiricism"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pragmatic-encroachment-definition",
+    "kind": "definition",
+    "prompt": "اهمیت عملی در آستانهٔ معرفتی چه ادعایی است و چه چیزی را ادعا نمی‌کند؟",
+    "answer": "ادعا می‌کند شرایط عملی، از جمله میزان خطر، می‌تواند در اینکه شخص دانش دارد اثر بگذارد، نه فقط در جست‌وجوی شاهد یا تصمیم. ادعا نمی‌کند اهمیت، صدق گزاره را عوض می‌کند یا هر شرایط پرخطری دانش را از بین می‌برد؛ طبق این دیدگاه، آستانهٔ کفایت شاهد جابه‌جا می‌شود.",
+    "explanation": "این دیدگاه دربارهٔ استاندارد دانش است، نه دربارهٔ واقعیت یا صدق.",
+    "conceptIds": ["logos.philosophy.pragmatic-encroachment"],
+    "sourceIds": ["logos.source.sep-knowledge-analysis"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pragmatic-encroachment-discrimination",
+    "kind": "discrimination",
+    "prompt": "«اهمیت بیشتر باعث می‌شود شاهد بیشتری جمع کنم» را از ادعای اهمیت عملی جدا کن.",
+    "answer": "جملهٔ اول یک اثر علّی و پیش‌پاافتاده است: اهمیت، رفتار جست‌وجوی شاهد را عوض می‌کند. ادعای اهمیت عملی می‌گوید حتی با شواهد یکسان و بدون تغییر رفتار، تفاوت در شرایط عملی می‌تواند وضعیت دانش را عوض کند. ادعای اصلی «تکوینی» است، نه علّی.",
+    "explanation": "اگر فقط اثر اهمیت بر رفتار را ببینی، ادعای فلسفی اصلی را از دست داده‌ای.",
+    "conceptIds": ["logos.philosophy.pragmatic-encroachment"],
+    "sourceIds": ["logos.source.sep-knowledge-analysis"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pragmatic-encroachment-application",
+    "kind": "application",
+    "prompt": "دو کوهنورد با شواهد یکسان دربارهٔ امنیت یک پل، یکی کم‌خطر و دیگری پرخطر است. چگونه تحلیل می‌کنی که آیا دومی می‌داند؟",
+    "answer": "اول شواهد را جدا می‌سنجم: آیا برای دانش کافی است؟ بعد می‌پرسم آیا تفاوت فقط در احتیاط و تصمیم است یا در آستانهٔ دانش. اگر دومی با همان شواهد هنوز می‌داند ولی عاقلانه از اقدام صرف‌نظر می‌کند، این اهمیت عملی نیست. اگر می‌گویم با همان شواهد دانش ندارد، به ادعای اهمیت عملی نزدیک شده‌ام. نتیجه را مشروط می‌گویم، چون شهود مثال قطعی نیست.",
+    "explanation": "دانستن و مجاز بودن به اقدام دو پرسش جدا هستند؛ اهمیت عملی اگر درست باشد، اولی را جابه‌جا می‌کند.",
+    "conceptIds": ["logos.philosophy.pragmatic-encroachment"],
+    "sourceIds": ["logos.source.sep-knowledge-analysis"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-knowledge-definition",
+    "kind": "definition",
+    "prompt": "خودشناسی چیست و چرا با وجود دسترسی اول‌شخص، خطاپذیر است؟",
+    "answer": "دانش دربارهٔ حالات ذهنی خودت: احساس، فکر، باور و خواسته. دسترسی اول‌شخص امتیاز است، اما خطاناپذیر نیست: می‌توان در تشخیص احساس، انگیزه یا تفسیر علت آن اشتباه کرد. دسترسی داشتن با تفسیر درست داشتن یکی نیست.",
+    "explanation": "خودشناسی امتیاز معرفتی دارد، اما این امتیاز به معنای مصونیت از خطا نیست.",
+    "conceptIds": ["logos.philosophy.self-knowledge"],
+    "sourceIds": ["logos.source.sep-self-knowledge"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-knowledge-discrimination",
+    "kind": "discrimination",
+    "prompt": "گزارش «دلشوره دارم» را از تفسیر «چون آماده نیستم» جدا کن.",
+    "answer": "اولی گزارش دسترسی اول‌شخص به احساس است؛ دومی تبیین علت و استنتاجی‌تر است. می‌توانی از احساس آگاه باشی و در علت آن اشتباه کنی. برای دومی به شاهد نیاز داری: الگوهای تکرارشونده، موقعیت‌های مشابه، رفتار و تبیین‌های رقیب.",
+    "explanation": "احساس و تبیین آن دو موضوع دانش جدا هستند و شاهد یکسانی نمی‌خواهند.",
+    "conceptIds": ["logos.philosophy.self-knowledge"],
+    "sourceIds": ["logos.source.sep-self-knowledge"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-knowledge-application",
+    "kind": "application",
+    "prompt": "پیش از یک ارائه دلشوره داری و فکر می‌کنی علتش آماده‌نبودن است. چه کاری می‌کنی تا تفسیرت را نسنجیده نپذیری؟",
+    "answer": "سه لایه را جدا می‌نویسم: احساس، نگرش و تبیین. چند تبیین رقیب می‌سازم، مثل کم‌خوابی، کافئین، هیجان یا اضطراب عمومی، و شاهد ناقض می‌جوم: آیا با مرور اسلایدها کم می‌شود؟ آیا در موقعیت‌های بدون ارزیابی هم رخ می‌دهد؟ سپس تصمیمی می‌گیرم که با چند تبیین سازگار باشد.",
+    "explanation": "جداکردن لایه‌ها و جست‌وجوی شاهد ناقض، تفسیر را از گزارش احساس متمایز می‌کند.",
+    "conceptIds": ["logos.philosophy.self-knowledge"],
+    "sourceIds": ["logos.source.sep-self-knowledge"],
+    "status": "draft"
+  }
+]

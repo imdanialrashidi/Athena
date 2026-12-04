@@ -1,0 +1,182 @@
+[
+  {
+    "id": "logos.card.gross-domestic-product-definition",
+    "kind": "definition",
+    "prompt": "چرا در محاسبهٔ تولید نهایی، فروش آرد به نانوایی را دوباره به بهای نان اضافه نمی‌کنیم؟",
+    "answer": "چون ارزش آرد در قیمت نان نهایی منعکس است و جمع‌زدن هر دو به شمارش مضاعف می‌انجامد.",
+    "explanation": "راه دیگر جمع ارزش افزودهٔ هر مرحله است.",
+    "conceptIds": ["logos.economics.gross-domestic-product"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.gross-domestic-product-application",
+    "kind": "application",
+    "prompt": "آسیاب بدون ورودی واسطه‌ای آرد را ۴۰ و نانوایی نان نهایی را ۱۰۰ می‌فروشد. ارزش افزودهٔ نانوایی چقدر است؟",
+    "answer": "۶۰ واحد؛ جمع ارزش افزودهٔ دو مرحله ۱۰۰ است.",
+    "explanation": "فروش نانوایی منهای هزینهٔ آرد را حساب کن.",
+    "conceptIds": ["logos.economics.gross-domestic-product"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.gross-domestic-product-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا افزایش GDP اثبات می‌کند رفاه همهٔ افراد بالا رفته است؟",
+    "answer": "خیر؛ توزیع، محیط زیست و کار بدون دستمزد به‌طور کامل در GDP خلاصه نمی‌شوند.",
+    "explanation": "برای بررسی تجربهٔ افراد به سنجه‌های مکمل نیاز است.",
+    "conceptIds": ["logos.economics.gross-domestic-product"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.growth-per-capita-definition",
+    "kind": "definition",
+    "prompt": "رشد تولید سرانه چه تفاوتی با رشد تولید کل دارد؟",
+    "answer": "تولید سرانه تولید واقعی تقسیم بر جمعیت است؛ رشد آن تغییر هر دو را در نظر می‌گیرد.",
+    "explanation": "رشد جمعیت ممکن است بخشی از رشد کل را خنثی کند.",
+    "conceptIds": ["logos.economics.growth-per-capita"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.growth-per-capita-application",
+    "kind": "application",
+    "prompt": "تولید واقعی از ۱۰۰۰ به ۱۰۸۰ و جمعیت از ۱۰۰ به ۱۰۵ می‌رسد. تولید سرانه تقریباً چند درصد رشد دارد؟",
+    "answer": "از ۱۰ به حدود ۱۰٫۲۹ می‌رسد، یعنی حدود ۲٫۹ درصد رشد.",
+    "explanation": "نسبت دو مقدار سرانه را محاسبه کن.",
+    "conceptIds": ["logos.economics.growth-per-capita"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.growth-per-capita-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا رشد تولید واقعی سرانه نشان می‌دهد درآمد هر خانوار رشد کرده است؟",
+    "answer": "خیر؛ میانگین توزیع را پنهان می‌کند و تولید با درآمد هر خانوار یکسان نیست.",
+    "explanation": "برای بررسی گروه‌ها از دادهٔ توزیعی استفاده کن.",
+    "conceptIds": ["logos.economics.growth-per-capita"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.business-cycle-recession-definition",
+    "kind": "definition",
+    "prompt": "سه بُعد مورد توجه NBER در تشخیص رکود آمریکا کدام‌اند؟",
+    "answer": "عمق، گستردگی و مدت افت فعالیت اقتصادی.",
+    "explanation": "کمیته چندین شاخص را بررسی می‌کند.",
+    "conceptIds": ["logos.economics.business-cycle-recession"],
+    "sourceIds": ["logos.source.nber-business-cycle"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.business-cycle-recession-application",
+    "kind": "application",
+    "prompt": "اگر افت کوتاه اما بسیار شدید و فراگیر باشد، آیا می‌توان فقط با قاعدهٔ دو فصل حکم قطعی داد؟",
+    "answer": "خیر؛ کمیته شدت، فراگیری، مدت و مجموعه‌ای از شاخص‌ها را در نظر می‌گیرد.",
+    "explanation": "هیچ قاعدهٔ واحد ساده‌ای جای بررسی رسمی را نمی‌گیرد.",
+    "conceptIds": ["logos.economics.business-cycle-recession"],
+    "sourceIds": ["logos.source.nber-business-cycle"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.business-cycle-recession-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا روش NBER به خودی خود تعریف رسمی رکود در همهٔ کشورهاست؟",
+    "answer": "خیر؛ این روش برای تاریخ‌گذاری چرخهٔ آمریکا است.",
+    "explanation": "مرجع و روش هر کشور را جداگانه بررسی کن.",
+    "conceptIds": ["logos.economics.business-cycle-recession"],
+    "sourceIds": ["logos.source.nber-business-cycle"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.unemployment-participation-definition",
+    "kind": "definition",
+    "prompt": "مخرج نرخ بیکاری چه کسانی‌اند؟",
+    "answer": "نیروی کار، یعنی مجموع شاغلان و بیکاران واجد تعریف آماری.",
+    "explanation": "افراد خارج از نیروی کار در این مخرج نیستند.",
+    "conceptIds": ["logos.economics.unemployment-participation"],
+    "sourceIds": ["logos.source.bls-cps-definitions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.unemployment-participation-application",
+    "kind": "application",
+    "prompt": "در جمعیت ۱۰۰۰ نفری، ۵۴۰ نفر شاغل و ۶۰ نفر بیکارند. نرخ بیکاری و مشارکت چقدر است؟",
+    "answer": "نرخ بیکاری ۱۰ درصد و نرخ مشارکت ۶۰ درصد است.",
+    "explanation": "مخرج اول ۶۰۰ و مخرج دوم ۱۰۰۰ است.",
+    "conceptIds": ["logos.economics.unemployment-participation"],
+    "sourceIds": ["logos.source.bls-cps-definitions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.unemployment-participation-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا کاهش نرخ بیکاری همیشه نشانهٔ افزایش اشتغال نیست؟",
+    "answer": "چون خروج افراد از جست‌وجوی کار می‌تواند صورت و مخرج نرخ را تغییر دهد.",
+    "explanation": "تعداد شاغلان و نرخ مشارکت را هم بررسی کن.",
+    "conceptIds": ["logos.economics.unemployment-participation"],
+    "sourceIds": ["logos.source.bls-cps-definitions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.types-unemployment-definition",
+    "kind": "definition",
+    "prompt": "تفاوت بیکاری اصطکاکی و ساختاری چیست؟",
+    "answer": "اصطکاکی با زمان یافتن و تطبیق شغل مرتبط است؛ ساختاری به ناسازگاری پایدارتر مهارت یا محل با فرصت‌ها مربوط می‌شود.",
+    "explanation": "یک وضعیت واقعی می‌تواند چند علت داشته باشد.",
+    "conceptIds": ["logos.economics.types-unemployment"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.types-unemployment-application",
+    "kind": "application",
+    "prompt": "کارگری پس از ترک شغل، دنبال کاری مشابه در شهر جدید است. کدام نوع توضیح اولیهٔ مناسبی است؟",
+    "answer": "اصطکاکی، تا جایی که مسئله زمان جست‌وجو و تطبیق باشد.",
+    "explanation": "پیش از حکم قطعی باید شرایط بازار و مهارت را بررسی کرد.",
+    "conceptIds": ["logos.economics.types-unemployment"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.types-unemployment-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا هر بیکاری طولانی الزاماً ساختاری است؟",
+    "answer": "خیر؛ طول مدت به‌تنهایی علت را روشن نمی‌کند و افت تقاضا نیز می‌تواند جست‌وجو را طولانی کند.",
+    "explanation": "برای تشخیص به اطلاعات شغل‌های موجود و شرایط اقتصاد نیاز است.",
+    "conceptIds": ["logos.economics.types-unemployment"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.human-capital-education-definition",
+    "kind": "definition",
+    "prompt": "سرمایهٔ انسانی در بحث آموزش به چه اشاره می‌کند؟",
+    "answer": "به دانش و مهارت و توانایی‌هایی که می‌توانند بر بهره‌وری فرد اثر بگذارند.",
+    "explanation": "گواهی و مهارت یکسان فرض نمی‌شوند.",
+    "conceptIds": ["logos.economics.human-capital-education"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.human-capital-education-application",
+    "kind": "application",
+    "prompt": "دوره‌ای ۲۰ هزینه و ۴۰ درآمد ازدست‌رفته دارد؛ چهار سال افزایش درآمد سالانهٔ ۲۰ دارد. مازاد سادهٔ بدون تنزیل چقدر است؟",
+    "answer": "۸۰ منهای ۶۰، یعنی ۲۰ واحد.",
+    "explanation": "این محاسبه ریسک، مالیات و زمان‌بندی را ساده می‌کند.",
+    "conceptIds": ["logos.economics.human-capital-education"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.human-capital-education-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا درآمد بیشتر فارغ‌التحصیلان به‌تنهایی ثابت می‌کند مدرک علت تمام اختلاف است؟",
+    "answer": "خیر؛ تفاوت پیشین افراد و انتخاب آن‌ها نیز ممکن است دخیل باشد.",
+    "explanation": "برای ادعای علّی طراحی پژوهش و عوامل مخدوش‌کننده مهم‌اند.",
+    "conceptIds": ["logos.economics.human-capital-education"],
+    "sourceIds": ["logos.source.openstax-macro-fundamentals"],
+    "status": "draft"
+  }
+]

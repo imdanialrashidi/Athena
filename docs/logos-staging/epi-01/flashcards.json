@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.epistemic-coherentism-definition",
+    "kind": "definition",
+    "prompt": "انسجام‌گرایی معرفتی چه چیزی را توجیه‌کنندهٔ باور می‌داند و چه فرقی با انسجام‌گرایی در صدق دارد؟",
+    "answer": "توجیه باور را به هم‌خوانی و پشتیبانی متقابل آن با مجموعهٔ باورها برمی‌گرداند، نه به تکیه بر باور پایه. انسجام‌گرایی در توجیه فقط دربارهٔ دلیل‌آوری است؛ انسجام‌گرایی در صدق ادعای قوی‌تری دربارهٔ خود صدق دارد و بیشتر انسجام‌گرایان معاصر آن را نمی‌پذیرند.",
+    "explanation": "این تفکیک مهم است، چون نقدهای رایج به انسجام‌گرایی صدق لزوماً به نسخهٔ توجیهی آن نمی‌خورند.",
+    "conceptIds": ["logos.philosophy.epistemic-coherentism"],
+    "sourceIds": ["logos.source.sep-justep-coherence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-coherentism-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو روایت از یک حادثه هر دو با باورهای تو سازگارند. کدام پرسش نشان می‌دهد سازگاری به‌تنهایی کافی نیست؟",
+    "answer": "بپرس آیا شاهد مستقلی یکی را بر دیگری برتری می‌دهد و آیا هر دو روایت با تجربه و واقعیت بیرونی پیوند دارند. صرف سازگاری درونی نمی‌گوید کدام روایت با جهان جور است.",
+    "explanation": "اعتراض انزوا و نظام‌های جایگزین همین شکاف را نشان می‌دهند: چند نظام ناسازگار می‌توانند هر یک درونی منسجم باشند.",
+    "conceptIds": ["logos.philosophy.epistemic-coherentism"],
+    "sourceIds": ["logos.source.sep-justep-coherence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-coherentism-application",
+    "kind": "application",
+    "prompt": "در گفت‌وگو کسی می‌گوید «روایت من منسجم‌تر است، پس درست است». چه پاسخ کوتاهی می‌دهی و چه شاهدی می‌خواهی؟",
+    "answer": "می‌گویم انسجام، روایت را قابل بررسی می‌کند اما صدق را تضمین نمی‌کند. شاهدی می‌خواهم که میان روایت‌ها فرق بگذارد: سند، مشاهدهٔ مستقل، آزمون یا داده‌ای که یکی را برجسته کند. اگر چنین شاهدی نیست، ادعا باید به «منسجم‌تر است» محدود بماند.",
+    "explanation": "این پاسخ هم ارزش انسجام را حفظ می‌کند و هم از جهش ناموجه از سازگاری به صدق جلوگیری می‌کند.",
+    "conceptIds": ["logos.philosophy.epistemic-coherentism"],
+    "sourceIds": ["logos.source.sep-justep-coherence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.knowing-how-and-knowing-that-definition",
+    "kind": "definition",
+    "prompt": "دانستن چگونه و دانستن اینکه را با یک جمله از هم جدا کن و بگو چرا تفاوتشان محل اختلاف است.",
+    "answer": "دانستن اینکه، دانش یک گزاره است («می‌دانم ترمز لاستیکی پیچ دارد»)؛ دانستن چگونه، دانش انجام‌دادن یک کار است («می‌دانم چگونه ترمز را عوض کنم»). اختلاف بر سر این است که آیا دومی به اولی فروکاسته می‌شود یا نوعی توانش جداگانه است.",
+    "explanation": "پاسخ فقط تعریف نیست؛ نشان می‌دهد چرا عقل‌گرایی و ضدعقل‌گرایی دربارهٔ رابطهٔ این دو اختلاف دارند.",
+    "conceptIds": ["logos.philosophy.knowing-how-and-knowing-that"],
+    "sourceIds": ["logos.source.sep-knowledge-how"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.knowing-how-and-knowing-that-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی متن راهنما را حفظ کرده اما هرگز کاری را انجام نداده. کدام شاهد را داری و کدام شاهد را نداری؟",
+    "answer": "شاهد دانستن دستور و توانایی توضیح مراحل را داری؛ شاهد توانایی اجرا در وضعیت واقعی، سازگاری با ابزار متفاوت و اصلاح خطا را نداری. پس نمی‌توانی از این شواهد نتیجه بگیری که او در عمل می‌داند چگونه.",
+    "explanation": "این تفکیک، آزمون کتبی را بی‌ارزش نمی‌کند؛ فقط نشان می‌دهد آزمون کتبی چه چیزی را می‌سنجد و چه چیزی را نه.",
+    "conceptIds": ["logos.philosophy.knowing-how-and-knowing-that"],
+    "sourceIds": ["logos.source.sep-knowledge-how"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.knowing-how-and-knowing-that-application",
+    "kind": "application",
+    "prompt": "برای استخدام یک کارآموز در کاری که هم دانش فنی و هم مهارت دستی می‌خواهد، چه دو آزمون جدا طراحی می‌کنی؟",
+    "answer": "یک آزمون گزاره‌ای برای توضیح مراحل، خطرها و دلیل هر مرحله؛ و یک آزمون عملی با ابزار واقعی که در آن شرایط کمی تغییر کند و از او بخواهی خطایش را پیدا کند. سپس نتیجهٔ دو آزمون را جدا گزارش کن.",
+    "explanation": "دو آزمون به دو پرسش متفاوت پاسخ می‌دهند و از یک نتیجهٔ واحد، دو ادعای متفاوت نمی‌سازند.",
+    "conceptIds": ["logos.philosophy.knowing-how-and-knowing-that"],
+    "sourceIds": ["logos.source.sep-knowledge-how"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.perception-and-perceptual-justification-definition",
+    "kind": "definition",
+    "prompt": "تجربهٔ ادراکی چه وقت توجیه اولی برای یک ادعا می‌دهد و چرا این توجیه قطعی نیست؟",
+    "answer": "وقتی تجربه محتوایی مرتبط با ادعا دارد و شاهد مخالفی که آن را تضعیف کند نداری، توجیه اولی می‌دهد. قطعی نیست چون تجربه می‌تواند خطا کند، شرایط مشاهده نامناسب باشد یا بعداً شاهدی علیه آن پیدا شود.",
+    "explanation": "توجیه اولی یعنی تا زمانی که دلیل مخالفی نیامده قابل دفاع است، نه اینکه خطاناپذیر است.",
+    "conceptIds": ["logos.philosophy.perception-and-perceptual-justification"],
+    "sourceIds": ["logos.source.sep-perception-episprob"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.perception-and-perceptual-justification-discrimination",
+    "kind": "discrimination",
+    "prompt": "در راهرویی کم‌نور شکلی شبیه آدم می‌بینی. کدام بخش تجربه است و کدام بخش تفسیر؟",
+    "answer": "تجربه این است که شکلی تیره با اندازه و جای معین می‌بینی؛ «آدم است» تفسیری است که ممکن است از انتظار و زمینه بیاید. برای بررسی، تجربه را با جزئیات توصیف کن و تفسیر را جدا بگذار.",
+    "explanation": "جداکردن محتوای تجربه از تفسیر، از جهش زودهنگام به ادعای قوی‌تر جلوگیری می‌کند.",
+    "conceptIds": ["logos.philosophy.perception-and-perceptual-justification"],
+    "sourceIds": ["logos.source.sep-perception-episprob"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.perception-and-perceptual-justification-application",
+    "kind": "application",
+    "prompt": "برای اینکه بگویی «آنجا یک آدم است» دلیل داری، چه سه چیز را بررسی می‌کنی؟",
+    "answer": "شرایط مشاهده (نور، فاصله، زاویه)، شاهدهای مخالف یا تأییدکننده، و آزمون مستقلی که اگر ادعا درست باشد نتیجهٔ متفاوتی بدهد. اگر آزمون ممکن نیست، ادعا را ضعیف‌تر و متناسب با شاهد بیان کن.",
+    "explanation": "این سه بررسی، توجیه ادراکی را از حدس و از اطمینان بی‌پشتوانه جدا می‌کند.",
+    "conceptIds": ["logos.philosophy.perception-and-perceptual-justification"],
+    "sourceIds": ["logos.source.sep-perception-episprob"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.memory-and-epistemic-justification-definition",
+    "kind": "definition",
+    "prompt": "حفظ‌گرایی و تولیدگرایی در توجیه حافظه چه تفاوتی دارند؟",
+    "answer": "حفظ‌گرایی می‌گوید حافظه در بهترین حالت توجیهی را که از منبع دیگری آمده نگه می‌دارد و خودش توجیه نمی‌سازد. تولیدگرایی می‌گوید حافظه می‌تواند توجیه تازه هم بسازد، مثلاً از راه یادآوری یا بازسازی.",
+    "explanation": "این تفاوت به این پرسش پاسخ می‌دهد که آیا بازگویی خاطره، دلیل گذشته را منتقل می‌کند یا دلیل تازه می‌سازد.",
+    "conceptIds": ["logos.philosophy.memory-and-epistemic-justification"],
+    "sourceIds": ["logos.source.sep-memory-episprob"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.memory-and-epistemic-justification-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو نفر یک خاطره را بازگو می‌کنند؛ یکی دلیل اصلی را به یاد دارد، دیگری فقط تصویر مبهمی دارد. توجیه کدام یک از گذشته آمده و کدام از اکنون؟",
+    "answer": "اولی می‌تواند توجیهش را از ادراک گذشته گرفته و حافظه آن را حفظ کرده باشد. دومی نمی‌تواند به همان توجیه تکیه کند؛ اگر تصویر مبهم یا بازسازی کنونی او را توجیه کند، این توجیه تازه است و باید جداگانه سنجیده شود.",
+    "explanation": "پاسخ با فرض‌ها کار می‌کند، چون نظریه‌ها دربارهٔ اینکه حافظه توجیه می‌سازد یا فقط حفظ می‌کند اختلاف دارند.",
+    "conceptIds": ["logos.philosophy.memory-and-epistemic-justification"],
+    "sourceIds": ["logos.source.sep-memory-episprob"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.memory-and-epistemic-justification-application",
+    "kind": "application",
+    "prompt": "در یک دعوای دوستانه دربارهٔ قولی قدیمی، چه سه پرسشی می‌پرسی تا حفظ دلیل گذشته را از توجیه تازه جدا کنی؟",
+    "answer": "می‌پرسم در زمان رویداد چه دیدی یا شنیدی؛ اکنون چه چیزی به یاد می‌آوری و منبع آن یادآوری چیست؛ و کدام بخش از روایت از شواهد یا حرف‌های بعدی می‌آید. بعد می‌پرسم آیا سند یا شاهد مستقلی هست.",
+    "explanation": "این پرسش‌ها منبع اصلی، بازسازی کنونی و شاهد مستقل را از هم جدا می‌کنند.",
+    "conceptIds": ["logos.philosophy.memory-and-epistemic-justification"],
+    "sourceIds": ["logos.source.sep-memory-episprob"],
+    "status": "draft"
+  }
+]

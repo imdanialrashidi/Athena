@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.inflation-expectations-case",
+    "title": "قرارداد یک‌ساله",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.inflation-expectations"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "advanced",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.fed-inflation-expectations"],
+    "prompt": "خدمتی با قیمت اولیهٔ ۱۰۰ واحد در قرارداد الف برای یک سال ثابت و در قرارداد ب پس از شش ماه با شاخص معین بازبینی می‌شود. یک مزیت و یک عدم قطعیت برای هر طرف بیان کن.",
+    "sampleAnswer": "الف پیش‌بینی هزینهٔ خریدار را آسان‌تر می‌کند اما ممکن است قدرت خرید دریافتی فروشنده را کاهش دهد. ب می‌تواند درآمد فروشنده را با شاخص تغییر دهد اما هزینهٔ خریدار نامطمئن‌تر است؛ شاخص و تورم آینده اهمیت دارند.",
+    "rubric": [
+      "دو بند را از نظر توزیع عدم قطعیت مقایسه کن.",
+      "انتظار را تحقق قطعی فرض نکن.",
+      "شاخص و دورهٔ بازبینی را مشخص کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.current-account-balance-case",
+    "title": "محاسبهٔ تراز خارجی",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.current-account-balance"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "advanced",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.imf-current-account"],
+    "prompt": "صادرات کالا و خدمات ۱۰۰، واردات ۱۲۰، درآمد اولیهٔ خالص ۵ و انتقالات جاری خالص ۷ است. تراز تجاری و حساب جاری را حساب کن و بگو آیا بدهی خارجی معلوم است.",
+    "sampleAnswer": "تراز تجاری منفی ۲۰ و حساب جاری منفی ۸ است. بدهی خارجی از این جریان‌ها به‌تنهایی معلوم نیست و نیاز به دادهٔ موجودی دارد.",
+    "rubric": [
+      "دو تراز را جدا حساب کن.",
+      "جریان و موجودی را جدا کن.",
+      "دربارهٔ بدهی فراتر از داده نتیجه نگیر."
+    ]
+  },
+  {
+    "id": "logos.exercise.tariff-distribution-case",
+    "title": "تعرفهٔ قطعات تعمیر",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.tariff-distribution"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-tariffs"],
+    "prompt": "قیمت قطعهٔ وارداتی ۱۰۰ و تعرفهٔ ثابت ۱۰ است. با فرض انتقال کامل و واردات ۵ قطعه پس از تعرفه، قیمت و درآمد دولت را حساب کن و اثر محتمل بر تعمیرکار و تولیدکنندهٔ داخلی را بگو.",
+    "sampleAnswer": "قیمت ۱۱۰ و درآمد تعرفه‌ای ۵۰ است. تعمیرکار خریدار قطعه ممکن است هزینهٔ بیشتری بپردازد و تولیدکنندهٔ داخلیِ رقیب ممکن است سود ببرد. انتقال کامل یک فرض است.",
+    "rubric": [
+      "قیمت و درآمد دولت را با مقدار پس از تعرفه محاسبه کن.",
+      "دو گروه را جدا بررسی کن.",
+      "فرض انتقال کامل را آشکار کن."
+    ]
+  }
+]

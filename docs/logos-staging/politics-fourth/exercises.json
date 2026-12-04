@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.totalitarianism-transfer",
+    "title": "دو حکومت و نهادهای اجتماعی",
+    "type": "free-response",
+    "conceptIds": ["logos.politics.totalitarianism"],
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.ushmm-nazi-rule", "logos.source.loc-soviet-study"],
+    "prompt": "با استفاده از دو منبع درس، نقش اتحادیه‌ها و کنترل فرهنگ را در آلمان نازی و شوروی دههٔ ۱۹۳۰ مقایسه کن. یک شباهت مستند، یک محدودیت مقایسه و یک پرسش برای پژوهش بیشتر بنویس.",
+    "sampleAnswer": "در آلمان نازی اتحادیه‌های مستقل حذف و سازمان‌ها با هدف رژیم هماهنگ شدند؛ مطالعهٔ شوروی نیز اتحادیه‌ها را وابسته به ساختار صنعتی و فرهنگ را زیر کنترل حزب توصیف می‌کند. این شباهت ایدئولوژی و تجربهٔ تاریخی دو جامعه را یکسان نمی‌کند. می‌پرسم افراد در مناطق مختلف چه راه‌هایی برای فعالیت مستقل داشتند.",
+    "rubric": [
+      "به هر دو مورد و دست‌کم یک نهاد اشاره کن.",
+      "محدودیت تعمیم و تفاوت زمینه را بیان کن.",
+      "یک پرسش قابل پژوهش مطرح کن."
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.multidimensional-ideology-01",
+    "conceptIds": ["logos.politics.multidimensional-ideology"],
+    "kind": "definition",
+    "prompt": "آرایش چندمحوری یک ایدئولوژی به چه معناست؟",
+    "answer": "خواندن موضع آن به‌صورت ترکیبی از پاسخ‌ها به چند پرسش جدا، مانند توزیع اقتصادی، آزادی مدنی و تمرکز قدرت، به جای جای‌دادن آن روی یک خط واحد.",
+    "explanation": "هر محور پرسش خود را دارد و یک برچسب نمی‌تواند همهٔ پاسخ‌ها را پیش‌بینی کند.",
+    "sourceIds": ["logos.source.sep-ideology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multidimensional-ideology-02",
+    "conceptIds": ["logos.politics.multidimensional-ideology"],
+    "kind": "discrimination",
+    "prompt": "دو نفر هر دو «لیبرال» نامیده می‌شوند. آیا از این برچسب می‌توان نتیجه گرفت که در هر سه محور موضع یکسانی دارند؟",
+    "answer": "نه؛ برچسب فقط محدودهٔ تقریبی است و مواضع می‌توانند در محورها واگرا باشند. باید هر محور را جدا خواند.",
+    "explanation": "نام‌های سیاسی در کشورها و دوره‌ها معناهای متفاوت دارند و درون یک خانواده نیز اختلاف هست.",
+    "sourceIds": ["logos.source.sep-ideology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multidimensional-ideology-03",
+    "conceptIds": ["logos.politics.multidimensional-ideology"],
+    "kind": "application",
+    "prompt": "برای مقایسهٔ دو برنامهٔ سیاسی، چه کاری بهتر از پرسیدن «کدام چپ‌تر است؟» است؟",
+    "answer": "جدا کردن ادعاها در سه ستون اقتصادی، آزادی مدنی و تمرکز قدرت، سپس بررسی هزینه‌ها و اولویت‌های هر برنامه.",
+    "explanation": "این کار مواضع ناسازگار را آشکار می‌کند و از رتبه‌بندی یک‌خطی جلوگیری می‌کند.",
+    "sourceIds": ["logos.source.sep-ideology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.classical-liberalism-01",
+    "conceptIds": ["logos.politics.classical-liberalism"],
+    "kind": "definition",
+    "prompt": "سه ستون دفاع لیبرال کلاسیک چیست و چه نسبتی با هم دارند؟",
+    "answer": "آزادی فردی، حکومت محدود و مالکیت خصوصی. حکومت محدود و مالکیت برای حفظ آزادی توجیه می‌شوند، اما هرکدام می‌تواند آزادی را نیز محدود کند.",
+    "explanation": "همین نسبت دوگانه منبع تنش درون این سنت است.",
+    "sourceIds": ["logos.source.sep-liberalism", "logos.source.berlin-two-concepts"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.classical-liberalism-02",
+    "conceptIds": ["logos.politics.classical-liberalism"],
+    "kind": "discrimination",
+    "prompt": "تفاوت اصلی لیبرالیسم کلاسیک و لیبرالیسم نو در پیوند آزادی و مالکیت چیست؟",
+    "answer": "کلاسیک‌ها آزادی را با مالکیت خصوصی و بازار پیوند می‌دهند؛ نوها این پیوند را به چالش می‌کشند و بر نابرابری قدرت و شرایط مؤثر آزادی تأکید می‌کنند.",
+    "explanation": "هر دو آزادی را اصل می‌گیرند، اما در اینکه آزادی چه نیازهایی دارد اختلاف دارند.",
+    "sourceIds": ["logos.source.sep-liberalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.classical-liberalism-03",
+    "conceptIds": ["logos.politics.classical-liberalism"],
+    "kind": "application",
+    "prompt": "صاحب کارگاهی می‌گوید سقف قیمت آزادی او را نقض می‌کند. چگونه این ادعا را به‌صورت لیبرال کلاسیک بازسازی و نقد می‌کنی؟",
+    "answer": "حق آزادی و مالکیت و توجیه اجبار را جدا کن؛ بپرس مالکیت چگونه به دست آمده، سقف چه گزینه‌هایی را از چه کسی می‌گیرد، و آیا قاعده‌ای عمومی و بازبینی‌پذیر است.",
+    "explanation": "بازسازی استدلال پیش از داوری، تنش میان آزادی و مالکیت را روشن می‌کند.",
+    "sourceIds": ["logos.source.sep-liberalism", "logos.source.berlin-two-concepts"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.libertarianism-01",
+    "conceptIds": ["logos.politics.libertarianism"],
+    "kind": "definition",
+    "prompt": "نظریهٔ استحقاق نوزیک چه چیزی را معیار عدالت توزیعی می‌داند؟",
+    "answer": "تاریخ کسب و انتقال دارایی: کسب اولیهٔ عادلانه، انتقال آزاد و جبران تخلف؛ نه الگوی نهایی توزیع.",
+    "explanation": "بر این پایه، توزیع نابرابر می‌تواند عادلانه باشد و توزیع برابر می‌تواند از تخلف گذشته ارث برده باشد.",
+    "sourceIds": ["logos.source.sep-libertarianism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.libertarianism-02",
+    "conceptIds": ["logos.politics.libertarianism"],
+    "kind": "discrimination",
+    "prompt": "چرا استحقاق تاریخی با معیار برابری نتیجه یکی نیست؟",
+    "answer": "چون استحقاق به مسیر کسب و انتقال می‌نگرد، نه به شکل نهایی؛ معیار نتیجه بدون توجه به تاریخ، توزیع را بر اساس الگو می‌سنجد.",
+    "explanation": "این تفاوت بر سر معیار عدالت است، نه بر سر اهمیت رفاه افراد.",
+    "sourceIds": ["logos.source.sep-libertarianism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.libertarianism-03",
+    "conceptIds": ["logos.politics.libertarianism"],
+    "kind": "application",
+    "prompt": "مالیات برای مدرسه را چگونه می‌توان از دید استحقاق ارزیابی کرد؟",
+    "answer": "اگر زنجیرهٔ کسب و انتقال عادلانه باشد، مالیات، دارایی مستحق را به‌طور اجباری منتقل می‌کند؛ اگر تخلف گذشته وجود داشته باشد، بخشی از آن ممکن است به‌عنوان جبران توجیه شود.",
+    "explanation": "پیش از داوری باید تاریخ مالکیت و امکان جبران بررسی شود.",
+    "sourceIds": ["logos.source.sep-libertarianism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conservatism-01",
+    "conceptIds": ["logos.politics.conservatism"],
+    "kind": "definition",
+    "prompt": "استدلال محافظه‌کارانه دربارهٔ دانش نهفته در سنت چه می‌گوید؟",
+    "answer": "نهادها و رویه‌های کهن ممکن است دانشی ضمنی از تجربهٔ نسل‌ها داشته باشند که به‌سادگی به زبان نمی‌آید؛ بنابراین تغییر بزرگ باید محتاطانه و آزمون‌پذیر باشد.",
+    "explanation": "این استدلال به احتیاط و بررسی پیامدها می‌انجامد، نه به منع مطلق تغییر.",
+    "sourceIds": ["logos.source.sep-conservatism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conservatism-02",
+    "conceptIds": ["logos.politics.conservatism"],
+    "kind": "discrimination",
+    "prompt": "چرا محافظه‌کاری با منع مطلق تغییر یکی نیست؟",
+    "answer": "چون خوانش بورکی اصلاح محدود و تدریجی را می‌پذیرد و تغییر را شرط حفظ می‌داند؛ واکنش جزمی در برابر تغییر چیزی دیگر است.",
+    "explanation": "محافظه‌کار می‌تواند تغییر را بپذیرد، اما آن را آزمون‌پذیر و تدریجی می‌خواهد.",
+    "sourceIds": ["logos.source.sep-conservatism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conservatism-03",
+    "conceptIds": ["logos.politics.conservatism"],
+    "kind": "application",
+    "prompt": "شهرداری می‌خواهد یک رویهٔ کهن را حذف کند. چه پرسش محافظه‌کارانه‌ای می‌پرسی؟",
+    "answer": "چه دانش مشخصی در رویه هست، چه کسی از آن سود می‌برد و هزینهٔ تغییر بر دوش کیست، و آیا می‌توان تغییر را آزمایشی و برگشت‌پذیر اجرا کرد؟",
+    "explanation": "این پرسش‌ها استدلال سنت را به یک رویهٔ تصمیم‌گیری تبدیل می‌کنند.",
+    "sourceIds": ["logos.source.sep-conservatism"],
+    "status": "draft"
+  }
+]

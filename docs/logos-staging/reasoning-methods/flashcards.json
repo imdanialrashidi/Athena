@@ -1,0 +1,152 @@
+[
+  {
+    "id": "logos.card.inductive-generalization-definition",
+    "kind": "definition",
+    "prompt": "در استقرای تعمیمی چه چیزی فراتر از گزارشِ نمونه ادعا می‌شود؟",
+    "answer": "نتیجه به جامعه، بازه یا مواردی گسترده‌تر از موارد مشاهده‌شده نسبت داده می‌شود.",
+    "explanation": "باید دامنهٔ اضافه را دقیق نام برد.",
+    "conceptIds": ["logos.logic.inductive-generalization"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inductive-generalization-application",
+    "kind": "application",
+    "prompt": "هزار فرم از مراجعه‌کنندگان زمستان جمع شده است. برای برآورد رضایت سالانه چه نقصی ممکن است باقی باشد؟",
+    "answer": "فصل‌های دیگر در نمونه نیستند و رضایت در آن‌ها ممکن است متفاوت باشد.",
+    "explanation": "افزایش حجم فرم‌های زمستان این نقص را برطرف نمی‌کند.",
+    "conceptIds": ["logos.logic.inductive-generalization"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inductive-generalization-discrimination",
+    "kind": "discrimination",
+    "prompt": "شمارش همهٔ سفارش‌های ثبت‌شدهٔ امروز با پیش‌بینی سفارش فردا چه تفاوتی دارد؟",
+    "answer": "اولی می‌تواند سرشماری رخدادهای همان روز باشد. دومی نتیجه را فراتر از داده‌های امروز می‌برد.",
+    "explanation": "تعریف سفارش و کامل بودن ثبت برای سرشماری هم بررسی می‌شود.",
+    "conceptIds": ["logos.logic.inductive-generalization"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.best-explanation-definition",
+    "kind": "definition",
+    "prompt": "در استنتاج به بهترین تبیین، بهترین بودنِ فرضیه به چه مقایسه‌ای وابسته است؟",
+    "answer": "مقایسهٔ پوشش داده‌ها و فرض‌های لازم با گزینه‌های رقیب.",
+    "explanation": "فهرست بررسی‌شده ممکن است بهترین گزینهٔ موجود در واقع را نداشته باشد.",
+    "conceptIds": ["logos.logic.best-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.best-explanation-application",
+    "kind": "application",
+    "prompt": "دو علت برای بسته‌شدن یک درِ خودکار داریم، یکی قطع تغذیه و دیگری فعال شدن حسگر. چه نوع شاهدی می‌خواهی؟",
+    "answer": "اندازه‌گیری‌ای که در زمان بسته‌شدن میان وضع تغذیه و فعال شدن حسگر فرق بگذارد.",
+    "explanation": "بازگوییِ اینکه در بسته شده، هر دو فرض را سازگار باقی می‌گذارد.",
+    "conceptIds": ["logos.logic.best-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.best-explanation-discrimination",
+    "kind": "discrimination",
+    "prompt": "وقتی توضیح کوتاه‌تر یکی از شواهد مهم را پوشش نمی‌دهد، چگونه آن را مقایسه می‌کنی؟",
+    "answer": "هزینهٔ فرض‌های اضافی را کنار پوشش ناقصِ داده‌ها می‌گذارم.",
+    "explanation": "سادگی جای پشتیبانی از دادهٔ مرتبط را نمی‌گیرد.",
+    "conceptIds": ["logos.logic.best-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.analogical-argument-definition",
+    "kind": "definition",
+    "prompt": "یک شباهت چه زمانی برای نتیجهٔ تمثیلی اهمیت دارد؟",
+    "answer": "وقتی به ویژگیِ مورد انتقال یا سازوکاری که آن را ایجاد می‌کند مربوط باشد.",
+    "explanation": "شمار زیادی شباهت بی‌ربط جانشین این پیوند نمی‌شود.",
+    "conceptIds": ["logos.logic.analogical-argument"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.analogical-argument-application",
+    "kind": "application",
+    "prompt": "دستور تهیهٔ یک خوراک در دو فرِ هم‌رنگ یکسان است. برای انتقال زمان پخت چه چیز را می‌سنجی؟",
+    "answer": "مثلاً رسیدن هر دو فر به دمای یکسان و شیوهٔ پخش گرما را می‌سنجم.",
+    "explanation": "رنگ مشابه برای همان مدت پخت شاهدی ضعیف است.",
+    "conceptIds": ["logos.logic.analogical-argument"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.analogical-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر علت موفقیت طرح نخست نامعلوم باشد، تمثیل هنوز چه استفاده‌ای دارد؟",
+    "answer": "می‌تواند شرط یا فرضیه‌ای برای آزمودن در مورد دوم پیشنهاد بدهد.",
+    "explanation": "این استفاده از تعمیم مطمئنِ نتیجه محدودتر است.",
+    "conceptIds": ["logos.logic.analogical-argument"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argument-vs-explanation-definition",
+    "kind": "definition",
+    "prompt": "چگونه می‌فهمی یک جمله به‌عنوان تبیین به کار رفته است؟",
+    "answer": "می‌پرسم کدام رخداد را مفروض گرفته‌ایم و جمله چگونه چرایی یا چگونگی آن را روشن می‌کند.",
+    "explanation": "همان جمله در گفت‌وگویی دیگر ممکن است دلیل وقوع باشد.",
+    "conceptIds": ["logos.logic.argument-vs-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argument-vs-explanation-application",
+    "kind": "application",
+    "prompt": "خیس بودن تابلوی بیرون از مغازه چه پرسشی را به‌تنهایی حل نمی‌کند؟",
+    "answer": "اینکه چرا خیس شده است، مثلاً بارندگی بوده یا کسی آن را شسته است.",
+    "explanation": "مشاهدهٔ اثر ممکن است به تشخیص علت نیازمند شاهد اضافی باشد.",
+    "conceptIds": ["logos.logic.argument-vs-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.argument-vs-explanation-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا کاربرد واژهٔ «چون» نقش جمله را به‌تنهایی تعیین می‌کند؟",
+    "answer": "خیر. باید دید گوینده می‌خواهد وقوع را ثابت کند یا علت را روشن کند.",
+    "explanation": "گاه زمینهٔ گفت‌وگو این ابهام را حل می‌کند.",
+    "conceptIds": ["logos.logic.argument-vs-explanation"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.linked-convergent-premises-definition",
+    "kind": "definition",
+    "prompt": "آزمون سادهٔ فرق مقدمات وابسته و مستقل چیست؟",
+    "answer": "یکی را کنار بگذار و ببین راه دیگر هنوز مقداری پشتیبانی مربوط به نتیجه می‌دهد یا نه.",
+    "explanation": "ضعیف بودن پشتیبانی باقی‌مانده با نبود پشتیبانی فرق دارد.",
+    "conceptIds": ["logos.logic.linked-convergent-premises"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.linked-convergent-premises-application",
+    "kind": "application",
+    "prompt": "مجوز فقط برای اعضاست و نوید عضو است. نامه‌ای مستقل هم به نوید اجازهٔ ورود داده. با کنار گذاشتن عضویت چه می‌ماند؟",
+    "answer": "دلیلِ مبتنی بر قاعده ناقص می‌شود و نامهٔ دارای اختیار همچنان دلیل جداست.",
+    "explanation": "اعتبار و دامنهٔ نامه باید مستقلاً سنجیده شود.",
+    "conceptIds": ["logos.logic.linked-convergent-premises"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.linked-convergent-premises-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو گزارش از یک تماس صوتی مشترک نقل شده‌اند. چرا جمع وزنشان مانند دو منبع مستقل نیست؟",
+    "answer": "اگر تماس اشتباه باشد، هر دو گزارش ممکن است همان اشتباه را منتقل کنند.",
+    "explanation": "ساختارِ ارائهٔ دلیل را از وابستگی منشأ شاهد جدا کن.",
+    "conceptIds": ["logos.logic.linked-convergent-premises"],
+    "sourceIds": ["logos.source.van-cleave-reasoning"],
+    "status": "draft"
+  }
+]

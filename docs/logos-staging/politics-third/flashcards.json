@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.electoral-authoritarianism-definition",
+    "kind": "definition",
+    "prompt": "در اقتدارگرایی انتخاباتی رقابتی چه تفاوتی با انتخابات منصفانه مطرح است؟",
+    "answer": "رقابت ممکن است واقعی باشد، اما استفادهٔ نامتقارن از قدرت عمومی فرصت مخالفان را به‌طور جدی محدود می‌کند.",
+    "explanation": "وجود نامزد مخالف به‌تنهایی برابری فرصت را نشان نمی‌دهد.",
+    "conceptIds": ["logos.politics.electoral-authoritarianism"],
+    "sourceIds": ["logos.source.authoritarian-elections-isiksel-pepinsky"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.electoral-authoritarianism-application",
+    "kind": "application",
+    "prompt": "برای بررسی ادعای محدودیت رقیبان پیش از رأی‌گیری چه اسنادی لازم است؟",
+    "answer": "ثبت‌نام و دلایل رد، امکان فعالیت و دسترسی مقایسه‌ای به رسانه‌ها.",
+    "explanation": "شمارش رأی فقط یکی از مراحل انتخابات است.",
+    "conceptIds": ["logos.politics.electoral-authoritarianism"],
+    "sourceIds": ["logos.source.authoritarian-elections-isiksel-pepinsky"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.electoral-authoritarianism-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا نبود تقلب اثبات‌شده در شمارش ثابت می‌کند رقابت منصفانه بوده است؟",
+    "answer": "خیر؛ باید فرصت نامزدی، تبلیغ و اعمال قواعد را نیز جدا بررسی کرد.",
+    "explanation": "محدودیت‌های پیش از رأی‌گیری ممکن است بدون دستکاری شمارش عمل کنند.",
+    "conceptIds": ["logos.politics.electoral-authoritarianism"],
+    "sourceIds": ["logos.source.authoritarian-elections-isiksel-pepinsky"],
+    "status": "draft"
+  }
+]

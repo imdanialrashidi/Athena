@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.emergency-powers-transfer",
+    "title": "تمدید اختیار خرید",
+    "type": "free-response",
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "advanced",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "prompt": "دو طرح فرضی برای خرید اضطراری پس از سیل را مقایسه کن: یکی پایان چهارده‌روزه و تمدید با تصویب شورا دارد، دیگری نامحدود است. یک مزیت، یک خطر و یک شرط برای نظارت عملی بنویس.",
+    "sampleAnswer": "طرح نخست می‌تواند با خرید فوری و تمدید مستند سرعت و نظارت را جمع کند، ولی بررسی شورا زمان می‌برد. طرح دوم انعطاف دارد اما اختیار ممکن است پس از پایان نیاز ادامه یابد. شورا باید به قراردادها دسترسی و برای بررسی مهلت داشته باشد.",
+    "rubric": [
+      "مزیت سرعت را توضیح بده.",
+      "خطر تداوم اختیار را شناسایی کن.",
+      "شرطی برای نظارت عملی مشخص کن."
+    ],
+    "conceptIds": ["logos.politics.emergency-powers"],
+    "sourceIds": ["logos.source.idea-emergency-powers"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.exercise.electoral-democracy-transfer",
+    "title": "گزارش یک انتخابات",
+    "type": "free-response",
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "beginner",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "prompt": "گزارش انتخاباتی فرضی فقط از مشارکت بالا و وجود سه نامزد می‌گوید. دو دسته سند برای بررسی رقابت و یک دسته داده برای بررسی فراگیری حق رأی پیشنهاد کن.",
+    "sampleAnswer": "فهرست متقاضیان نامزدی و دلایل رد و نیز شواهد دسترسی نامزدها به رسانه و فعالیت حزبی را می‌خواهم. برای فراگیری، قواعد و آمار واجدان حق رأی و موانع ثبت‌نام را بررسی می‌کنم.",
+    "rubric": [
+      "دو منبع مرتبط با امکان رقابت معرفی کن.",
+      "فراگیری حق رأی را جداگانه بررسی کن.",
+      "از نتیجه‌گیری بر اساس مشارکت تنها پرهیز کن."
+    ],
+    "conceptIds": ["logos.politics.electoral-democracy"],
+    "sourceIds": ["logos.source.vdem-electoral-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.exercise.liberal-democracy-transfer",
+    "title": "رأی اکثریت و سالن عمومی",
+    "type": "free-response",
+    "skillIds": ["logos.skill.political-analysis"],
+    "difficulty": "intermediate",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "prompt": "اکثریت شورایی فرضی اجارهٔ سالن به انجمن یک اقلیت را ممنوع می‌کند. استدلالی برای اختیار اکثریت و استدلالی برای حقوق انجمن بنویس و دو سند برای بررسی تصمیم درخواست کن.",
+    "sampleAnswer": "منتخبان باید دربارهٔ مصرف منابع عمومی پاسخ‌گو باشند. در مقابل، محروم‌کردن گروهی صرفاً به دلیل هویت می‌تواند مشارکت برابر آن را تضعیف کند. متن مصوبه و مدارک رفتار شورا با انجمن‌های مشابه را بررسی می‌کنم.",
+    "rubric": [
+      "هر دو استدلال را منصفانه بیان کن.",
+      "بعد انتخاباتی و حقوقی را تفکیک کن.",
+      "دو سند مرتبط برای ارزیابی بخواه."
+    ],
+    "conceptIds": ["logos.politics.liberal-democracy"],
+    "sourceIds": ["logos.source.sep-constitutionalism"],
+    "status": "draft"
+  }
+]

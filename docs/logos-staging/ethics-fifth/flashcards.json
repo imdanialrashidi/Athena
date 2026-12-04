@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.apology-reparation-01",
+    "conceptIds": ["logos.ethics.apology-reparation"],
+    "kind": "definition",
+    "prompt": "در یک تقریر از عذرخواهی درست‌ساخت، چه چیزهایی لازم است؟",
+    "answer": "تصدیق خطا و مسئولیت و بیان پشیمانی.",
+    "explanation": "جبران آسیب ممکن است اقدام جداگانهٔ لازم باشد.",
+    "sourceIds": ["logos.source.sep-reconciliation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.apology-reparation-02",
+    "conceptIds": ["logos.ethics.apology-reparation"],
+    "kind": "application",
+    "prompt": "دادهٔ اشتباهی دربارهٔ همکارت منتشر کرده‌ای؛ یک اقدام جبرانی چیست؟",
+    "answer": "پس از گفت‌وگو با او، اصلاحیه‌ای متناسب برای مخاطبان مربوط بفرستم.",
+    "explanation": "از انتشار جزئیات تازه بدون بررسی بپرهیز.",
+    "sourceIds": ["logos.source.sep-reconciliation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.apology-reparation-03",
+    "conceptIds": ["logos.ethics.apology-reparation"],
+    "kind": "discrimination",
+    "prompt": "آیا عذرخواهی دیگری را موظف به بخشیدن می‌کند؟",
+    "answer": "خیر؛ فرد آسیب‌دیده می‌تواند به زمان نیاز داشته باشد یا عذرخواهی را نپذیرد.",
+    "explanation": "جبران و پذیرش را جدا ببین.",
+    "sourceIds": ["logos.source.sep-reconciliation"],
+    "status": "draft"
+  }
+]

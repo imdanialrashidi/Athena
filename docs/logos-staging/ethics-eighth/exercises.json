@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.dignity-autonomy-work-transfer",
+    "title": "دو روش پایش",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.dignity-autonomy-work"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.ilo-workers-data"],
+    "prompt": "کارفرمایی برای برنامه‌ریزی شیفت میان ثبت ساعت کار و ثبت پیوستهٔ فعالیت شخصی کارکنان انتخاب می‌کند. هدف، ضرورت داده، حریم و یک راه برای مشارکت کارکنان را در دو گزینه بررسی کن.",
+    "sampleAnswer": "ثبت ساعت ممکن است برای برنامه‌ریزی کافی باشد؛ ثبت فعالیت شخصی نیاز به توجیه جداگانه دارد و حریم بیشتری را درگیر می‌کند. کارکنان باید پیشاپیش از هدف و روش آگاه شوند و امکان طرح اعتراض داشته باشند؛ اثربخشی واقعی روش‌ها را باید بررسی کرد.",
+    "rubric": [
+      "هدف و دادهٔ لازم را مرتبط کن.",
+      "میزان مداخله و بدیل را بسنج.",
+      "اطلاع و امکان اعتراض را لحاظ کن."
+    ]
+  }
+]

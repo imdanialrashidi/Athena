@@ -1,19 +1,21 @@
 # Content inventory and source audit
 
-Current workspace inventory as of **2026-12-03** (Asia/Tehran). The [Logos checkpoint](LOGOS-CONTENT-REPORT.md) records the release gaps and executed checks. The [claim-to-source ledger](LOGOS-RESEARCH-LEDGER.md) gives passage-level support for the authored slices.
+Final workspace inventory as of **2026-12-04** (Asia/Tehran). The [Logos final report](LOGOS-CONTENT-REPORT.md) records the release evidence, and the [claim-to-source ledger](LOGOS-RESEARCH-LEDGER.md) gives passage-level support for the authored slices.
 
-## Current Logos inventory
+## Final Logos inventory
 
-Measured with `node --import tsx scripts/validate-content.ts --academy logos --no-demo`.
+Measured with `pnpm content:inventory` and `node --import tsx scripts/validate-content.ts --academy logos --no-demo`.
 
-| Categories | Concepts | Cards | Ordinary practice | Holdouts | Scenarios | Paths | Evidence records | Comparisons | Playbook | Challenges |
-| ---------: | -------: | ----: | ----------------: | -------: | --------: | ----: | ---------------: | ----------: | -------: | ---------: |
-|          8 |       90 |   270 |                99 |       12 |         8 |     8 |               77 |           5 |        7 |          8 |
+| Categories | Concepts | Cards | Ordinary practice | Holdouts | Scenarios | Paths | Evidence records | Comparisons | Playbooks | Challenges | Dossiers |
+| ---------: | -------: | ----: | ----------------: | -------: | --------: | ----: | ---------------: | ----------: | --------: | ---------: | -------: |
+|         13 |      520 | 1,560 |               530 |       60 |        40 |    10 |              467 |          30 |        15 |         14 |       30 |
 
-- Card counts by renderer kind are 90 definition, 86 application, 87 discrimination, 4 production and 3 reverse.
-- Ordinary practice features 20 single-choice, 3 multiple-choice, 44 free-response, 7 comparison, 8 scenario, 1 multi-step scenario, 14 worked examples and 2 reflection records. Separate multi-stage scenarios use their own collection.
-- Evidence counts are record counts. Passage checks, reused works and publisher reachability are tracked separately.
-- The [curriculum mapping](LOGOS-CONTENT-MANIFEST.tsv) covers all 520 planned keys and maps all 90 published lessons to their stable runtime IDs.
+- All 520 planned curriculum keys are published and mapped one-to-one to stable runtime IDs; the 14 manifest domains cover the 13 learner-facing categories.
+- Debate dossiers: **30 published** in the JSON collection `dossiers.json`; the public validator enforces the 30-dossier curriculum minimum.
+- Card counts by renderer kind: {'definition': 520, 'discrimination': 517, 'application': 516, 'production': 4, 'reverse': 3}.
+- Ordinary practice counts by renderer type: {'single-choice': 21, 'multiple-choice': 3, 'free-response': 464, 'comparison': 9, 'worked-example': 18, 'scenario': 12, 'multi-step-scenario': 1, 'reflection': 2}. Separate multi-stage scenarios use their own collection; the 60 objective holdouts are 54 single-choice, 5 multiple-choice and 1 comparison item.
+- Evidence counts are record counts. Passage checks, reused works and publisher reachability are tracked separately; the 2026-12-04 reachability audit checked all 467 records with 0 blocking failures.
+- The [curriculum mapping](LOGOS-CONTENT-MANIFEST.tsv) covers all 520 planned keys and maps all 520 published lessons to their stable runtime IDs.
 
 ## Historical demo inventory and review
 
@@ -51,18 +53,22 @@ All eight exercise renderers appear in the academy. Card kinds: 12 definition, 9
 
 ### Uniqueness and references
 
-- 96 unique content IDs in Logos; 0 duplicate IDs, 0 duplicate slugs in a route group, 0 broken references. `pnpm content:validate` checks every cross-reference on each build.
+- At the 2026-12-01 demo baseline, 96 unique content IDs in Logos; 0 duplicate IDs, 0 duplicate slugs in a route group, 0 broken references. `pnpm content:validate` checks every cross-reference on each build.
 
 ## Source verification
 
-All four cited works are real and resolve to live metadata/pages. None is fabricated. `checkedAt` is **2026-11-30**. DOI/publisher bot blocks are recorded as access limitations, not treated as invalid citations; Crossref metadata was used for DOI verification.
+`pnpm audit:sources` checked all **467** published evidence records on **2026-12-04** and reported **0 blocking failures**. Every URL resolved (or resolved through a dated archive), every DOI record was checked through Crossref, and no source was deleted. Publisher bot blocks are access limitations, not invalid citations.
 
-| Entry                                | Citation                                                                                                                                        | Verified result                                                                                                    |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `logos.source.sep-argument`          | Catarina Dutilh Novaes & Marcin Lewiński, “Argument and Argumentation,” _Stanford Encyclopedia of Philosophy_, rev. 2026 (first published 2021) | HTTP 200; live page metadata confirms both authors, first publication 2021-07-16, substantive revision 2026-11-15  |
-| `logos.source.sep-fallacies`         | Hans Hansen, “Fallacies,” _Stanford Encyclopedia of Philosophy_, rev. 2024 (first published 2015)                                               | HTTP 200; author, title, 2015 first publication and 2024-08-30 revision match                                      |
-| `logos.source.bradford-hill-1965`    | Austin Bradford Hill, “The Environment and Disease: Association or Causation?”, _Proc. R. Soc. Med._ 58(5):295–300, 1965                        | Crossref 200: title/author/year/journal match. DOI 302 → publisher 403 (SAGE bot protection), metadata verified    |
-| `logos.source.tversky-kahneman-1974` | Amos Tversky & Daniel Kahneman, “Judgment under Uncertainty: Heuristics and Biases,” _Science_ 185(4157):1124–1131, 1974                        | Crossref 200: title/authors/year/volume/pages match. DOI 302 → science.org 403 (bot protection), metadata verified |
+Two blocking 404s were fixed by correcting the SEP slug to the canonical live entry, with the claim unchanged:
+
+| Entry                                             | Old URL                                                              | Corrected URL                                           | Result   |
+| ------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------- | -------- |
+| `logos.source.sep-classical-logic`                | `https://plato.stanford.edu/entries/classical-logic/`                | `https://plato.stanford.edu/entries/logic-classical/`   | HTTP 200 |
+| `logos.source.sep-principle-of-sufficient-reason` | `https://plato.stanford.edu/entries/principle-of-sufficient-reason/` | `https://plato.stanford.edu/entries/sufficient-reason/` | HTTP 200 |
+
+`logos.source.nist-ai-600-1` returned a Crossref DOI in lowercase while the record used uppercase; the record was normalized to `10.6028/nist.ai.600-1`, with the claim and URL unchanged.
+
+Four records use dated Internet Archive snapshots because their live pages were unreachable from this network; each entry’s `limitations` records the substitution and that the archived copy was inspected: `logos.source.imf-liquidity-solvency`, `logos.source.iran-constitutional-supplement`, `logos.source.irs-tax-brackets-example`, and `logos.source.ushmm-nazi-rule`. 23 records returning HTTP 403 from publishers were left as-is where a valid DOI/Crossref record verified identity.
 
 ### Provenance limitations
 

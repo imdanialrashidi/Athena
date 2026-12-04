@@ -1,0 +1,9 @@
+# POL-026–028 claim-to-source ledger
+
+Inspected 2026-12-03. All scenarios are fictional and do not determine the law of any actual jurisdiction.
+
+| Concept | Inspected source and claim                                                                                                                                                                                              | Limit                                                                                                                 |
+| ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| POL-026 | W. Elliot Bulmer, [Emergency Powers](https://www.idea.int/sites/default/files/publications/emergency-powers-primer.pdf), 2018, sections 3 and 6: grounds, termination, renewal and legislative oversight.               | The fictional 14-day term is an exercise, not a recommended universal limit; effective oversight depends on capacity. |
+| POL-027 | [V-Dem, Electoral Democracy](https://www.v-dem.net/news/varieties-of-democracy-electoral-democracy/), 2026, core principle and index components: suffrage, clean elections, associations, expression and elected power. | A research operationalization; participation rates alone cannot establish electoral integrity.                        |
+| POL-028 | Waluchow and Kyritsis, [Constitutionalism](https://plato.stanford.edu/archives/sum2023/entries/constitutionalism/), sections 1, 9 and 12: limits on power, judicial review, democratic objections.                      | Contrasting institutional arguments do not establish which rule applies to the fictional association.                 |

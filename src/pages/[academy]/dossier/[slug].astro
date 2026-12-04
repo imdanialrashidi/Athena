@@ -1,0 +1,647 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { buildContentGraph } from '@/engine/content/graph';
+import { dossierPage } from '@/engine/content/page-models';
+import { academyUrl } from '@/lib/url';
+import { fa } from '@/lib/format';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const academy of getPublicAcademies()) {
+    if (!academy.features.dossiers) continue;
+    const content = await loadAcademyContent(academy.slug);
+    for (const dossier of content.dossiers) {
+      paths.push({ params: { academy: academy.slug, slug: dossier.slug } });
+    }
+  }
+  return paths;
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const page = dossierPage(buildContentGraph(content), Astro.params.slug!);
+if (!page) throw new Error('Unknown dossier');
+const { dossier, concepts: relatedConcepts, sources } = page;
+const label = academy.labels.dossiers ?? 'پرونده‌های مناظره';
+const longParagraphs = dossier.longResponse
+  .split(/\n{2,}/)
+  .map((paragraph) => paragraph.trim())
+  .filter(Boolean);
+---
+
+<AcademyDocument
+  academy={academy}
+  section="dossiers"
+  title={dossier.title}
+  description={dossier.summary}
+  ogType="article"
+>
+  <article class="dossier-page" data-pagefind-body>
+    <Breadcrumbs
+      items={[{ label, href: academyUrl(academy.slug, 'dossier') }, { label: dossier.title }]}
+    />
+
+    <header class="dossier-head">
+      <p class="eyebrow">پروندهٔ مناظره</p>
+      <h1>{dossier.title}</h1>
+      <div class="question-box">
+        <span class="question-label">پرسش محوری</span>
+        <p>{dossier.question}</p>
+      </div>
+      <p class="lede">{dossier.summary}</p>
+      <div class="dossier-meta">
+        <span>{fa(dossier.positions.length)} موضع</span>
+        <span class="dot-sep">{fa(sources.length)} منبع</span>
+        <span class="dot-sep">{fa(relatedConcepts.length)} مفهوم مرتبط</span>
+      </div>
+    </header>
+
+    <section class="dossier-section" aria-labelledby="definitions-title">
+      <div class="section-head">
+        <h2 id="definitions-title">تعریف‌های دقیق</h2>
+        <p>پیش از داوری، روشن کن واژه‌ها چه معنایی دارند.</p>
+      </div>
+      <dl class="definition-list">
+        {dossier.definitions.map((definition) => (
+          <div class="definition-row">
+            <dt>{definition.term}</dt>
+            <dd>{definition.definition}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="premises-title">
+      <div class="section-head">
+        <h2 id="premises-title">مقدمه‌های مشترک</h2>
+        <p>نقاطی که معمولاً لازم نیست دربارهٔ آن‌ها بحث را شروع کنی.</p>
+      </div>
+      <ul class="premise-list">
+        {dossier.sharedPremises.map((premise) => (
+          <li>{premise}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="positions-title">
+      <div class="section-head">
+        <h2 id="positions-title">مواضع و قوی‌ترین استدلال‌ها</h2>
+        <p>
+          هر موضع با قوی‌ترین نسخه‌اش بازگو شده است. این فهرست ادعای توازن کامل ندارد؛ وزن شواهد در
+          هر پرسش متفاوت است.
+        </p>
+      </div>
+      <div class="position-stack">
+        {dossier.positions.map((position, index) => (
+          <section class="position" aria-labelledby={`position-${index}`}>
+            <h3 id={`position-${index}`}>
+              <span class="position-number marker-number">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span>{position.label}</span>
+            </h3>
+            <div class="argument-block">
+              <p class="argument-label">قوی‌ترین استدلال</p>
+              <p>{position.strongestArgument}</p>
+            </div>
+            <div class="reply-block">
+              <p class="argument-label">پاسخ‌ها و بازگفت‌ها</p>
+              <ul>
+                {position.replies.map((reply) => (
+                  <li>{reply}</li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ))}
+      </div>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="distinctions-title">
+      <div class="section-head">
+        <h2 id="distinctions-title">واقعیت، ارزش و پیش‌بینی</h2>
+        <p>اختلاف دربارهٔ «چه چیزی درست است» با اختلاف دربارهٔ «چه چیزی مهم است» یکی نیست.</p>
+      </div>
+      <div class="distinction-grid">
+        <section class="distinction-card fact">
+          <h3>دربارهٔ واقعیت</h3>
+          <ul>
+            {dossier.distinctions.fact.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </section>
+        <section class="distinction-card value">
+          <h3>دربارهٔ ارزش</h3>
+          <ul>
+            {dossier.distinctions.value.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </section>
+        <section class="distinction-card forecast">
+          <h3>دربارهٔ پیش‌بینی</h3>
+          <ul>
+            {dossier.distinctions.forecast.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="cruxes-title">
+      <div class="section-head">
+        <h2 id="cruxes-title">نقاط اختلاف باقی‌مانده</h2>
+        <p>احتمالاً مؤثرترین جا برای شروع یک گفت‌وگوی واقعی همین‌جاست.</p>
+      </div>
+      <ol class="crux-list">
+        {dossier.cruxes.map((crux) => (
+          <li>{crux}</li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="responses-title">
+      <div class="section-head">
+        <h2 id="responses-title">دو پاسخ آماده</h2>
+        <p>یکی برای گفتن در نیم دقیقه و یکی برای وقتی وقت بیشتری داری.</p>
+      </div>
+      <div class="response-stack">
+        <div class="response-card short">
+          <h3>پاسخ ۳۰ ثانیه‌ای</h3>
+          <p>{dossier.shortResponse}</p>
+        </div>
+        <div class="response-card long">
+          <h3>پاسخ ۲ دقیقه‌ای</h3>
+          {longParagraphs.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="dossier-section" aria-labelledby="evidence-title">
+      <div class="section-head">
+        <h2 id="evidence-title">شواهد و محدودیت‌ها</h2>
+        <p>
+          این منابع برای نوشتن پرونده بررسی شده‌اند، اما هیچ‌کدام جای خواندن متن اصلی و سنجش
+          محدودیت‌هایش را نمی‌گیرد.
+        </p>
+      </div>
+      {sources.length === 0 ? (
+        <p class="empty-note">منبع مستقیمی برای این پرونده ثبت نشده است.</p>
+      ) : (
+        <ul class="evidence-list">
+          {sources.map((source) => (
+            <li>
+              <a
+                class="evidence-title"
+                href={academyUrl(academy.slug, `evidence/${source.data.slug}`)}
+              >
+                {source.data.title}
+              </a>
+              <p class="evidence-byline">
+                <bdi>{source.data.authors.join('، ')}</bdi>
+                <span class="dot-sep">{fa(source.data.year)}</span>
+              </p>
+              <p class="evidence-claim">{source.data.claim}</p>
+              <p class="evidence-limits">
+                <span>محدودیت:</span>
+                {source.data.limitations}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+
+    <section class="dossier-section" aria-labelledby="discussion-title">
+      <div class="section-head">
+        <h2 id="discussion-title">پرسش‌های گفت‌وگو</h2>
+        <p>این پرسش‌ها برای بحث با کسی است که ممکن است با تو موافق نباشد.</p>
+      </div>
+      <ol class="discussion-list">
+        {dossier.discussionQuestions.map((question) => (
+          <li>{question}</li>
+        ))}
+      </ol>
+    </section>
+
+    {relatedConcepts.length > 0 && (
+      <section class="related-section" aria-labelledby="related-title">
+        <h2 id="related-title">مفاهیم پشت این پرونده</h2>
+        <ul>
+          {relatedConcepts.map((concept) => (
+            <li>
+              <a href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}>
+                {concept.data.title}
+                <Icon name="arrow-left" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <a class="back-link" href={academyUrl(academy.slug, 'dossier')}>
+      <Icon name="arrow-right" size={15} />
+      بازگشت به {label}
+    </a>
+  </article>
+</AcademyDocument>
+
+<style>
+  .dossier-page {
+    max-inline-size: 860px;
+  }
+  .dossier-head {
+    padding-block-end: 1.4rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .dossier-head h1 {
+    max-inline-size: 26ch;
+    margin-block: 0.2rem 1rem;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    line-height: 1.45;
+  }
+  .question-box {
+    padding: 0.9rem 1rem;
+    border-inline-start: 3px solid var(--accent);
+    border-start-start-radius: 0;
+    border-start-end-radius: var(--radius-md);
+    border-end-end-radius: var(--radius-md);
+    border-end-start-radius: 0;
+    background: var(--accent-wash);
+  }
+  .question-label {
+    display: block;
+    margin-block-end: 0.25rem;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .question-box p {
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.9;
+  }
+  .dossier-head .lede {
+    margin-block-start: 0.9rem;
+  }
+  .dossier-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.6rem;
+    margin-block-start: 0.8rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .dossier-meta .dot-sep {
+    color: var(--border-strong);
+  }
+
+  .dossier-section {
+    margin-block-start: 2.4rem;
+    padding-block-start: 1.4rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .section-head {
+    margin-block-end: 1rem;
+  }
+  .section-head h2 {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  .section-head p {
+    margin-block-start: 0.2rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.85;
+    max-inline-size: 72ch;
+  }
+
+  .definition-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-block-start: 1px solid var(--border);
+  }
+  .definition-row {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.32fr) minmax(0, 1fr);
+    gap: 1.2rem;
+    padding-block: 0.8rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .definition-row dt {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+  .definition-row dd {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.9;
+  }
+
+  .premise-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .premise-list li {
+    position: relative;
+    padding-inline-start: 1.15rem;
+    color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.9;
+  }
+  .premise-list li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.75em;
+    inline-size: 5px;
+    block-size: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .position-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .position {
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+  }
+  .position h3 {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+  .position-number {
+    flex: none;
+    inline-size: 1.5rem;
+  }
+  .argument-block,
+  .reply-block {
+    margin-block-start: 0.8rem;
+  }
+  .argument-label {
+    margin-block-end: 0.2rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .argument-block p:last-child {
+    color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.95;
+  }
+  .reply-block {
+    padding-block-start: 0.7rem;
+    border-block-start: 1px dashed var(--border-strong);
+  }
+  .reply-block ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .reply-block li {
+    position: relative;
+    padding-inline-start: 0.9rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.9;
+  }
+  .reply-block li::before {
+    content: '↩';
+    position: absolute;
+    inset-inline-start: 0;
+    color: var(--accent);
+    font-size: 0.75rem;
+  }
+
+  .distinction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+  }
+  .distinction-card {
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+  }
+  .distinction-card.fact {
+    border-block-start: 3px solid var(--accent);
+  }
+  .distinction-card.value {
+    border-block-start: 3px solid var(--border-strong);
+  }
+  .distinction-card.forecast {
+    border-block-start: 3px dashed var(--border-strong);
+  }
+  .distinction-card h3 {
+    margin-block-end: 0.4rem;
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+  .distinction-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .distinction-card li {
+    color: var(--text);
+    font-size: 0.8125rem;
+    line-height: 1.85;
+  }
+
+  .crux-list,
+  .discussion-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    padding-inline-start: 0;
+    list-style: none;
+    counter-reset: item;
+  }
+  .crux-list li,
+  .discussion-list li {
+    position: relative;
+    padding-inline-start: 2rem;
+    color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.9;
+    counter-increment: item;
+  }
+  .crux-list li::before,
+  .discussion-list li::before {
+    content: counter(item);
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.2em;
+    inline-size: 1.35rem;
+    block-size: 1.35rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 50%;
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    display: grid;
+    place-items: center;
+  }
+
+  .response-stack {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+    gap: 0.8rem;
+  }
+  .response-card {
+    padding: 1rem 1.1rem;
+    border-radius: var(--radius-lg);
+  }
+  .response-card.short {
+    border: 1px solid var(--accent-line);
+    background: var(--accent-wash);
+  }
+  .response-card.long {
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .response-card h3 {
+    margin-block-end: 0.4rem;
+    font-size: 0.8125rem;
+    color: var(--faint);
+  }
+  .response-card p {
+    color: var(--text);
+    font-size: 0.9rem;
+    line-height: 1.95;
+  }
+  .response-card p + p {
+    margin-block-start: 0.6rem;
+  }
+
+  .evidence-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-block-start: 1px solid var(--border);
+  }
+  .evidence-list li {
+    padding-block: 0.9rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .evidence-title {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 3px;
+  }
+  .evidence-title:hover {
+    color: var(--accent);
+  }
+  .evidence-byline {
+    margin-block-start: 0.1rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .evidence-claim {
+    margin-block-start: 0.35rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.85;
+  }
+  .evidence-limits {
+    margin-block-start: 0.35rem;
+    padding-inline-start: 0.7rem;
+    border-inline-start: 2px solid var(--border-strong);
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.85;
+  }
+  .evidence-limits span {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .empty-note {
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  .related-section {
+    margin-block-start: 2.2rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border);
+  }
+  .related-section h2 {
+    margin-block-end: 0.5rem;
+    font-size: 0.9375rem;
+  }
+  .related-section ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.4rem;
+  }
+  .related-section a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 44px;
+    border-block-end: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .related-section a:hover {
+    color: var(--accent);
+  }
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-block-start: 2rem;
+    min-block-size: 44px;
+    color: var(--accent);
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 760px) {
+    .definition-row {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+    .distinction-grid {
+      grid-template-columns: 1fr;
+    }
+    .response-stack {
+      grid-template-columns: 1fr;
+    }
+    .related-section ul {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

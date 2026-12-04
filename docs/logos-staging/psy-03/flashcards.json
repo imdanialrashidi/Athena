@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.planning-fallacy-definition",
+    "kind": "definition",
+    "prompt": "خطای برنامه‌ریزی چیست و چه تفاوتی با خوش‌بینی کلی دارد؟",
+    "answer": "کم‌برآورد کردن زمان، هزینه یا کوشش یک کار، حتی وقتی می‌دانیم کارهای مشابه پیشین بیشتر طول کشیده‌اند. با خوش‌بینی کلی فرق دارد: فرد می‌تواند دربارهٔ آینده بدبین باشد اما دربارهٔ برنامهٔ خاص خودش خوش‌بین بماند.",
+    "explanation": "هستهٔ خطا، جایگزینی توزیع کارهای مشابه با سناریوی آرمانی همین برنامه است.",
+    "conceptIds": ["logos.psychology.planning-fallacy"],
+    "sourceIds": ["logos.source.planning-fallacy-thomas-konig-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.planning-fallacy-discrimination",
+    "kind": "discrimination",
+    "prompt": "در برآورد یک گزارش، فرد می‌گوید «سه روز کافی است» چون مراحل را روان تصور می‌کند، اما پنج گزارش مشابه ۴ تا ۹ روز طول کشیده‌اند. کدام بخش برآورد برنامهٔ خاص و کدام بخش توزیع است و خطا کجاست؟",
+    "answer": "برآورد سه‌روزه از برنامهٔ خاص و نمای درونی آمده است. دامنهٔ ۴ تا ۹ روز اطلاعات توزیعی و نمای بیرونی است. خطا این است که برنامهٔ خاص جای توزیع را گرفته و هر دو با هم سنجیده نشده‌اند.",
+    "explanation": "برنامهٔ خاص بی‌فایده نیست؛ مسئله وقتی است که تنها مبنا شود.",
+    "conceptIds": ["logos.psychology.planning-fallacy"],
+    "sourceIds": ["logos.source.planning-fallacy-thomas-konig-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.planning-fallacy-application",
+    "kind": "application",
+    "prompt": "پیش از برآورد یک کار جدید، دو گام برای ساختن نمای بیرونی و یک پرسش برای تعدیل نمای درونی پیشنهاد کن.",
+    "answer": "گام اول: گروه مرجع از کارهای واقعاً مشابه را با معیار روشن تعریف کن. گام دوم: زمان واقعی پایان آن‌ها را جمع کن و میانه و دامنه را بنویس. سپس بپرس کدام ویژگی این کار واقعاً متفاوت است و تعدیل را با دلیل ثبت کن.",
+    "explanation": "ترتیب مهم است: اول برآورد پایه از توزیع، بعد تعدیل مستند برای ویژگی‌های خاص.",
+    "conceptIds": ["logos.psychology.planning-fallacy"],
+    "sourceIds": ["logos.source.planning-fallacy-thomas-konig-2018"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.overconfidence-definition",
+    "kind": "definition",
+    "prompt": "سه چهرهٔ اعتمادبه‌نفس بیش از اندازه را با یک جملهٔ نمونه برای هر کدام تعریف کن.",
+    "answer": "بیش‌برآورد: «من این کار را بهتر از آنچه واقعاً هستم انجام می‌دهم.» برتری‌پنداری: «من از بیشتر همکاران بهترم.» بیش‌دقت: «با اطمینان زیاد می‌دانم پاسخ همین است» در حالی که بازهٔ ممکن بسیار پهن‌تر است.",
+    "explanation": "این سه ادعا به ترتیب به عملکرد مطلق، مقایسهٔ نسبی و دقت پیش‌بینی مربوط‌اند.",
+    "conceptIds": ["logos.psychology.overconfidence"],
+    "sourceIds": ["logos.source.overconfidence-moore-schatz-2017"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.overconfidence-discrimination",
+    "kind": "discrimination",
+    "prompt": "سه جمله را به سه چهره نسبت بده: الف) «نمرهٔ من ۸ می‌شود» و واقعاً ۶ می‌شود؛ ب) «من از بیشتر همکاران بهترم» ولی در میانهٔ تیم هستم؛ ج) «با ۹۰ درصد اطمینان زمان بین ۱۲ و ۱۳ روز است» ولی دامنهٔ کارهای مشابه ۱۰ تا ۲۰ روز است.",
+    "answer": "الف بیش‌برآورد عملکرد است. ب برتری‌پنداری است. ج بیش‌دقت و باریک گرفتن بازه است. هیچ‌کدام با دیگری یکی نیست و هر یک معیار مقایسهٔ جدا می‌خواهد.",
+    "explanation": "مقایسهٔ مطلق، مقایسهٔ اجتماعی و پهنای بازه سه سنجهٔ متفاوت‌اند.",
+    "conceptIds": ["logos.psychology.overconfidence"],
+    "sourceIds": ["logos.source.overconfidence-moore-schatz-2017"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.overconfidence-application",
+    "kind": "application",
+    "prompt": "برای یک پیش‌بینی تیمی، برای هر سه چهرهٔ اعتمادبه‌نفس یک معیار بیرونی و یک پرسش اصلاحی مشخص کن.",
+    "answer": "بیش‌برآورد: نمرهٔ آزمون یا عملکرد واقعی گذشته؛ بپرس «چه شاهد عینی دارم؟». برتری‌پنداری: گروه مرجع و رتبهٔ واقعی؛ بپرس «با چه گروهی مقایسه می‌کنم؟». بیش‌دقت: نرخ پوشش بازه‌ها؛ بپرس «اگر ۹۰ درصد می‌گویم، در چند درصد موارد پاسخ در بازه بود؟».",
+    "explanation": "هر چهره فقط با معیار مربوط به خودش قابل بررسی است.",
+    "conceptIds": ["logos.psychology.overconfidence"],
+    "sourceIds": ["logos.source.overconfidence-moore-schatz-2017"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusion-of-explanatory-depth-definition",
+    "kind": "definition",
+    "prompt": "توهم دانستن سازوکار چیست و چه تفاوتی با نادانی ساده دارد؟",
+    "answer": "حس فهم عمیق‌تر از توان واقعی توضیح مکانیکی است. با نادانی ساده فرق دارد: فرد نادان می‌داند که نمی‌داند، اما در این توهم فرد باور دارد که می‌داند و با توضیح گام‌به‌گام، شکاف را کشف می‌کند.",
+    "explanation": "مسئله در شکاف میان اطمینان و توان توضیح است، نه در کمبود اطلاعات به‌تنهایی.",
+    "conceptIds": ["logos.psychology.illusion-of-explanatory-depth"],
+    "sourceIds": ["logos.source.ioed-rozenblit-keil-2002"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusion-of-explanatory-depth-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید «من کارکرد یخچال را می‌دانم» و نام قطعات را می‌شمارد. چه پرسشی نشان می‌دهد این آشنایی با فهم مکانیکی یکی نیست؟",
+    "answer": "از او بخواه گام‌به‌گام توضیح دهد چگونه کمپرسور، مایع خنک‌کننده و شیر انبساط با تغییر فشار و دما سرما تولید می‌کنند و اگر یک جزء عوض شود چه می‌شود. شمردن نام قطعات، رابطهٔ علّی میان آن‌ها را توضیح نمی‌دهد.",
+    "explanation": "توضیح مکانیکی به توالی علّی و شرایط نیاز دارد، نه فقط فهرست اجزا.",
+    "conceptIds": ["logos.psychology.illusion-of-explanatory-depth"],
+    "sourceIds": ["logos.source.ioed-rozenblit-keil-2002"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusion-of-explanatory-depth-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی فهم خودت از یک سیاست یا وسیله، یک آزمون سه‌مرحله‌ای پیشنهاد کن.",
+    "answer": "نخست برای یک تازه‌کار و بدون واژهٔ تخصصی توضیح بده. دوم نمودار جعبه و پیکان بکش و هر پیکان را با یک عبارت علّی پر کن. سوم بپرس اگر یک جزء عوض شود چه می‌شود و پاسخ را با یک منبع مستقل مقایسه کن.",
+    "explanation": "اگر نتوانی پیکان‌ها را پر کنی یا پاسخ «اگر» نداری، احتمالاً مدل مکانیکی کامل نداری.",
+    "conceptIds": ["logos.psychology.illusion-of-explanatory-depth"],
+    "sourceIds": ["logos.source.ioed-rozenblit-keil-2002"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.source-monitoring-error-definition",
+    "kind": "definition",
+    "prompt": "خطای بازشناسی منبع خاطره چیست و چه تفاوتی با دروغ گفتن دارد؟",
+    "answer": "نسبت‌دادن یک خاطره به منبع نادرست است؛ مثلاً شنیده را دیده به یاد آوردن یا تصور را با رویداد واقعی اشتباه گرفتن. با دروغ فرق دارد: فرد ممکن است صادقانه و با اطمینان به خاطره‌ای اعتماد کند که منبعش را اشتباه بازسازی کرده است.",
+    "explanation": "خطای منبع یک خطای شناختی است، نه لزوماً فریب عمدی.",
+    "conceptIds": ["logos.psychology.source-monitoring-error"],
+    "sourceIds": ["logos.source.source-monitoring-johnson-1997"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.source-monitoring-error-discrimination",
+    "kind": "discrimination",
+    "prompt": "در این خاطره سه منبع را جدا کن: «شنیدم همکار گفت مهلت پانزدهم است؛ بعد تقویم را پر کردم؛ حالا مطمئنم خودم در تقویم دیدم.»",
+    "answer": "منبع اول شنیده است، منبع دوم استنباط یا اقدام خودت (پرکردن تقویم) و منبع سوم مشاهدهٔ بعدی. خطا این است که «شنیده» به «دیده» تبدیل شده؛ محتوا می‌تواند درست باشد اما منبع ادعاشده نادرست است.",
+    "explanation": "تفکیک مشاهده، شنیده و استنباط، هستهٔ بررسی منبع است.",
+    "conceptIds": ["logos.psychology.source-monitoring-error"],
+    "sourceIds": ["logos.source.source-monitoring-johnson-1997"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.source-monitoring-error-application",
+    "kind": "application",
+    "prompt": "برای یک خاطرهٔ مهم، دو ردّ بیرونی و یک روش پرسش بدون جهت پیشنهاد کن.",
+    "answer": "ردّ بیرونی: ایمیل یا پیام، یادداشت هم‌زمان، سند، فایل صوتی یا شاهد دیگر. پرسش بدون جهت: به‌جای «تو دیدی که گفت پانزدهم؟» بپرس «از کجا فهمیدی؟» و اول روایت طرف مقابل را بشنو.",
+    "explanation": "ردّ بیرونی منبع را مستقل می‌کند و پرسش باز، القای پاسخ را کم می‌کند.",
+    "conceptIds": ["logos.psychology.source-monitoring-error"],
+    "sourceIds": ["logos.source.source-monitoring-johnson-1997"],
+    "status": "draft"
+  }
+]

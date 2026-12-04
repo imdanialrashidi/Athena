@@ -62,5 +62,45 @@
     "description": "بررسیِ استدلال‌ها و مفاهیم خداباوری، اختیار و تبیین طبیعی.",
     "order": 8,
     "status": "published"
+  },
+  {
+    "id": "logos.history",
+    "slug": "history",
+    "title": "تاریخ و جامعه",
+    "description": "خواندن سند و روایت، شناخت نهادها و هنجارها و فهم تغییر اجتماعی.",
+    "order": 9,
+    "status": "published"
+  },
+  {
+    "id": "logos.psychology",
+    "slug": "psychology",
+    "title": "شناخت و سوگیری",
+    "description": "چگونه قضاوت، حافظه و انگیزه تصمیم‌های روزمره را شکل می‌دهند.",
+    "order": 10,
+    "status": "published"
+  },
+  {
+    "id": "logos.progress",
+    "slug": "progress",
+    "title": "پیشرفت و جامعه",
+    "description": "سنجش بلندمدت رفاه، سلامت و نابرابری با شاخص‌های قابل دفاع.",
+    "order": 11,
+    "status": "published"
+  },
+  {
+    "id": "logos.ai",
+    "slug": "ai",
+    "title": "هوش مصنوعی و ابزارها",
+    "description": "ارزیابی خروجی مدل‌ها، محدودیت سنجش و مسئولیت ابزارهای خودکار.",
+    "order": 12,
+    "status": "published"
+  },
+  {
+    "id": "logos.models",
+    "slug": "models",
+    "title": "مدل‌های تصمیم",
+    "description": "چارچوب‌هایی برای مقایسهٔ گزینه‌ها، ریسک و ارزش اطلاعات.",
+    "order": 13,
+    "status": "published"
   }
 ]

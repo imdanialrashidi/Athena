@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.divine-hiddenness-and-nonresistant-nonbelief-definition",
+    "kind": "definition",
+    "prompt": "اختفای الهی در بحث فلسفی چه چیزی را ادعا می‌کند و چرا «ناخواسته» در آن مهم است؟",
+    "answer": "ادعا می‌کند کسانی که توانایی رابطهٔ شخصی با خدا را دارند و بدون مقاومت خودشان به خدا باور ندارند؛ اگر خدای کاملاً محبت‌ورز وجود داشته باشد، چنین وضعی رخ نمی‌دهد. «ناخواسته» مهم است چون استدلال را از سرزنش اخلاقی ناباور و از ناباوری مقاوم جدا می‌کند.",
+    "explanation": "بدون تفکیک ناباوری ناخواسته از مقاومت، مقدمهٔ تجربی استدلال به یک ادعای کلی و اثبات‌نشده تبدیل می‌شود.",
+    "conceptIds": ["logos.religion.divine-hiddenness-and-nonresistant-nonbelief"],
+    "sourceIds": ["logos.source.sep-hiddenness"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.divine-hiddenness-and-nonresistant-nonbelief-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی که در فرهنگی بدون مفهوم خدای شخصی بزرگ شده و صادقانه می‌جوید اما باور ندارد، با کسی که از ترس طرد شدن از مطالعه پرهیز می‌کند چه تفاوتی دارد؟",
+    "answer": "اولی نمونهٔ ناباوری ناخواسته است و دومی نمونهٔ مقاومت. تفاوت در وضعیت معرفتی و انگیزشی است، نه فقط در نتیجهٔ نبود باور.",
+    "explanation": "استدلال اختفای الهی به ناباوری ناخواسته تکیه دارد؛ اگر مقاومت آگاهانه در کار باشد، مقدمهٔ تجربی استدلال شامل آن مورد نمی‌شود.",
+    "conceptIds": ["logos.religion.divine-hiddenness-and-nonresistant-nonbelief"],
+    "sourceIds": ["logos.source.sep-hiddenness"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.divine-hiddenness-and-nonresistant-nonbelief-application",
+    "kind": "application",
+    "prompt": "در گفت‌وگو با یک ناباور، چگونه بفهمی استدلال او دربارهٔ اختفای الهی است یا دربارهٔ رنج، و کدام پرسش را اول می‌پرسی؟",
+    "answer": "می‌پرسم نگرانی او نبود باور و رابطه است یا وجود شر و رنج. اگر سخن از نبود باور است، می‌پرسم آیا ناباوری او ناخواسته است و چه شاهدی برای مقاومت یا نبود آن دارد.",
+    "explanation": "این دو استدلال شاهد یکسانی ندارند؛ جداکردن آن‌ها از پاسخ‌های نامربوط و از داوری دربارهٔ نیت شخص جلوگیری می‌کند.",
+    "conceptIds": ["logos.religion.divine-hiddenness-and-nonresistant-nonbelief"],
+    "sourceIds": ["logos.source.sep-hiddenness"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.euthyphro-dilemma-definition",
+    "kind": "definition",
+    "prompt": "دوگانهٔ اوتیفرون چه پرسشی می‌پرسد و دو شق آن چیست؟",
+    "answer": "می‌پرسد آیا خوب، خوب است چون خدا آن را فرمان می‌دهد، یا خدا آن را فرمان می‌دهد چون خوب است. شق اول خوبی را به فرمان وابسته می‌کند و شق دوم خوبی را مستقل از فرمان می‌داند.",
+    "explanation": "این پرسش هر نظریه‌ای را که خوبی را فقط با فرمان الهی تعریف کند به انتخاب میان وابستگی و استقلال وامی‌دارد.",
+    "conceptIds": ["logos.religion.euthyphro-dilemma"],
+    "sourceIds": ["logos.source.sep-religion-morality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.euthyphro-dilemma-discrimination",
+    "kind": "discrimination",
+    "prompt": "«خدا به خوب فرمان می‌دهد» با «خوب چیزی است که خدا فرمان می‌دهد» چه تفاوتی دارد؟",
+    "answer": "جملهٔ اول فرمان خدا را پاسخ به خوبی مستقل می‌داند؛ جملهٔ دوم خوبی را با فرمان خدا تعریف می‌کند. اولی به شق استقلال نزدیک است و دومی به شق وابستگی.",
+    "explanation": "جابه‌جایی جهت توضیح، تفاوت را می‌سازد: آیا خوبی معیار فرمان است یا فرمان معیار خوبی؟",
+    "conceptIds": ["logos.religion.euthyphro-dilemma"],
+    "sourceIds": ["logos.source.sep-religion-morality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.euthyphro-dilemma-application",
+    "kind": "application",
+    "prompt": "مدافع نظریهٔ فرمان الهی می‌گوید خدا ظلم را فرمان نمی‌دهد چون سرشتش خوب است. این پاسخ کدام شق را انتخاب می‌کند و چه پرسش تازه‌ای باقی می‌ماند؟",
+    "answer": "می‌خواهد راه سومی بسازد: خوبی به سرشت ضرورتاً خوب خدا وابسته است، نه به ارادهٔ گزافی. پرسش باقی‌مانده این است که آیا سرشت خدا خوب است چون سرشت خداست، یا چون با معیار مستقل خوبی مطابق است.",
+    "explanation": "پاسخ سرشت‌گرا قراردادی‌بودن را کم می‌کند، اما پرسش اوتیفرون را در سطح بالاتر تکرار می‌کند و باید به آن پاسخ دهد.",
+    "conceptIds": ["logos.religion.euthyphro-dilemma"],
+    "sourceIds": ["logos.source.sep-religion-morality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-argument-for-gods-existence-definition",
+    "kind": "definition",
+    "prompt": "صورت نظری استدلال اخلاقی برای وجود خدا چه سه گامی دارد؟",
+    "answer": "واقعیت‌های اخلاقی عینی وجود دارند؛ خدا بهترین تبیین وجود این واقعیت‌هاست؛ پس احتمالاً خدا وجود دارد. هر سه گام باید جداگانه دفاع شود.",
+    "explanation": "این استدلال از تبیین واقعیت اخلاقی به وجود خدا می‌رسد، نه از فایدهٔ باور دینی به صدق آن.",
+    "conceptIds": ["logos.religion.moral-argument-for-gods-existence"],
+    "sourceIds": ["logos.source.sep-moral-arguments-god"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-argument-for-gods-existence-discrimination",
+    "kind": "discrimination",
+    "prompt": "«بدون دین مردم اخلاقی رفتار نمی‌کنند» با «بدون خدا واقعیت اخلاقی بنیاد ندارد» چه تفاوتی دارد؟",
+    "answer": "جملهٔ اول ادعای انگیزه است و دربارهٔ اثر روانی و اجتماعی باور دینی سخن می‌گوید؛ جملهٔ دوم ادعای مبناست و دربارهٔ تبیین متافیزیکی خوبی. یکی شاهدی برای رفتار است و دیگری شاهدی برای وجود خدا.",
+    "explanation": "این دو ادعا می‌توانند مستقل از هم درست یا نادرست باشند؛ خلط آن‌ها استدلال را از موضوع اصلی منحرف می‌کند.",
+    "conceptIds": ["logos.religion.moral-argument-for-gods-existence"],
+    "sourceIds": ["logos.source.sep-moral-arguments-god"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-argument-for-gods-existence-application",
+    "kind": "application",
+    "prompt": "در یک میزگرد، کسی از رفتار خوب بی‌خدایان نتیجه می‌گیرد که استدلال اخلاقی غلط است. کدام ادعا را رد کرده و کدام ادعا را نه؟",
+    "answer": "او ادعای انگیزه را رد کرده است، چون نشان داده رفتار اخلاقی به باور دینی وابسته نیست. ادعای مبنا را رد نکرده است، چون هنوز ممکن است واقعیت اخلاقی عینی وجود داشته باشد و بنیاد آن خدا باشد.",
+    "explanation": "رفتار اخلاقی افراد یک شاهد تجربی است؛ بنیاد متافیزیکی خوبی ادعایی جداگانه است که به شاهد دیگری نیاز دارد.",
+    "conceptIds": ["logos.religion.moral-argument-for-gods-existence"],
+    "sourceIds": ["logos.source.sep-moral-arguments-god"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pascals-wager-definition",
+    "kind": "definition",
+    "prompt": "جدول تصمیم پاسکال چه چیزهایی را مقایسه می‌کند و چرا سود بی‌نهایت در آن تعیین‌کننده است؟",
+    "answer": "دو عمل شرط‌بندی برای خدا و علیه خدا را در دو حالت وجود و نبود خدا مقایسه می‌کند. اگر در حالت وجود خدا سود شرط‌بندی برای خدا بی‌نهایت و هزینه‌ها متناهی باشند، امید ریاضی این طرف بی‌نهایت می‌شود و برتری عملی پیدا می‌کند.",
+    "explanation": "استدلال به مقدار دقیق احتمال وابسته نیست، به شرطی که احتمال مثبت و متناهی باشد و سود بی‌نهایت پذیرفته شود.",
+    "conceptIds": ["logos.religion.pascals-wager"],
+    "sourceIds": ["logos.source.sep-pascal-wager"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pascals-wager-discrimination",
+    "kind": "discrimination",
+    "prompt": "«شرط‌بندی برای خدا عاقلانه است» با «وجود خدا صادق است» چه تفاوتی دارد؟",
+    "answer": "اولی یک حکم مصلحتی دربارهٔ سود و زیان تصمیم است؛ دومی یک حکم دربارهٔ صدق وجود خدا. استدلال پاسکال می‌تواند اولی را نتیجه بگیرد بی‌آنکه دومی را ثابت کند.",
+    "explanation": "دلیل مصلحتی به این مربوط است که چه چیزی برای تو بهتر است، نه به این که جهان واقعاً چگونه است.",
+    "conceptIds": ["logos.religion.pascals-wager"],
+    "sourceIds": ["logos.source.sep-pascal-wager", "logos.source.sep-pragmatic-belief-god"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.pascals-wager-application",
+    "kind": "application",
+    "prompt": "اگر سه دین رقیب با شرایط نجات ناسازگار در جدول وارد شوند، استدلال پاسکال چه مشکلی پیدا می‌کند و یک پاسخ احتمالمحور چیست؟",
+    "answer": "جدول باید ستون‌های بیشتری داشته باشد و ممکن است شرط‌بندی برای یک دین در صورت درستی دین رقیب زیان‌آور باشد؛ پس استدلال به همان اندازه به رقیب‌ها توصیه می‌کند. پاسخ احتمالمحور این است که احتمال‌ها را به‌عنوان عامل تفکیک‌کننده به کار ببریم، اما این پاسخ به شواهد و نظریهٔ احتمال مستقل نیاز دارد.",
+    "explanation": "اعتراض خدایان متعدد نشان می‌دهد جدول دو ستونی، تصویر ناقصی از گزینه‌های واقعی است.",
+    "conceptIds": ["logos.religion.pascals-wager"],
+    "sourceIds": ["logos.source.sep-pascal-wager"],
+    "status": "draft"
+  }
+]

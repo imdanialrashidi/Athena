@@ -61,6 +61,7 @@ export default {
     comparisons: false,
     scenarios: false,
     challenges: false,
+    dossiers: false,
     journal: true,
     holdout: false
   },
@@ -224,6 +225,7 @@ await writeFile(
 await writeFile(path.join(academyDir, 'content', 'scenarios.json'), '[]\n');
 await writeFile(path.join(academyDir, 'content', 'comparisons.json'), '[]\n');
 await writeFile(path.join(academyDir, 'content', 'challenges.json'), '[]\n');
+await writeFile(path.join(academyDir, 'content', 'dossiers.json'), '[]\n');
 
 console.log(`Created academies/${id} in draft/QA state.`);
 console.log(

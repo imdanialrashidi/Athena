@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.democratic-socialism-01",
+    "kind": "definition",
+    "prompt": "سوسیالیسم دموکراتیک را با تمرکز بر محل تصمیم تعریف کن: چه چیزی را از افزایش صرف مخارج رفاهی جدا می‌کند؟",
+    "answer": "دموکراتیک‌کردن مالکیت یا ادارهٔ تولید را از افزایش صرف مخارج رفاهی جدا می‌کند. پرسش اصلی این است که چه کسی دربارهٔ سرمایه‌گذاری، مدیریت و مازاد تصمیم می‌گیرد و چگونه در برابر اعتراض پاسخ می‌دهد.",
+    "explanation": "افزایش رفاه می‌تواند بدون تغییر مالکیت یا کنترل رخ دهد؛ معیار تمایز، جابه‌جایی اختیار است.",
+    "conceptIds": ["logos.politics.democratic-socialism"],
+    "sourceIds": ["logos.source.sep-socialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.democratic-socialism-02",
+    "kind": "discrimination",
+    "prompt": "یارانهٔ بیشتر به یک شرکت خصوصی برای ارزان‌کردن بلیت را با خرید سهام آن به‌دست شهر و حضور نمایندگان کارکنان مقایسه کن. کدام یک اداره را دموکراتیک‌تر می‌کند و چرا؟",
+    "answer": "خرید سهام، چون محل تصمیم را جابه‌جا می‌کند؛ اما فقط اگر نمایندگان اختیار واقعی داشته باشند. یارانه انتقال رفاهی است و کنترل تولید را تغییر نمی‌دهد.",
+    "explanation": "حضور در هیئت‌مدیره بدون حق رأی یا دسترسی به اطلاعات، دموکراسی صوری است.",
+    "conceptIds": ["logos.politics.democratic-socialism"],
+    "sourceIds": ["logos.source.sep-socialism", "logos.source.rep-social-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.democratic-socialism-03",
+    "kind": "application",
+    "prompt": "در طرح تبدیل یک شرکت به تعاونی کارکنان، دو پرسش دربارهٔ عضویت و پاسخ‌گویی مطرح کن که نشان دهد تعاونی به‌خودی‌خود دموکراتیک نیست.",
+    "answer": "چه کسی می‌تواند عضو شود، به‌ویژه کارکنان پاره‌وقت و تازه‌وارد؛ و صورت‌حساب‌ها و تصمیم‌های سرمایه‌گذاری چگونه منتشر و قابل اعتراض می‌شوند.",
+    "explanation": "قاعدهٔ عضویت مرز «چه کسی صدا دارد» را می‌سازد و شفافیت، پاسخ‌گویی را ممکن می‌کند.",
+    "conceptIds": ["logos.politics.democratic-socialism"],
+    "sourceIds": ["logos.source.sep-socialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-democracy-01",
+    "kind": "definition",
+    "prompt": "سوسیال‌دموکراسی چه چیزی از اقتصاد بازار نگه می‌دارد و چه چیزی را با نهادهای عمومی مهار می‌کند؟",
+    "answer": "مالکیت خصوصی و تخصیص بازار برای بیشتر کالاها را نگه می‌دارد؛ بازار را تنظیم می‌کند، بیمهٔ اجتماعی و خدمات مالیاتی فراهم می‌کند و چانه‌زنی جمعی را برای تعیین دستمزد و شرایط کار می‌شناسد.",
+    "explanation": "این الگو اصلاح سرمایه‌داری است، نه الغای آن.",
+    "conceptIds": ["logos.politics.social-democracy"],
+    "sourceIds": ["logos.source.sep-socialism", "logos.source.rep-social-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-democracy-02",
+    "kind": "discrimination",
+    "prompt": "دو بستهٔ فرضی: الف) بیمهٔ بیکاری و چانه‌زنی بخشی با حفظ بازار؛ ب) ملی‌کردن کارخانه‌ها. کدام به الگوی سوسیال‌دموکراتیک نزدیک‌تر است و چه تفاوتی در محل تصمیم دارد؟",
+    "answer": "الف به الگو نزدیک‌تر است: خطر درآمد و قدرت چانه‌زنی را هدف می‌گیرد و بازار را نگه می‌دارد. ب مالکیت و کنترل سرمایه را جابه‌جا می‌کند و به سوسیالیسم مالکیتی نزدیک‌تر است.",
+    "explanation": "هر دو می‌توانند بخشی از یک برنامه باشند، اما یک سیاست نیستند.",
+    "conceptIds": ["logos.politics.social-democracy"],
+    "sourceIds": ["logos.source.sep-socialism", "logos.source.rep-social-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-democracy-03",
+    "kind": "application",
+    "prompt": "بیمهٔ بیکاری فقط شاغلان رسمی را پوشش می‌دهد. دو پرسش برای سنجش سازگاری این طرح با الگوی سوسیال‌دموکراتیک مطرح کن.",
+    "answer": "کارکنان غیررسمی و پاره‌وقت چه می‌شوند؛ و تأمین مالی و شرایط برخورداری چگونه است و آیا شکاف پوشش را جبران می‌کند.",
+    "explanation": "پوشش ناقص می‌تواند شکاف تازه‌ای بسازد و به جای بیمهٔ همگانی، مرز میان دارندگان و ندارندگان را تثبیت کند.",
+    "conceptIds": ["logos.politics.social-democracy"],
+    "sourceIds": ["logos.source.sep-socialism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.civic-republicanism-01",
+    "kind": "definition",
+    "prompt": "آزادی جمهوری‌خواهانه چه تفاوتی با نبود دخالت بالفعل دارد؟",
+    "answer": "آزادی، نبود سلطهٔ خودسرانه است؛ اگر کسی حق داشته باشد هرگاه بخواهد دخالت کند، آزادی از بین می‌رود، حتی اگر در عمل دخالت نکند.",
+    "explanation": "خوش‌رفتاری موقت، ضمانت نهادی نیست.",
+    "conceptIds": ["logos.politics.civic-republicanism"],
+    "sourceIds": ["logos.source.sep-republicanism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.civic-republicanism-02",
+    "kind": "discrimination",
+    "prompt": "دو نهاد فرضی: الف) مدیر خوش‌رفتار با اختیار نامحدود؛ ب) مدیر محدودشده با الزام به ارائهٔ دلیل و حق تجدیدنظر. کدام آزادی جمهوری‌خواهانه را بهتر تأمین می‌کند و چرا؟",
+    "answer": "ب، چون اختیار خودسرانه را محدود و امکان اعتراض را نهادی می‌کند. در الف، آزادی به خوش‌رفتاری شخصی وابسته است.",
+    "explanation": "معیار، امکان مؤثر کنترل است، نه حسن نیت صاحب اختیار.",
+    "conceptIds": ["logos.politics.civic-republicanism"],
+    "sourceIds": ["logos.source.sep-republicanism", "logos.source.pettit-republican-basic-income"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.civic-republicanism-03",
+    "kind": "application",
+    "prompt": "در یک سازمان عمومی دو سازوکار پیشنهاد کن که اعتراض را از شکل صوری به کنترل واقعی تبدیل کند.",
+    "answer": "مرجع بازبینی مستقل با اختیار توقف یا اصلاح تصمیم، و انتشار اجباری دلیل‌ها و داده‌های تصمیم با مهلت و مسیر شکایت روشن.",
+    "explanation": "اعتراضی که فقط ثبت می‌شود، پاسخ‌گویی ایجاد نمی‌کند.",
+    "conceptIds": ["logos.politics.civic-republicanism"],
+    "sourceIds": ["logos.source.sep-republicanism", "logos.source.sep-constitutionalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-nationalism-01",
+    "kind": "definition",
+    "prompt": "ملی‌گرایی سیاسی چه ادعایی دربارهٔ ملت و خودفرمانی مطرح می‌کند و چه چیزی را تعیین نمی‌کند؟",
+    "answer": "ملت را گروهی با تعهدات ویژه نسبت به هم‌میهنان و با ادعای خودفرمانی سیاسی می‌داند؛ اما به‌تنهایی تعیین نمی‌کند چه کسی عضو ملت است یا خودفرمانی چه شکل و دامنه‌ای دارد.",
+    "explanation": "ادعای خودفرمانی بدون قاعدهٔ عضویت و شکل اختیار، ناقص است.",
+    "conceptIds": ["logos.politics.political-nationalism"],
+    "sourceIds": ["logos.source.sep-nationalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-nationalism-02",
+    "kind": "discrimination",
+    "prompt": "دو انجمن فرضی: الف) عضویت بر پایهٔ تبار و زبان موروثی؛ ب) عضویت بر پایهٔ سکونت و پذیرش اصول مشترک. تفاوت این دو ملاک را در مرز خودفرمانی توضیح بده.",
+    "answer": "ملاک تبار، مهاجران و فرزندانشان را بیرون می‌گذارد؛ ملاک مدنی آن‌ها را در بر می‌گیرد، اما مرز فرهنگی را مبهم و گروه قدیمی را کم‌وزن می‌کند. قاعدهٔ عضویت تعیین می‌کند چه کسی در تصمیم جمعی صدا دارد.",
+    "explanation": "هیچ‌یک از دو ملاک به‌تنهایی ملت را تعریف نمی‌کند.",
+    "conceptIds": ["logos.politics.political-nationalism"],
+    "sourceIds": ["logos.source.sep-nationalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-nationalism-03",
+    "kind": "application",
+    "prompt": "ادعای «خودفرمانی» یک گروه را چگونه به سه پرسش قابل بررسی تبدیل می‌کنی؟",
+    "answer": "چه کسی ملت است و قاعدهٔ عضویت چیست؛ چه اختیاری خواسته شده است؛ و چه تضمینی برای حقوق اقلیت‌های درونی و چه شاهدی برای خواست جمعی وجود دارد.",
+    "explanation": "این سه پرسش ادعای مبهم را به موضوع بررسی و گفت‌وگو تبدیل می‌کنند.",
+    "conceptIds": ["logos.politics.political-nationalism"],
+    "sourceIds": ["logos.source.sep-nationalism", "logos.source.sep-sovereignty"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.systematic-review-definition",
+    "kind": "definition",
+    "prompt": "چه چیزی یک مرور را «نظام‌مند» می‌کند و چرا فراتحلیل شرط آن نیست؟",
+    "answer": "مرور نظام‌مند پرسش مشخص، معیارهای ورود از پیش تعیین‌شده، راهبرد جست‌وجوی صریح و شیوهٔ ارزیابی خطر سوگیری دارد و این اجزا را پیش از دیدن نتایج ثبت می‌کند. فراتحلیل فقط یک روش ترکیب آماری است؛ مرور می‌تواند بدون آن و با ترکیب روایی هم نظام‌مند باشد.",
+    "explanation": "نظام‌مندی به شفافیت و قابلیت بازبینی فرایند مربوط است، نه به نوع ترکیب نتیجه.",
+    "conceptIds": ["logos.evidence.systematic-review"],
+    "sourceIds": ["logos.source.cochrane-review-conduct", "logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.systematic-review-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک مرور فقط می‌گوید «دوازده مطالعه بررسی شد و نتیجه مثبت بود». کدام دو پرسش آن را از یک فهرست گزیدهٔ مطالعات جدا می‌کند؟",
+    "answer": "بپرس جست‌وجو کجا و با چه کلیدواژه‌هایی انجام شد و معیار ورود چه بود؛ سپس بپرس خطر سوگیری برای کدام نتیجه و با چه ابزاری سنجیده شد. اگر این‌ها گزارش نشده باشند، ادعای نظام‌مند بودن پشتوانهٔ کافی ندارد.",
+    "explanation": "مرور نظام‌مند باید نشان دهد چگونه مطالعه‌ها را پیدا و انتخاب کرده و چگونه کیفیت آن‌ها را سنجیده است.",
+    "conceptIds": ["logos.evidence.systematic-review"],
+    "sourceIds": ["logos.source.cochrane-review-conduct", "logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.systematic-review-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی یک ابزار آموزشی، چهار جزء روش‌شناختی را که در مرور جست‌وجو می‌کنی نام ببر.",
+    "answer": "پرسش `PICO` و دامنهٔ آن؛ معیارهای ورود و خروج و دلیل کنارگذاشتن مطالعه‌ها؛ پایگاه‌ها، کلیدواژه‌ها و تاریخ جست‌وجو؛ و شیوهٔ سنجش خطر سوگیری برای هر نتیجه. در گام بعد، تناسب نتیجه با همان پرسش و جمعیت را بررسی می‌کنم.",
+    "explanation": "این چهار جزء، ادعای «مرور نظام‌مند» را به فرایندی قابل بازبینی تبدیل می‌کنند.",
+    "conceptIds": ["logos.evidence.systematic-review"],
+    "sourceIds": ["logos.source.cochrane-review-conduct", "logos.source.cochrane-risk-of-bias"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.meta-analysis-and-heterogeneity-definition",
+    "kind": "definition",
+    "prompt": "فراتحلیل چه چیزی را ترکیب می‌کند و سه لایهٔ ناهمگنی کدام‌اند؟",
+    "answer": "فراتحلیل برآورد اثر مطالعه‌های مختلف را در یک میانگین وزنی با فاصلهٔ اطمینان ترکیب می‌کند. ناهمگنی بالینی (جمعیت، مداخله، پیامد)، روش‌شناختی (طرح، اندازه‌گیری، خطر سوگیری) و آماری (تفاوت اثرها بیش از شانس) سه لایهٔ آن‌اند.",
+    "explanation": "ناهمگنی آماری می‌تواند پیامد ناهمگنی بالینی یا روش‌شناختی باشد؛ به همین دلیل نباید آن را فقط یک عدد دانست.",
+    "conceptIds": ["logos.evidence.meta-analysis-and-heterogeneity"],
+    "sourceIds": ["logos.source.cochrane-heterogeneity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.meta-analysis-and-heterogeneity-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک فراتحلیل اثر ترکیبی مثبت و `I²` بالا دارد. کدام خوانش درست‌تر است: «اثر قطعی است» یا «اثر مشروط است»؟",
+    "answer": "خوانش مشروط: اثر ترکیبی مثبت است، اما ناهمگنی بالا نشان می‌دهد اثر در مطالعه‌ها یکسان نیست. باید جهت، فاصلهٔ اطمینان، وزن مطالعه‌ها و علت‌های بررسی‌پذیر تفاوت را دید و توصیه را به جمعیت‌ها یا شرایط مشخص محدود کرد.",
+    "explanation": "میانگین وزنی یک خلاصه است، نه یک اثر جهانی؛ ناهمگنی بالا دقت تعمیم را کم می‌کند.",
+    "conceptIds": ["logos.evidence.meta-analysis-and-heterogeneity"],
+    "sourceIds": ["logos.source.cochrane-heterogeneity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.meta-analysis-and-heterogeneity-application",
+    "kind": "application",
+    "prompt": "برای خواندن یک جنگل‌نگار، چهار پرسش را به ترتیب نام ببر.",
+    "answer": "جهت و اندازهٔ اثر و فاصلهٔ اطمینان؛ وزن و شمار مطالعه‌ها؛ میزان و الگوی ناهمگنی؛ و اینکه تحلیل زیرگروه یا فرارگرسیون از پیش تعیین شده بود یا پس از دیدن داده‌ها ساخته شد. سپس تحلیل حساسیت را بررسی می‌کنم.",
+    "explanation": "این ترتیب از برآورد کلی به محدودیت‌ها می‌رود و از خواندن فقط یک عدد ترکیبی جلوگیری می‌کند.",
+    "conceptIds": ["logos.evidence.meta-analysis-and-heterogeneity"],
+    "sourceIds": ["logos.source.cochrane-heterogeneity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.certainty-of-a-body-of-evidence-definition",
+    "kind": "definition",
+    "prompt": "قطعیت مجموعهٔ شواهد دربارهٔ چیست و پنج دلیل اصلی کاهش آن کدام‌اند؟",
+    "answer": "قطعیت، میزان اطمینان به برآورد اثر برای یک پیامد مشخص در یک جمعیت مشخص است؛ نه کیفیت کلی مرور یا اندازهٔ اثر. پنج دلیل اصلی کاهش: خطر سوگیری، ناهمگنی، غیرمستقیم بودن، عدم‌دقت و سوگیری انتشار.",
+    "explanation": "قطعیت برای هر پیامد جداگانه داوری می‌شود و می‌تواند در یک مرور از بالا تا بسیار پایین متفاوت باشد.",
+    "conceptIds": ["logos.evidence.certainty-of-a-body-of-evidence"],
+    "sourceIds": ["logos.source.cochrane-certainty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.certainty-of-a-body-of-evidence-discrimination",
+    "kind": "discrimination",
+    "prompt": "«شواهد برای اثر کافی نیست» با «شواهد نشان می‌دهد اثری نیست» چه تفاوتی دارد؟",
+    "answer": "جملهٔ اول دربارهٔ قطعیت و دقت شواهد است؛ ممکن است اثر وجود داشته باشد اما برآورد نادقیق یا مطالعه‌ها ضعیف باشند. جملهٔ دوم ادعایی دربارهٔ جهت و اندازهٔ اثر است و به شاهد مستقیم‌تری نیاز دارد. قطعیت پایین به‌تنهایی نبود اثر را ثابت نمی‌کند.",
+    "explanation": "این تفکیک از تبدیل «ندانستن» به «بی‌اثر بودن» جلوگیری می‌کند.",
+    "conceptIds": ["logos.evidence.certainty-of-a-body-of-evidence"],
+    "sourceIds": ["logos.source.cochrane-certainty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.certainty-of-a-body-of-evidence-application",
+    "kind": "application",
+    "prompt": "برای یک پیامد در جدول خلاصهٔ یافته‌ها، چه چیزهایی را جدا ثبت می‌کنی تا سطح قطعیت قابل بازبینی باشد؟",
+    "answer": "شمار مطالعه‌ها و شرکت‌کنندگان، برآورد اثر و فاصلهٔ اطمینان، داوری خطر سوگیری، ناهمگنی، غیرمستقیم بودن، عدم‌دقت، سوگیری انتشار، و سطح قطعیت همراه با دلیل هر کاهش. سپس جملهٔ نتیجه را به همان پیامد و جمعیت محدود می‌کنم.",
+    "explanation": "ثبت دلیل‌ها به خواننده اجازه می‌دهد با داوری مخالفت کند یا آن را بازبینی کند.",
+    "conceptIds": ["logos.evidence.certainty-of-a-body-of-evidence"],
+    "sourceIds": ["logos.source.cochrane-certainty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.triangulation-of-evidence-definition",
+    "kind": "definition",
+    "prompt": "هم‌گرایی شواهد چه کاری می‌کند و چرا صرفِ «چند مطالعه با نتیجهٔ یکسان» هم‌گرایی نیست؟",
+    "answer": "هم‌گرایی، شواهد طرح‌ها یا روش‌های مختلف را کنار هم می‌گذارد تا نتیجه بر پیش‌فرض‌های متنوع‌تری تکیه کند. صرف چند مطالعهٔ هم‌نتیجه اگر یک ضعف مشترک داشته باشند، استقلال لازم را ندارد؛ باید پیش‌فرض‌ها و سوگیری‌های هر منبع جدا بررسی شوند.",
+    "explanation": "ارزش هم‌گرایی از تنوع پیش‌فرض‌ها و نبودِ خطای مشترک می‌آید، نه از شمار رأی‌ها.",
+    "conceptIds": ["logos.evidence.triangulation-of-evidence"],
+    "sourceIds": ["logos.source.triangulation-health-research"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.triangulation-of-evidence-discrimination",
+    "kind": "discrimination",
+    "prompt": "تکرار یک کارآزمایی با همان طرح و هم‌گرایی با یک مطالعهٔ مشاهده‌ای چه تفاوتی دارند؟",
+    "answer": "تکرار، همان طرح و اغلب همان پیش‌فرض‌ها و ضعف‌ها را دوباره اجرا می‌کند؛ هم‌گرایی، طرحی با پیش‌فرض و ضعف متفاوت را کنار آن می‌گذارد. اگر طرح دوم همان سوگیری را نداشته باشد، هم‌جهتی ارزش بیشتری دارد.",
+    "explanation": "هم‌گرایی دربارهٔ تنوع روش‌هاست، نه صرفاً افزایش حجم نمونه.",
+    "conceptIds": ["logos.evidence.triangulation-of-evidence"],
+    "sourceIds": ["logos.source.triangulation-health-research"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.triangulation-of-evidence-application",
+    "kind": "application",
+    "prompt": "برای دو منبع با روش‌های متفاوت، چه سه چیزی را در جدول می‌نویسی تا هم‌گرایی واقعی را از خطای مشترک جدا کنی؟",
+    "answer": "پیش‌فرض کلیدی هر منبع برای اینکه برآوردش علّی باشد؛ ضعف یا سوگیری محتمل و جهت احتمالی آن؛ و اینکه آیا دو منبع در جمعیت، پیامد، پرسش یا منبع داده مشترک‌اند. اگر خطای مشترک دارند، هم‌جهتی را شاهد مستقل حساب نمی‌کنم.",
+    "explanation": "این جدول نشان می‌دهد هم‌گرایی تا چه حد بر پیش‌فرض‌های متفاوت تکیه دارد.",
+    "conceptIds": ["logos.evidence.triangulation-of-evidence"],
+    "sourceIds": ["logos.source.triangulation-health-research"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.generative-ai-data-privacy-definition",
+    "kind": "definition",
+    "prompt": "حریم داده در استفاده از مدل مولد چه چیزی را شامل می‌شود و چرا فقط حذف نام کافی نیست؟",
+    "answer": "دادهٔ درخواست، دادهٔ بازیابی یا خلاصه‌شده، دادهٔ آموزش و تنظیم، و گزارش‌ها و حافظهٔ سامانه را شامل می‌شود. حذف نام کافی نیست، چون ترکیب داده‌های دیگر می‌تواند فرد را دوباره شناسایی کند و مسئله اصلی، تناسب انتقال با هدف، گیرنده و مدت نگهداری است.",
+    "explanation": "حریم خصوصی فقط پنهان‌کردن هویت نیست؛ به مسیر و بافت انتقال داده هم مربوط است.",
+    "conceptIds": ["logos.ai.generative-ai-data-privacy"],
+    "sourceIds": [
+      "logos.source.nist-genai-profile",
+      "logos.source.nissenbaum-contextual-integrity"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.generative-ai-data-privacy-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت دادهٔ ضروری، قابل جانشینی و غیرضروری را در یک درخواست به مدل نشان بده.",
+    "answer": "دادهٔ ضروری برای انجام کار لازم است، مثل متن شکایت و دستهٔ محصول. دادهٔ قابل جانشینی را می‌توان با یک گزینهٔ غیرشخصی جایگزین کرد، مثل نام با کد یا تاریخ دقیق با ماه. دادهٔ غیرضروری برای آن کار لازم نیست، مثل نشانی و شمارهٔ تماس.",
+    "explanation": "پرسش عملی این است که حذف کدام قلم، کیفیت پاسخ را واقعاً کم می‌کند و کدام قلم فقط سطح افشا را بالا می‌برد.",
+    "conceptIds": ["logos.ai.generative-ai-data-privacy"],
+    "sourceIds": [
+      "logos.source.nist-genai-profile",
+      "logos.source.nissenbaum-contextual-integrity"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.generative-ai-data-privacy-application",
+    "kind": "application",
+    "prompt": "تیمی می‌خواهد شکایت‌های مشتریان را با یک مدل مولد خلاصه کند. چه دو گامی برای کاهش دادهٔ شخصی برمی‌داری؟",
+    "answer": "اول فهرست داده را به ضروری، قابل جانشینی و غیرضروری تقسیم می‌کنم و شناسه‌های شخصی را حذف یا با کد جایگزین می‌کنم. دوم مسیر داده را بررسی می‌کنم: آیا ورودی در گزارش‌ها می‌ماند، برای آموزش استفاده می‌شود و چه کسی به آن دسترسی دارد؟",
+    "explanation": "کاهش داده پیش از ارسال، و روشن‌کردن ماندگاری و دسترسی، دو کنترل مستقل‌اند؛ یکی به دیگری تضمین نمی‌دهد.",
+    "conceptIds": ["logos.ai.generative-ai-data-privacy"],
+    "sourceIds": ["logos.source.nist-genai-profile", "logos.source.hrc-general-comment-16"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.synthetic-media-provenance-definition",
+    "kind": "definition",
+    "prompt": "اصالت و منشأ رسانهٔ مصنوعی چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "نشان می‌دهد محتوا از کجا آمده، با چه ابزاری ساخته یا ویرایش شده و چه زنجیره‌ای از تغییرها را طی کرده است. نشان نمی‌دهد پیام محتوا درست است، صحنهٔ تصویر واقعی است، یا امضاکننده راست می‌گوید.",
+    "explanation": "منشأ یک زنجیرهٔ نگهداری است؛ صدق پیام یک پرسش جداگانه است که به زمینه و شاهد مستقل نیاز دارد.",
+    "conceptIds": ["logos.ai.synthetic-media-provenance"],
+    "sourceIds": ["logos.source.c2pa-specification"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.synthetic-media-provenance-discrimination",
+    "kind": "discrimination",
+    "prompt": "مانیفست `C2PA` معتبر با امضای درست چه چیزی را اثبات می‌کند و چه چیزی را نه؟",
+    "answer": "اثبات می‌کند فراداده پس از امضا تغییر نکرده، مانیفست به همان فایل متصل است و امضاکننده در چارچوب یک مدل اعتماد شناسایی می‌شود. اثبات نمی‌کند ادعاهای مانیفست درست‌اند، امضاکننده قابل‌اعتماد است، یا رویداد تصویر واقعاً رخ داده است.",
+    "explanation": "امضا یک رابطهٔ فنی و هویتی را نشان می‌دهد، نه یک حکم دربارهٔ درستی محتوا.",
+    "conceptIds": ["logos.ai.synthetic-media-provenance"],
+    "sourceIds": ["logos.source.c2pa-specification"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.synthetic-media-provenance-application",
+    "kind": "application",
+    "prompt": "یک تصویر ویروسی مانیفست ندارد. چه دو کاری می‌کنی پیش از گفتن «جعلی است»؟",
+    "answer": "اول بررسی می‌کنم آیا پلتفرم فراداده را حذف کرده یا ابزار از استاندارد پشتیبانی نمی‌کند؛ نبود مانیفست به‌تنهایی دلیل جعلی بودن نیست. دوم سراغ منبع اصلی، عکاس یا ناشر و شاهدهای مستقل می‌روم و ادعای تصویر را از منشأ فایل جدا می‌سنجم.",
+    "explanation": "نبود اعتبار محتوا یک شکاف اطلاعاتی است، نه یک حکم؛ برای داوری به زمینه و شاهد مستقل نیاز است.",
+    "conceptIds": ["logos.ai.synthetic-media-provenance"],
+    "sourceIds": ["logos.source.c2pa-specification"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.algorithmic-discrimination-and-fairness-metrics-definition",
+    "kind": "definition",
+    "prompt": "تفاوت برابری نرخ پذیرش با برابری نرخ خطا چیست؟",
+    "answer": "برابری نرخ پذیرش یعنی سهم پذیرفته‌شدگان در گروه‌ها برابر باشد. برابری نرخ خطا یعنی نرخ مثبت کاذب و نرخ منفی کاذب در گروه‌ها برابر باشد. این دو می‌توانند هم‌زمان برقرار نباشند، به‌ویژه وقتی نرخ پایهٔ مثبت بودن میان گروه‌ها متفاوت است.",
+    "explanation": "یکی به نتیجهٔ نهایی نگاه می‌کند و دیگری به نوع خطا؛ یکی‌گرفتن آن‌ها بخشی از تبعیض را پنهان می‌کند.",
+    "conceptIds": ["logos.ai.algorithmic-discrimination-and-fairness-metrics"],
+    "sourceIds": ["logos.source.fairml-book"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.algorithmic-discrimination-and-fairness-metrics-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر نرخ پذیرش دو گروه برابر باشد، آیا نرخ خطا هم برابر است؟",
+    "answer": "نه لزوماً. دو گروه می‌توانند نرخ پذیرش یکسان داشته باشند اما توزیع خطاهایشان متفاوت باشد: یکی نرخ مثبت کاذب بالاتر و دیگری نرخ منفی کاذب بالاتر. برای دیدن این تفاوت باید جدول چهارخانه‌ای را به تفکیک گروه بسازی و دو نرخ خطا را جدا حساب کنی.",
+    "explanation": "برابری در نتیجهٔ نهایی، اطلاعاتی دربارهٔ اینکه چه کسی هزینهٔ خطا را می‌پردازد نمی‌دهد.",
+    "conceptIds": ["logos.ai.algorithmic-discrimination-and-fairness-metrics"],
+    "sourceIds": ["logos.source.fairml-book", "logos.source.kleinberg-inherent-tradeoffs"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.algorithmic-discrimination-and-fairness-metrics-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی انصاف یک مدل غربالگری، کدام دو نرخ را به تفکیک گروه حساب می‌کنی و چرا؟",
+    "answer": "نرخ مثبت کاذب و نرخ منفی کاذب را حساب می‌کنم، چون این دو هزینه‌های متفاوتی را نشان می‌دهند: پذیرش نادرست و رد نادرست. در کنارشان نرخ پذیرش و `PPV` را هم می‌آورم تا تعارض سنجه‌ها را ببینم و انتخاب سنجه را با توجیه هنجاری روشن کنم.",
+    "explanation": "یک عدد به‌تنهایی نمی‌تواند هم هزینهٔ پذیرش نادرست و هم هزینهٔ رد نادرست را نشان بدهد.",
+    "conceptIds": ["logos.ai.algorithmic-discrimination-and-fairness-metrics"],
+    "sourceIds": ["logos.source.fairml-book", "logos.source.kleinberg-inherent-tradeoffs"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-based-ai-governance-definition",
+    "kind": "definition",
+    "prompt": "حکمرانی مبتنی بر ریسک چه چیزی را متناسب می‌کند و چرا مدل واحد کافی نیست؟",
+    "answer": "نظارت، مستندسازی و کنترل را متناسب با ریسک یک کاربرد مشخص می‌کند. یک مدل واحد می‌تواند در یک کاربرد کم‌خطر و در کاربرد دیگر پرخطر باشد؛ بنابراین باید پیامد، امکان بازگشت و میزان نظارت همان کاربرد را سنجید، نه برچسب کلی مدل را.",
+    "explanation": "ریسک ویژگی کاربرد است، نه فقط ویژگی مدل؛ همان مدل با همان وزن‌ها می‌تواند در دو زمینه دو سطح حکمرانی بخواهد.",
+    "conceptIds": ["logos.ai.risk-based-ai-governance"],
+    "sourceIds": ["logos.source.nist-ai-rmf", "logos.source.eu-ai-act-risk-based"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-based-ai-governance-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت «پرخطر» با «ممنوع» و «کم‌خطر» با «بدون حکمرانی» چیست؟",
+    "answer": "پرخطر یعنی الزامات بیشتری مانند ارزیابی ریسک، مستندسازی و نظارت انسانی لازم است، نه اینکه کاربرد ممنوع باشد. کم‌خطر یعنی الزامات اختصاصی کمتر، نه اینکه هیچ حکمرانی‌ای لازم نیست؛ حداقل ثبت، پایش و بازبینی همچنان باقی است. دستهٔ ممنوع جداگانه است.",
+    "explanation": "سطح ریسک شدت و نوع الزامات را تعیین می‌کند؛ صفر و یک نیست.",
+    "conceptIds": ["logos.ai.risk-based-ai-governance"],
+    "sourceIds": ["logos.source.eu-ai-act-risk-based", "logos.source.nist-ai-rmf"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-based-ai-governance-application",
+    "kind": "application",
+    "prompt": "دو کاربرد از یک مدل زبانی را چگونه مقایسه می‌کنی؟",
+    "answer": "سه بُعد را جدا می‌کنم: پیامد (چه کسی و چقدر آسیب می‌بیند)، امکان بازگشت (آیا خطا قابل اصلاح است) و نظارت (چه کسی با چه اختیاری بازبینی می‌کند). مثلاً خلاصهٔ جلسهٔ داخلی با بازبینی نویسنده معمولاً کم‌خطرتر است از غربالگری متقاضیان شغل که به بازبینی مستقل و امکان اعتراض نیاز دارد.",
+    "explanation": "مقایسه بر اساس کاربرد و پیامد، نه بر اساس نام مدل یا اندازهٔ آن.",
+    "conceptIds": ["logos.ai.risk-based-ai-governance"],
+    "sourceIds": ["logos.source.nist-ai-rmf", "logos.source.eu-ai-act-risk-based"],
+    "status": "draft"
+  }
+]

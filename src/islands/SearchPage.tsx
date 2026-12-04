@@ -36,6 +36,7 @@ const TYPE_LABELS: Record<string, string> = {
   path: 'مسیر',
   scenario: 'سناریو',
   challenge: 'چالش',
+  dossier: 'پروندهٔ مناظره',
   category: 'دسته'
 };
 
@@ -296,7 +297,7 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
             type="search"
             value={query}
             autocomplete="off"
-            placeholder="مفهوم، منبع، تاکتیک یا نام انگلیسی…"
+            placeholder="مفهوم، منبع، تاکتیک، پرونده یا نام انگلیسی…"
             onInput={(event) => setQuery((event.target as HTMLInputElement).value)}
             onKeyDown={(event) => {
               if (event.key === 'Escape') {

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.operationalization-and-construct-validity-definition",
+    "kind": "definition",
+    "prompt": "تعریف عملیاتی چه چیزی را روشن می‌کند و چرا با تعریف مفهومی یکی نیست؟",
+    "answer": "روش سنجش را روشن می‌کند: چه چیزی، با چه روشی، در چه واحدی و در چه شرایطی ثبت می‌شود. تعریف مفهومی می‌گوید منظور از مفهوم چیست؛ تعریف عملیاتی یک شاخص قابل مشاهده انتخاب می‌کند که ممکن است بخشی از مفهوم را از دست بدهد.",
+    "explanation": "تعریف عملیاتی یک تصمیم دربارهٔ نحوهٔ مشاهده است، نه تعریف کامل سازه. به همین دلیل، دقت آن به‌تنهایی اعتبار سازه را ثابت نمی‌کند.",
+    "conceptIds": ["logos.evidence.operationalization-and-construct-validity"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.operationalization-and-construct-validity-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو تیم «خلاقیت» را یکی با تعداد ایده‌های ثبت‌شده و دیگری با نمرهٔ داوران از تازگی و سودمندی ایده‌ها می‌سنجند. کدام جمله دربارهٔ اعتبار سازه درست‌تر است؟",
+    "answer": "هر دو شاخص بخشی از سازه را می‌گیرند و بخشی را از دست می‌دهند؛ تعداد ایده‌ها کمیت را می‌سنجد نه کیفیت، و نمرهٔ داوران به معیارنامه و توافق داوران وابسته است. هیچ‌کدام به‌تنهایی تمام سازه نیست و انتخاب به هدف و شواهد نیاز دارد.",
+    "explanation": "اعتبار سازه دربارهٔ تطابق شاخص با مفهوم است، نه دربارهٔ بزرگ یا دقیق بودن عدد. برای داوری باید گفت هر شاخص چه بخشی را بیرون می‌گذارد.",
+    "conceptIds": ["logos.evidence.operationalization-and-construct-validity"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.operationalization-and-construct-validity-application",
+    "kind": "application",
+    "prompt": "برنامه‌ای فرضی «کیفیت گزارش» را فقط با تعداد واژه می‌سنجد. یک ایراد اعتبار سازه و یک سنجهٔ جایگزین پیشنهاد بده.",
+    "answer": "تعداد واژه حجم را می‌سنجد؛ گزارش کوتاه و دقیق ممکن است ضعیف تلقی شود و گزارش طولانی و بی‌ساختار قوی. جایگزین: معیارنامهٔ ساختار، شواهد و وضوح با دو ارزیاب مستقل، همراه با نمونهٔ متن مستقل و ثبت محدودیت‌های سنجه.",
+    "explanation": "شاخص جایگزین باید به سازه نزدیک‌تر باشد و همزمان محدودیت خودش را اعلام کند؛ هیچ سنجه‌ای تمام مفهوم را پوشش نمی‌دهد.",
+    "conceptIds": ["logos.evidence.operationalization-and-construct-validity"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measurement-reliability-definition",
+    "kind": "definition",
+    "prompt": "پایایی چه چیزی را می‌سنجد و سه شکل رایج آن کدام‌اند؟",
+    "answer": "توان تولید نتیجهٔ همسان در اندازه‌گیری‌های مکرر؛ بازآزمایی در زمان، بین‌ارزیاب بین ناظران، و همسانی درونی بین اجزا. پایایی با درست بودن یکی نیست.",
+    "explanation": "هر شکل پایایی پرسش متفاوتی را پاسخ می‌دهد؛ یک عدد پایایی بدون گفتن نوع، نمونه و فاصلهٔ زمانی تفسیرپذیر نیست.",
+    "conceptIds": ["logos.evidence.measurement-reliability"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measurement-reliability-discrimination",
+    "kind": "discrimination",
+    "prompt": "ترازویی همیشه دو کیلو کم نشان می‌دهد. آیا پایاست، معتبر است، یا هر دو؟",
+    "answer": "پایاست چون نتیجهٔ تکرارشدنی می‌دهد، اما معتبر نیست چون مقدار درست را نمی‌سنجد. پایایی شرط لازم است و کافی نیست.",
+    "explanation": "این مثال نشان می‌دهد چرا نمی‌توان از تکرارپذیری به درستی نتیجه رسید؛ روایی به تطابق سنجه با آنچه باید سنجیده شود مربوط است.",
+    "conceptIds": ["logos.evidence.measurement-reliability"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.measurement-reliability-application",
+    "kind": "application",
+    "prompt": "دو ارزیاب ۱۰ مصاحبه را می‌سنجند و در ۸ مورد توافق کامل دارند. چه چیزی را می‌توانی بگویی و چه چیزی را نه؟",
+    "answer": "توافق خام ۸۰ درصد است. نمی‌توانی بگویی پایایی برای تصمیم کافی است، چون توافق فراتر از شانس، توزیع نمره‌ها و جهت اختلاف بررسی نشده؛ اگر یک ارزیاب همیشه بالاتر بدهد، همبستگی می‌تواند بالا و توافق ضعیف باشد.",
+    "explanation": "توافق خام بخشی از نتیجه را از توزیع نمره‌ها می‌گیرد. برای داوری به نوع پایایی، الگوی اختلاف و هدف تصمیم نیاز داری.",
+    "conceptIds": ["logos.evidence.measurement-reliability"],
+    "sourceIds": ["logos.source.openstax-psychology-research-design"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.counterfactual-outcome-definition",
+    "kind": "definition",
+    "prompt": "برای یک واحد و دو گزینهٔ درمان، پیامدهای بالقوه چیستند و کدام‌شان مشاهده می‌شود؟",
+    "answer": "دو پیامد بالقوه وجود دارد: پیامد تحت درمان و پیامد بدون درمان. فقط پیامد همخوان با درمان واقعی مشاهده می‌شود و دیگری خلاف‌واقع می‌ماند؛ اثر علّی تفاوت آن دو است.",
+    "explanation": "مسئلهٔ بنیادی استنتاج علّی همین است که هر دو پیامد برای یک واحد در یک زمان مشاهده نمی‌شوند.",
+    "conceptIds": ["logos.evidence.counterfactual-outcome"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.counterfactual-outcome-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید «نمره‌ام بعد از دوره ۱۲ واحد بالا رفت، پس دوره ۱۲ واحد اثر داشت». چه چیزی در این استدلال غایب است؟",
+    "answer": "پیامد خلاف‌واقع در همان زمان و بدون دوره. تفاضل پیش و پس با تمرین، آشنایی با آزمون، تغییر شرایط و بازگشت به میانگین مخلوط می‌شود؛ بدون گروه مقایسه یا فرض روشن، اثر شناسایی نمی‌شود.",
+    "explanation": "تفاضل پیش و پس یک مشاهده است، نه یک مقایسهٔ علّی. برای نسبت‌دادن تفاوت به دوره باید خانهٔ خلاف‌واقع پر شود.",
+    "conceptIds": ["logos.evidence.counterfactual-outcome"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.counterfactual-outcome-application",
+    "kind": "application",
+    "prompt": "یک شرکت فرضی یک کارمند را به دوره می‌فرستد. دو پیامد بالقوه را بنویس و بگو چرا اثر فردی شناسایی نمی‌شود.",
+    "answer": "پیامد تحت دوره نمرهٔ او پس از دوره است و مشاهده می‌شود؛ پیامد بدون دوره نمرهٔ او در همان زمان است و مشاهده نمی‌شود. هر دو برای یک نفر همزمان قابل مشاهده نیستند، پس اثر فردی از داده‌های مشاهده‌شده شناسایی نمی‌شود؛ فقط با فرض یا مقایسهٔ گروهی می‌توان اثر میانگین را برآورد کرد.",
+    "explanation": "نوشتن صریح دو پیامد، ادعای علّی را قابل بررسی می‌کند: معلوم می‌شود کدام سلول مشاهده شده و کدام سلول با چه فرضی پر می‌شود.",
+    "conceptIds": ["logos.evidence.counterfactual-outcome"],
+    "sourceIds": ["logos.source.hernan-robins-what-if"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.randomized-controlled-trial-definition",
+    "kind": "definition",
+    "prompt": "تخصیص تصادفی چه کاری می‌کند و چه تفاوتی با نمونه‌گیری تصادفی دارد؟",
+    "answer": "تخصیص تعیین می‌کند فرد واردشده به کدام گروه برود و مقایسهٔ گروه‌ها را منصفانه می‌کند؛ نمونه‌گیری تعیین می‌کند چه کسانی وارد مطالعه شوند و به تعمیم‌پذیری مربوط است. یکی جای دیگری را نمی‌گیرد.",
+    "explanation": "تخصیص تصادفی دربارهٔ مقایسهٔ داخلی است و نمونه‌گیری تصادفی دربارهٔ نمایندگی جمعیت؛ اشتباه‌گرفتن این دو، ارزیابی مطالعه را خراب می‌کند.",
+    "conceptIds": ["logos.evidence.randomized-controlled-trial"],
+    "sourceIds": [
+      "logos.source.openstax-psychology-research-design",
+      "logos.source.cochrane-randomization"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.randomized-controlled-trial-discrimination",
+    "kind": "discrimination",
+    "prompt": "پژوهشگران داوطلبان را به ترتیب ثبت‌نام یکی‌یکی به دو گروه می‌فرستند. آیا این کارآزمایی تصادفی است؟",
+    "answer": "نه؛ توالی قابل پیش‌بینی است و ترتیب ثبت‌نام می‌تواند با ویژگی‌های افراد همبسته باشد. این طرح شبه‌آزمایشی است. توالی باید با عنصری از شانس ساخته و تا لحظهٔ تخصیص پنهان شود.",
+    "explanation": "تصادفی بودن به سازوکار تولید توالی وابسته است، نه به تقسیم مساوی افراد. ترتیب و پیش‌بینی‌پذیری می‌تواند به انتخاب سوگیرانه منجر شود.",
+    "conceptIds": ["logos.evidence.randomized-controlled-trial"],
+    "sourceIds": [
+      "logos.source.openstax-psychology-research-design",
+      "logos.source.cochrane-randomization"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.randomized-controlled-trial-application",
+    "kind": "application",
+    "prompt": "در آزمون فرضی دو روش مطالعه، ۱۲۰ داوطلب به دو گروه ۶۰ نفری تقسیم می‌شوند. یک تهدید برای تعمیم و یک تهدید برای مقایسه بگو.",
+    "answer": "تعمیم: داوطلبان خودگزین ممکن است نمایندهٔ همهٔ دانشجویان نباشند. مقایسه: اگر تخصیص پنهان نباشد یا ارزیاب کور نباشد یا ریزش دو گروه متفاوت باشد، برآورد اثر مخدوش می‌شود؛ تصادفی‌سازی این تهدیدها را خودبه‌خود رفع نمی‌کند.",
+    "explanation": "تخصیص تصادفی تهدیدهای پیش از مداخله را کم می‌کند، اما انتخاب نمونه، کورسازی، ریزش و اندازه‌گیری هر کدام مسیر جداگانهٔ خودشان را دارند.",
+    "conceptIds": ["logos.evidence.randomized-controlled-trial"],
+    "sourceIds": [
+      "logos.source.openstax-psychology-research-design",
+      "logos.source.cochrane-randomization"
+    ],
+    "status": "draft"
+  }
+]

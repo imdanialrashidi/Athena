@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.income-wealth-inequality-definition",
+    "kind": "definition",
+    "prompt": "درآمد و ثروت خالص از نظر زمان چه تفاوتی دارند؟",
+    "answer": "درآمد جریان طی دوره است؛ ثروت خالص ارزش دارایی منهای بدهی در یک زمان است.",
+    "explanation": "واحد و زمان اندازه‌گیری را صریح کن.",
+    "conceptIds": ["logos.economics.income-wealth-inequality"],
+    "sourceIds": ["logos.source.openstax-distribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.income-wealth-inequality-application",
+    "kind": "application",
+    "prompt": "چهار خانوار ۴، ۶، ۱۰ و ۲۰ درآمد دارند. سهم نصف کم‌درآمد از کل چیست؟",
+    "answer": "۱۰ از ۴۰، یعنی ۲۵ درصد.",
+    "explanation": "ابتدا خانوارها را از کم به زیاد مرتب کن.",
+    "conceptIds": ["logos.economics.income-wealth-inequality"],
+    "sourceIds": ["logos.source.openstax-distribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.income-wealth-inequality-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا میانگین درآمد برابر ثابت می‌کند توزیع درآمد برابر است؟",
+    "answer": "خیر؛ جوامعی با میانگین یکسان می‌توانند سهم‌های درآمدی متفاوتی داشته باشند.",
+    "explanation": "برای مقایسهٔ توزیع، سهم گروه‌ها را هم ببین.",
+    "conceptIds": ["logos.economics.income-wealth-inequality"],
+    "sourceIds": ["logos.source.openstax-distribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-lines-definition",
+    "kind": "definition",
+    "prompt": "خط فقر نسبی به چه چیز بستگی دارد؟",
+    "answer": "به معیاری از توزیع درآمد یا مصرف جامعه، مانند نسبتی از میانه.",
+    "explanation": "آستانه و واحد مشاهده را مشخص کن.",
+    "conceptIds": ["logos.economics.poverty-lines"],
+    "sourceIds": ["logos.source.oecd-relative-poverty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-lines-application",
+    "kind": "application",
+    "prompt": "درآمد چهار فرد ۴، ۶، ۸ و ۱۲ است. با خط ۷ چند درصد زیر خط‌اند؟",
+    "answer": "دو نفر از چهار نفر، یعنی ۵۰ درصد.",
+    "explanation": "در این مثال کسی دقیقاً روی آستانه نیست.",
+    "conceptIds": ["logos.economics.poverty-lines"],
+    "sourceIds": ["logos.source.oecd-relative-poverty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.poverty-lines-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا نرخ سرشمار فقر فاصلهٔ فقرا از خط را نشان می‌دهد؟",
+    "answer": "خیر؛ فقط نسبت زیر خط را نشان می‌دهد.",
+    "explanation": "برای شدت فقر به شاخص مکمل نیاز است.",
+    "conceptIds": ["logos.economics.poverty-lines"],
+    "sourceIds": ["logos.source.oecd-relative-poverty"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-insurance-assistance-definition",
+    "kind": "definition",
+    "prompt": "شرط اصلی را در بیمهٔ مشارکتی و کمک نیازسنجی‌شده چگونه مقایسه می‌کنی؟",
+    "answer": "اولی استحقاق را به مشارکت و شروط طرح پیوند می‌دهد؛ دومی منابع یا شرایط فرد را بررسی می‌کند.",
+    "explanation": "جزئیات واقعی هر طرح ممکن است متفاوت باشد.",
+    "conceptIds": ["logos.economics.social-insurance-assistance"],
+    "sourceIds": ["logos.source.ilo-contributory-assistance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-insurance-assistance-application",
+    "kind": "application",
+    "prompt": "کارگری درآمد کم دارد ولی سابقهٔ پرداخت کافی ندارد. چه پوششی را بررسی می‌کنی؟",
+    "answer": "کمک نیازسنجی‌شده را نیز بررسی می‌کنم و شروط درآمد، مدارک و دسترسی را می‌سنجم.",
+    "explanation": "واجد شرایط بودن را بدون دانستن قواعد فرض نکن.",
+    "conceptIds": ["logos.economics.social-insurance-assistance"],
+    "sourceIds": ["logos.source.ilo-contributory-assistance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.social-insurance-assistance-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا همهٔ برنامه‌های غیرمشارکتی نیازسنجی‌شده‌اند؟",
+    "answer": "خیر؛ برنامهٔ همگانی یا مخصوص گروه سنی نیز ممکن است غیرمشارکتی باشد.",
+    "explanation": "روش تأمین مالی و شیوهٔ انتخاب واجد شرایط دو پرسش‌اند.",
+    "conceptIds": ["logos.economics.social-insurance-assistance"],
+    "sourceIds": ["logos.source.ilo-contributory-assistance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.marginal-average-tax-definition",
+    "kind": "definition",
+    "prompt": "نرخ متوسط مالیات با نرخ نهایی چه تفاوتی دارد؟",
+    "answer": "متوسط مالیات کل تقسیم بر درآمد مبناست؛ نهایی مالیات بر واحد بعدی درآمد مشمول است.",
+    "explanation": "در مرز پله باید پلهٔ واحد بعدی را تعیین کرد.",
+    "conceptIds": ["logos.economics.marginal-average-tax"],
+    "sourceIds": ["logos.source.irs-tax-brackets-example"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.marginal-average-tax-application",
+    "kind": "application",
+    "prompt": "۱۰۰ واحد اول با نرخ ۱۰ درصد و ۵۰ واحد بعد با نرخ ۲۰ درصد مالیات دارد. مالیات کل چیست؟",
+    "answer": "۲۰ واحد: ده واحد از هر پله.",
+    "explanation": "نرخ پلهٔ دوم را بر کل درآمد اعمال نکن.",
+    "conceptIds": ["logos.economics.marginal-average-tax"],
+    "sourceIds": ["logos.source.irs-tax-brackets-example"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.marginal-average-tax-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا نرخ نهایی مالیات تنها عامل تعیین درآمد خالص اضافی است؟",
+    "answer": "خیر؛ سایر کسور و تغییر مزایای وابسته به درآمد نیز ممکن است اثر بگذارند.",
+    "explanation": "جدول فرضی درس فقط یک مالیات را در نظر می‌گیرد.",
+    "conceptIds": ["logos.economics.marginal-average-tax"],
+    "sourceIds": ["logos.source.irs-tax-brackets-example"],
+    "status": "draft"
+  }
+]

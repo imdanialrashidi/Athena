@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.fundamental-attribution-error-definition",
+    "kind": "definition",
+    "prompt": "خطای اسناد بنیادی چه الگویی در توضیح رفتار دیگران است؟",
+    "answer": "بیش‌برآورد عوامل درونی مانند شخصیت و کم‌برآورد موقعیت؛ رفتار دیگری را بیش از حد به ویژگی پایدار او نسبت می‌دهیم.",
+    "explanation": "خطا در جهت‌گیری یک‌طرفه است، نه در هر اشاره به شخصیت.",
+    "conceptIds": ["logos.psychology.fundamental-attribution-error"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fundamental-attribution-error-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت خطای اسناد بنیادی و سوگیری خودخدمت‌گر را با یک مثال کوتاه نشان بده.",
+    "answer": "خطای اسناد بنیادی دربارهٔ توضیح رفتار دیگری است؛ سوگیری خودخدمت‌گر دربارهٔ توضیح موفقیت و شکست خود شخص. مثال: «او بی‌ادب است» برای رفتار دیگری، در برابر «موفق شدم چون تلاش کردم و شکست خوردم چون آزمون سخت بود» برای پیامدهای خود.",
+    "explanation": "یکی بر دیگری متمرکز است و دیگری بر پیامدهای خود؛ هر دو می‌توانند با هم رخ دهند.",
+    "conceptIds": ["logos.psychology.fundamental-attribution-error"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fundamental-attribution-error-application",
+    "kind": "application",
+    "prompt": "برای اینکه بفهمی تندی یک کارمند در یک شیفت شلوغ از شخصیت اوست یا از موقعیت، چه شاهدی پیشنهاد می‌کنی؟",
+    "answer": "مقایسهٔ رفتار او در چند موقعیت، مقایسه با همکاران در همان موقعیت، بررسی فشارها و محدودیت‌ها، و در صورت امکان تغییر موقعیت و مشاهدهٔ رفتار.",
+    "explanation": "شاهد باید پیش‌بینی دو توضیح را متفاوت کند؛ یک مشاهدهٔ یک‌باره کافی نیست.",
+    "conceptIds": ["logos.psychology.fundamental-attribution-error"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-serving-bias-definition",
+    "kind": "definition",
+    "prompt": "سوگیری خودخدمت‌گر چه الگویی در توضیح کامیابی و ناکامی دارد؟",
+    "answer": "کامیابی را به عوامل درونی مانند توانایی و تلاش و ناکامی را به عوامل بیرونی مانند بدشانسی و دشواری موقعیت نسبت می‌دهد.",
+    "explanation": "این الگو به حفظ عزت نفس کمک می‌کند و لزوماً آگاهانه نیست.",
+    "conceptIds": ["logos.psychology.self-serving-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-serving-bias-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه سوگیری خودخدمت‌گر را از توضیح درست و مستند جدا می‌کنی؟",
+    "answer": "با معیار مشترک: همان نوع شاهد و همان دقت برای موفقیت و شکست؛ اگر توضیح با عوض‌شدن نتیجه عوض شود، احتمال سوگیری بیشتر است.",
+    "explanation": "محتوای توضیح به‌تنهایی سوگیری را نشان نمی‌دهد؛ عدم تقارن معیار نشانهٔ مهم‌تری است.",
+    "conceptIds": ["logos.psychology.self-serving-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.self-serving-bias-application",
+    "kind": "application",
+    "prompt": "مدیری موفقیت را به راهبرد خود و شکست را به بازار نسبت می‌دهد. چه دو پرسشی برای آزمودن این توضیح می‌پرسی؟",
+    "answer": "اگر راهبرد عامل موفقیت بود چه شاهد مستقلی دارد و چرا همان عامل بازار در فصل خوب اثری نداشت؟ و اگر نتیجه برعکس می‌شد، همین توضیح را می‌پذیرفت؟",
+    "explanation": "این پرسش‌ها معیار را ثابت نگه می‌دارند و توضیح را در دو جهت آزمایش می‌کنند.",
+    "conceptIds": ["logos.psychology.self-serving-bias"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.halo-effect-definition",
+    "kind": "definition",
+    "prompt": "اثر هاله‌ای چه چیزی را به داوری دربارهٔ ویژگی‌های یک فرد منتقل می‌کند؟",
+    "answer": "برداشت کلی از فرد را؛ امتیاز یا داوری دربارهٔ یک ویژگی مشخص می‌تواند از احساس کلی مثبت یا منفی نسبت به او رنگ بگیرد.",
+    "explanation": "مسئله سرایت برداشت کلی به ابعاد نامرتبط است، نه هر ارزیابی مثبت یا منفی.",
+    "conceptIds": ["logos.psychology.halo-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.halo-effect-discrimination",
+    "kind": "discrimination",
+    "prompt": "چه زمانی امتیاز بالا در یک بعد را نمی‌توان به‌سادگی اثر هاله‌ای خواند؟",
+    "answer": "وقتی برای همان بعد شاهد مستقل وجود دارد و آن بعد واقعاً با ویژگی موردنظر رابطه دارد؛ هاله وقتی است که برداشت کلی جای شاهد ویژه را بگیرد.",
+    "explanation": "همبستگی بین امتیازها می‌تواند واقعی باشد؛ شاهد همان بعد تمایز را روشن می‌کند.",
+    "conceptIds": ["logos.psychology.halo-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.halo-effect-application",
+    "kind": "application",
+    "prompt": "در یک ارزیابی استخدام، کدام نشانه‌ها احتمال سرایت برداشت کلی را بیشتر می‌کند؟",
+    "answer": "خوشه‌شدن همهٔ امتیازها حول یک برداشت کلی، نبود شاهد مشخص برای ابعاد، و هم‌جهت‌بودن نمرهٔ بالا یا پایین با خوشایند یا ناخوشایند بودن اولین برخورد.",
+    "explanation": "برای تشخیص، به شاهد هر بعد و نه فقط به نمرهٔ نهایی نگاه کن.",
+    "conceptIds": ["logos.psychology.halo-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-attribution"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.normative-and-informational-social-influence-definition",
+    "kind": "definition",
+    "prompt": "تأثیر هنجاری و تأثیر اطلاعاتی در همنوایی چه تفاوتی دارند؟",
+    "answer": "هنجاری برای پذیرفته‌شدن و پرهیز از طرد است؛ اطلاعاتی برای دستیابی به پاسخ درست، به‌ویژه وقتی موقعیت مبهم است و گروه را دارای اطلاعات می‌دانیم.",
+    "explanation": "تمایز بر سر انگیزه است؛ هر دو می‌توانند به رفتار یکسان بینجامند.",
+    "conceptIds": ["logos.psychology.normative-and-informational-social-influence"],
+    "sourceIds": ["logos.source.openstax-psychology-conformity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.normative-and-informational-social-influence-discrimination",
+    "kind": "discrimination",
+    "prompt": "در یک جلسه، فردی نظر خود را عوض می‌کند. چه شاهدی نشان می‌دهد این تغییر بیشتر اطلاعاتی بوده تا هنجاری؟",
+    "answer": "داشتن داده یا تخصص مستقل، بیان دلیل قابل بررسی، و ماندن تغییر در رأی مخفی؛ اگر تغییر فقط در حضور گروه رخ دهد و در رأی مخفی برگردد، فشار هنجاری محتمل‌تر است.",
+    "explanation": "موافقت علنی با تغییر باور یکی نیست؛ رأی مخفی و دلیل مستقل شاهد تمایزبخش می‌دهند.",
+    "conceptIds": ["logos.psychology.normative-and-informational-social-influence"],
+    "sourceIds": ["logos.source.openstax-psychology-conformity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.normative-and-informational-social-influence-application",
+    "kind": "application",
+    "prompt": "برای اینکه رأی اعضای یک تیم را از فشار تعلق جدا کنی، چه روشی پیشنهاد می‌کنی؟",
+    "answer": "ثبت رأی مخفی و مستقل پیش از بحث، سپس بحث دربارهٔ شاهدها، و تکرار رأی مخفی در پایان برای مقایسه با رأی علنی.",
+    "explanation": "ساختار رأی‌گیری می‌تواند فشار حضور گروه را کم کند و تفاوت باور خصوصی و علنی را آشکار سازد.",
+    "conceptIds": ["logos.psychology.normative-and-informational-social-influence"],
+    "sourceIds": ["logos.source.openstax-psychology-conformity"],
+    "status": "draft"
+  }
+]

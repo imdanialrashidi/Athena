@@ -1,0 +1,132 @@
+[
+  {
+    "id": "logos.card.deliberative-democracy-01",
+    "kind": "definition",
+    "prompt": "دموکراسی شورایی چه چیزی به شمارش ترجیحات اضافه می‌کند و چرا با اجماع یکی نیست؟",
+    "answer": "تبادل عمومی دلیل، پرسش از شواهد و امکان اصلاح موضع را اضافه می‌کند. تصمیم می‌تواند با رأی اکثریت گرفته شود و اختلاف باقی بماند؛ اجماع شرط این نگاه نیست.",
+    "explanation": "تفاوت اصلی در کیفیت فرایند پیش و پس از رأی است، نه در الزام به هم‌نظر شدن همه.",
+    "conceptIds": ["logos.politics.deliberative-democracy"],
+    "sourceIds": ["logos.source.sep-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.deliberative-democracy-02",
+    "kind": "discrimination",
+    "prompt": "تفاوت مشورت و فرایند شورایی را با یک نشانهٔ مشخص بیان کن.",
+    "answer": "در مشورت، دیدگاه‌ها شنیده می‌شود اما الزامی به پاسخ یا توجیه نیست. در فرایند شورایی، دلیل‌ها رد و بدل می‌شوند، به اعتراض پاسخ داده می‌شود و امکان اصلاح موضع و پیوند با تصمیم وجود دارد.",
+    "explanation": "نشست می‌تواند مشورتی باشد و همچنان شورایی نباشد؛ معیار، پاسخ‌گویی به دلیل است.",
+    "conceptIds": ["logos.politics.deliberative-democracy"],
+    "sourceIds": ["logos.source.sep-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.deliberative-democracy-03",
+    "kind": "application",
+    "prompt": "در نشستی دربارهٔ بستن یک خیابان، کدام دو کار احتمال شورایی‌بودن فرایند را بیشتر می‌کند؟",
+    "answer": "انتشار شواهد و گزینه‌ها پیش از نشست، و دادن فرصت برابر پرسش و پاسخ به گروه‌های اثرپذیر همراه با ثبت پاسخ‌ها و امکان بازبینی تصمیم.",
+    "explanation": "دسترسی به شواهد و پاسخ‌گویی، فرایند شورایی را از نظرسنجی یا اطلاع‌رسانی جدا می‌کند.",
+    "conceptIds": ["logos.politics.deliberative-democracy"],
+    "sourceIds": ["logos.source.sep-democracy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-representation-01",
+    "kind": "definition",
+    "prompt": "نمایندگی سیاسی چه رابطه‌ای است و چهار وجه رایج آن کدام‌اند؟",
+    "answer": "رابطه‌ای است که در آن نماینده به نام یا به جای گروهی در تصمیم حضور می‌یابد و به خواسته‌های آن‌ها پاسخ می‌دهد. وجوه رسمی (اختیار و پاسخ‌گویی)، توصیفی (شباهت)، نمادین (پذیرش نمادین) و پیگیری منافع (کنش به نفع گروه).",
+    "explanation": "این وجوه می‌توانند هم‌زمان باشند، اما هیچ‌کدام دیگری را تضمین نمی‌کند.",
+    "conceptIds": ["logos.politics.political-representation"],
+    "sourceIds": ["logos.source.sep-political-representation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-representation-02",
+    "kind": "discrimination",
+    "prompt": "حضور یک نمایندهٔ پرستار در شورا چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "شباهت توصیفی با گروه پرستاران را نشان می‌دهد؛ اما نشان نمی‌دهد که او در تصمیم‌ها منافع پرستاران را پیگیری می‌کند یا در برابر آن‌ها پاسخ‌گو است.",
+    "explanation": "شباهت، کنش و پاسخ‌گویی سه پرسش جدا هستند و باید با شاهد جداگانه سنجیده شوند.",
+    "conceptIds": ["logos.politics.political-representation"],
+    "sourceIds": ["logos.source.sep-political-representation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.political-representation-03",
+    "kind": "application",
+    "prompt": "برای ارزیابی ادعای «این نماینده منافع کارگران را پیگیری می‌کند» چه سه شاهدی می‌خواهی؟",
+    "answer": "سابقهٔ رأی و پیشنهادهای مشخص، میزان دسترسی و مشورت با گروه‌های کارگری، و سازوکار گزارش‌دهی و پاسخ‌خواهی در انتخابات بعدی. همچنین باید پرسید کدام بخش از کارگران صدای دیگری دارند.",
+    "explanation": "ادعای نمایندگی با کنش و پاسخ‌گویی سنجیده می‌شود، نه فقط با عنوان یا حرفهٔ نماینده.",
+    "conceptIds": ["logos.politics.political-representation"],
+    "sourceIds": ["logos.source.sep-political-representation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.first-past-the-post-01",
+    "kind": "definition",
+    "prompt": "در نظام اکثریت نسبی تک‌کرسی، برنده چگونه تعیین می‌شود و چرا «اکثریت» در نام آن به معنای بیش از نیم نیست؟",
+    "answer": "در هر حوزه، نامزدی که بیشترین رأی را دارد برنده است. اکثریت نسبی یعنی بیشتر از هر رقیب؛ برای برنده شدن به بیش از ۵۰ درصد آرای معتبر نیازی نیست.",
+    "explanation": "اکثریت مطلق شرطی جداگانه است که در این نظام اعمال نمی‌شود.",
+    "conceptIds": ["logos.politics.first-past-the-post"],
+    "sourceIds": [
+      "logos.source.ace-first-past-the-post",
+      "logos.source.ace-plurality-majority-systems"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.first-past-the-post-02",
+    "kind": "discrimination",
+    "prompt": "در یک حوزهٔ فرضی با ۱۰۰ رأی، آرا ۴۸، ۴۷ و ۵ است. برنده کیست و اگر قاعده اکثریت مطلق بود چه تفاوتی می‌کرد؟",
+    "answer": "با قاعدهٔ نسبی، نامزد ۴۸ رأیی برنده است. با قاعدهٔ اکثریت مطلق، هیچ نامزدی در دور اول برنده نمی‌شد و دور دوم یا انتقال ترجیحات لازم بود.",
+    "explanation": "۴۸ درصد بیشتر از هر رقیب است، اما بیش از نیم نیست؛ همین تفاوت، دو قاعده را از هم جدا می‌کند.",
+    "conceptIds": ["logos.politics.first-past-the-post"],
+    "sourceIds": [
+      "logos.source.ace-first-past-the-post",
+      "logos.source.ace-plurality-majority-systems"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.first-past-the-post-03",
+    "kind": "application",
+    "prompt": "در یک نظام اکثریت نسبی تک‌کرسی، حزبی در هیچ حوزه‌ای اول نمی‌شود و ۲۲ درصد آرای کل را دارد. چرا ممکن است صفر کرسی بگیرد؟",
+    "answer": "چون کرسی‌ها بر پایهٔ برد در هر حوزه توزیع می‌شوند، نه بر پایهٔ درصد آرای ملی. رأی این حزب در حوزه‌ها به برندهٔ دیگری کمک می‌کند و به کرسی تبدیل نمی‌شود.",
+    "explanation": "این نمونه نشان می‌دهد چرا درصد رأی و درصد کرسی در نظام تک‌کرسی می‌تواند فاصله بگیرد.",
+    "conceptIds": ["logos.politics.first-past-the-post"],
+    "sourceIds": ["logos.source.ace-first-past-the-post"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proportional-representation-01",
+    "kind": "definition",
+    "prompt": "در نمایندگی تناسبی فهرستی، رأی چگونه به کرسی تبدیل می‌شود و چه مؤلفه‌هایی نتیجه را تغییر می‌دهند؟",
+    "answer": "حوزه‌ها چندکرسی‌اند، احزاب فهرست می‌دهند، رأی‌دهنده به فهرست رأی می‌دهد و کرسی‌ها به نسبت سهم رأی تقسیم می‌شوند. حد نصاب، بزرگی حوزه، روش تخصیص و باز یا بسته بودن فهرست نتیجه را تغییر می‌دهند.",
+    "explanation": "«تناسبی» نام یک خانواده است، نه تضمین تناسب کامل.",
+    "conceptIds": ["logos.politics.proportional-representation"],
+    "sourceIds": [
+      "logos.source.ace-list-pr",
+      "logos.source.ace-threshold",
+      "logos.source.ace-district-magnitude"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proportional-representation-02",
+    "kind": "discrimination",
+    "prompt": "حد نصاب رسمی و حد نصاب مؤثر چه تفاوتی دارند و چرا حزبی می‌تواند از یکی بگذرد و از دیگری رد شود؟",
+    "answer": "حد نصاب رسمی در قانون نوشته می‌شود؛ حد نصاب مؤثر از بزرگی حوزه و پراکندگی آرا پدید می‌آید. حزب ممکن است به نصاب رسمی برسد اما در حوزهٔ کوچک عملاً شانسی برای کرسی نداشته باشد.",
+    "explanation": "نبود نصاب رسمی به معنای نبود آستانهٔ عملی نیست.",
+    "conceptIds": ["logos.politics.proportional-representation"],
+    "sourceIds": ["logos.source.ace-threshold", "logos.source.ace-district-magnitude"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.proportional-representation-03",
+    "kind": "application",
+    "prompt": "در حوزهٔ فرضی ۱۰ کرسی با حد نصاب ۵ درصد، حزبی ۴ درصد رأی دارد. چه اتفاقی می‌افتد و اگر حد نصاب ۳ درصد بود چه تغییری ممکن بود؟",
+    "answer": "با حد نصاب ۵ درصد، حزب از تخصیص کنار می‌رود و رأی‌هایش کرسی نمی‌سازد. با حد نصاب ۳ درصد، وارد تخصیص می‌شود و بسته به روش و باقیمانده‌ها ممکن است کرسی بگیرد.",
+    "explanation": "حد نصاب، پیش از توزیع کرسی برخی فهرست‌ها را حذف می‌کند و بر سرنوشت حزب کم‌رأی اثر می‌گذارد.",
+    "conceptIds": ["logos.politics.proportional-representation"],
+    "sourceIds": ["logos.source.ace-list-pr", "logos.source.ace-threshold"],
+    "status": "draft"
+  }
+]

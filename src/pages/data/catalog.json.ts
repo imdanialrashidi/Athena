@@ -113,6 +113,22 @@ export const GET: APIRoute = async () => {
         aliases: [challenge.slug, ...challenge.successCriteria]
       });
     }
+    for (const dossier of content.dossiers) {
+      entries.push({
+        academyId: academy.id,
+        academyName: academy.name,
+        type: 'dossier',
+        title: dossier.title,
+        summary: dossier.summary,
+        url: contentUrl(academy.slug, 'dossier', dossier.slug),
+        aliases: [
+          dossier.slug,
+          dossier.question,
+          ...dossier.definitions.map((definition) => definition.term),
+          ...dossier.cruxes
+        ]
+      });
+    }
   }
 
   return new Response(JSON.stringify({ entries }), {

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "logos.card.personal-identity-and-the-afterlife-definition",
+    "kind": "definition",
+    "prompt": "هویت شخصی در بحث زندگی پس از مرگ چه چیزی را می‌سنجد و چرا شباهت کامل برای همان‌بودن کافی نیست؟",
+    "answer": "می‌سنجد که موجودِ پس از مرگ از نظر عددی همان شخص پیش از مرگ باشد، نه رونوشتی شبیه او. شباهت کامل می‌تواند دو بار تکرار شود و دو نسخه بسازد؛ در حالی که یک شخص نمی‌تواند دو نسخهٔ هم‌زمان با زندگی جدا باشد. پس معیار باید هم تداوم را توضیح دهد و هم یگانگی را حفظ کند.",
+    "explanation": "هویت عددی با شباهت کیفی فرق دارد؛ بدون شرط یگانگی، معیار هویت ناقص است.",
+    "conceptIds": ["logos.religion.personal-identity-and-the-afterlife"],
+    "sourceIds": ["logos.source.yale-identity-kagan", "logos.source.sep-afterlife"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.personal-identity-and-the-afterlife-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو رونوشت هم‌زمان با حافظه و شخصیت یکسان از یک بیمار ساخته می‌شوند. این وضعیت کدام معیارها را به مشکل می‌اندازد و چه شرطی برای رفع آن لازم است؟",
+    "answer": "معیار تداوم روانی و معیار بازآفرینی مادی را به مشکل می‌اندازد، چون هر دو رونوشت می‌توانند زنجیره یا شباهت یکسانی داشته باشند. برای رفع آن شرط نبودِ شاخهٔ رقیب لازم است: اگر دو نامزد هم‌زمان برای همان‌بودن وجود داشته باشند، هیچ‌کدام به‌تنهایی همان شخص نیستند. معیار بدن ممکن است با تداوم مکانی یک بدن، تکثیر را کنار بگذارد، اما باید نشان دهد چرا بدن دوم ادامهٔ همان بدن است.",
+    "explanation": "مسئلهٔ تکثیر آزمونی برای هر معیار است؛ پاسخ نمی‌تواند فقط به شباهت اطلاعاتی تکیه کند.",
+    "conceptIds": ["logos.religion.personal-identity-and-the-afterlife"],
+    "sourceIds": ["logos.source.yale-identity-kagan", "logos.source.sep-afterlife"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.personal-identity-and-the-afterlife-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «چون نفس غیرمادی است، من پس از مرگ زنده می‌مانم». دو پرسش برای آزمودن این استدلال بنویس.",
+    "answer": "نخست بپرس چه چیزی همان‌بودنِ نفس را در طول مرگ حفظ می‌کند و دوم بپرس اگر دو نفس با ویژگی‌های یکسان فرض شوند، کدام یک همان شخص است. پرسش سوم این است که چه پیوندی میان شخص پیش از مرگ و بقای نفس برقرار است. پاسخ به این پرسش‌ها نشان می‌دهد که دوگانه‌انگاری فقط امکان را باز می‌کند و بقا را تضمین نمی‌کند.",
+    "explanation": "استدلال از غیرمادی بودن نفس به بقای شخص، به معیار هویت و یگانگی نیاز دارد.",
+    "conceptIds": ["logos.religion.personal-identity-and-the-afterlife"],
+    "sourceIds": ["logos.source.sep-afterlife", "logos.source.fischer-immortality"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-and-independence-models-of-science-and-religion-definition",
+    "kind": "definition",
+    "prompt": "مدل تعارض و مدل استقلال هر کدام چه نسبتی میان علم و دین فرض می‌کنند و چرا هیچ‌کدام توصیف بی‌طرف نیستند؟",
+    "answer": "مدل تعارض آن‌ها را در ستیز بنیادی می‌بیند و مدل استقلال آن‌ها را در قلمروهای جداگانه جای می‌دهد. هیچ‌کدام توصیف بی‌طرف نیستند، چون هر دو تعریفی از دامنهٔ علم و دین پیش‌فرض می‌گیرند و از شواهد تاریخی یا ارزشی خاص اثر می‌پذیرند. خود واژه‌های علم و دین تاریخ و معنای متغیر دارند.",
+    "explanation": "مدل‌ها ابزار تفسیرند، نه ذات علم یا دین؛ باید به ادعای مشخص محدود شوند.",
+    "conceptIds": ["logos.religion.conflict-and-independence-models-of-science-and-religion"],
+    "sourceIds": ["logos.source.sep-religion-science"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-and-independence-models-of-science-and-religion-discrimination",
+    "kind": "discrimination",
+    "prompt": "جملهٔ «دین فقط ارزش‌ها را بیان می‌کند و هیچ ادعای واقعی ندارد» به کدام مدل نزدیک است و چه اشکالی دارد؟",
+    "answer": "به مدل استقلال، به‌ویژه صورت `NOMA`، نزدیک است. اشکال آن این است که ادیان معمولاً ادعاهای واقعی می‌کنند، مانند ادعا دربارهٔ رخدادی تاریخی، و اگر دین از هر ادعای واقعی برکنار شود، توجیه ارزش‌های آن دشوار می‌شود. استقلال کامل با واقعیت ادعاهای دینی سازگار نیست.",
+    "explanation": "استقلال به‌عنوان تقسیم کار موضعی می‌تواند مفید باشد، اما به‌عنوان قاعدهٔ کلی ناپایدار است.",
+    "conceptIds": ["logos.religion.conflict-and-independence-models-of-science-and-religion"],
+    "sourceIds": ["logos.source.sep-religion-science"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-and-independence-models-of-science-and-religion-application",
+    "kind": "application",
+    "prompt": "ادعای «علم ثابت کرده است هیچ علت فراطبیعی وجود ندارد» را چگونه تحلیل می‌کنی؟",
+    "answer": "نخست ادعا را به دو بخش تقسیم می‌کنم: روش علمی دربارهٔ سازوکارهای طبیعی پژوهش می‌کند، اما نتیجهٔ متافیزیکی «هیچ علت فراطبیعی وجود ندارد» ادعایی جداگانه است. سپس می‌پرسم چه شاهد مشخصی این نتیجه را تأیید می‌کند و آیا شاهد، نظریه‌های رقیب را کنار گذاشته است. روش علمی را با جهان‌بینی مادی یکی نمی‌گیرم و ادعا را به یک موضوع مشخص محدود می‌کنم.",
+    "explanation": "از روش به متافیزیک پرش کردن، نمونه‌ای از کلی‌سازی و فراتررفتن از شاهد است.",
+    "conceptIds": ["logos.religion.conflict-and-independence-models-of-science-and-religion"],
+    "sourceIds": [
+      "logos.source.sep-religion-science",
+      "logos.source.sep-scientific-underdetermination",
+      "logos.source.popper-falsifiability"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.naturalistic-explanations-of-religious-experience-definition",
+    "kind": "definition",
+    "prompt": "تبیین طبیعت‌گرایانهٔ تجربهٔ دینی چه چیزی را توضیح می‌دهد و چه چیزی را نه؟",
+    "answer": "پیدایش یا سازوکار تجربه را با فرایندهای طبیعی توضیح می‌دهد، مانند عوامل روان‌شناختی، اجتماعی، عصبی یا شناختی. اما به‌تنهایی دربارهٔ وجود متعلَّق تجربه یا صدق محتوای آن داوری نمی‌کند. تبیین سازوکار با تبیین صدق یکی نیست.",
+    "explanation": "این تفکیک، هم از مغالطهٔ خاستگاه و هم از انکار یک‌سرهٔ تبیین طبیعی جلوگیری می‌کند.",
+    "conceptIds": ["logos.religion.naturalistic-explanations-of-religious-experience"],
+    "sourceIds": ["logos.source.sep-religious-experience"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.naturalistic-explanations-of-religious-experience-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی از همراهی یک تجربه با فعالیت عصبی نتیجه می‌گیرد که تجربه توهم است. چه خطایی در این استدلال هست و چه مثال نقضی آن را نشان می‌دهد؟",
+    "answer": "خطا، مغالطهٔ همبستگی است: از همراهی با حالت عصبی به بی‌واقعیت بودن تجربه می‌رسد. مثال نقض، ادراک حسی است که آن هم با حالت عصبی همراه است؛ اگر همراهی دلیل توهم باشد، باید ادراک حسی را هم توهم بدانیم. همراهی، به‌تنهایی دربارهٔ صدق چیزی نمی‌گوید.",
+    "explanation": "برای ارزیابی، باید کفایت تبیین و شاهد مستقل بررسی شود، نه صرف وجود همبستگی.",
+    "conceptIds": ["logos.religion.naturalistic-explanations-of-religious-experience"],
+    "sourceIds": ["logos.source.sep-religious-experience"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.naturalistic-explanations-of-religious-experience-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی گزارش یک تجربهٔ دینی، دو پرسش دربارهٔ کفایت تبیین و دو پرسش دربارهٔ شاهد مستقل بنویس.",
+    "answer": "دربارهٔ کفایت تبیین: آیا تبیین فقط همبستگی است یا سازوکار علّی را نشان می‌دهد؟ آیا محتوای خاص تجربه را توضیح می‌دهد یا فقط زمینهٔ آن را؟ دربارهٔ شاهد مستقل: آیا تجربه ادعای قابل‌بررسی‌ای دارد و آن ادعا آزموده شده است؟ آیا گزارش‌های سنت‌های دیگر با آن ناسازگارند و این تنوع را چگونه توضیح می‌دهیم؟",
+    "explanation": "این چهار پرسش، سازوکار را از محتوا و تجربهٔ شخصی را از شاهد بین‌الاذهانی جدا می‌کنند.",
+    "conceptIds": ["logos.religion.naturalistic-explanations-of-religious-experience"],
+    "sourceIds": ["logos.source.sep-religious-experience"],
+    "status": "draft"
+  }
+]

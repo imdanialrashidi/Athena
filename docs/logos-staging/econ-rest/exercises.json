@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.financial-leverage-case",
+    "title": "دو فروش پس از خرید با وام",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.financial-leverage"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "prompt": "دارایی ۲۰۰ واحد با آوردهٔ ۸۰ و وام ۱۲۰ خریده شده است. بازپرداخت پایان سال ۱۳۲ واحد است. اگر دارایی ۲۲۰ یا ۱۷۰ فروخته شود، مانده و بازده مالک را حساب کن.",
+    "sampleAnswer": "در فروش ۲۲۰، پس از بازپرداخت ۸۸ می‌ماند و سود ۸ بر ۸۰ یعنی ۱۰ درصد است. در فروش ۱۷۰، مانده ۳۸ و زیان ۴۲ بر ۸۰ یعنی ۵۲٫۵ درصد است. بهره در هر دو حالت پرداخت می‌شود.",
+    "rubric": [
+      "بازپرداخت وام را در هر دو سناریو کم کن.",
+      "مخرج بازده مالک را آوردهٔ اولیه بگیر.",
+      "علت تفاوت شدت سود و زیان را توضیح بده."
+    ]
+  },
+  {
+    "id": "logos.exercise.risk-return-tradeoff-case",
+    "title": "مقایسهٔ پیشنهاد خرید",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.risk-return-tradeoff"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "prompt": "در پیشنهاد الف ۱۰۰ واحد امروز پرداخت و ۱۰۳ واحد قطعی پس گرفته می‌شود. پیشنهاد ب با احتمال نصف ۱۲۰ و با احتمال نصف ۸۸ می‌دهد. میانگین و زیان ممکن را مقایسه کن و یک شرط تصمیم ذکر کن.",
+    "sampleAnswer": "الف بازده ۳ درصد دارد. میانگین ب ۱۰۴ و بازده مورد انتظار ۴ درصد است، ولی در یک حالت ۱۲ درصد زیان دارد. اگر پرداخت بدهی در همان موعد به این پول وابسته باشد، توان تحمل زیان باید در تصمیم وارد شود.",
+    "rubric": [
+      "میانگین وزنی و زیان ممکن را حساب کن.",
+      "انتظار را با تضمین یکی نگیر.",
+      "یک محدودیت عملیِ تصمیم را بیان کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.diversification-common-risk-case",
+    "title": "دو تأمین‌کننده",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.diversification-common-risk"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "prompt": "دو تأمین‌کنندهٔ متفاوت هر دو از یک گذرگاه واحد استفاده می‌کنند. مدیر می‌گوید تعداد تأمین‌کننده دو است و قطع گذرگاه مهم نیست. ادعا را بررسی کن و دو سؤال برای برنامهٔ پشتیبان بده.",
+    "sampleAnswer": "وجود دو تأمین‌کننده ممکن است خرابی خاص یکی را جبران کند، اما قطع گذرگاه مشترک می‌تواند هر دو را متوقف کند. می‌پرسم راه حمل جایگزین چیست و موجودی چند روز تقاضا را پوشش می‌دهد. بدون اطلاعات جایگزین و ظرفیت نمی‌توان اندازهٔ خطر را دانست.",
+    "rubric": [
+      "خطر خاص و مشترک را جدا کن.",
+      "دو سؤال قابل بررسی برای پشتیبان بنویس.",
+      "از فرض استقلال بی‌دلیل بپرهیز."
+    ]
+  }
+]

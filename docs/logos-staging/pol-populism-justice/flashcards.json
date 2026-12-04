@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.populism-01",
+    "kind": "definition",
+    "prompt": "پوپولیسم، در تعریف ایدئولوژیک، جامعه را چگونه تقسیم می‌کند و سیاست را بیان چه چیزی می‌داند؟",
+    "answer": "جامعه را به دو گروه همگن و متضاد «مردم خالص» و «نخبگان فاسد» تقسیم می‌کند و سیاست را بیان ارادهٔ عمومی مردم می‌داند.",
+    "explanation": "پوپولیسم در این تعریف ایدئولوژی‌ای «نازک» است و به‌تنهایی محتوای برنامهٔ سیاسی یا جهت چپ و راست را تعیین نمی‌کند.",
+    "conceptIds": ["logos.politics.populism"],
+    "sourceIds": ["logos.source.mudde-2004-populist-zeitgeist"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.populism-02",
+    "kind": "discrimination",
+    "prompt": "«تنها من نمایندهٔ مردم هستم» را با «اجارهٔ مسکن را کاهش می‌دهم» مقایسه کن: کدام ادعای نمایندگی انحصاری دارد و کدام فقط یک وعدهٔ عامه‌پسند است؟",
+    "answer": "جملهٔ اول ادعا می‌کند تنها یک نمایندهٔ واقعی برای مردم وجود دارد؛ جملهٔ دوم یک وعدهٔ سیاستی است و هنوز مخالفان را از مردم بیرون نمی‌گذارد.",
+    "explanation": "محبوب بودن یک وعده آن را پوپولیستی نمی‌کند؛ ادعای انحصار و فرض همگنی مردم تعیین‌کننده است.",
+    "conceptIds": ["logos.politics.populism"],
+    "sourceIds": ["logos.source.mudde-2004-populist-zeitgeist"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.populism-03",
+    "kind": "application",
+    "prompt": "در سخنرانی‌ای گفته می‌شود: «شورای شهر با نخبگان معامله می‌کند؛ هر کس مخالف من است با مردم مخالف است.» دو پرسش برای بررسی این ادعا بنویس.",
+    "answer": "چه کسانی از «مردم» بیرون گذاشته می‌شوند؟ و چه نهاد یا سازوکاری می‌تواند این ادعا را نقد کند و مخالفت را ممکن سازد؟",
+    "explanation": "پرسش از دایرهٔ شمول و از نهادهای پاسخ‌گو، ادعای نمایندگی را قابل بررسی می‌کند.",
+    "conceptIds": ["logos.politics.populism"],
+    "sourceIds": ["logos.source.mudde-2004-populist-zeitgeist"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.justice-as-fairness-01",
+    "kind": "definition",
+    "prompt": "موقعیت نخستین و پردهٔ جهل چه کاری انجام می‌دهند و چرا راولز آن را منصفانه می‌داند؟",
+    "answer": "موقعیت نخستین آزمایشی فکری است که نمایندگان شهروندان آزاد و برابر را در شرایط متقارن قرار می‌دهد؛ پردهٔ جهل اطلاعات دلبخواهی دربارهٔ جایگاه افراد را حذف می‌کند تا اصول به‌سود موقعیت خاص کسی انتخاب نشود.",
+    "explanation": "این وضعیت قراردادی تاریخی یا پیش‌بینی رفتار نیست؛ ابزاری برای نمایاندن شرایط انصاف است.",
+    "conceptIds": ["logos.politics.justice-as-fairness"],
+    "sourceIds": ["logos.source.sep-rawls-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.justice-as-fairness-02",
+    "kind": "discrimination",
+    "prompt": "آیا اصل تفاوت خواهان برابری کامل درآمدهاست؟ تفاوت آن با برابری سخت‌گیرانه را توضیح بده.",
+    "answer": "خیر؛ نابرابری را مجاز می‌داند، به شرط آنکه به بیشترین بهرهٔ کم‌بهره‌ترین گروه بینجامد. برابری سخت‌گیرانه هر نابرابری‌ای را رد می‌کند، اما اصل تفاوت آن را با مقایسهٔ طرح‌های نهادی می‌سنجد.",
+    "explanation": "اصل تفاوت یک آزمون مقایسه‌ای دربارهٔ بدترین وضعیت است، نه دفاع از هر نابرابری‌ای که مدعی سود سرریز است.",
+    "conceptIds": ["logos.politics.justice-as-fairness"],
+    "sourceIds": ["logos.source.sep-rawls-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.justice-as-fairness-03",
+    "kind": "application",
+    "prompt": "طرحی آزادی بیان را برای رشد اقتصادی محدود می‌کند و می‌گوید سودش به فقرا می‌رسد. یک استدلال راولزی چه پاسخی می‌دهد؟",
+    "answer": "آزادی‌های پایه بر منافع اقتصادی تقدم دارند و نمی‌توان آن‌ها را با وعدهٔ رشد یا کمک به فقرا مبادله کرد؛ چنین طرحی با اصل نخست ناسازگار است.",
+    "explanation": "تقدم آزادی‌های پایه یکی از قیدهای اصلی نظریه است، نه جزئیات قابل معامله.",
+    "conceptIds": ["logos.politics.justice-as-fairness"],
+    "sourceIds": ["logos.source.sep-rawls-justice"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.citizenship-01",
+    "kind": "definition",
+    "prompt": "سه بُعد شهروندی را نام ببر و برای هر کدام یک پرسش مشخص بگو.",
+    "answer": "تابعیت حقوقی (چه حقوق و تکالیفی؟)، حق مشارکت (چه کانال‌هایی و چه کسانی بیرون‌اند؟) و احساس تعلق (چه کسی خود را عضو می‌داند؟).",
+    "explanation": "این ابعاد به هم مربوط‌اند، اما یکی نیستند و هر کدام شاهد خود را می‌خواهند.",
+    "conceptIds": ["logos.politics.citizenship"],
+    "sourceIds": ["logos.source.sep-citizenship"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.citizenship-02",
+    "kind": "discrimination",
+    "prompt": "کسی اقامت بلندمدت و پروانهٔ کار دارد، مالیات می‌پردازد و در انجمن محلی فعال است، اما در انتخابات ملی رأی نمی‌دهد. آیا او «شهروند» است؟",
+    "answer": "بسته به بُعدی که مقصود است: از نظر تابعیت حقوقی و حق رأی ملی شهروند نیست؛ از نظر مشارکت محلی و تعلق ممکن است عضو فعال جامعه باشد.",
+    "explanation": "پاسخ بله یا خیر بدون مشخص کردن بُعد، تفاوت حقوقی و اجتماعی را پنهان می‌کند.",
+    "conceptIds": ["logos.politics.citizenship"],
+    "sourceIds": ["logos.source.sep-citizenship"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.citizenship-03",
+    "kind": "application",
+    "prompt": "در بحثی گفته می‌شود «او احساس تعلق ندارد، پس شهروند نیست». کدام بُعدها را خلط کرده است و چه پرسشی باید پرسید؟",
+    "answer": "احساس تعلق را با تابعیت حقوقی خلط کرده است. باید پرسید تابعیت حقوقی او چیست، چه حقوق و مشارکتی دارد و فقدان تعلق چه پیامدی برای عضویت او دارد.",
+    "explanation": "تعلق یک واقعیت اجتماعی است و به‌تنهایی وضعیت حقوقی را تعیین نمی‌کند.",
+    "conceptIds": ["logos.politics.citizenship"],
+    "sourceIds": ["logos.source.sep-citizenship"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.migration-asylum-01",
+    "kind": "definition",
+    "prompt": "اقامت کاری، جابه‌جایی اجباری و دعوی حمایت را با نوع پرسشی که مطرح می‌کنند از هم جدا کن.",
+    "answer": "اقامت کاری می‌پرسد آیا دولت اجازهٔ ورود یا اقامت می‌دهد و چه حقوقی؛ جابه‌جایی اجباری می‌پرسد چه چیزی شخص را وادار به ترک کرده و چه نیاز حمایتی دارد؛ دعوی حمایت می‌پرسد آیا بازگرداندن شخص ممنوع است و چه تکلیفی بر دولت است.",
+    "explanation": "این‌ها پرسش‌های حقوقی، علّی و هنجاری متفاوت‌اند و نباید با یک برچسب یکی شوند.",
+    "conceptIds": ["logos.politics.migration-asylum"],
+    "sourceIds": ["logos.source.sep-immigration", "logos.source.un-1951-refugee-convention"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.migration-asylum-02",
+    "kind": "discrimination",
+    "prompt": "آیا هر کسی که از جنگ می‌گریزد، طبق کنوانسیون ۱۹۵۱ پناهنده است؟",
+    "answer": "نه لزوماً؛ کنوانسیون ترس موجه از آزار به دلایل معین را شرط می‌کند. گریختن از جنگ می‌تواند نیاز حمایتی ایجاد کند، اما احراز پناهندگی به معیارها و رویهٔ حقوقی بستگی دارد.",
+    "explanation": "جابه‌جایی اجباری و وضعیت حقوقی پناهندگی دو پرسش متفاوت‌اند.",
+    "conceptIds": ["logos.politics.migration-asylum"],
+    "sourceIds": ["logos.source.sep-immigration", "logos.source.un-1951-refugee-convention"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.migration-asylum-03",
+    "kind": "application",
+    "prompt": "شخصی با پروانهٔ کار وارد شده و بعداً می‌گوید اگر برگردانده شود آزار می‌بیند. چه پرسش‌هایی باید جدا بررسی شود؟",
+    "answer": "وضعیت اقامت کاری و حقوق آن؛ ادعای حمایت و معیارهای پناهندگی؛ و منع بازگرداندن در صورت تهدید زندگی یا آزادی.",
+    "explanation": "تغییر وضعیت از اقامت کاری به ادعای حمایت، دو پروندهٔ حقوقی متفاوت با شواهد و رویه‌های جداگانه است.",
+    "conceptIds": ["logos.politics.migration-asylum"],
+    "sourceIds": ["logos.source.sep-immigration", "logos.source.un-1951-refugee-convention"],
+    "status": "draft"
+  }
+]

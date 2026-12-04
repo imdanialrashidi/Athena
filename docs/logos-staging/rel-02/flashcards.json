@@ -1,0 +1,137 @@
+[
+  {
+    "id": "logos.card.religious-exclusivism-inclusivism-and-pluralism-definition",
+    "kind": "definition",
+    "prompt": "انحصارگرایی، شمول‌گرایی و تکثرگرایی هر کدام دربارهٔ ادعاهای دینی چه موضعی می‌گیرند؟",
+    "answer": "انحصارگرا دیدگاه خود را در یک ادعای مورد اختلاف درست یا نزدیک‌تر به حقیقت می‌داند؛ شمول‌گرا برای یک دین برتری کامل قائل است اما دیگر ادیان را فهمی ناقص و تجربه‌ای اصیل می‌داند؛ تکثرگرا برتری هیچ دین واحدی را نمی‌پذیرد.",
+    "explanation": "این سه، پاسخ به یک پرسش مشخص‌اند، نه سه درجه از یک صفت شخصی؛ برچسب باید به ادعای مورد اختلاف نسبت داده شود.",
+    "conceptIds": ["logos.religion.religious-exclusivism-inclusivism-and-pluralism"],
+    "sourceIds": ["logos.source.sep-religious-diversity-pluralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-exclusivism-inclusivism-and-pluralism-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید دین خودش کامل‌ترین فهم است اما پیروان دیگر ادیان هم می‌توانند رستگار شوند. این کدام موضع است و چرا با تکثرگرایی یکی نیست؟",
+    "answer": "در محور صدق شمول‌گراست و در محور رستگاری راه را باز می‌گذارد. با تکثرگرایی یکی نیست، چون هنوز یک دین را کامل‌ترین فهم می‌داند و برتری آن را رد نمی‌کند.",
+    "explanation": "تفکیک محور صدق از محور رستگاری، ترکیب‌های به‌ظاهر متناقض را روشن می‌کند و از برچسب‌زنی کلی جلوگیری می‌کند.",
+    "conceptIds": ["logos.religion.religious-exclusivism-inclusivism-and-pluralism"],
+    "sourceIds": ["logos.source.sep-religious-diversity-pluralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.religious-exclusivism-inclusivism-and-pluralism-application",
+    "kind": "application",
+    "prompt": "در گفت‌وگو طرف مقابل می‌گوید «چون دین من درست است، تو رستگار نمی‌شوی». دو پرسش برای جدا کردن محورها بنویس.",
+    "answer": "نخست بپرس این نتیجه از کدام ادعای صدق و با چه مقدمهٔ رابطی به دست آمده؛ دوم بپرس آیا دربارهٔ رستگاری موضعی جدا دارد یا آن را نتیجهٔ خودکار ادعای صدق می‌داند.",
+    "explanation": "پرسش از مقدمهٔ رابط، پرش از صدق به رستگاری را آشکار می‌کند؛ پرسش دوم نشان می‌دهد که دو محور واقعاً جدا هستند.",
+    "conceptIds": ["logos.religion.religious-exclusivism-inclusivism-and-pluralism"],
+    "sourceIds": ["logos.source.sep-religious-diversity-pluralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.avicennas-argument-from-contingency-definition",
+    "kind": "definition",
+    "prompt": "ممکن بالذات و واجب بالذات چه تفاوتی دارند و «واجب به غیر» کجای این تقسیم است؟",
+    "answer": "ممکن بالذات به خودی خود هستی ضروری ندارد؛ واجب بالذات نبودنش ناممکن است. ممکن، وقتی علتش آن را ایجاب می‌کند، نسبت به علت واجب می‌شود و به آن «واجب به غیر» می‌گویند؛ این ضرورت ذاتی نیست.",
+    "explanation": "این تفکیک هم نیاز ممکن به علت را توضیح می‌دهد و هم نشان می‌دهد چرا استنتاج واجب بالذات مقدمهٔ جداگانه می‌خواهد.",
+    "conceptIds": ["logos.religion.avicennas-argument-from-contingency"],
+    "sourceIds": [
+      "logos.source.sep-ibn-sina-metaphysics",
+      "logos.source.sep-cosmological-argument"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.avicennas-argument-from-contingency-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا «ممکن» به معنای «نبودنش متناقض نیست» با «ممکن بالذات» ابن‌سینا یکی است؟",
+    "answer": "نه. ممکن منطقی یعنی نبودنش تناقض نیست؛ ممکن بالذات یعنی هستی‌اش از خودش نیست و به علت نیاز دارد. ممکن بالذات ممکن منطقی هم هست، اما عکس آن لزوماً نه.",
+    "explanation": "یکی‌گرفتن این دو، اعتراض را به مقدمه‌ای می‌فرستد که برهان آن را نگفته است و بحث را از موضوع اصلی دور می‌کند.",
+    "conceptIds": ["logos.religion.avicennas-argument-from-contingency"],
+    "sourceIds": ["logos.source.sep-ibn-sina-metaphysics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.avicennas-argument-from-contingency-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «جهان ازلی است، پس به علت نیاز ندارد». با تفکیک ابن‌سینا چه پاسخی می‌دهی؟",
+    "answer": "می‌گویم ازلی‌بودن با وابستگی همزمان ناسازگار نیست. جهان می‌تواند همیشه بوده باشد و در همان حال، در هر لحظه وابسته به علتی باشد که وجودش را ایجاب می‌کند؛ حدوث زمانی شرط برهان نیست.",
+    "explanation": "برهان ابن‌سینا دربارهٔ وابستگی وجودی است، نه دربارهٔ نخستین لحظهٔ جهان؛ پاسخ باید مقدمهٔ همان برهان را هدف بگیرد.",
+    "conceptIds": ["logos.religion.avicennas-argument-from-contingency"],
+    "sourceIds": ["logos.source.sep-ibn-sina-metaphysics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.principle-of-sufficient-reason-in-leibnizs-cosmological-argument-definition",
+    "kind": "definition",
+    "prompt": "اصل دلیل کافی چه می‌گوید و صورت نامحدود آن چه چیزی را رد می‌کند؟",
+    "answer": "می‌گوید هر واقعیت یا گزارهٔ صادق دلیلی دارد که چرا چنین است و نه جز این. صورت نامحدود، هیچ واقعیت بی‌سبب یا واقعیت صرف را نمی‌پذیرد.",
+    "explanation": "صورت‌های محدود دامنهٔ اصل را کوچک‌تر می‌کنند و نتیجهٔ ضعیف‌تری می‌دهند؛ استدلال لایب‌نیتسی به صورت قوی‌تر تکیه دارد.",
+    "conceptIds": [
+      "logos.religion.principle-of-sufficient-reason-in-leibnizs-cosmological-argument"
+    ],
+    "sourceIds": [
+      "logos.source.sep-principle-of-sufficient-reason",
+      "logos.source.sep-cosmological-argument"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.principle-of-sufficient-reason-in-leibnizs-cosmological-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "از «هر عضو مجموعه تبیین دارد» چگونه به «کل مجموعه تبیین دارد» می‌رسیم و چه خطایی در این پرش هست؟",
+    "answer": "بی‌درنگ نمی‌رسیم؛ این پرش به مقدمهٔ رابط نیاز دارد و در غیر آن صورت سفسطهٔ ترکیب است. مدافعان می‌گویند کل هم چیزی ممکن است و تبیین می‌خواهد؛ منتقدان این را کافی نمی‌دانند.",
+    "explanation": "تبیین اعضا و تبیین وجود کل، دو پرسش متفاوت‌اند؛ پذیرفتن یکی، نتیجهٔ دیگری را تضمین نمی‌کند.",
+    "conceptIds": [
+      "logos.religion.principle-of-sufficient-reason-in-leibnizs-cosmological-argument"
+    ],
+    "sourceIds": ["logos.source.sep-cosmological-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.principle-of-sufficient-reason-in-leibnizs-cosmological-argument-application",
+    "kind": "application",
+    "prompt": "یک استدلال لایب‌نیتسی را در سه مقدمه بازنویسی کن و بگو کدام مقدمه به صورت قوی اصل نیاز دارد.",
+    "answer": "مجموعهٔ ممکن‌ها وجود دارد؛ هر ممکن دلیل می‌خواهد؛ دلیل کل نمی‌تواند درون مجموعه باشد؛ پس موجودی ضروری بیرون از مجموعه هست. مقدمهٔ سوم به صورت قوی اصل نیاز دارد، چون از تبیین اعضا به تبیین کل می‌رسد.",
+    "explanation": "تشخیص صورت اصل و مقدمهٔ متکی به آن، محل واقعی بحث را نشان می‌دهد و از نقد کلی جلوگیری می‌کند.",
+    "conceptIds": [
+      "logos.religion.principle-of-sufficient-reason-in-leibnizs-cosmological-argument"
+    ],
+    "sourceIds": ["logos.source.sep-principle-of-sufficient-reason"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aquinass-five-ways-and-causal-dependence-definition",
+    "kind": "definition",
+    "prompt": "راه دوم آکویناس از چه چیزی آغاز می‌شود و «علت اول» در آن به چه معناست؟",
+    "answer": "از نظم علل فاعلی آغاز می‌شود: هیچ چیز علت خودش نیست و تسلسل در علل فاعلی ممتنع است. «علت اول» یعنی علتی که در نظم وابستگی به حلقهٔ پیشین وابسته نیست، نه نخستین رویداد در زمان.",
+    "explanation": "این تفکیک، برهان را از ادعای حدوث زمانی جهان جدا می‌کند و پاسخ به آن را هم تغییر می‌دهد.",
+    "conceptIds": ["logos.religion.aquinass-five-ways-and-causal-dependence"],
+    "sourceIds": [
+      "logos.source.aquinas-summa-second-way",
+      "logos.source.sep-cosmological-argument"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aquinass-five-ways-and-causal-dependence-discrimination",
+    "kind": "discrimination",
+    "prompt": "زنجیرهٔ وابستگی همزمان با زنجیرهٔ زمانی رویدادها چه تفاوتی دارد و کدام‌یک موضوع راه دوم است؟",
+    "answer": "در زنجیرهٔ زمانی، هر علت پیش از اثر می‌آید و ممکن است بی‌آغاز باشد؛ در زنجیرهٔ وابستگی همزمان، هر اثر اکنون به علت خود وابسته است. راه دوم دربارهٔ نوع دوم است.",
+    "explanation": "آکویناس از وابستگی وجودی سخن می‌گوید، نه از تاریخ رویدادها؛ بی‌آغازی زمانی پاسخ برهان نیست.",
+    "conceptIds": ["logos.religion.aquinass-five-ways-and-causal-dependence"],
+    "sourceIds": ["logos.source.sep-cosmological-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aquinass-five-ways-and-causal-dependence-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «چون جهان آغازی ندارد، برهان علت اول رد می‌شود». چه پاسخی می‌دهی؟",
+    "answer": "می‌گویم بی‌آغازی، وابستگی همزمان را رد نمی‌کند. هر حلقه می‌تواند همیشه بوده باشد و در همان حال وابسته باشد؛ برهان به وجود منبعی غیروابسته در نظم وابستگی نیاز دارد، نه به نخستین لحظه.",
+    "explanation": "پاسخ به برهان باید مقدمهٔ آن را هدف بگیرد، نه فرضی را که برهان ندارد؛ زمان و وابستگی دو پرسش جدا هستند.",
+    "conceptIds": ["logos.religion.aquinass-five-ways-and-causal-dependence"],
+    "sourceIds": ["logos.source.aquinas-summa-second-way"],
+    "status": "draft"
+  }
+]

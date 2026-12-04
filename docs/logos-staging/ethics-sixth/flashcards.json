@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.whistleblowing-01",
+    "conceptIds": ["logos.ethics.whistleblowing"],
+    "kind": "definition",
+    "prompt": "در بررسی گزارش تخلف چه تفاوتی میان مشاهده و فرض مهم است؟",
+    "answer": "شواهد مستقیم را باید از احتمال‌ها و آنچه هنوز روشن نیست جدا کرد.",
+    "explanation": "شدت خطر و فوریت را نیز بررسی کن.",
+    "sourceIds": ["logos.source.sep-business-ethics", "logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.whistleblowing-02",
+    "conceptIds": ["logos.ethics.whistleblowing"],
+    "kind": "application",
+    "prompt": "نقص هشدار ایمنی دیده شده اما گسترهٔ آن روشن نیست؛ گزارش چه باید بگوید؟",
+    "answer": "مشاهدهٔ مستند، خطر محتمل و حدود دانسته‌ها را به مسئول صلاحیت‌دار منتقل کند.",
+    "explanation": "عدم قطعیت را پنهان نکن.",
+    "sourceIds": ["logos.source.sep-business-ethics", "logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.whistleblowing-03",
+    "conceptIds": ["logos.ethics.whistleblowing"],
+    "kind": "discrimination",
+    "prompt": "آیا نیاز به گزارش، انتشار عمومی همهٔ پرونده‌ها را خودکار توجیه می‌کند؟",
+    "answer": "خیر؛ گیرنده، ضرورت و دامنهٔ اطلاعات باید متناسب باشند.",
+    "explanation": "افشای بی‌حد ممکن است آسیب تازه بسازد.",
+    "sourceIds": ["logos.source.sep-business-ethics", "logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-of-interest-01",
+    "conceptIds": ["logos.ethics.conflict-of-interest"],
+    "kind": "definition",
+    "prompt": "آیا وجود تعارض منافع ثابت می‌کند داور تصمیم نادرستی گرفته است؟",
+    "answer": "خیر؛ نشان می‌دهد منفعت ثانویه ممکن است استقلال قضاوت را تهدید کند.",
+    "explanation": "ساختار رابطه از نتیجهٔ واقعی جداست.",
+    "sourceIds": ["logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-of-interest-02",
+    "conceptIds": ["logos.ethics.conflict-of-interest"],
+    "kind": "application",
+    "prompt": "داور با شرکت مجری طرح همکاری مالی دارد؛ نخست چه باید بکند؟",
+    "answer": "رابطه را پیش از داوری به مرجع مسئول اعلام کند.",
+    "explanation": "بسته به شدت رابطه ممکن است کناره‌گیری هم لازم باشد.",
+    "sourceIds": ["logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.conflict-of-interest-03",
+    "conceptIds": ["logos.ethics.conflict-of-interest"],
+    "kind": "discrimination",
+    "prompt": "آیا افشای تعارض همیشه آن را برطرف می‌کند؟",
+    "answer": "خیر؛ ممکن است کناره‌گیری یا نظارت مستقل لازم باشد.",
+    "explanation": "راهکار باید با شدت تعارض متناسب باشد.",
+    "sourceIds": ["logos.source.acm-ethics-reporting"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.persuasive-advertising-01",
+    "conceptIds": ["logos.ethics.persuasive-advertising"],
+    "kind": "definition",
+    "prompt": "تبلیغ چه دو مؤلفه‌ای می‌تواند داشته باشد؟",
+    "answer": "اطلاع‌رسانی دربارهٔ کالا یا خدمت و ترغیب به انتخاب آن.",
+    "explanation": "هر دو مؤلفه قابل ارزیابی اخلاقی‌اند.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.persuasive-advertising-02",
+    "conceptIds": ["logos.ethics.persuasive-advertising"],
+    "kind": "application",
+    "prompt": "هزینهٔ مهم اعتبار در متن کم‌رنگ پنهان است؛ چه باید بررسی کرد؟",
+    "answer": "هزینهٔ کل، خوانایی شرط و برداشت محتمل مخاطب.",
+    "explanation": "صحت لفظی تیتر به‌تنهایی کافی نیست.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.persuasive-advertising-03",
+    "conceptIds": ["logos.ethics.persuasive-advertising"],
+    "kind": "discrimination",
+    "prompt": "آیا هر تبلیغ متقاعدکننده فریب است؟",
+    "answer": "خیر؛ ارائهٔ مقایسهٔ روشن می‌تواند انتخاب آگاهانه را پشتیبانی کند.",
+    "explanation": "باید شیوه و محتوای ترغیب را سنجید.",
+    "sourceIds": ["logos.source.sep-business-ethics"],
+    "status": "draft"
+  }
+]

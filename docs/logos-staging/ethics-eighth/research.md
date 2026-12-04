@@ -1,0 +1,3 @@
+# Claim-to-source ledger: ETH-040
+
+- ETH-040. International Labour Organization, _Protection of Workers’ Personal Data: An ILO Code of Practice_ (1997), §§5.1–5.6 and 6.14, https://www.ilo.org/wcmsp5/groups/public/%40ed_protect/%40protrav/%40safework/documents/normativeinstrument/wcms_107797.pdf, inspected 2026-12-03. Recommends relevance to employment, notice of monitoring and minimizing intrusion; restricts continuous monitoring. The ILO describes the code as nonbinding: https://www.ilo.org/resource/other/protection-workers%E2%80%99-personal-data. The shift comparison and grievance proposal are instructional applications and do not claim empirical effects or legal rules.

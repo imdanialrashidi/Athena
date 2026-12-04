@@ -1,0 +1,137 @@
+[
+  {
+    "id": "logos.card.real-exchange-rate-definition",
+    "conceptIds": ["logos.economics.real-exchange-rate"],
+    "kind": "definition",
+    "prompt": "اگر نرخ اسمی واحد پول داخلی به‌ازای یک واحد پول خارجی است، نسبت قیمت واقعی دو سبد را چطور حساب می‌کنی؟",
+    "answer": "قیمت سبد خارجی را در نرخ اسمی ضرب می‌کنم و حاصلِ به پول داخلی را بر قیمت سبد داخلی تقسیم می‌کنم.",
+    "sourceIds": ["logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.real-exchange-rate-discrimination",
+    "conceptIds": ["logos.economics.real-exchange-rate"],
+    "kind": "discrimination",
+    "prompt": "چرا بالا رفتن نرخ ارز اسمی جهتِ تغییر قیمت نسبی دو سبد را به‌تنهایی تعیین نمی‌کند؟",
+    "answer": "قیمت‌های سبد در هر دو کشور هم ممکن است تغییر کنند. باید هزینهٔ هر دو سبد را پس از تبدیل به یک واحد پول مقایسه کنیم.",
+    "sourceIds": ["logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.real-exchange-rate-application",
+    "conceptIds": ["logos.economics.real-exchange-rate"],
+    "kind": "application",
+    "prompt": "اگر نرخ ۵ واحد داخلی برای هر واحد خارجی است، سبد خارجی ۲۴ و سبد داخلی ۱۰۰ است، نسبت چند است؟",
+    "answer": "۱٫۲. سبد خارجی ۱۲۰ واحد داخلی می‌شود. در این مثال ۲۰ درصد از سبد داخلی گران‌تر است.",
+    "sourceIds": ["logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.purchasing-power-parity-definition",
+    "conceptIds": ["logos.economics.purchasing-power-parity"],
+    "kind": "definition",
+    "prompt": "عامل برابری قدرت خرید چه چیزی را در مقایسهٔ بین‌کشوری تعدیل می‌کند؟",
+    "answer": "تفاوت سطح قیمتِ سبدها یا گروه‌های مخارجِ مربوط را در مقایسهٔ حجم واقعی تعدیل می‌کند.",
+    "sourceIds": ["logos.source.world-bank-icp", "logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.purchasing-power-parity-discrimination",
+    "conceptIds": ["logos.economics.purchasing-power-parity"],
+    "kind": "discrimination",
+    "prompt": "برای پرداخت فاکتور خارجی از عامل برابری قدرت خرید استفاده می‌کنی یا نرخ بازار؟",
+    "answer": "از نرخِ قابل استفادهٔ بازار و کارمزد همان معامله. عامل برابری قدرت خرید سنجهٔ آماری است.",
+    "sourceIds": ["logos.source.world-bank-icp", "logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.purchasing-power-parity-application",
+    "conceptIds": ["logos.economics.purchasing-power-parity"],
+    "kind": "application",
+    "prompt": "تولید سرانه ۱۲٬۰۰۰ واحد محلی است. نرخ بازار ۶ و عامل برابری ۴ واحد محلی برای واحد مرجع است. دو نتیجه چه هستند؟",
+    "answer": "به نرخ بازار رقم ۲٬۰۰۰ است. با عامل تعدیل قدرت خرید رقم ۳٬۰۰۰ است. این دو عدد به دو هدف مقایسه پاسخ می‌دهند.",
+    "sourceIds": ["logos.source.world-bank-icp", "logos.source.imf-real-exchange-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.exchange-rate-pass-through-definition",
+    "conceptIds": ["logos.economics.exchange-rate-pass-through"],
+    "kind": "definition",
+    "prompt": "چرا باید بپرسیم انتقال نرخ ارز به کدام قیمت اندازه‌گیری شده است؟",
+    "answer": "قیمت واردات، هزینهٔ تولید و قیمت برای مصرف‌کننده مرحله‌های متفاوت‌اند و ممکن است به یک تغییر نرخ با شدت یا زمان متفاوت واکنش نشان دهند.",
+    "sourceIds": ["logos.source.ecb-exchange-rate-pass-through"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.exchange-rate-pass-through-discrimination",
+    "conceptIds": ["logos.economics.exchange-rate-pass-through"],
+    "kind": "discrimination",
+    "prompt": "چرا داشتن موجودی خریداری‌شده با نرخ قدیمی تضمین نمی‌کند قیمت امروز ثابت بماند؟",
+    "answer": "قیمت‌گذاری می‌تواند به هزینهٔ جایگزینی، قرارداد، رقابت و برنامهٔ فروش هم وابسته باشد.",
+    "sourceIds": ["logos.source.ecb-exchange-rate-pass-through"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.exchange-rate-pass-through-application",
+    "conceptIds": ["logos.economics.exchange-rate-pass-through"],
+    "kind": "application",
+    "prompt": "قیمت کالا ۲۰۰ است و ۵۰ واحد از آن هزینهٔ نهادهٔ ارزی است. نرخ ارز ۱۰ درصد بالا می‌رود. اگر بقیه ثابت و تمام هزینهٔ اضافه منتقل شود، برچسب چقدر می‌شود؟",
+    "answer": "هزینهٔ ارزی ۵ واحد بالا می‌رود. قیمت به ۲۰۵، یعنی ۲٫۵ درصد بالاتر از قبل، می‌رسد.",
+    "sourceIds": ["logos.source.ecb-exchange-rate-pass-through"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.compound-interest-definition",
+    "conceptIds": ["logos.economics.compound-interest"],
+    "kind": "definition",
+    "prompt": "بهرهٔ مرکب چه زمانی به ماندهٔ ماه بعد می‌رسد؟",
+    "answer": "وقتی بهرهٔ این ماه در مانده بماند، بهرهٔ ماه بعد روی مجموعِ اصل و بهرهٔ مانده محاسبه می‌شود.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.compound-interest-discrimination",
+    "conceptIds": ["logos.economics.compound-interest"],
+    "kind": "discrimination",
+    "prompt": "اگر نرخ مؤثر ماهانه ۳ درصد باشد، چرا افزایش دو ماهه عین ۶ درصد نیست؟",
+    "answer": "مانده در هر ماه جدا در ۱٫۰۳ ضرب می‌شود. افزایش دو ماهه ۶٫۰۹ درصد است.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.compound-interest-application",
+    "conceptIds": ["logos.economics.compound-interest"],
+    "kind": "application",
+    "prompt": "ماندهٔ آغاز ۵۰۰ واحد و نرخ ماهانه ۲ درصد است. پس از محاسبهٔ بهره ۱۱۰ واحد پرداخت می‌شود. ماندهٔ تازه چقدر است؟",
+    "answer": "بهرهٔ ماه ۱۰ است. از ۵۱۰ واحد، ۱۱۰ پرداخت می‌شود و ۴۰۰ برای شروع ماه بعد می‌ماند.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.present-value-definition",
+    "conceptIds": ["logos.economics.present-value"],
+    "kind": "definition",
+    "prompt": "چرا مبالغ چند قسط را پیش از مقایسه به یک زمان برمی‌گردانیم؟",
+    "answer": "زمان پرداخت بر ارزش آن در مقایسهٔ امروز اثر دارد. هر مبلغ را با نرخِ مربوط به فاصله تا زمانِ مشترک تنزیل می‌کنیم.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.present-value-discrimination",
+    "conceptIds": ["logos.economics.present-value"],
+    "kind": "discrimination",
+    "prompt": "آیا کمتر بودن ارزش فعلیِ دو قسط ثابت می‌کند هنگام سررسید توان پرداختشان را داریم؟",
+    "answer": "خیر. ارزش فعلی مقایسهٔ قیمتِ زمانی است. پرداخت‌پذیری به ورود وجه و ماندهٔ نقد در همان تاریخ‌ها وابسته است.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.present-value-application",
+    "conceptIds": ["logos.economics.present-value"],
+    "kind": "application",
+    "prompt": "با نرخ مؤثر ماهانهٔ ۱۰ درصد، ارزش امروزِ پرداخت ۱۲۱ واحد در پایان ماه دوم چیست؟",
+    "answer": "۱۰۰ واحد. ۱۲۱ را دو بار بر ۱٫۱ تقسیم می‌کنیم.",
+    "sourceIds": ["logos.source.openstax-time-value-money"],
+    "status": "draft"
+  }
+]

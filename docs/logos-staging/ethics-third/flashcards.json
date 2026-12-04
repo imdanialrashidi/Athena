@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.lying-deception-omission-01",
+    "conceptIds": ["logos.ethics.lying-deception-omission"],
+    "kind": "definition",
+    "prompt": "در تعریف سنتی دروغ، باور و قصد گوینده چه نقشی دارند؟",
+    "answer": "گوینده مطلب را نادرست می‌پندارد و می‌خواهد مخاطب آن را باور کند.",
+    "explanation": "دربارهٔ تعریف دقیق اختلاف وجود دارد.",
+    "sourceIds": ["logos.source.sep-lying-definition"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.lying-deception-omission-02",
+    "conceptIds": ["logos.ethics.lying-deception-omission"],
+    "kind": "application",
+    "prompt": "فروشنده با جملهٔ درست «دستگاه روشن می‌شود» عمداً عیب خاموش شدن را پنهان می‌کند تا برداشت نادرست بسازد. چه مسئله‌ای وجود دارد؟",
+    "answer": "ممکن است با جملهٔ درست مخاطب را فریب دهد؛ باید قصد و زمینه را بررسی کرد.",
+    "explanation": "درستی لفظی به‌تنهایی کافی نیست.",
+    "sourceIds": ["logos.source.sep-lying-definition"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.lying-deception-omission-03",
+    "conceptIds": ["logos.ethics.lying-deception-omission"],
+    "kind": "discrimination",
+    "prompt": "آیا گفتن جملهٔ نادرست از روی اشتباه صادقانه همان دروغ است؟",
+    "answer": "خیر؛ در تعریف سنتی، گوینده باید گفته را نادرست بداند.",
+    "explanation": "نادرستی واقع و باور گوینده را جدا کن.",
+    "sourceIds": ["logos.source.sep-lying-definition"],
+    "status": "draft"
+  }
+]

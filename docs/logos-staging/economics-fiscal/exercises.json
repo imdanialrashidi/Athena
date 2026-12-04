@@ -1,0 +1,59 @@
+[
+  {
+    "id": "logos.exercise.fiscal-policy-case",
+    "title": "پیشنهاد تعمیر پل",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.fiscal-policy"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "prompt": "شهری در رکود تعمیر پل را پیشنهاد می‌دهد. یک اثر اولیه، دو شرط مؤثر بر نتیجه و یک هزینهٔ فرصت محتمل بیان کن.",
+    "sampleAnswer": "پرداخت به پیمانکار دریافتی اولیه ایجاد می‌کند. ظرفیت بیکار و سرعت اجرا بر نتیجه اثر دارند. منابع ممکن است از تعمیر ضروری دیگری جابه‌جا شوند.",
+    "rubric": [
+      "اثر اولیه را از واکنش‌های بعدی جدا کن.",
+      "دو شرط مؤثر بر اثر را بگو.",
+      "گزینهٔ کنارگذاشته‌شده را مشخص کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.budget-deficit-public-debt-case",
+    "title": "کسری کمتر و بدهی بیشتر",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.budget-deficit-public-debt"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "prompt": "بدهی آغاز سال ۱۰۰ و کسری آن ۲۰ است؛ سال بعد کسری ۱۰ می‌شود. با فرض تأمین همهٔ کسری‌ها از وام و نبود تغییر دیگر، بدهی پایان هر سال را حساب کن.",
+    "sampleAnswer": "پایان سال اول ۱۲۰ و پایان سال دوم ۱۳۰ است. کسری کاهش یافته اما بدهی همچنان افزایش یافته است.",
+    "rubric": [
+      "بدهی دو پایان سال را حساب کن.",
+      "جریان کسری را از موجودی بدهی جدا کن.",
+      "فرض تأمین مالی را بیان کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.automatic-stabilizers-case",
+    "title": "حمایت هنگام بیکاری",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.automatic-stabilizers"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "advanced",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-fiscal-policy"],
+    "prompt": "درآمد فردی از ۱۰۰ به صفر می‌رسد. طبق قانون موجود طرح الف ۴۰ مزایا می‌دهد و طرح ب مزایایی ندارد. افت درآمد هر حالت را حساب و یک محدودیت تحلیل را بگو.",
+    "sampleAnswer": "با فرض نبود مالیات و درآمد دیگر، افت در الف ۶۰ و در ب ۱۰۰ است. این فقط برای فرد واجد شرایط است و هزینه و پوشش کل طرح معلوم نیست.",
+    "rubric": [
+      "افت درآمد هر حالت را حساب کن.",
+      "شرط واجد بودن را لحاظ کن.",
+      "محدودیت تعمیم را توضیح بده."
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.fair-scarce-allocation-01",
+    "conceptIds": ["logos.ethics.fair-scarce-allocation"],
+    "kind": "definition",
+    "prompt": "سه معیار متفاوت برای تقسیم منبع کمیاب چیست؟",
+    "answer": "برابری سهم، توجه به نیاز و بیشینه کردن منفعت.",
+    "explanation": "هر معیار اطلاعات و استدلال خاص خود را می‌خواهد.",
+    "sourceIds": ["logos.source.sep-distributive-justice", "logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fair-scarce-allocation-02",
+    "conceptIds": ["logos.ethics.fair-scarce-allocation"],
+    "kind": "application",
+    "prompt": "شش ساعت پشتیبانی برای سه متقاضی وجود دارد؛ تقسیم برابر چه نتیجه‌ای می‌دهد؟",
+    "answer": "به هر نفر دو ساعت می‌رسد، اگر هر سه واجد شرایط باشند.",
+    "explanation": "این محاسبه به‌تنهایی اثبات نمی‌کند معیار برابری بهترین است.",
+    "sourceIds": ["logos.source.sep-distributive-justice", "logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fair-scarce-allocation-03",
+    "conceptIds": ["logos.ethics.fair-scarce-allocation"],
+    "kind": "discrimination",
+    "prompt": "آیا بیشینه شدن مجموع پیشرفت به‌تنهایی عدالت توزیع را ثابت می‌کند؟",
+    "answer": "خیر؛ باید دید فرصت‌ها و بارها چگونه میان افراد توزیع شده‌اند.",
+    "explanation": "ممکن است منفعت کل و نیاز شدید با هم تعارض کنند.",
+    "sourceIds": ["logos.source.sep-distributive-justice", "logos.source.belmont-report"],
+    "status": "draft"
+  }
+]

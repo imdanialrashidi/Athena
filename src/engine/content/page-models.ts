@@ -2,6 +2,7 @@ import type {
   Category,
   ComparisonContent,
   ConceptFrontmatter,
+  Dossier,
   EvidenceFrontmatter,
   Exercise,
   Flashcard,
@@ -63,6 +64,12 @@ export interface ComparisonPage {
 export interface ScenarioPage {
   scenario: ScenarioContent;
   concepts: MarkdownRecord<ConceptFrontmatter>[];
+}
+
+export interface DossierPage {
+  dossier: Dossier;
+  concepts: MarkdownRecord<ConceptFrontmatter>[];
+  sources: MarkdownRecord<EvidenceFrontmatter>[];
 }
 
 export function conceptPage(graph: ContentGraph, slug: string): ConceptPage | undefined {
@@ -155,4 +162,14 @@ export function scenarioPage(graph: ContentGraph, slug: string): ScenarioPage | 
   const scenario = graph.get('scenario', slug);
   if (!scenario) return undefined;
   return { scenario, concepts: graph.conceptsForScenario(scenario) };
+}
+
+export function dossierPage(graph: ContentGraph, slug: string): DossierPage | undefined {
+  const dossier = graph.get('dossier', slug);
+  if (!dossier) return undefined;
+  return {
+    dossier,
+    concepts: graph.conceptsForDossier(dossier),
+    sources: graph.sourcesForDossier(dossier)
+  };
 }

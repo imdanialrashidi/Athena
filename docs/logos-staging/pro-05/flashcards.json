@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.womens-political-representation-indicators-definition",
+    "kind": "definition",
+    "prompt": "سهم کرسی زنان بدون کدام سه اطلاعات عددی مبهم است و صورت و مخرج آن چیست؟",
+    "answer": "بدون سطح جغرافیایی (مجلس ملی، مجلس محلی، کابینه)، نوع نهاد و مجلس (تک‌مجلسی، سفلا، اعلا) و تاریخ گزارش. صورت کسر شمار زنانی است که کرسی یا مقام را در اختیار دارند و مخرج کل کرسی‌ها یا مقام‌های همان نهاد است.",
+    "explanation": "تغییر مخرج می‌تواند درصد را بدون تغییر شمار زنان جابه‌جا کند. سهم کرسی حضور را می‌سنجد، نه نفوذ.",
+    "conceptIds": ["logos.progress.womens-political-representation-indicators"],
+    "sourceIds": [
+      "logos.source.worldbank-sg-gen-parl-zs",
+      "logos.source.unwomen-womens-political-participation"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.womens-political-representation-indicators-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو کشور در سطح ملی هر دو ۳۰ درصد کرسی زنان دارند؛ در سطح محلی یکی ۱۰ درصد و دیگری ۴۰ درصد است. چه نتیجه‌ای از این داده‌ها مجاز است و چه نتیجه‌ای نه؟",
+    "answer": "مجاز است بگوییم در سطح ملی سهم برابر است و در سطح محلی بسیار متفاوت. مجاز نیست بگوییم «مشارکت سیاسی زنان در دو کشور یکی است» یا «هر دو کشور در نفوذ زنان برابرند»، چون سطح محلی متفاوت است و سهم کرسی نفوذ را نمی‌سنجد.",
+    "explanation": "ادعا باید سطح و نهاد را ذکر کند. تفاوت سطح محلی می‌تواند به سهمیه، ساختار حکومت محلی یا داده‌های ناقص مربوط باشد.",
+    "conceptIds": ["logos.progress.womens-political-representation-indicators"],
+    "sourceIds": [
+      "logos.source.worldbank-sg-gen-parl-zs",
+      "logos.source.unwomen-womens-political-participation"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.womens-political-representation-indicators-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «نمایندگی زنان در ده سال گذشته دو برابر شده است». برای ارزیابی این ادعا چه پرسش‌هایی می‌پرسی؟",
+    "answer": "می‌پرسم کدام سطح و کدام نهاد؟ مجلس ملی، محلی یا کابینه؟ مجلس تک‌مجلسی یا سفلا؟ تاریخ شروع و پایان چیست؟ صورت و مخرج چه بودند؟ منبع داده کدام است و آیا تعریف در طول زمان عوض شده؟ سپس می‌پرسم آیا «نمایندگی» را حضور می‌فهمد یا نفوذ؛ اگر نفوذ است، سنجهٔ دیگری لازم است.",
+    "explanation": "دو برابر شدن یک نسبت می‌تواند از تغییر مخرج، تغییر پوشش داده یا تغییر تعریف هم بیاید. بدون سطح و تاریخ، ادعا قابل ارزیابی نیست.",
+    "conceptIds": ["logos.progress.womens-political-representation-indicators"],
+    "sourceIds": [
+      "logos.source.worldbank-sg-gen-parl-zs",
+      "logos.source.unwomen-womens-political-participation"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.armed-conflict-violence-measurement-definition",
+    "kind": "definition",
+    "prompt": "شمار درگیری، مرگ مستقیم و مرگ مازاد چه تفاوتی دارند و چرا جمعیت مرجع مهم است؟",
+    "answer": "شمار درگیری، تعداد درگیری‌های دولتی با آستانهٔ ۲۵ مرگ مرتبط با جنگ در سال را می‌شمارد. مرگ مستقیم فقط مرگ‌های میدانی/مستقیم را می‌شمارد. مرگ مازاد، مرگ مستقیم به‌علاوهٔ مرگ غیرمستقیم ناشی از بیماری، گرسنگی و آوارگی است و به خط پایه نیاز دارد. جمعیت مرجع، مرگ خام را به نرخ تبدیل می‌کند.",
+    "explanation": "دو منطقه با مرگ خام یکسان می‌توانند نرخ‌های متفاوت داشته باشند. شمار درگیری هم شدت خشونت نیست.",
+    "conceptIds": ["logos.progress.armed-conflict-violence-measurement"],
+    "sourceIds": ["logos.source.ucdp-prio-acd-codebook", "logos.source.owid-conflict-measurement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.armed-conflict-violence-measurement-discrimination",
+    "kind": "discrimination",
+    "prompt": "منطقهٔ الف دو درگیری و ۲٬۰۰۰ مرگ مستقیم با جمعیت ۱۰ میلیون دارد؛ منطقهٔ ب یک درگیری و ۱٬۵۰۰ مرگ مستقیم با جمعیت ۳ میلیون. کدام «خشونت بیشتری» دارد؟",
+    "answer": "بسته به سنجه: بر اساس شمار درگیری، الف (۲ در برابر ۱)؛ بر اساس نرخ مرگ مستقیم، ب (۵۰۰ در برابر ۲۰۰ مرگ به ازای هر یک میلیون). هیچ پاسخ واحدی بدون انتخاب سنجه وجود ندارد. اگر مرگ مازاد هم وارد شود، ممکن است رتبه دوباره عوض شود.",
+    "explanation": "شمار درگیری ساختار را می‌شمارد و نرخ مرگ بار جمعیتی. ادعای «بیشتر بودن خشونت» باید سنجه و جمعیت مرجع را بگوید.",
+    "conceptIds": ["logos.progress.armed-conflict-violence-measurement"],
+    "sourceIds": ["logos.source.ucdp-prio-acd-codebook", "logos.source.owid-conflict-measurement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.armed-conflict-violence-measurement-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «مرگ‌های جنگ در دههٔ گذشته کم شده است». برای ارزیابی، چه تعریف‌ها و هم‌ترازسازی‌هایی را بررسی می‌کنی؟",
+    "answer": "می‌پرسم مرگ مستقیم است یا مازاد؛ رزمندگان را می‌شمارد یا غیرنظامیان را؛ منبع `UCDP` است یا `PRIO` یا منبعی دیگر؛ آستانهٔ درگیری و پوشش کشورها چیست؛ عدد خام است یا نرخ و جمعیت مرجع کدام است؛ سال‌ها و نسخهٔ داده هم‌تراز شده‌اند؟ سپس می‌بینم آیا کاهش در شمار درگیری‌ها هم دیده می‌شود یا فقط در مرگ‌ها.",
+    "explanation": "کاهش یک سنجه، کاهش سنجهٔ دیگر را تضمین نمی‌کند. تعریف مستقیم/مازاد و رویدادی/خلاصه می‌تواند رتبهٔ سال‌ها را عوض کند.",
+    "conceptIds": ["logos.progress.armed-conflict-violence-measurement"],
+    "sourceIds": ["logos.source.ucdp-prio-acd-codebook", "logos.source.owid-conflict-measurement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.digital-divide-and-meaningful-connectivity-definition",
+    "kind": "definition",
+    "prompt": "شکاف دیجیتال را با کدام سه سنجهٔ جدا می‌سنجی و «اتصال معنادار» چه چیزی به آن‌ها اضافه می‌کند؟",
+    "answer": "پوشش فنی (سهم جمعیت زیر پوشش شبکه)، استفادهٔ بالفعل (سهم جمعیت استفاده‌کننده) و توان پرداخت (هزینهٔ دستگاه و داده نسبت به درآمد). اتصال معنادار، استفادهٔ منظم و کافی با دستگاه مناسب، دادهٔ کافی، مهارت و ایمنی را هم در نظر می‌گیرد؛ فراتر از حضور شبکه.",
+    "explanation": "شکاف پوشش و شکاف استفاده دو چیز متفاوت‌اند. جمعیت زیر پوشش می‌تواند به دلیل هزینه، مهارت یا نبود دستگاه استفاده نکند.",
+    "conceptIds": ["logos.progress.digital-divide-and-meaningful-connectivity"],
+    "sourceIds": ["logos.source.gsma-somic-2026"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.digital-divide-and-meaningful-connectivity-discrimination",
+    "kind": "discrimination",
+    "prompt": "منطقهٔ الف ۹۵ درصد پوشش و ۴۵ درصد استفاده دارد؛ منطقهٔ ب ۷۰ درصد پوشش و ۶۵ درصد استفاده. در هر منطقه کدام شکاف بزرگ‌تر است و سیاست چه تفاوتی می‌کند؟",
+    "answer": "منطقهٔ الف: شکاف پوشش ۵ واحد و شکاف استفاده ۵۰ واحد؛ اولویت، موانع استفاده مانند دستگاه، هزینه و مهارت است. منطقهٔ ب: شکاف پوشش ۳۰ واحد و شکاف استفاده ۵ واحد؛ اولویت، گسترش پوشش است. یک سیاست واحد برای هر دو، شکاف اصلی را هدف نمی‌گیرد.",
+    "explanation": "شکاف استفاده = پوشش منهای استفاده. باید بدانی کدام شکاف بزرگ‌تر است تا سیاست متناسب انتخاب کنی.",
+    "conceptIds": ["logos.progress.digital-divide-and-meaningful-connectivity"],
+    "sourceIds": ["logos.source.gsma-somic-2026"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.digital-divide-and-meaningful-connectivity-application",
+    "kind": "application",
+    "prompt": "گروهی زیر پوشش شبکه است اما از اینترنت استفاده نمی‌کند. چگونه موانع را جدا می‌کنی و سیاست را هدفمند می‌سازی؟",
+    "answer": "گروه را به زیرگروه‌ها تقسیم می‌کنم: بدون دستگاه هوشمند، ناتوان در پرداخت داده، کم‌مهارت، نگران ایمنی، یا بی‌انگیزه به دلیل نبود محتوای مرتبط. برای هر زیرگروه سنجهٔ جدا می‌گیرم و سیاست متناظر را انتخاب می‌کنم: یارانهٔ دستگاه، بستهٔ ارزان، آموزش مهارت، یا محتوای محلی. سپس استفادهٔ منظم و کیفیت را می‌سنجم، نه فقط پوشش را.",
+    "explanation": "شکاف استفاده یک مانع واحد نیست. تقسیم موانع از هدررفتن سیاست بر گروهی که مانع دیگری دارد جلوگیری می‌کند.",
+    "conceptIds": ["logos.progress.digital-divide-and-meaningful-connectivity"],
+    "sourceIds": ["logos.source.gsma-somic-2026"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.development-reversals-and-recovery-definition",
+    "kind": "definition",
+    "prompt": "افت سطح، تغییر شیب و بازگشت به روند چه تفاوتی دارند و چرا بازگشت به سطح با بازگشت به روند یکی نیست؟",
+    "answer": "افت سطح، پایین آمدن ناگهانی شاخص است. تغییر شیب، کم‌شدن سرعت رشد یا تغییر مسیر پس از شوک است. بازگشت به سطح یعنی رسیدن به مقدار پیش از شوک؛ بازگشت به روند یعنی رسیدن به مسیری که بدون شوک ادامه می‌داشت. چون روند در طول شوک هم رشد می‌کرد، سطح قبلی از روند عقب‌تر است.",
+    "explanation": "برای تشخیص، به خط پایه و روند پیش از شوک نیاز داری. یک سال خوب یا بد به‌تنهایی پس‌رفت یا بازیابی نیست.",
+    "conceptIds": ["logos.progress.development-reversals-and-recovery"],
+    "sourceIds": ["logos.source.worldbank-psp-2022"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.development-reversals-and-recovery-discrimination",
+    "kind": "discrimination",
+    "prompt": "شاخصی در سال صفر ۱۰۰ است و روندش سالانه ۲ واحد رشد دارد؛ پس از شوک به ۸۰ می‌رسد و در سال چهار به ۱۰۰ برمی‌گردد. آیا بازیابی کامل شده است؟",
+    "answer": "بازگشت به سطح انجام شده (۱۰۰)، اما بازگشت به روند نه: روند بدون شوک در سال چهار ۱۰۸ بود، پس ۸ واحد فاصله باقی است. اگر رشد پس از شوک همان ۲ واحد باشد، فاصله ثابت می‌ماند؛ اگر رشد کندتر شود، فاصله بزرگ‌تر می‌شود.",
+    "explanation": "«بازیابی» بسته به مبنا معنا پیدا می‌کند: سطح قبلی یا روند قبلی. سطح می‌تواند برگردد و زیان انباشته باقی بماند.",
+    "conceptIds": ["logos.progress.development-reversals-and-recovery"],
+    "sourceIds": ["logos.source.worldbank-psp-2022"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.development-reversals-and-recovery-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «ثبت‌نام مدرسه پس از تعطیلی کامل بازیابی شده است». چگونه ادعا را می‌سنجی و چه چیزی را جدا بررسی می‌کنی؟",
+    "answer": "اول ثبت‌نام را با سطح و روند پیش از تعطیلی مقایسه می‌کنم و می‌پرسم بازگشت به سطح بوده یا روند. سپس شاخص یادگیری را جدا می‌سنجم؛ ممکن است ثبت‌نام به ۱۰۰ برگردد اما یادگیری در ۹۰ بماند. همچنین تفکیک گروهی (درآمد، جنسیت، منطقه) و بازنگری داده را بررسی می‌کنم.",
+    "explanation": "بازیابی یک شاخص، بازیابی کل توسعه نیست. ثبت‌نام و یادگیری دو شاخص با مسیرهای متفاوت‌اند.",
+    "conceptIds": ["logos.progress.development-reversals-and-recovery"],
+    "sourceIds": ["logos.source.worldbank-psp-2022"],
+    "status": "draft"
+  }
+]

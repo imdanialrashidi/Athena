@@ -1,0 +1,128 @@
+[
+  {
+    "id": "logos.card.nominal-real-interest-rates-definition",
+    "conceptIds": ["logos.economics.nominal-real-interest-rates"],
+    "kind": "definition",
+    "prompt": "نرخ واقعیِ دقیق را از نرخ اسمی و تورم هم‌دوره چطور می‌گیری؟",
+    "answer": "عامل رشد اسمی، یعنی یک به‌علاوهٔ نرخ اسمی، را بر عامل رشد قیمت تقسیم کن. یک را کم کن و در صورت نیاز به درصد تبدیل کن.",
+    "sourceIds": ["logos.source.fed-real-interest-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.nominal-real-interest-rates-discrimination",
+    "conceptIds": ["logos.economics.nominal-real-interest-rates"],
+    "kind": "discrimination",
+    "prompt": "چرا نرخ واقعیِ مورد انتظار و تحقق‌یافته می‌توانند با همان قرارداد ثابت فرق کنند؟",
+    "answer": "در برآورد اولیه از تورمِ سناریوی مورد انتظار استفاده می‌شود. در ارزیابی نهایی قیمت‌هایی که واقعاً ثبت شده‌اند جای آن فرض را می‌گیرند.",
+    "sourceIds": ["logos.source.fed-real-interest-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.nominal-real-interest-rates-application",
+    "conceptIds": ["logos.economics.nominal-real-interest-rates"],
+    "kind": "application",
+    "prompt": "مبلغ پایان سال ۲۰ درصد بالا می‌رود و سبد مرجع هم ۲۰ درصد گران‌تر می‌شود. نرخ واقعی چند است؟",
+    "answer": "صفر درصد، چون نسبت دو عامل یکسان برابر یک است و قدرت خرید نسبت به سبدِ داده‌شده ثابت مانده.",
+    "sourceIds": ["logos.source.fed-real-interest-rates"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.annual-percentage-rate-definition",
+    "conceptIds": ["logos.economics.annual-percentage-rate"],
+    "kind": "definition",
+    "prompt": "چرا دو وام با بهرهٔ اعلام‌شدهٔ یکسان ممکن است هزینهٔ سالانهٔ متفاوتی داشته باشند؟",
+    "answer": "اگر دریافتیِ خالص، مبلغ‌های کارمزدِ مشمول یا زمان پرداخت فرق کند، هزینهٔ اعتبار نسبت به مدت و مبلغ استفاده‌شدنی فرق می‌کند.",
+    "sourceIds": [
+      "logos.source.cfpb-annual-percentage-rate",
+      "logos.source.openstax-time-value-money"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.annual-percentage-rate-discrimination",
+    "conceptIds": ["logos.economics.annual-percentage-rate"],
+    "kind": "discrimination",
+    "prompt": "برای وامی دوساله، آیا هزینهٔ پولیِ کل همان نرخ سالانه است؟",
+    "answer": "خیر. هزینهٔ پولی با واحد پول و برای کل جریان است. نرخ سالانه به درصد، طبق زمان‌بندی و روش تعریف نرخ، بیان می‌شود.",
+    "sourceIds": [
+      "logos.source.cfpb-annual-percentage-rate",
+      "logos.source.openstax-time-value-money"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.annual-percentage-rate-application",
+    "conceptIds": ["logos.economics.annual-percentage-rate"],
+    "kind": "application",
+    "prompt": "یک دریافت خالص ۸۰۰ و تنها یک بازپرداخت ۸۸۰ دقیقاً یک سال بعد داریم. نرخ هزینهٔ همان سال چقدر است؟",
+    "answer": "۱۰ درصد. اختلاف ۸۰ است که بر دریافتی ۸۰۰ تقسیم می‌شود.",
+    "sourceIds": [
+      "logos.source.cfpb-annual-percentage-rate",
+      "logos.source.openstax-time-value-money"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cash-flow-definition",
+    "conceptIds": ["logos.economics.cash-flow"],
+    "kind": "definition",
+    "prompt": "ماندهٔ نقد پایان دوره از چه سه مقداری به دست می‌آید؟",
+    "answer": "ماندهٔ نقد آغاز، مبلغ دریافتی و مبلغ پرداختی. ورود را اضافه و خروج را از مانده کم می‌کنیم.",
+    "sourceIds": ["logos.source.openstax-cash-financial-health"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cash-flow-discrimination",
+    "conceptIds": ["logos.economics.cash-flow"],
+    "kind": "discrimination",
+    "prompt": "صورتحساب امروز صادر و ماه دیگر وصول می‌شود. در تقویم جریان نقدی چه زمانی ورود ثبت می‌شود؟",
+    "answer": "ماه دیگر، در تاریخ وصولِ فرضی. صدور صورتحساب می‌تواند در حساب درآمد اثر داشته باشد، ولی هنوز وجهی وارد نکرده است.",
+    "sourceIds": ["logos.source.openstax-cash-financial-health"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cash-flow-application",
+    "conceptIds": ["logos.economics.cash-flow"],
+    "kind": "application",
+    "prompt": "ماندهٔ آغاز ۷۰ واحد، دریافت ۳۰ و پرداخت ۱۳۰ است. ماندهٔ برنامه‌ریزی‌شده چه چیزی نشان می‌دهد؟",
+    "answer": "منفی ۳۰ در برنامه، یعنی کسری ۳۰ واحدی برای اجرای همین پرداخت‌ها. بدون راه تأمین، منفی بودنِ جدول به معنای انجام همهٔ پرداخت‌ها نیست.",
+    "sourceIds": ["logos.source.openstax-cash-financial-health"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liquidity-solvency-definition",
+    "conceptIds": ["logos.economics.liquidity-solvency"],
+    "kind": "definition",
+    "prompt": "فرق نقدینگیِ یک خانواده با ارزش خالصِ ترازنامهٔ آن چیست؟",
+    "answer": "نقدینگی دربارهٔ وجه قابل استفاده در موعد نزدیک است. ارزش خالص، ارزش دارایی‌ها منهای کل بدهی‌هاست و به فرض ارزش‌گذاری وابسته است.",
+    "sourceIds": [
+      "logos.source.openstax-cash-financial-health",
+      "logos.source.imf-liquidity-solvency"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liquidity-solvency-discrimination",
+    "conceptIds": ["logos.economics.liquidity-solvency"],
+    "kind": "discrimination",
+    "prompt": "آیا گرفتن وام تازه، در لحظهٔ دریافت و بدون کارمزد، ارزش خالص را بهتر می‌کند؟",
+    "answer": "وجه و بدهی به همان اندازه بالا می‌روند. پولِ حاضر بیشتر می‌شود، اما ارزش خالص در همان لحظه ثابت است.",
+    "sourceIds": [
+      "logos.source.openstax-cash-financial-health",
+      "logos.source.imf-liquidity-solvency"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.liquidity-solvency-application",
+    "conceptIds": ["logos.economics.liquidity-solvency"],
+    "kind": "application",
+    "prompt": "اگر فروش دارایی ۳۰ واحد وجه وارد کند و ارزش پیشین آن ۴۰ واحد بود، با فرض ثبات بقیه چه می‌شود؟",
+    "answer": "وجه در دسترس ۳۰ واحد بیشتر و ارزش خالص ترازنامه ۱۰ واحد کمتر می‌شود.",
+    "sourceIds": [
+      "logos.source.openstax-cash-financial-health",
+      "logos.source.imf-liquidity-solvency"
+    ],
+    "status": "draft"
+  }
+]

@@ -334,6 +334,72 @@ export const challengeSchema = z.strictObject({
   status: statusSchema
 });
 
+const dossierDefinitionSchema = z.strictObject({
+  term: shortText,
+  definition: z.string().trim().min(10).max(700)
+});
+
+const dossierPositionSchema = z.strictObject({
+  label: shortText,
+  strongestArgument: z.string().trim().min(40).max(2400),
+  replies: z.array(z.string().trim().min(20).max(1200)).min(1).max(4)
+});
+
+const distinctionsSchema = z.strictObject({
+  fact: z.array(z.string().trim().min(5).max(600)).min(1).max(6),
+  value: z.array(z.string().trim().min(5).max(600)).min(1).max(6),
+  forecast: z.array(z.string().trim().min(5).max(600)).min(1).max(6)
+});
+
+/**
+ * A debate dossier for one recurring disagreement. `question` stays neutral,
+ * competing positions carry their strongest case and replies, and the
+ * fact/value/forecast lists keep different kinds of disagreement separate.
+ */
+export const dossierSchema = z
+  .strictObject({
+    id: idSchema,
+    slug: slugSchema,
+    title: shortText,
+    question: z.string().trim().min(10).max(320),
+    summary: z.string().trim().min(40).max(900),
+    conceptIds: z.array(idSchema).min(1).max(8),
+    definitions: z.array(dossierDefinitionSchema).min(2).max(6),
+    sharedPremises: z.array(z.string().trim().min(10).max(600)).min(2).max(6),
+    positions: z.array(dossierPositionSchema).min(2).max(3),
+    distinctions: distinctionsSchema,
+    evidenceIds: z.array(idSchema).min(1).max(12),
+    cruxes: z.array(z.string().trim().min(10).max(600)).min(2).max(6),
+    shortResponse: z.string().trim().min(30).max(900),
+    longResponse: z.string().trim().min(120).max(4000),
+    discussionQuestions: z.array(z.string().trim().min(10).max(400)).min(2).max(3),
+    status: statusSchema
+  })
+  .superRefine((value, context) => {
+    const terms = new Set<string>();
+    value.definitions.forEach((definition, index) => {
+      if (terms.has(definition.term)) {
+        context.addIssue({
+          code: 'custom',
+          path: ['definitions', index, 'term'],
+          message: 'definition terms must be unique within a dossier'
+        });
+      }
+      terms.add(definition.term);
+    });
+    const labels = new Set<string>();
+    value.positions.forEach((position, index) => {
+      if (labels.has(position.label)) {
+        context.addIssue({
+          code: 'custom',
+          path: ['positions', index, 'label'],
+          message: 'position labels must be unique within a dossier'
+        });
+      }
+      labels.add(position.label);
+    });
+  });
+
 export type Category = z.infer<typeof categorySchema>;
 export type Flashcard = z.infer<typeof flashcardSchema>;
 export type ScenarioContent = z.infer<typeof scenarioContentSchema>;
@@ -342,6 +408,7 @@ export type LearningPath = z.infer<typeof pathSchema>;
 export type EvidenceFrontmatter = z.infer<typeof evidenceFrontmatterSchema>;
 export type PlaybookFrontmatter = z.infer<typeof playbookFrontmatterSchema>;
 export type Challenge = z.infer<typeof challengeSchema>;
+export type Dossier = z.infer<typeof dossierSchema>;
 
 export const skillSchema = z.strictObject({
   id: idSchema,

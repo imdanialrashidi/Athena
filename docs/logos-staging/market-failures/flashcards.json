@@ -1,0 +1,173 @@
+[
+  {
+    "id": "logos.card.tax-incidence-definition",
+    "conceptIds": ["logos.economics.tax-incidence"],
+    "kind": "definition",
+    "prompt": "در مالیاتِ ثابتِ هر واحد، شکاف قیمتی بین خریدار و فروشنده چیست؟",
+    "answer": "مبلغ پرداختی خریدار منهای مبلغ خالص دریافتی فروشنده، برابر مالیات به‌ازای همان واحد است.",
+    "sourceIds": ["logos.source.openstax-markets"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.tax-incidence-discrimination",
+    "conceptIds": ["logos.economics.tax-incidence"],
+    "kind": "discrimination",
+    "prompt": "چرا اینکه مغازه‌دار مالیات را واریز می‌کند دلیل نمی‌شود همهٔ بار را تحمل کند؟",
+    "answer": "ممکن است بخشی از مالیات را با تغییر قیمت به خریدار منتقل کند. بار اقتصادی با مقایسهٔ قیمت‌های جدید و قیمت پیش از مالیات به دست می‌آید.",
+    "sourceIds": ["logos.source.openstax-markets"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.tax-incidence-application",
+    "conceptIds": ["logos.economics.tax-incidence"],
+    "kind": "application",
+    "prompt": "قیمت قبلی ۵۰ است. پس از مالیات، خریدار ۵۴ می‌پردازد و فروشنده ۴۷ می‌گیرد. سهم هر طرف و خود مالیات چقدر است؟",
+    "answer": "سهم خریدار ۴ و سهم فروشنده ۳ است. شکاف میان ۵۴ و ۴۷، مالیات ۷ واحدی است.",
+    "sourceIds": ["logos.source.openstax-markets"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.market-power-monopoly-definition",
+    "conceptIds": ["logos.economics.market-power-monopoly"],
+    "kind": "definition",
+    "prompt": "قدرت بازار از دید یک فروشندهٔ تک‌قیمت چه نشانه‌ای می‌تواند داشته باشد؟",
+    "answer": "اینکه بتواند قیمت بالاتر از هزینهٔ نهایی را حفظ کند. واکنش خریداران و امکان ورود بر اندازهٔ آن اثر دارند.",
+    "sourceIds": ["logos.source.openstax-market-failures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.market-power-monopoly-discrimination",
+    "conceptIds": ["logos.economics.market-power-monopoly"],
+    "kind": "discrimination",
+    "prompt": "چرا فهرست پنج شرکت اینترنتی در کشور برای داوری دربارهٔ قدرت بازارِ یک منطقه کافی نیست؟",
+    "answer": "باید شرکت‌هایی را بشماریم که واقعاً در محل خدمت جایگزین با کیفیت مناسب دارند و مشتری می‌تواند در زمانِ لازم به آن‌ها برود.",
+    "sourceIds": ["logos.source.openstax-market-failures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.market-power-monopoly-application",
+    "conceptIds": ["logos.economics.market-power-monopoly"],
+    "kind": "application",
+    "prompt": "مبلغ یک اتصال تازه بیش از هزینهٔ افزایشی آن است، ولی همهٔ درآمد شرکت اجارهٔ شبکه را پوشش نمی‌دهد. آیا این دو با هم سازگارند؟",
+    "answer": "بله. مقایسهٔ قیمت با هزینهٔ نهایی دربارهٔ یک واحد اضافه است. سود کل همهٔ درآمد و هزینه، از جمله هزینهٔ ثابت، را در بر می‌گیرد.",
+    "sourceIds": ["logos.source.openstax-market-failures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.labour-monopsony-definition",
+    "conceptIds": ["logos.economics.labour-monopsony"],
+    "kind": "definition",
+    "prompt": "قدرت خرید کارفرما چگونه می‌تواند با وجود چند خریدار نیروی کار برقرار باشد؟",
+    "answer": "اگر تغییر شغل یا محل دشوار باشد، افراد ممکن است پس از پایین آمدن دستمزد گزینهٔ قابل استفادهٔ دیگری نداشته باشند.",
+    "sourceIds": [
+      "logos.source.openstax-market-failures",
+      "logos.source.azar-labour-concentration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.labour-monopsony-discrimination",
+    "conceptIds": ["logos.economics.labour-monopsony"],
+    "kind": "discrimination",
+    "prompt": "اگر یکی از دو کارگران هم‌مزدِ فعلی افزایش مزد بگیرد چون برای جذب نفر سوم باید مزد همه بالا برود، کدام مفهوم روشن می‌شود؟",
+    "answer": "در مدل دستمزد یکسان، هزینهٔ نهایی جذب نفر سوم شامل افزایش مزد شاغلان قبلی هم می‌شود. از مزد خود نفر سوم بیشتر است.",
+    "sourceIds": [
+      "logos.source.openstax-market-failures",
+      "logos.source.azar-labour-concentration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.labour-monopsony-application",
+    "conceptIds": ["logos.economics.labour-monopsony"],
+    "kind": "application",
+    "prompt": "پیشنهاد دور ۳۰ واحد بیشتر می‌پردازد. راه رفت‌وآمد ۱۲ واحد و از دست دادن زمان آزاد ۲۰ واحد هزینه دارد. با فرض بقیهٔ شرایط برابر، کدام پیشنهاد بهتر است؟",
+    "answer": "برای همین ارزیابی، پیشنهاد نزدیک دو واحد بهتر است. این مقایسه به ارزش زمان برای همان فرد وابسته است و قدرت بازار را ثابت نمی‌کند.",
+    "sourceIds": [
+      "logos.source.openstax-market-failures",
+      "logos.source.azar-labour-concentration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.barriers-to-entry-contestability-definition",
+    "conceptIds": ["logos.economics.barriers-to-entry-contestability"],
+    "kind": "definition",
+    "prompt": "برای اینکه ورود بالقوه قیمت بنگاه مستقر را محدود کند، رقیب چه امکانی باید داشته باشد؟",
+    "answer": "باید بتواند به‌هنگام، با هزینه و ریسک معقول، به مشتری قابل جابه‌جایی برسد. ثبت روی کاغذ برای رقابت کافی نیست.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.baumol-contestability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.barriers-to-entry-contestability-discrimination",
+    "conceptIds": ["logos.economics.barriers-to-entry-contestability"],
+    "kind": "discrimination",
+    "prompt": "چه فرقی میان دستگاه گرانِ قابل فروش و خرجِ نصبِ اختصاصیِ بدون ارزش فروش هست؟",
+    "answer": "دستگاه ممکن است بخش بزرگی از هزینه را هنگام خروج برگرداند. خرج اختصاصی در صورت خروج بیشتر از دست می‌رود و آزمایش بازار را پرخطرتر می‌کند.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.baumol-contestability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.barriers-to-entry-contestability-application",
+    "conceptIds": ["logos.economics.barriers-to-entry-contestability"],
+    "kind": "application",
+    "prompt": "رقیب برای ورود ده ماه منتظر تأیید می‌ماند و مشتریان تا آن زمان قرارداد انحصاری دارند. آیا قیمت بالای امروز ورودش را تضمین می‌کند؟",
+    "answer": "خیر. باید ببیند پس از مجوز چند مشتری آزاد خواهند بود، بنگاه فعلی چه واکنشی دارد و چه هزینه‌ای پیش از فروش قابل برگشت نیست.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.baumol-contestability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.adverse-selection-definition",
+    "conceptIds": ["logos.economics.adverse-selection"],
+    "kind": "definition",
+    "prompt": "چه وقت اطلاعات نامتقارن به گزینش نامساعد می‌انجامد؟",
+    "answer": "وقتی یک ویژگی پیش از قرارداد برای یک طرف پنهان باشد و قیمت یا شروط باعث شوند ترکیب طرف‌ها یا کالاهای واردشده به معامله تغییر کند.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.akerlof-lemons"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.adverse-selection-discrimination",
+    "conceptIds": ["logos.economics.adverse-selection"],
+    "kind": "discrimination",
+    "prompt": "اگر دستگاه بعداً خراب شود و فروشنده هم از عیب اولیه بی‌خبر باشد، از خرابی چه نتیجه‌ای دربارهٔ گزینش نامساعد می‌گیری؟",
+    "answer": "به‌تنهایی هیچ. باید نشان داد دانسته‌های مهم از پیش نامتقارن بوده‌اند و این تفاوت روی ترکیب معاملات اثر گذاشته است.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.akerlof-lemons"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.adverse-selection-application",
+    "conceptIds": ["logos.economics.adverse-selection"],
+    "kind": "application",
+    "prompt": "خریدار فکر می‌کند نیمی از کالاها سالم‌اند و برای سالم ۹۰ و برای معیوب ۳۰ می‌پردازد. حداکثر قیمت اولیه و اثر آن بر فروشنده‌ای با حداقل ۷۰ چیست؟",
+    "answer": "با فرض بی‌تفاوتی به ریسک، سقف اولیه ۶۰ است. فروشندهٔ سالم با حداقل ۷۰ کنار می‌رود و نسبت مفروض نوع سالم باید دوباره بررسی شود.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.akerlof-lemons"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-hazard-principal-agent-definition",
+    "conceptIds": ["logos.economics.moral-hazard-principal-agent"],
+    "kind": "definition",
+    "prompt": "در مثال تعمیر سقف، کژمنشی از چه نوع اطلاعات پنهانی ناشی می‌شود؟",
+    "answer": "از کاری که پیمانکار پس از قرارداد انجام می‌دهد و مالک در آن زمان نمی‌تواند ببیند. هزینه و فایدهٔ این کار برای دو طرف متفاوت است.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.holmstrom-observability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-hazard-principal-agent-discrimination",
+    "conceptIds": ["logos.economics.moral-hazard-principal-agent"],
+    "kind": "discrimination",
+    "prompt": "اگر پیمانکار پیش از قرارداد بداند ابزار مناسب ندارد و پس از قرارداد تصمیم بگیرد بخش نادیدنی را رد کند، دو مشکل چه هستند؟",
+    "answer": "ویژگی پنهانِ پیش از قرارداد می‌تواند گزینش نامساعد ایجاد کند. تصمیمِ دوم نمونهٔ کنش پنهان در مسئلهٔ نمایندگی است.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.holmstrom-observability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-hazard-principal-agent-application",
+    "conceptIds": ["logos.economics.moral-hazard-principal-agent"],
+    "kind": "application",
+    "prompt": "برای کاری که پس از نصب دیده نمی‌شود چه زمانی بازرسی معنا دارد؟",
+    "answer": "وقتی مرحله قابل مشاهده است و اصلاح هنوز شدنی است. شرط‌های پذیرش و هزینه و استقلال بازرسی را باید مشخص کرد.",
+    "sourceIds": ["logos.source.openstax-market-failures", "logos.source.holmstrom-observability"],
+    "status": "draft"
+  }
+]

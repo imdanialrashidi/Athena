@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.generative-model-and-plausible-output-definition",
+    "kind": "definition",
+    "prompt": "مدل مولد چگونه خروجی می‌سازد و چرا روانی پاسخ، شاهدی برای صدق آن نیست؟",
+    "answer": "مدل مولد با توجه به متن قبلی، احتمال دنبالهٔ بعدی را می‌سنجد و نمونه‌ای محتمل تولید می‌کند. خروجی، نزدیک به توزیع دادهٔ آموزش است، نه بازیابی حقیقت. روانی و انسجام به سطح متن مربوط‌اند؛ جملهٔ نادرست هم می‌تواند روان و مطمئن باشد.",
+    "explanation": "تولید و صدق دو وظیفهٔ متفاوت‌اند؛ مدل برای پیش‌بینی دنباله آموزش دیده است، نه برای تضمین درستی.",
+    "conceptIds": ["logos.ai.generative-model-and-plausible-output"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.generative-model-and-plausible-output-discrimination",
+    "kind": "discrimination",
+    "prompt": "در مثال خلاصهٔ گزارش، کدام بخش تولید است و کدام بخش بررسی؟ دو کار مستقل برای بررسی تاریخ جلسه نام ببر.",
+    "answer": "نوشتن جملهٔ «جلسه سه‌شنبه برگزار شد» تولید است. بررسی، مقایسه با خود گزارش و تقویم یا صورت‌جلسهٔ مستقل است. هیچ‌کدام به لحن یا اطمینان مدل تکیه نمی‌کند؛ اگر گزارش در دسترس نباشد، جمله بررسی‌نشده است.",
+    "explanation": "تولید، ساختن متن است؛ بررسی، سنجش آن با شاهد بیرونی. یکی را جای دیگری نگذار.",
+    "conceptIds": ["logos.ai.generative-model-and-plausible-output"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.generative-model-and-plausible-output-application",
+    "kind": "application",
+    "prompt": "مدل قطعه‌کدی تولید کرده که معقول به نظر می‌رسد. چه دو بررسی مستقل انجام می‌دهی و چرا اطمینان مدل کافی نیست؟",
+    "answer": "نخست کد را اجرا می‌کنم و آزمون‌های واحد و نمونه‌های مرزی را می‌سنجم؛ دوم منطق و وابستگی‌ها را بازبینی یا با پیاده‌سازی مستقل مقایسه می‌کنم. اطمینان مدل کافی نیست چون خروجی محتمل با خروجی درست یکی نیست و مدل می‌تواند با لحن مطمئن اشتباه کند.",
+    "explanation": "برای کد، آزمون و بازبینی شاهد بیرونی‌اند؛ اطمینان خود مدل شاهد مستقل نیست.",
+    "conceptIds": ["logos.ai.generative-model-and-plausible-output"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confabulation-and-fabricated-citations-definition",
+    "kind": "definition",
+    "prompt": "ساختگی‌سازی چیست و استناد موهوم چه دو شکست جداگانه دارد؟",
+    "answer": "ساختگی‌سازی تولید محتوای نادرست یا گمراه‌کننده با لحن مطمئن است که می‌تواند از درخواست فاصله بگیرد یا با جمله‌های قبلی ناسازگار باشد. استناد موهوم یا وجود ندارد، یا وجود دارد اما جمله را پشتیبانی نمی‌کند؛ این دو بررسی جدا هستند.",
+    "explanation": "وجود منبع و پشتیبانی آن دو پرسش مستقل‌اند؛ یکی را با دیگری تأیید نکن.",
+    "conceptIds": ["logos.ai.confabulation-and-fabricated-citations"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confabulation-and-fabricated-citations-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک مقالهٔ واقعی پیدا می‌شود اما دربارهٔ جمعیت دیگری است. کدام بررسی شکست خورده و چگونه ثبت می‌کنی؟",
+    "answer": "بررسی وجود موفق است، اما بررسی پشتیبانی شکست خورده است، چون مقاله همان جمله را با همان دامنه نمی‌گوید. نتیجه را «وجود دارد، پشتیبانی نمی‌کند» ثبت می‌کنم، نه «تأییدشده» و نه لزوماً «وجود ندارد».",
+    "explanation": "وجود واقعی منبع، پشتیبانی آن از جمله را تضمین نمی‌کند؛ دامنه و جمعیت را جدا بررسی کن.",
+    "conceptIds": ["logos.ai.confabulation-and-fabricated-citations"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.confabulation-and-fabricated-citations-application",
+    "kind": "application",
+    "prompt": "پاسخی یک استناد با عنوان، نویسنده و سال دارد. چه گام‌هایی را برای تأیید یا رد آن انجام می‌دهی؟",
+    "answer": "جملهٔ دقیق را می‌نویسم؛ مشخصات منبع را در کاتالوگ یا سایت ناشر جست‌وجو می‌کنم، نه فقط با پیوند مدل؛ سپس بخش مربوط را می‌خوانم و دامنهٔ ادعا را مقایسه می‌کنم. نتیجه را در سه خانه ثبت می‌کنم: تأییدشده، ردشده، بررسی‌نشده. اگر متن کامل در دسترس نیست، بررسی‌نشده می‌ماند.",
+    "explanation": "تأیید استناد به دو بررسی مستقل نیاز دارد: وجود و پشتیبانی؛ نبود دسترسی وضعیت سوم است.",
+    "conceptIds": ["logos.ai.confabulation-and-fabricated-citations"],
+    "sourceIds": ["logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.benchmark-validity-definition",
+    "kind": "definition",
+    "prompt": "اعتبار بنچمارک چه تفاوتی با پایایی دارد و چرا امتیاز به‌تنهایی تعریف توانایی نیست؟",
+    "answer": "پایایی به پایداری اندازه‌گیری مربوط است؛ اعتبار به این پرسش که آیا امتیاز، استنتاج ادعاشده را پشتیبانی می‌کند. یک آزمون می‌تواند پایدار باشد و همان چیز اشتباه را بسنجد. امتیاز فقط عملکرد در همان تکلیف، قالب، داده و معیار را توصیف می‌کند.",
+    "explanation": "برای رفتن از امتیاز به توانایی به استدلال اعتبار نیاز است: سازه، تکلیف، معیار، شرایط و تهدیدها.",
+    "conceptIds": ["logos.ai.benchmark-validity"],
+    "sourceIds": ["logos.source.nist-ai-600-1", "logos.source.mitchell-model-cards-2019"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.benchmark-validity-discrimination",
+    "kind": "discrimination",
+    "prompt": "مدلی در یک بنچمارک ۱۰۰ پرسشی، ۸۵ پاسخ درست دارد. این عدد چه چیزی را نشان می‌دهد و چه چیزی را نه؟",
+    "answer": "نشان می‌دهد در ۸۵ پرسش از آن ۱۰۰ پرسش، با همان قالب و شرایط، پاسخ درست داده است. نشان نمی‌دهد که در نوشتن گزارش، پرسش‌گری، کار با دادهٔ مبهم یا محیط واقعی هم به همان اندازه تواناست. اگر پرسش‌ها عمومی و پیش از آموزش منتشر شده باشند، آلودگی هم تهدید است.",
+    "explanation": "امتیاز دربارهٔ همان آزمون است؛ تعمیم به توانایی‌های دیگر نیازمند استدلال و شاهد جداگانه است.",
+    "conceptIds": ["logos.ai.benchmark-validity"],
+    "sourceIds": ["logos.source.nist-ai-600-1", "logos.source.mitchell-model-cards-2019"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.benchmark-validity-application",
+    "kind": "application",
+    "prompt": "برای ارزیابی ادعای «این مدل در پاسخ‌گویی به مشتری خوب است» با یک بنچمارک، چه تهدید اعتباری را بررسی می‌کنی و چه شاهدی می‌خواهی؟",
+    "answer": "می‌پرسم بنچمارک چه تکلیفی را می‌سنجد: تطابق با پاسخ از پیش نوشته‌شده، یا کیفیت پاسخ در گفت‌وگوی چندمرحله‌ای؟ تهدیدها را بررسی می‌کنم: قالب ثابت، معیار تطابق دقیق، زبان و جمعیت محدود، و آلودگی. شاهد اضافی، آزمون روی نمونه‌های واقعی و ارزیابی انسانی است.",
+    "explanation": "اعتبار به تناسب تکلیف با کاربرد وابسته است؛ یک بنچمارک بسته نمی‌تواند ادعای کلی پاسخ‌گویی را ثابت کند.",
+    "conceptIds": ["logos.ai.benchmark-validity"],
+    "sourceIds": ["logos.source.nist-ai-600-1", "logos.source.mitchell-model-cards-2019"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evaluation-data-contamination-definition",
+    "kind": "definition",
+    "prompt": "آلودگی دادهٔ ارزیابی چیست و چرا امتیاز را تهدید می‌کند؟",
+    "answer": "هم‌پوشانی ناخواستهٔ دادهٔ آموزش و آزمون است: پرسش، پاسخ یا منبع آزمون پیش از ارزیابی در آموزش حاضر بوده است. این هم‌پوشانی می‌تواند عملکرد را مصنوعی بالا ببرد و برآورد توان تعمیم را بیش از واقع نشان دهد. با این حال، هم‌پوشانی همیشه به بهبود نمی‌انجامد.",
+    "explanation": "آلودگی تهدیدی برای اعتبار ارزیابی است، نه اثبات قطعی حفظ‌کردن یا بی‌فایده بودن مدل.",
+    "conceptIds": ["logos.ai.evaluation-data-contamination"],
+    "sourceIds": ["logos.source.cheng-contamination-survey-2025", "logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evaluation-data-contamination-discrimination",
+    "kind": "discrimination",
+    "prompt": "مدل به یک پرسش عمومی که پیش از آموزش منتشر شده درست پاسخ می‌دهد. چگونه تعمیم را از دیده‌شدن نمونه جدا می‌کنی؟",
+    "answer": "یک کنترل لازم است: پرسش تازه با همان سازه، تقسیم زمانی، بازنویسی، یا مجموعهٔ خصوصی. اگر عملکرد فقط روی نسخهٔ اصلی بالا باشد و روی پرسش تازه افت کند، احتمال دیده‌شدن نمونه بیشتر می‌شود. افت به‌تنهایی قطعی نیست؛ تغییر توزیع و دشواری هم توضیح رقیب‌اند.",
+    "explanation": "پاسخ درست به نمونهٔ دیده‌شده با تعمیم سازگار است، اما آن را ثابت نمی‌کند؛ کنترل، شاهد جداگانه می‌سازد.",
+    "conceptIds": ["logos.ai.evaluation-data-contamination"],
+    "sourceIds": ["logos.source.cheng-contamination-survey-2025", "logos.source.nist-ai-600-1"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.evaluation-data-contamination-application",
+    "kind": "application",
+    "prompt": "برای انتخاب یک ابزار، امتیاز بالای آن در یک بنچمارک عمومی را دیده‌ای. چه دو پرسش و چه یک کنترل پیشنهاد می‌کنی؟",
+    "answer": "می‌پرسم بنچمارک چه زمانی منتشر شده و آیا عمومی بوده است؛ و دادهٔ آموزش مدل تا چه زمانی جمع‌آوری شده است. کنترل: روی نمونه‌های تازه یا خصوصی خودم ارزیابی می‌کنم و نتیجه را با امتیاز عمومی مقایسه می‌کنم. اگر امتیاز تازه به‌شدت پایین‌تر بود، احتمال آلودگی یا تفاوت توزیع را بررسی می‌کنم.",
+    "explanation": "امتیاز عمومی بدون تاریخ انتشار و کنترل تازه، نمی‌تواند توان تعمیم را نشان دهد.",
+    "conceptIds": ["logos.ai.evaluation-data-contamination"],
+    "sourceIds": ["logos.source.cheng-contamination-survey-2025", "logos.source.nist-ai-600-1"],
+    "status": "draft"
+  }
+]

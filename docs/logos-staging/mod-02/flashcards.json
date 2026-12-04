@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.decision-trees-and-rollback-definition",
+    "kind": "definition",
+    "prompt": "درخت تصمیم چه دو نوع گره دارد و هر گره چه چیزی را نشان می‌دهد؟",
+    "answer": "گرهٔ تصمیم، نقطه‌ای است که در آن یکی از گزینه‌ها را انتخاب می‌کنی؛ گرهٔ شانس، نقطه‌ای است که رویدادی خارج از کنترل با احتمال مشخص رخ می‌دهد. شاخه‌ها به پیامدها یا گره‌های بعدی می‌رسند و ارزش نهایی در انتهای مسیر نوشته می‌شود.",
+    "explanation": "این دو گره را نباید یکی گرفت: در یکی انتخاب می‌کنی و در دیگری احتمال تصمیم می‌گیرد.",
+    "conceptIds": ["logos.models.decision-trees-and-rollback"],
+    "sourceIds": ["logos.source.mit-decision-trees-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.decision-trees-and-rollback-discrimination",
+    "kind": "discrimination",
+    "prompt": "در یک درخت، پس از دیدن نتیجهٔ آزمایش تصمیم تازه‌ای می‌گیری. این گره تصمیم است یا شانس، و چرا نتیجه یک برنامهٔ ثابت نیست؟",
+    "answer": "گرهٔ تصمیم است، چون انتخاب بعدی به نتیجهٔ آزمایش وابسته است. نتیجه یک راهبرد وابسته به وضعیت است: در یک نتیجه سفارش کامل می‌دهی و در نتیجهٔ دیگر سفارش کوچک. برنامهٔ ثابت برای همهٔ نتایج یک تصمیم می‌گرفت و ارزش اطلاعات را نادیده می‌گرفت.",
+    "explanation": "ارزش درخت از تصمیم‌گیری پس از دیدن اطلاعات می‌آید، نه از نوشتن یک مسیر از پیش تعیین‌شده.",
+    "conceptIds": ["logos.models.decision-trees-and-rollback"],
+    "sourceIds": ["logos.source.mit-decision-trees-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.decision-trees-and-rollback-application",
+    "kind": "application",
+    "prompt": "برای تصمیم تأمین‌کننده، آزمایش ۱ واحد هزینه دارد؛ نتیجهٔ خوب با احتمال ۰٫۶ سود ۱۰ و نتیجهٔ بد با احتمال ۰٫۴ سود ۲ می‌دهد. چرا آزمایش بهتر از سفارش مستقیم با سود ۴ است؟",
+    "answer": "ارزش انتظاری آزمایش برابر ۰٫۶×۱۰ + ۰٫۴×۲ − ۱ = ۵٫۸ است؛ یعنی ۱٫۸ واحد بیشتر از ۴. این برتری از هزینهٔ کم آزمایش و امکان انتخاب سفارش کوچک در نتیجهٔ بد می‌آید. اگر پس از نتیجهٔ بد هم سفارش کامل می‌دادی، آزمایش فقط هزینه بود.",
+    "explanation": "این محاسبه یک مثال فرضی است؛ نتیجه به درستی احتمال‌ها و سودها وابسته است.",
+    "conceptIds": ["logos.models.decision-trees-and-rollback"],
+    "sourceIds": ["logos.source.mit-decision-trees-2021"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.value-of-information-definition",
+    "kind": "definition",
+    "prompt": "ارزش اطلاعات چگونه تعریف می‌شود و چرا اطلاعاتی که تصمیم را عوض نمی‌کند ارزش صفر دارد؟",
+    "answer": "ارزش اطلاعات، تفاضل ارزش انتظاری بهترین تصمیم پس از دریافت اطلاعات و پیش از آن است. اگر نتیجهٔ اطلاعات هیچ انتخابی را عوض نکند، ارزش انتظاری تصمیم تغییر نمی‌کند؛ پس ارزش تصمیمی آن صفر است، هرچند دانستن آن جالب یا مفید باشد.",
+    "explanation": "ارزش اطلاعات از تغییر تصمیم می‌آید، نه از خود داده؛ همین نکته معیار خرید گزارش و آزمایش است.",
+    "conceptIds": ["logos.models.value-of-information"],
+    "sourceIds": [
+      "logos.source.mit-value-of-information-2021",
+      "logos.source.mit-decision-trees-2021"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.value-of-information-discrimination",
+    "kind": "discrimination",
+    "prompt": "`EVPI` و `EVSI` چه تفاوتی دارند و کدام‌یک سقف ارزش آزمون است؟",
+    "answer": "`EVPI` ارزش اطلاعات کامل با فرض آزمون بی‌نقص است و سقف ارزش هر آزمون واقعی را نشان می‌دهد. `EVSI` ارزش اطلاعات یک آزمون ناقص است که فقط نشانه‌ای می‌دهد و با احتمال خطا و به‌روزرسانی احتمال‌ها حساب می‌شود؛ همیشه کمتر یا مساوی `EVPI` است.",
+    "explanation": "یکی سقف نظری است و دیگری ارزش یک آزمون واقعی؛ مخلوط‌کردن آن‌ها باعث خرید بیش‌ازحد اطلاعات می‌شود.",
+    "conceptIds": ["logos.models.value-of-information"],
+    "sourceIds": [
+      "logos.source.mit-value-of-information-2021",
+      "logos.source.mit-decision-trees-2021"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.value-of-information-application",
+    "kind": "application",
+    "prompt": "پیش از سفارش یک گزارش گران، چه دو پرسشی می‌پرسی تا بفهمی ارزش اطلاعات از هزینه‌اش بیشتر است یا نه؟",
+    "answer": "نخست می‌پرسم کدام نتیجهٔ ممکن تصمیم را عوض می‌کند و اگر هیچ نتیجه‌ای عوض نکند، ارزش را صفر می‌گیرم. دوم سقف `EVPI` را با ارزش انتظاری تصمیم فعلی مقایسه می‌کنم و آن را با هزینه و تأخیر گزارش می‌سنجم. اگر سقف از هزینه کمتر بود، گزارش را نمی‌خرم.",
+    "explanation": "این دو پرسش، خرید اطلاعات را به تصمیم گره می‌زند و از جمع‌آوری دادهٔ بی‌اثر جلوگیری می‌کند.",
+    "conceptIds": ["logos.models.value-of-information"],
+    "sourceIds": [
+      "logos.source.mit-value-of-information-2021",
+      "logos.source.mit-decision-trees-2021"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sensitivity-analysis-and-switching-value-definition",
+    "kind": "definition",
+    "prompt": "تحلیل حساسیت و ارزش سوئیچینگ چه تفاوتی با بهترین برآورد دارند؟",
+    "answer": "تحلیل حساسیت یک ورودی نامطمئن را در دامنهٔ معقول تغییر می‌دهد و اثر آن را بر رتبه یا انتخاب می‌سنجد. ارزش سوئیچینگ مقداری از آن ورودی است که در آن گزینهٔ ترجیح‌داده‌شده دیگر برتر نیست. بهترین برآورد فقط یک عدد را انتخاب می‌کند و پایداری تصمیم را نشان نمی‌دهد.",
+    "explanation": "تحلیل حساسیت دربارهٔ استحکام نتیجه در برابر خطای برآورد است، نه پیش‌بینی مقدار دقیق.",
+    "conceptIds": ["logos.models.sensitivity-analysis-and-switching-value"],
+    "sourceIds": ["logos.source.uk-green-book", "logos.source.uk-mcda-guidance-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sensitivity-analysis-and-switching-value-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک ورودی را تغییر می‌دهی و رتبهٔ دو گزینه عوض می‌شود. آیا این ثابت می‌کند مدل درست است و تصمیم واقعاً عوض شده است؟",
+    "answer": "نه؛ فقط نشان می‌دهد نتیجه به آن ورودی حساس است. برای داوری باید فهمید آن مقدار در دامنهٔ معقول است یا نه، سایر فرض‌ها معتبرند یا نه، و آیا معیار یا گزینه‌ای در مدل جا افتاده است. حساسیت، حساسیت مدل است، نه حساسیت جهان.",
+    "explanation": "پیدا کردن آستانه، هشدار است نه حکم؛ آستانه به بقیهٔ فرض‌ها و ساختار مدل وابسته است.",
+    "conceptIds": ["logos.models.sensitivity-analysis-and-switching-value"],
+    "sourceIds": ["logos.source.uk-green-book", "logos.source.uk-mcda-guidance-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sensitivity-analysis-and-switching-value-application",
+    "kind": "application",
+    "prompt": "پیشنهاد الف حقوق ۱۲ و رفت‌وآمد ۶۰ دقیقه دارد و پیشنهاد ب حقوق ۱۰ و رفت‌وآمد ۲۰ دقیقه. چگونه نقطهٔ سوئیچینگ ارزش زمان را پیدا می‌کنی؟",
+    "answer": "خالص الف برابر ۱۲ منهای ارزش یک ساعت زمان و خالص ب برابر ۱۰ منهای یک‌سوم ارزش یک ساعت زمان است. دو گزینه در ارزش ۳ واحد در ساعت برابر می‌شوند (۹ و ۹). پس زیر ۳ الف و بالای ۳ ب بهتر است؛ اگر بازهٔ معقول ارزش زمان زیر ۳ باشد، الف پایدار است.",
+    "explanation": "این یک مثال فرضی با ارزش خطی زمان است؛ تغییر هزینه‌های دیگر آستانه را جابه‌جا می‌کند.",
+    "conceptIds": ["logos.models.sensitivity-analysis-and-switching-value"],
+    "sourceIds": ["logos.source.uk-green-book", "logos.source.uk-mcda-guidance-2024"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-criteria-decision-analysis-and-swing-weighting-definition",
+    "kind": "definition",
+    "prompt": "وزن سوینگ چگونه تعیین می‌شود و چه تفاوتی با وزن «اهمیت» دارد؟",
+    "answer": "ابتدا بزرگ‌ترین تغییر از بدترین تا بهترین عملکرد را پیدا می‌کنی و آن را ۱۰۰ می‌گذاری؛ بعد هر معیار را نسبت به همین دامنه وزن می‌دهی. وزن اهمیت به‌تنهایی نمی‌گوید این معیار بین گزینه‌ها چه تفاوتی می‌سازد؛ اگر همهٔ گزینه‌ها در معیاری یکسان باشند، وزن سوینگ آن کم می‌شود.",
+    "explanation": "وزن سوینگ هم دامنهٔ تغییر و هم ارزش آن تفاوت را وارد می‌کند؛ وزن اهمیت فقط ارزش کلی را می‌سنجد.",
+    "conceptIds": ["logos.models.multi-criteria-decision-analysis-and-swing-weighting"],
+    "sourceIds": ["logos.source.uk-mcda-guidance-2024", "logos.source.sep-value-pluralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-criteria-decision-analysis-and-swing-weighting-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو معیار مهم داری، اما همهٔ گزینه‌ها در یکی تقریباً یکسان‌اند. کدام معیار وزن سوینگ کمتری می‌گیرد و چرا؟",
+    "answer": "معیاری که گزینه‌ها در آن یکسان‌اند وزن کمتری می‌گیرد، چون دامنهٔ تغییر آن کوچک است و بین گزینه‌ها تمایز نمی‌سازد. معیار دیگر، اگر دامنهٔ بزرگ‌تری داشته باشد، وزن بیشتری می‌گیرد حتی اگر در حالت کلی کم‌اهمیت‌تر به نظر برسد.",
+    "explanation": "این نکته دلیل تفاوت وزن سوینگ با نمرهٔ اهمیت است؛ وزن برای انتخاب همین گزینه‌هاست، نه رتبه‌بندی کلی معیارها.",
+    "conceptIds": ["logos.models.multi-criteria-decision-analysis-and-swing-weighting"],
+    "sourceIds": ["logos.source.uk-mcda-guidance-2024", "logos.source.sep-value-pluralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.multi-criteria-decision-analysis-and-swing-weighting-application",
+    "kind": "application",
+    "prompt": "برای دو پیشنهاد شغلی، امتیازهای وزنی را حساب کن: الف (حقوق ۱۰۰، یادگیری ۴۰، رفت‌وآمد ۲۰)، ب (۶۰، ۱۰۰، ۸۰) و وزن‌های ۷۰، ۱۰۰، ۵۰. کدام برنده است و رتبه به چه چیزی حساس است؟",
+    "answer": "امتیاز وزنی الف حدود ۵۴٫۵ و ب حدود ۸۲٫۷ است، پس ب برنده است. رتبه به وزن سوینگ حقوق حساس است: اگر وزن حقوق از ۲۲۵ فراتر رود، رتبه به الف برمی‌گردد. این عدد نسبی است و باید با تحلیل حساسیت و بازبینی وزن‌ها سنجیده شود.",
+    "explanation": "محاسبه نشان می‌دهد رتبهٔ دقیق به قضاوت دربارهٔ دامنهٔ معیارها وابسته است؛ عدد نهایی بدون حساسیت، قطعیت کاذب می‌سازد.",
+    "conceptIds": ["logos.models.multi-criteria-decision-analysis-and-swing-weighting"],
+    "sourceIds": ["logos.source.uk-mcda-guidance-2024", "logos.source.sep-value-pluralism"],
+    "status": "draft"
+  }
+]

@@ -51,13 +51,14 @@ content/
   evidence/*.md
   playbooks/*.md
   challenges.json
+  dossiers.json
 ```
 
 `config.ts` exports a typed object validated by `src/schemas/academy.ts`. The public contract:
 
 - Stable `id` and `slug` (equal in v1), display names, Persian title/tagline, domain/outcome/description.
 - `release: 'public' | 'qa'`, theme `{ preset, logo, motif }`, learning defaults, featured path.
-- Feature flags: `evidence`, `playbook`, `comparisons`, `scenarios`, `challenges`, `journal`, `holdout`.
+- Feature flags: `evidence`, `playbook`, `comparisons`, `scenarios`, `challenges`, `dossiers`, `journal`, `holdout`.
 - Persian labels for practice/library/review/progress/resources and academy-specific copy. `labels.mobile` optionally shortens a long label for the five-column bottom bar; the sidebar keeps the full label.
 
 The registry (`src/engine/content/academy-registry.ts`) discovers `academies/*/config.ts` with `import.meta.glob`, validates it, and sorts by Latin name. Adding an academy requires no engine edit. Only `release: 'public'` academies ship; `release: 'qa'` academies are filtered by `PUBLIC_INCLUDE_FIXTURE=true`, and without the flag neither their pages nor their catalog/offline manifests are generated.
@@ -72,19 +73,20 @@ Content collections are registered per academy by `src/content.config.ts`; Markd
 
 Entities and invariants:
 
-| Entity        | Storage                  | Key rules                                                                                           |
-| ------------- | ------------------------ | --------------------------------------------------------------------------------------------------- |
-| Category      | JSON                     | Unique slug/order; ids namespaced                                                                   |
-| Skill         | JSON                     | References concepts; used by progress                                                               |
-| Concept       | Markdown frontmatter     | title/English title, category, level, priority, minutes, objectives, reviewed sources, status, body |
-| Flashcard     | JSON                     | kind, prompt, self-assessable answer, explanation, concept refs                                     |
-| Exercise      | JSON discriminated union | 8 fixed renderers; stable option ids; correct ids exist; holdout only in the separate bank          |
-| Scenario      | JSON                     | 3–5 ordered objective steps, per-step feedback, final reflection                                    |
-| Comparison    | JSON                     | exactly two concepts + fixed dimensions/cells, caveats, source refs                                 |
-| Learning path | JSON                     | ordered concept ids, objectives, optional prerequisite path                                         |
-| Evidence      | Markdown frontmatter     | real title/authors/year/URL/DOI, claim, limitations, checked date                                   |
-| Playbook      | Markdown frontmatter     | when to use/avoid, related concepts/exercises, sources                                              |
-| Challenge     | JSON                     | real-world action, criteria, reflection prompts, optional consent note                              |
+| Entity        | Storage                  | Key rules                                                                                                                                                                                       |
+| ------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Category      | JSON                     | Unique slug/order; ids namespaced                                                                                                                                                               |
+| Skill         | JSON                     | References concepts; used by progress                                                                                                                                                           |
+| Concept       | Markdown frontmatter     | title/English title, category, level, priority, minutes, objectives, reviewed sources, status, body                                                                                             |
+| Flashcard     | JSON                     | kind, prompt, self-assessable answer, explanation, concept refs                                                                                                                                 |
+| Exercise      | JSON discriminated union | 8 fixed renderers; stable option ids; correct ids exist; holdout only in the separate bank                                                                                                      |
+| Scenario      | JSON                     | 3–5 ordered objective steps, per-step feedback, final reflection                                                                                                                                |
+| Comparison    | JSON                     | exactly two concepts + fixed dimensions/cells, caveats, source refs                                                                                                                             |
+| Learning path | JSON                     | ordered concept ids, objectives, optional prerequisite path                                                                                                                                     |
+| Evidence      | Markdown frontmatter     | real title/authors/year/URL/DOI, claim, limitations, checked date                                                                                                                               |
+| Playbook      | Markdown frontmatter     | when to use/avoid, related concepts/exercises, sources                                                                                                                                          |
+| Challenge     | JSON                     | real-world action, criteria, reflection prompts, optional consent note                                                                                                                          |
+| Dossier       | JSON                     | neutral question, definitions, shared premises, strongest competing positions and replies, fact/value/forecast distinctions, evidence links, cruxes, short/long responses, discussion questions |
 
 Published selection has one owner: `src/engine/content/publish.ts` filters status, partitions the holdout bank, and suppresses feature-disabled collections. The repository, the validator, and inventory counts call it; a published row in a disabled feature is a validation error, while draft rows remain valid authoring material. `src/engine/content/graph.ts` wraps the selected content in by-id/by-slug indexes and relation helpers, and `page-models.ts` returns the data-only joins each detail route needs, so routes do not re-derive adjacency.
 
@@ -114,6 +116,7 @@ All routes are prerendered under the configured base path. The root `/` selects 
 | `/:academy/playbook/` and `/:slug/` | Tactics and related exercises                 | Palette                                                |
 | `/:academy/progress/`               | Metric definitions and disclosure             | Progress dashboard island                              |
 | `/:academy/challenges/`             | Challenge instructions and privacy            | Status/reflection islands                              |
+| `/:academy/dossier/` and `/:slug/`  | Debate dossiers, source limits and discussion | Palette                                                |
 | `/:academy/settings/`               | Data/backup/offline explanation               | Settings island                                        |
 | `/:academy/search/`                 | Search shell                                  | Pagefind/catalog island                                |
 | `/offline/`, `/404/`                | Static fallbacks                              | None                                                   |

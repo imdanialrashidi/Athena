@@ -1,0 +1,131 @@
+[
+  {
+    "id": "logos.card.parliamentary-presidential-01",
+    "kind": "definition",
+    "prompt": "نظام پارلمانی و نظام ریاستی از نظر تشکیل و بقای قوهٔ مجریه چه تفاوت بنیادی دارند؟",
+    "answer": "در نظام پارلمانی، مجریه از دل اکثریت مجلس برمی‌آید و تا زمانی می‌ماند که اعتماد مجلس را حفظ کند؛ در نظام ریاستی، رئیس‌جمهور جداگانه انتخاب می‌شود، دورهٔ ثابتی دارد و برای ماندن به رأی اعتماد مجلس نیاز ندارد.",
+    "explanation": "این تفاوت را با دو پرسش جدا بسنج: چه کسی مجریه را می‌گزیند و چه چیزی آن را بر سر کار نگه می‌دارد.",
+    "conceptIds": ["logos.politics.parliamentary-presidential"],
+    "sourceIds": [
+      "logos.source.openstax-ips-parliamentary-presidential",
+      "logos.source.openstax-ips-presidential-executive"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.parliamentary-presidential-02",
+    "kind": "discrimination",
+    "prompt": "کشوری رئیس‌جمهور دارد، اما اختیار اجرایی اصلی در دست نخست‌وزیر است و دولت به مجلس پاسخ می‌دهد. این کشور ریاستی است یا پارلمانی؟",
+    "answer": "پارلمانی است. رئیس‌جمهور در اینجا رئیس کشور است، نه رئیس دولت؛ ملاک، وابستگی مجریه به مجلس است، نه نام منصب.",
+    "explanation": "حضور رئیس‌جمهور به‌تنهایی نظام را ریاستی نمی‌کند.",
+    "conceptIds": ["logos.politics.parliamentary-presidential"],
+    "sourceIds": [
+      "logos.source.openstax-ips-parliamentary-presidential",
+      "logos.source.openstax-ips-presidential-executive"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.parliamentary-presidential-03",
+    "kind": "application",
+    "prompt": "در یک کشور فرضی، رئیس‌جمهور و مجلس جداگانه انتخاب می‌شوند و حزب رئیس‌جمهور اکثریت مجلس را ندارد. یک پیامد نهادی محتمل چیست و چرا قطعی نیست؟",
+    "answer": "احتمال بن‌بست میان دو قوه بر سر بودجه یا قانون افزایش می‌یابد؛ اما این پیامد قطعی نیست، چون به اختیارات قانونی، انضباط حزبی و امکان سازش دو طرف بستگی دارد.",
+    "explanation": "تفکیک قوا امکان بن‌بست را می‌سازد، اما آن را حتمی نمی‌کند.",
+    "conceptIds": ["logos.politics.parliamentary-presidential"],
+    "sourceIds": [
+      "logos.source.openstax-ips-parliamentary-presidential",
+      "logos.source.openstax-ips-presidential-executive"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bicameralism-01",
+    "kind": "definition",
+    "prompt": "دومجلسی‌بودن چه معنایی دارد و چه شرطی برای تصویب قانون در آن وجود دارد؟",
+    "answer": "قوهٔ مقننه دو مجلس دارد و معمولاً برای تصویب قانون هر دو مجلس باید متن یکسان را تأیید کنند؛ ترکیب، شیوهٔ گزینش و اختیارات دو مجلس می‌تواند بسیار متفاوت باشد.",
+    "explanation": "دومجلسی‌بودن یک ساختار است؛ ضعف یا قدرت مجلس دوم را باید جدا سنجید.",
+    "conceptIds": ["logos.politics.bicameralism"],
+    "sourceIds": ["logos.source.openstax-ips-bicameralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bicameralism-02",
+    "kind": "discrimination",
+    "prompt": "مجلس دومی وجود دارد که اعضایش را رئیس کشور منصوب می‌کند و فقط نظر مشورتی می‌دهد. آیا این نظام دومجلسی است و آیا اختیار واقعی دارد؟",
+    "answer": "از نظر ساختاری دومجلسی است، چون دو مجلس وجود دارد؛ اما اختیار واقعی آن ضعیف است، چون فقط مشورت می‌دهد و در تصمیم نهایی وتو یا رأی مؤثر ندارد.",
+    "explanation": "شمار اتاق‌ها را از وزن نهادی هر اتاق جدا کن.",
+    "conceptIds": ["logos.politics.bicameralism"],
+    "sourceIds": ["logos.source.openstax-ips-bicameralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bicameralism-03",
+    "kind": "application",
+    "prompt": "برای کشیدن نمودار یک نظام دومجلسی، کدام ردیف‌ها را زیر هر مجلس می‌گذاری تا نمایندگی و اختیار را نشان دهی؟",
+    "answer": "مبنای نمایندگی، شیوهٔ گزینش، اختیار قانون‌گذاری، اختیار نظارت و سازوکار حل اختلاف؛ سپس مسیر تبدیل پیشنهاد به قانون و نقطهٔ تصمیم نهایی را با پیکان نشان می‌دهی.",
+    "explanation": "نمودار باید رابطهٔ قدرت را نشان دهد، نه فقط نام دو مجلس را.",
+    "conceptIds": ["logos.politics.bicameralism"],
+    "sourceIds": ["logos.source.openstax-ips-bicameralism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.federalism-01",
+    "kind": "definition",
+    "prompt": "فدرالیسم چه نوع تقسیم اختیاری است و چه تفاوتی با تمرکززدایی در دولت واحد دارد؟",
+    "answer": "فدرالیسم تقسیم قدرت میان واحدهای عضو و حکومت مرکزی است که معمولاً در قانون اساسی تثبیت می‌شود و هیچ سطحی نمی‌تواند یک‌طرفه آن را برچیند؛ تمرکززدایی واگذاری اختیار از مرکز است که در دولت واحد معمولاً با قانون عادی قابل بازپس‌گیری است.",
+    "explanation": "معیار کلیدی، امکان تغییر یک‌طرفهٔ اختیار است.",
+    "conceptIds": ["logos.politics.federalism"],
+    "sourceIds": ["logos.source.sep-federalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.federalism-02",
+    "kind": "discrimination",
+    "prompt": "شهرداری‌ها در یک دولت واحد بودجه و اختیار ادارهٔ محلی دارند، اما مرکز می‌تواند این اختیار را با قانون عادی پس بگیرد. آیا این فدرالیسم است؟",
+    "answer": "نه، این واگذاری قابل بازپس‌گیری است. فدرالیسم به اختیار تضمین‌شده‌ای اشاره دارد که تغییر آن به رضایت هر دو سطح یا اصلاح قانون اساسی نیاز دارد.",
+    "explanation": "وجود نهاد محلی و بودجه، به‌تنهایی فدرالیسم را ثابت نمی‌کند.",
+    "conceptIds": ["logos.politics.federalism"],
+    "sourceIds": ["logos.source.sep-federalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.federalism-03",
+    "kind": "application",
+    "prompt": "برای تشخیص اختیار تضمین‌شده از واگذاری، کدام پرسش‌ها را مطرح می‌کنی؟",
+    "answer": "منبع اختیار (قانون اساسی یا قانون عادی)، امکان تغییر یک‌طرفه، شیوهٔ گزینش نهاد محلی، کنترل بودجه، و مرجع حل اختلاف صلاحیت‌ها.",
+    "explanation": "این پرسش‌ها هم متن حقوقی و هم توان عملی را می‌سنجند.",
+    "conceptIds": ["logos.politics.federalism"],
+    "sourceIds": ["logos.source.sep-federalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.party-system-01",
+    "kind": "definition",
+    "prompt": "نظام حزبی چیست و چرا با شمار احزاب ثبت‌شده یکی نیست؟",
+    "answer": "نظام حزبی الگوی پایدار رقابت و همکاری احزاب است: کدام احزاب شانس واقعی حکومت یا اثرگذاری دارند و دولت چگونه تشکیل می‌شود. بسیاری از احزاب ثبت‌شده ممکن است هیچ کرسی یا شانس حکومتی نداشته باشند.",
+    "explanation": "ثبت قانونی حزب با رقابت مؤثر یکی نیست.",
+    "conceptIds": ["logos.politics.party-system"],
+    "sourceIds": ["logos.source.openstax-ips-party-systems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.party-system-02",
+    "kind": "discrimination",
+    "prompt": "کشوری ده‌ها حزب ثبت‌شده دارد، اما در سه دورهٔ اخیر فقط دو حزب کرسی گرفته‌اند و دولت میان آن دو جابه‌جا شده است. این چه نظامی است؟",
+    "answer": "نظام دومحزبی؛ احزاب کوچک ثبت‌شده‌اند، اما شانس واقعی حکومت ندارند. شمار نام‌های ثبت‌شده این الگو را نشان نمی‌دهد.",
+    "explanation": "برای تشخیص، کرسی‌ها و جابه‌جایی قدرت مهم‌تر از فهرست احزاب است.",
+    "conceptIds": ["logos.politics.party-system"],
+    "sourceIds": ["logos.source.openstax-ips-party-systems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.party-system-03",
+    "kind": "application",
+    "prompt": "در یک کشور فرضی سه حزب کرسی دارند و هیچ‌کدام اکثریت ندارد؛ دولت‌ها با ائتلاف دو حزب تشکیل می‌شوند. این چه نظامی است و یک پیامد آن چیست؟",
+    "answer": "نظام چندحزبی با دولت‌های ائتلافی؛ تشکیل دولت به مذاکره و سازش برنامه‌ای وابسته است و دوام دولت به حفظ ائتلاف بستگی دارد.",
+    "explanation": "ائتلاف می‌تواند پایدار باشد؛ بی‌ثباتی نتیجهٔ قطعی چندحزبی‌بودن نیست.",
+    "conceptIds": ["logos.politics.party-system"],
+    "sourceIds": ["logos.source.openstax-ips-party-systems"],
+    "status": "draft"
+  }
+]

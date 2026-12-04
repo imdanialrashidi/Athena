@@ -1,0 +1,160 @@
+[
+  {
+    "id": "logos.card.research-participant-justice-definition",
+    "kind": "definition",
+    "prompt": "عدالت در گزینش مشارکت‌کننده چه پرسشی را از رضایت آگاهانه جدا می‌کند؟",
+    "answer": "رضایت می‌پرسد آیا این فرد با ورود موافقت کرده است؛ عدالت می‌پرسد چه کسانی باید دعوت می‌شدند، چه کسانی کنار گذاشته شدند و بار و سود چگونه تقسیم شده است. رضایت درست، گزینش ناعادلانه را اصلاح نمی‌کند.",
+    "explanation": "این دو پرسش مکمل‌اند، اما پاسخ یکی جای دیگری را نمی‌گیرد.",
+    "conceptIds": ["logos.ethics.research-participant-justice"],
+    "sourceIds": ["logos.source.cioms-2016", "logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.research-participant-justice-discrimination",
+    "kind": "discrimination",
+    "prompt": "کدام دلیل گزینش علمی است و کدام فقط دسترسی آسان را توجیه می‌کند؟",
+    "answer": "اینکه گروه انتخاب‌شده به پرسش پژوهش و وضعیت بالینی مربوط است، دلیل علمی است. اینکه همان بیماران در دسترس‌اند یا راحت‌تر رضایت می‌دهند، دلیل علمی نیست و باید با دعوت گسترده‌تر و کاهش فشار وابستگی جبران شود.",
+    "explanation": "دسترسی، ویژگی نمونه است نه دلیل انتخاب آن.",
+    "conceptIds": ["logos.ethics.research-participant-justice"],
+    "sourceIds": ["logos.source.cioms-2016"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.research-participant-justice-application",
+    "kind": "application",
+    "prompt": "در مطالعه‌ای که پژوهشگر هم سرپرست درمان است، دو اقدام برای کاهش فشار وابستگی چیست؟",
+    "answer": "جدا کردن دعوت و رضایت از تیم درمان، و گفتن صریح اینکه نپذیرفتن بر کیفیت درمان اثر ندارد. افزودن گزینهٔ ویزیت در خانه یا جبران رفت‌وآمد و برگرداندن نتیجه به گروه هم به عدالت گزینش کمک می‌کند.",
+    "explanation": "اقدام‌ها باید هم فشار رابطهٔ قدرت را کم کنند و هم گروه‌های حذف‌شده را برگردانند.",
+    "conceptIds": ["logos.ethics.research-participant-justice"],
+    "sourceIds": ["logos.source.cioms-2016"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.children-autonomy-definition",
+    "kind": "definition",
+    "prompt": "سه چیزی که در تصمیم دربارهٔ کودک باید جدا کرد کدام‌اند؟",
+    "answer": "ظرفیت کودک برای همان تصمیم، اختیار و مسئولیت سرپرست، و برگشت‌پذیری تصمیم. ظرفیت تصمیم‌محور است؛ رضایت والد ظرفیت کودک را ثابت نمی‌کند و تصمیم برگشت‌ناپذیر وزن بیشتری دارد.",
+    "explanation": "این سه پرسش به هم مربوط‌اند، اما یکی نیستند و پاسخ یکی جای دیگری را نمی‌گیرد.",
+    "conceptIds": ["logos.ethics.children-autonomy"],
+    "sourceIds": ["logos.source.un-crc", "logos.source.sep-rights-children"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.children-autonomy-discrimination",
+    "kind": "discrimination",
+    "prompt": "حق شنیده‌شدن کودک با حق تصمیم‌گرفتن او چه تفاوتی دارد؟",
+    "answer": "حق شنیده‌شدن یعنی کودک می‌تواند نظر بدهد و نظر او با وزن مناسب سن و بلوغ در تصمیم لحاظ شود؛ به معنای وتو یا تصمیم نهایی نیست. ظرفیت کودک هم در هر تصمیم فرق می‌کند و به سن تنها وابسته نیست.",
+    "explanation": "مادهٔ ۱۲ وزن‌دهی می‌خواهد، نه واگذاری کامل اختیار.",
+    "conceptIds": ["logos.ethics.children-autonomy"],
+    "sourceIds": ["logos.source.un-crc", "logos.source.sep-rights-children"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.children-autonomy-application",
+    "kind": "application",
+    "prompt": "کودکی پس از دیدن پیش‌نویس ویدئو مخالفت می‌کند. دو پاسخ کم‌محدودکننده چیست؟",
+    "answer": "حذف چهره یا محدودکردن انتشار به نمایش خصوصی، و گذاشتن تاریخ بازبینی برای انتشار عمومی. باشگاه نباید عضویت را به رضایت وابسته کند و باید رضایت تازه و مشخص بگیرد.",
+    "explanation": "جابه‌جایی تصمیم به سمت بخش برگشت‌پذیر، هم صدا را نگه می‌دارد و هم پیامد دائمی را به تأخیر می‌اندازد.",
+    "conceptIds": ["logos.ethics.children-autonomy"],
+    "sourceIds": ["logos.source.un-crc", "logos.source.sep-autonomy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.surrogate-decision-making-definition",
+    "kind": "definition",
+    "prompt": "داوری جانشینی و خیر بهترین چه تفاوتی دارند؟",
+    "answer": "داوری جانشینی می‌پرسد شخص با ارزش‌ها و خواسته‌های خودش چه انتخاب می‌کرد؛ خیر بهترین می‌پرسد چه چیزی برای رفاه او بهتر است. اولی به شواهد خواستهٔ گذشته وابسته است، دومی به ارزیابی منفعت، و این دو می‌توانند به نتیجهٔ متفاوت برسند.",
+    "explanation": "تفاوت در منبع معیار است: خواستهٔ شخص در برابر منفعت او.",
+    "conceptIds": ["logos.ethics.surrogate-decision-making"],
+    "sourceIds": ["logos.source.nuffield-dementia", "logos.source.sep-decision-capacity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.surrogate-decision-making-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک دستور پیشین مکتوب چه زمانی خودکار تعیین‌کننده نیست؟",
+    "answer": "وقتی برای همین وضعیت نوشته نشده، با اطلاعات ناقص بوده، مبهم است یا با خواسته‌ها و ارزش‌های کنونی شخص در تعارض جدی است. دستور همچنان شاهد مهمی است، اما باید صداقت، اطلاع و انطباقش بررسی شود.",
+    "explanation": "سند کهنه یا مبهم، شاهد است نه حکم قطعی.",
+    "conceptIds": ["logos.ethics.surrogate-decision-making"],
+    "sourceIds": ["logos.source.nuffield-dementia", "logos.source.sep-decision-capacity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.surrogate-decision-making-application",
+    "kind": "application",
+    "prompt": "خانواده بر سر درمان اختلاف دارند. سه کار برای ساختن فرایند قابل دفاع چیست؟",
+    "answer": "جمع‌کردن شواهد خواستهٔ شناخته‌شده از چند منبع، نوشتن دلیل کنار گذاشتن هر شاهد، و انتخاب گزینهٔ کم‌محدودیت‌تر و زمان‌محدود با تاریخ بازبینی. اگر اختلاف باقی ماند، بازبینی مستقل لازم است.",
+    "explanation": "فرایند قابل دفاع، اختلاف را پنهان نمی‌کند؛ شواهد و دلیل را قابل بررسی می‌کند.",
+    "conceptIds": ["logos.ethics.surrogate-decision-making"],
+    "sourceIds": ["logos.source.nuffield-dementia", "logos.source.sep-decision-capacity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automated-decision-accountability-definition",
+    "kind": "definition",
+    "prompt": "پاسخ‌گویی سازوکاری چه اجزایی دارد و چرا با شفافیت یکی نیست؟",
+    "answer": "کنشگر باید تصمیم را توضیح و توجیه کند، ناظر بتواند بپرسد و داوری کند، و پیامد یا اصلاح ممکن باشد. شفافیت فقط دیده‌شدن را بیشتر می‌کند؛ اگر شخص دلیل رد خودش و مسیر اعتراض نداشته باشد، پاسخ‌گویی رخ نداده است.",
+    "explanation": "شفافیت شرط امکان پاسخ‌گویی است، نه خود آن.",
+    "conceptIds": ["logos.ethics.automated-decision-accountability"],
+    "sourceIds": ["logos.source.bovens-accountability", "logos.source.oecd-ai-principles"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automated-decision-accountability-discrimination",
+    "kind": "discrimination",
+    "prompt": "انتشار کارت مدل با مسیر اعتراض چه تفاوتی دارد؟",
+    "answer": "کارت مدل اطلاعات عمومی دربارهٔ سامانه می‌دهد؛ مسیر اعتراض به شخص می‌گوید چرا رد شده، چه داده‌ای مشکل داشته، چه کسی با اختیار اصلاح می‌تواند تصمیم را برگرداند و تا چه زمانی پاسخ می‌دهد.",
+    "explanation": "توضیح عمومی سامانه، جای دلیل مشخص برای یک تصمیم را نمی‌گیرد.",
+    "conceptIds": ["logos.ethics.automated-decision-accountability"],
+    "sourceIds": ["logos.source.sep-ethics-ai", "logos.source.bovens-accountability"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.automated-decision-accountability-application",
+    "kind": "application",
+    "prompt": "فردی از فهرست متقاضیان حذف شده است. سه عنصر لازم برای اصلاح خطا چیست؟",
+    "answer": "دلیل مشخص و قابل فهم، دسترسی به سابقه و امکان اصلاح داده، و بازبین انسانی با اختیار توقف یا اصلاح در مهلت مشخص. توقف موقت اثر تصمیم تا پایان بررسی هم لازم است.",
+    "explanation": "بدون دلیل، دسترسی و اختیار اصلاح، اعتراض به شکایت تشریفاتی تبدیل می‌شود.",
+    "conceptIds": ["logos.ethics.automated-decision-accountability"],
+    "sourceIds": [
+      "logos.source.sep-ethics-ai",
+      "logos.source.oecd-ai-principles",
+      "logos.source.bovens-accountability"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.employment-discrimination-definition",
+    "kind": "definition",
+    "prompt": "تبعیض غیرمستقیم در استخدام چه ویژگی‌هایی دارد؟",
+    "answer": "قاعده‌ای به‌ظاهر بی‌طرف اعمال می‌شود، گروهی را به‌طور خاص زیان‌بار تحت تأثیر می‌گذارد، و طرف نمی‌تواند نشان دهد که قاعده وسیلهٔ متناسب برای هدفی مشروع است. یکسان‌بودن ظاهری، تبعیض را رد نمی‌کند.",
+    "explanation": "معیار بی‌طرف می‌تواند اثر نابرابر داشته باشد؛ آزمون تناسب همین را بررسی می‌کند.",
+    "conceptIds": ["logos.ethics.employment-discrimination"],
+    "sourceIds": ["logos.source.uk-equality-act-2010", "logos.source.hrc-general-comment-18"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.employment-discrimination-discrimination",
+    "kind": "discrimination",
+    "prompt": "معیار مرتبط با شغل را از ملاک جانشین با دو مثال جدا کن.",
+    "answer": "آزمون بلندکردن وزن واقعی با ابزار واقعی به کار مربوط است؛ شرط گواهی‌نامهٔ رانندگی برای کار دفتری که با حمل‌ونقل عمومی در دسترس است، جانشینی برای حضور است. ملاک جانشین وقتی ناموجه می‌شود که راه مستقیم‌تر و کم‌تبعیض‌تری برای سنجش همان نیاز وجود داشته باشد.",
+    "explanation": "پرسش، سنجش وظیفهٔ واقعی است، نه سنجش نشانه‌ای که با وظیفه همبستگی دارد.",
+    "conceptIds": ["logos.ethics.employment-discrimination"],
+    "sourceIds": ["logos.source.uk-equality-act-2010", "logos.source.sep-affirmative-action"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.employment-discrimination-application",
+    "kind": "application",
+    "prompt": "در بازبینی یک آگهی استخدام، سه پرسش کلیدی چیست؟",
+    "answer": "این شرط کدام وظیفهٔ واقعی شغل را می‌سنجد؟ چه کسانی را به‌طور نامتناسب کنار می‌گذارد؟ آیا آزمون مستقیم، تطبیق معقول یا جایگزین کم‌تبعیض‌تری وجود دارد؟ پاسخ‌ها باید مکتوب و دوره‌ای بازبینی شوند.",
+    "explanation": "پرسش‌ها باید به شاهد و جایگزین برسند، نه به دفاع کلی از «فرهنگ سازمانی».",
+    "conceptIds": ["logos.ethics.employment-discrimination"],
+    "sourceIds": [
+      "logos.source.uk-equality-act-2010",
+      "logos.source.sep-affirmative-action",
+      "logos.source.hrc-general-comment-18"
+    ],
+    "status": "draft"
+  }
+]

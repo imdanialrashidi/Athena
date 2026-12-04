@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.misinformation-effect-definition",
+    "kind": "definition",
+    "prompt": "اثر اطلاعات گمراه‌کننده چه چیزی را توضیح می‌دهد و چه چیزی نیست؟",
+    "answer": "تغییر یادآوری یک رویداد در اثر اطلاعاتی که پس از رویداد می‌رسد؛ دروغ عمدی یا فراموشی ساده نیست.",
+    "explanation": "فرد می‌تواند صادقانه جزئیات نادرستی را باور کند که از پرسش، خبر یا گفت‌وگوی بعدی آمده است.",
+    "conceptIds": ["logos.psychology.misinformation-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-memory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.misinformation-effect-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر دو شاهد پس از خواندن یک خبر واحد، جزئیات یکسانی بگویند، آیا این تأیید مستقل است؟",
+    "answer": "نه لزوماً؛ هماهنگی می‌تواند نتیجهٔ آلودگی مشترک باشد. باید منبع اطلاعات و استقلال شواهد بررسی شود.",
+    "explanation": "تکرار یک خبر، دو شاهد مستقل نمی‌سازد؛ هماهنگی بدون استقلال می‌تواند گمراه‌کننده باشد.",
+    "conceptIds": ["logos.psychology.misinformation-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-memory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.misinformation-effect-application",
+    "kind": "application",
+    "prompt": "برای مصاحبهٔ اول با شاهد چه دو اقدامی احتمال آلودگی را کم می‌کند؟",
+    "answer": "پرسش باز و ثبت پاسخ بدون پیشنهاد؛ جدا نگه‌داشتن شاهدان و پرهیز از بازخورد تأییدی.",
+    "explanation": "این اقدام‌ها حافظه را تضمین نمی‌کنند، اما ورود اطلاعات بعدی و سرنخ‌های القایی را محدود می‌کنند.",
+    "conceptIds": ["logos.psychology.misinformation-effect"],
+    "sourceIds": ["logos.source.openstax-psychology-memory"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusory-truth-effect-definition",
+    "kind": "definition",
+    "prompt": "اثر حقیقت موهوم چه تفاوتی میان تکرار و صدق می‌گذارد؟",
+    "answer": "تکرار می‌تواند احساس آشنایی و درستی ایجاد کند، اما صدق به شاهد مستقل نیاز دارد.",
+    "explanation": "آشنایی نشانهٔ دیده‌شدن است، نه شاهد صدق؛ ممکن است یک ادعا آشنا و همچنان بی‌شاهد باشد.",
+    "conceptIds": ["logos.psychology.illusory-truth-effect"],
+    "sourceIds": ["logos.source.ye-illusory-truth-meta"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusory-truth-effect-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا «چند رسانه این را گفتند» همیشه چند شاهد مستقل نیست؟",
+    "answer": "ممکن است همه از یک منبع اولیه نقل کرده باشند؛ باید ریشهٔ خبر و استقلال منابع بررسی شود.",
+    "explanation": "تعداد نقل‌ها با تعداد شواهد مستقل یکی نیست؛ نقل از یک خبر، شاهد تازه نمی‌سازد.",
+    "conceptIds": ["logos.psychology.illusory-truth-effect"],
+    "sourceIds": ["logos.source.ye-illusory-truth-meta"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.illusory-truth-effect-application",
+    "kind": "application",
+    "prompt": "برای سنجش یک ادعای آشنا چه سه پرسشی می‌پرسی؟",
+    "answer": "منبع اولیه کجاست؟ منابع مستقل‌اند یا از یک جا نقل شده‌اند؟ چه سند یا دادهٔ مستقلی صدق را پشتیبانی می‌کند؟",
+    "explanation": "اگر پاسخ فقط تکرار باشد، هنوز شاهد صدق نداریم؛ تکرار را از شاهد جدا کن.",
+    "conceptIds": ["logos.psychology.illusory-truth-effect"],
+    "sourceIds": ["logos.source.ye-illusory-truth-meta"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.continued-influence-effect-definition",
+    "kind": "definition",
+    "prompt": "تداوم اثر اطلاعات ردشده چه چیزی را نشان می‌دهد؟",
+    "answer": "اطلاعات نادرست می‌تواند پس از اصلاح هم بر استدلال اثر بگذارد، حتی اگر فرد اصلاح را بپذیرد.",
+    "explanation": "پذیرش اصلاح با پایان تأثیر آن یکی نیست؛ ممکن است فرد همچنان از جزئیات ردشده استفاده کند.",
+    "conceptIds": ["logos.psychology.continued-influence-effect"],
+    "sourceIds": ["logos.source.ecker-continued-influence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.continued-influence-effect-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت اثر اطلاعات گمراه‌کننده و تداوم اثر اطلاعات ردشده چیست؟",
+    "answer": "اولی تغییر یادآوری رویداد در اثر اطلاعات بعدی است؛ دومی تأثیر اطلاعات ردشده بر استدلال پس از اصلاح.",
+    "explanation": "یکی بر حافظهٔ رویداد تمرکز دارد، دیگری بر استدلال پس از اصلاح؛ می‌توانند با هم رخ دهند اما یکی نیستند.",
+    "conceptIds": ["logos.psychology.continued-influence-effect"],
+    "sourceIds": ["logos.source.ecker-continued-influence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.continued-influence-effect-application",
+    "kind": "application",
+    "prompt": "برای اصلاح یک روایت، چه چیزی را باید جایگزین اطلاعات نادرست کنی؟",
+    "answer": "توضیح جایگزین که همان نقش علت، سازوکار یا مسئولیت را با شاهد پر کند؛ نه فقط تکرار اینکه خبر غلط بود.",
+    "explanation": "بدون جایگزین، خلأ توضیحی ممکن است با روایت قبلی پر شود.",
+    "conceptIds": ["logos.psychology.continued-influence-effect"],
+    "sourceIds": ["logos.source.ecker-continued-influence"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cognitive-dissonance-definition",
+    "kind": "definition",
+    "prompt": "ناهماهنگی شناختی چه زمانی فشار می‌سازد؟",
+    "answer": "وقتی دو شناخت ناسازگار، به‌ویژه در موضوعی مهم، تصویر مثبت فرد از خودش را تهدید کند.",
+    "explanation": "هر تناقض منطقی لزوماً ناهماهنگی روانی نمی‌سازد؛ اهمیت موضوع و تهدید تصویر خود نقش دارد.",
+    "conceptIds": ["logos.psychology.cognitive-dissonance"],
+    "sourceIds": ["logos.source.openstax-psychology-dissonance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cognitive-dissonance-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا تغییر باور همیشه راه کاهش ناهماهنگی است؟",
+    "answer": "نه؛ فرد می‌تواند رفتار را تغییر دهد، شناخت تازه اضافه کند، اهمیت موضوع را کم کند یا تنش را تحمل کند.",
+    "explanation": "تغییر باور یکی از چند راه است، نه تنها راه؛ انتخاب راه به هزینه‌ها و شرایط بستگی دارد.",
+    "conceptIds": ["logos.psychology.cognitive-dissonance"],
+    "sourceIds": ["logos.source.openstax-psychology-dissonance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.cognitive-dissonance-application",
+    "kind": "application",
+    "prompt": "برای مقایسهٔ دو راه کاهش ناهماهنگی در یک انتخاب، چه هزینه‌هایی را می‌سنجی؟",
+    "answer": "هزینهٔ مادی و زمانی، حفظ شواهد، اثر بر تصمیم آینده، و اینکه راه انتخابی مشکل واقعی را حل می‌کند یا فقط تنش را پنهان می‌کند.",
+    "explanation": "راه ارزان‌تر همیشه راه بهتر نیست؛ راهی که شواهد را حفظ و تصمیم بعدی را بهتر کند، معمولاً قابل دفاع‌تر است.",
+    "conceptIds": ["logos.psychology.cognitive-dissonance"],
+    "sourceIds": ["logos.source.openstax-psychology-dissonance"],
+    "status": "draft"
+  }
+]

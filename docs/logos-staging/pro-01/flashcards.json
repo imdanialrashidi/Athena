@@ -1,0 +1,140 @@
+[
+  {
+    "id": "logos.card.progress-measurement-and-indicator-choice-definition",
+    "kind": "definition",
+    "prompt": "یک ادعای سنجش‌پذیر دربارهٔ پیشرفت باید چه چهار چیزی را نام ببرد؟ برای هر کدام یک مثال کوتاه بده.",
+    "answer": "بُعد رفاه (مثلاً سلامت)، شاخص (امید زندگی)، مقیاس (سرانه یا توزیع) و بازهٔ سنجش (از ۱۹۹۰ تا ۲۰۲۰). بدون این چهار مورد، ادعا ناقص است.",
+    "explanation": "این چهار مورد مشخص می‌کنند چه چیزی، با چه عددی، برای چه کسی و در چه دوره‌ای سنجیده می‌شود.",
+    "conceptIds": ["logos.progress.progress-measurement-and-indicator-choice"],
+    "sourceIds": [
+      "logos.source.sep-capability-approach",
+      "logos.source.owid-human-development-index"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.progress-measurement-and-indicator-choice-discrimination",
+    "kind": "discrimination",
+    "prompt": "شاخص ترکیبی مانند شاخص توسعهٔ انسانی چه تفاوتی با یک شاخص تک‌بعدی دارد و چرا انتخاب بُعدهای آن یک تصمیم هنجاری است؟",
+    "answer": "شاخص ترکیبی چند بُعد را با چند شاخص می‌سنجد و با وزن و فرمول ترکیب می‌کند؛ تک‌بعدی فقط یک ویژگی را می‌بیند. انتخاب بُعدها و وزن‌ها یعنی انتخاب اینکه چه چیزی برای رفاه مهم است، و این انتخاب ارزشی است.",
+    "explanation": "فرمول و وزن‌ها نتیجه را عوض می‌کنند؛ پس نمی‌توان شاخص ترکیبی را بی‌طرف دانست.",
+    "conceptIds": ["logos.progress.progress-measurement-and-indicator-choice"],
+    "sourceIds": [
+      "logos.source.owid-human-development-index",
+      "logos.source.sep-capability-approach"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.progress-measurement-and-indicator-choice-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید «درآمد سرانه سی درصد رشد کرده است، پس پیشرفت رخ داده». سه پرسش بنویس که نشان دهد این نتیجه‌گیری به کدام انتخاب‌ها وابسته است.",
+    "answer": "پرسش‌ها: این پیشرفت در کدام بُعد رفاه است و درآمد چه چیزی را نمی‌سنجد؟ مقیاس سرانه چه توزیعی را پنهان می‌کند؟ بازه و سال پایه چیست و اگر شاخص سلامت یا فقر را هم ببینیم نتیجه عوض می‌شود؟",
+    "explanation": "رشد یک شاخص، پیشرفت در همهٔ ابعاد نیست؛ بُعد، مقیاس و بازه باید آشکار شوند.",
+    "conceptIds": ["logos.progress.progress-measurement-and-indicator-choice"],
+    "sourceIds": [
+      "logos.source.sep-capability-approach",
+      "logos.source.owid-human-development-index"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.trend-level-and-baseline-selection-definition",
+    "kind": "definition",
+    "prompt": "سطح، تغییر و روند را با یک سری فرضی از هم جدا کن و بگو چرا خط پایه اهمیت دارد.",
+    "answer": "سطح مقدار در یک زمان است (مثلاً ۴۰ در ۱۹۹۰ و ۶۲ در ۲۰۲۰)؛ تغییر تفاوت دو مقدار است؛ روند جهت کلی در بازه است. خط پایه تعیین می‌کند تغییر نسبت به چه مقداری سنجیده شود و می‌تواند نتیجه را عوض کند.",
+    "explanation": "یک سری می‌تواند رشد بلندمدت و افت کوتاه‌مدت داشته باشد؛ بدون بازه و خط پایه، جهت تغییر روشن نیست.",
+    "conceptIds": ["logos.progress.trend-level-and-baseline-selection"],
+    "sourceIds": ["logos.source.owid-life-expectancy", "logos.source.owid-what-is-economic-growth"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.trend-level-and-baseline-selection-discrimination",
+    "kind": "discrimination",
+    "prompt": "افزایش نرخ از ۴۰ به ۵۰ درصد چه تغییری است؟ آن را از افزایش از ۴۰ به ۵۰ درصد در یک عدد دیگر و از «ده درصد» جدا کن.",
+    "answer": "ده واحد درصد افزایش است؛ نسبی آن بیست‌وپنج درصد است. «ده درصد» به تغییر نسبی اشاره دارد، نه به اختلاف دو نرخ. اگر نرخ از ۸۰ به ۹۰ برسد، باز ده واحد درصد است اما نسبی دوازده‌ونیم درصد.",
+    "explanation": "واحد درصد اختلاف مطلق دو نرخ است؛ درصد نسبی به مقدار پایه وابسته است.",
+    "conceptIds": ["logos.progress.trend-level-and-baseline-selection"],
+    "sourceIds": ["logos.source.owid-life-expectancy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.trend-level-and-baseline-selection-application",
+    "kind": "application",
+    "prompt": "سری فرضی ۱۹۹۰ برابر ۴۰، ۲۰۰۰ برابر ۵۶، ۲۰۰۵ برابر ۵۲ و ۲۰۲۰ برابر ۶۲ است. سطح فعلی و تغییر از دو خط پایهٔ ۱۹۹۰ و ۲۰۰۰ را گزارش کن و بگو چرا دو گزارش می‌توانند متفاوت باشند.",
+    "answer": "سطح ۶۲ است. از ۱۹۹۰ تغییر ۲۲ واحد (۵۵ درصد) و از ۲۰۰۰ تغییر ۶ واحد (حدود ۱۱ درصد) است. هر دو درست‌اند؛ گزارش‌ها بسته به خط پایه و بازه، تصویر متفاوتی می‌سازند.",
+    "explanation": "تغییر مطلق و نسبی و انتخاب بازه، هر سه بر برداشت از روند اثر دارند.",
+    "conceptIds": ["logos.progress.trend-level-and-baseline-selection"],
+    "sourceIds": ["logos.source.owid-life-expectancy", "logos.source.owid-what-is-economic-growth"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.global-aggregates-and-regional-gaps-definition",
+    "kind": "definition",
+    "prompt": "شاخص جهانی چگونه از کشورها ساخته می‌شود و چرا نمی‌توان آن را وضعیت کشور معمولی دانست؟",
+    "answer": "معمولاً میانگین وزنی است: نرخ هر کشور در وزن آن ضرب و بر مجموع وزن‌ها تقسیم می‌شود. چون وزن‌ها برابر نیستند، میانگین وضعیت کشور معمولی را نشان نمی‌دهد و کشورهای پرجمعیت اثر بیشتری دارند.",
+    "explanation": "تغییر یک کشور بزرگ می‌تواند میانگین جهانی را جابه‌جا کند، در حالی که بیشتر کشورها تغییر نکرده‌اند.",
+    "conceptIds": ["logos.progress.global-aggregates-and-regional-gaps"],
+    "sourceIds": [
+      "logos.source.un-sdg-1-1-1-metadata",
+      "logos.source.owid-global-economic-inequality"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.global-aggregates-and-regional-gaps-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه ممکن است شاخص جهانی بهتر شود در حالی که بیشتر کشورها پیشرفت نکرده‌اند؟ این را از «کاهش شکاف منطقه‌ای» جدا کن.",
+    "answer": "اگر چند کشور پرجمعیت بهبود یابند، میانگین وزنی بهتر می‌شود حتی اگر بیشتر کشورها ثابت بمانند؛ این اثر ترکیب است. کاهش شکاف منطقه‌ای یعنی فاصلهٔ سطح مناطق کم شود، که با بهبود میانگین یکی نیست.",
+    "explanation": "میانگین وزنی و شکاف دو سنجهٔ متفاوت‌اند؛ یکی می‌تواند بهتر شود و دیگری بدتر.",
+    "conceptIds": ["logos.progress.global-aggregates-and-regional-gaps"],
+    "sourceIds": [
+      "logos.source.un-sdg-1-1-1-metadata",
+      "logos.source.owid-global-economic-inequality"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.global-aggregates-and-regional-gaps-application",
+    "kind": "application",
+    "prompt": "در مثال سه‌کشوری، نرخ‌ها ثابت می‌مانند اما جمعیت بزرگ‌ترین کشور دو برابر می‌شود. چه اتفاقی برای نرخ جهانی می‌افتد و چه درسی دارد؟",
+    "answer": "نرخ جهانی از حدود ۳۱٫۶ به حدود ۳۴٫۸ درصد می‌رود، هرچند هیچ نرخی عوض نشده است؛ وزن کشور بزرگ‌تر شده و شمار فقرا و مخرج هر دو تغییر کرده‌اند. درس: شاخص جهانی به ترکیب جمعیت وابسته است.",
+    "explanation": "این اثر ترکیب است؛ بدون بررسی وزن‌ها، تغییر میانگین را به تغییر رفاه نسبت می‌دهیم.",
+    "conceptIds": ["logos.progress.global-aggregates-and-regional-gaps"],
+    "sourceIds": [
+      "logos.source.un-sdg-1-1-1-metadata",
+      "logos.source.owid-global-economic-inequality"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.period-life-expectancy-definition",
+    "kind": "definition",
+    "prompt": "امید زندگی دوره‌ای چگونه محاسبه می‌شود و چه فرضی در آن نهفته است؟",
+    "answer": "نرخ‌های مرگ سنی یک سال روی یک گروه فرضی از تولد تا مرگ اعمال می‌شود و میانگین سال‌های زندگی محاسبه می‌شود. فرض این است که نرخ‌های مرگ سنی در سراسر عمر گروه ثابت بمانند.",
+    "explanation": "به همین دلیل، عدد پیش‌بینی عمر واقعی نیست؛ اگر نرخ‌ها در آینده کاهش یابند، تجربهٔ واقعی نسل متفاوت می‌شود.",
+    "conceptIds": ["logos.progress.period-life-expectancy"],
+    "sourceIds": ["logos.source.owid-period-vs-cohort", "logos.source.owid-life-expectancy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.period-life-expectancy-discrimination",
+    "kind": "discrimination",
+    "prompt": "امید زندگی دوره‌ای و هم‌گروهی چه تفاوتی دارند و در چه شرایطی از هم فاصله می‌گیرند؟",
+    "answer": "دوره‌ای خلاصهٔ نرخ‌های مرگ یک سال روی گروه فرضی است؛ هم‌گروهی میانگین واقعی عمر یک گروه تولد. اگر مرگ‌ومیر در آینده کاهش یابد، هم‌گروهی معمولاً بالاتر از دوره‌ای می‌شود؛ محاسبهٔ هم‌گروهی هم تا مرگ همهٔ اعضا صبر می‌خواهد.",
+    "explanation": "یکی وضعیت جاری را خلاصه می‌کند و دیگری تجربهٔ واقعی نسل را می‌سنجد.",
+    "conceptIds": ["logos.progress.period-life-expectancy"],
+    "sourceIds": ["logos.source.owid-period-vs-cohort"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.period-life-expectancy-application",
+    "kind": "application",
+    "prompt": "گزارشی می‌گوید «امید زندگی ۶۸ سال است». دو تفسیر نادرست از این عدد را بنویس و تفسیر درست را توضیح بده.",
+    "answer": "نادرست: «مردم در ۶۸ سالگی می‌میرند» و «هر نوزاد ۶۸ سال زندگی می‌کند». درست: اگر نرخ‌های مرگ سنی سال گزارش ثابت بمانند، گروه فرضی به‌طور متوسط ۶۸ سال زندگی می‌کند؛ این پیش‌بینی عمر واقعی نیست.",
+    "explanation": "عدد میانگین یک گروه فرضی است و توزیع سن مرگ یا تغییر آیندهٔ نرخ‌ها را نشان نمی‌دهد.",
+    "conceptIds": ["logos.progress.period-life-expectancy"],
+    "sourceIds": ["logos.source.owid-period-vs-cohort", "logos.source.owid-life-expectancy"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logos.card.dignity-autonomy-work-01",
+    "conceptIds": ["logos.ethics.dignity-autonomy-work"],
+    "kind": "definition",
+    "prompt": "چرا بازدهی به‌تنهایی معیار کافی برای ارزیابی پایش کارکنان نیست؟",
+    "answer": "چون ضرورت، حریم و اختیار کارکنان نیز باید مستقل بررسی شوند.",
+    "explanation": "دادهٔ بیشتر الزاماً مداخلهٔ متناسب نیست.",
+    "sourceIds": ["logos.source.ilo-workers-data"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.dignity-autonomy-work-02",
+    "conceptIds": ["logos.ethics.dignity-autonomy-work"],
+    "kind": "application",
+    "prompt": "برای برنامه‌ریزی شیفت چه پرسشی دربارهٔ ثبت فعالیت شخصی مطرح است؟",
+    "answer": "آیا آن داده برای این هدف لازم است و راه کم‌مداخله‌تری وجود دارد؟",
+    "explanation": "هدف و نوع داده را به هم پیوند بده.",
+    "sourceIds": ["logos.source.ilo-workers-data"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.dignity-autonomy-work-03",
+    "conceptIds": ["logos.ethics.dignity-autonomy-work"],
+    "kind": "discrimination",
+    "prompt": "آیا آیین‌نامهٔ حفاظت از دادهٔ کارکنان سازمان بین‌المللی کار قانون یکسان همهٔ کشورهاست؟",
+    "answer": "خیر؛ راهنمای توصیه‌ای است و جای قانون و مقررات مربوط را نمی‌گیرد.",
+    "explanation": "اعتبار اخلاقی و الزام حقوقی را جدا کن.",
+    "sourceIds": ["logos.source.ilo-workers-data"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.financial-leverage-definition",
+    "kind": "definition",
+    "prompt": "اهرم مالی چگونه نسبت دارایی و آوردهٔ مالک را تغییر می‌دهد؟",
+    "answer": "بخشی از دارایی با بدهی تأمین می‌شود و سهمِ باقی‌مانده متعلق به مالک است.",
+    "explanation": "بازپرداخت طبق شرایط قرارداد جدا محاسبه می‌شود.",
+    "conceptIds": ["logos.economics.financial-leverage"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.financial-leverage-application",
+    "kind": "application",
+    "prompt": "دارایی با ۳۰ آورده و ۷۰ وام خریداری شده و به ۱۱۰ فروخته می‌شود. بازپرداخت وام ۷۷ است. بازده مالک چیست؟",
+    "answer": "۳۳ می‌ماند. سود ۳ و بازده نسبت به آوردهٔ ۳۰، برابر ۱۰ درصد است.",
+    "explanation": "بازده دارایی نیز ۱۰ درصد بوده است.",
+    "conceptIds": ["logos.economics.financial-leverage"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.financial-leverage-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا رشد ۵ درصدی دارایی لزوماً به سود مالک بدهکار نمی‌انجامد؟",
+    "answer": "اگر هزینهٔ بدهی بیش از سود دارایی باشد، باقی‌ماندهٔ مالک ممکن است کمتر از آورده شود.",
+    "explanation": "مبلغ بهره و سایر هزینه‌ها را وارد کن.",
+    "conceptIds": ["logos.economics.financial-leverage"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-return-tradeoff-definition",
+    "kind": "definition",
+    "prompt": "بازده مورد انتظار با بازده تضمین‌شده چه تفاوتی دارد؟",
+    "answer": "اولی میانگین وزنی نتایج ممکن است و به معنای تحقق قطعی یک نتیجه نیست.",
+    "explanation": "احتمال‌ها و افق زمانی در تفسیر اهمیت دارند.",
+    "conceptIds": ["logos.economics.risk-return-tradeoff"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-return-tradeoff-application",
+    "kind": "application",
+    "prompt": "گزینه‌ای با احتمال نصف ۱۲۰ و احتمال نصف ۹۰ می‌دهد. پرداخت اولیه ۱۰۰ است. میانگین دریافتی چیست؟",
+    "answer": "۱۰۵ واحد و میانگین بازده ۵ درصد است.",
+    "explanation": "پرداخت واقعی طبق فرض ۹۰ یا ۱۲۰ خواهد بود.",
+    "conceptIds": ["logos.economics.risk-return-tradeoff"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.risk-return-tradeoff-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا میانگین بالاتر به‌تنهایی برای تصمیمی با نیاز نقدی فوری کافی است؟",
+    "answer": "خیر. بزرگی و امکان زیان و موعد پرداخت نیز باید در تصمیم دیده شود.",
+    "explanation": "اهمیت هر پیامد به محدودیت تصمیم بستگی دارد.",
+    "conceptIds": ["logos.economics.risk-return-tradeoff"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diversification-common-risk-definition",
+    "kind": "definition",
+    "prompt": "چرا خطر مشترک میان منابع درآمد با افزودن موارد مشابه لزوماً حذف نمی‌شود؟",
+    "answer": "چون یک رویداد می‌تواند همهٔ موارد را هم‌زمان کاهش دهد.",
+    "explanation": "تعداد نام‌ها به‌تنهایی دربارهٔ همراهی نتایج چیزی نمی‌گوید.",
+    "conceptIds": ["logos.economics.diversification-common-risk"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diversification-common-risk-application",
+    "kind": "application",
+    "prompt": "دو غرفه به یک مسیر حمل‌ونقل وابسته‌اند. چه عاملی را در برنامهٔ پشتیبان می‌سنجی؟",
+    "answer": "قطع همان مسیر و امکان رساندن کالا از راه دیگر را بررسی می‌کنم.",
+    "explanation": "اختلال می‌تواند هر دو غرفه را با هم متأثر کند.",
+    "conceptIds": ["logos.economics.diversification-common-risk"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.diversification-common-risk-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا متفاوت بودن نام دو شرکت به‌تنهایی نشان‌دهندهٔ استقلال نتایج است؟",
+    "answer": "خیر. باید وابستگی‌های مشترک و رفتارشان در شرایط مختلف بررسی شود.",
+    "explanation": "حتی مشاهدهٔ گذشته استقلال آینده را تضمین نمی‌کند.",
+    "conceptIds": ["logos.economics.diversification-common-risk"],
+    "sourceIds": ["logos.source.openstax-financial-risk"],
+    "status": "draft"
+  }
+]

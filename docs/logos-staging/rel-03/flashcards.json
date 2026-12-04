@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.kal-m-cosmological-argument-definition",
+    "kind": "definition",
+    "prompt": "صورت‌بندی پایهٔ برهان کلامی را با مقدمه‌ها و نتیجه بنویس و بگو نتیجه دقیقاً چه چیزی را اثبات می‌کند.",
+    "answer": "هر چیزی که آغاز به وجود می‌شود علتی دارد؛ جهان آغاز به وجود شده است؛ پس جهان علتی دارد. نتیجه فقط وجود علت را می‌رساند، نه شخص‌بودن آن یا خدای ادیان را.",
+    "explanation": "شخص‌بودن، یگانگی و قدرت مطلق علت نتیجه‌های اضافه‌اند و هر کدام مقدمهٔ مستقل می‌خواهند.",
+    "conceptIds": ["logos.religion.kal-m-cosmological-argument"],
+    "sourceIds": ["logos.source.sep-cosmological-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.kal-m-cosmological-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "برهان کلامی و برهان وجوب و امکان از کجا آغاز می‌شوند، و اگر یکی رد شود آیا دیگری هم رد می‌شود؟",
+    "answer": "برهان کلامی از «آغاز داشتن جهان» آغاز می‌شود؛ برهان وجوب و امکان از تفکیک موجود ممکن و ضروری. رد یک تقریر، دیگری را از کار نمی‌اندازد.",
+    "explanation": "این دو برهان مقدمه‌ها و بار اثباتی متفاوتی دارند؛ نقد مشترک آنها به مقدمهٔ مشترکی مانند اصل علّی مربوط است، نه به کل خانواده.",
+    "conceptIds": ["logos.religion.kal-m-cosmological-argument"],
+    "sourceIds": ["logos.source.sep-cosmological-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.kal-m-cosmological-argument-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «جهان آغاز داشته، پس خدا آن را آفریده است». کدام گام‌های اضافه را باید جدا استدلال کند و از کجا شروع می‌کنی؟",
+    "answer": "نخست باید مقدمهٔ آغاز جهان و اصل علّی را جدا استدلال کند؛ سپس گام از علت به علت شخصی و بعد گام از علت شخصی به خدای متشخص با صفات الهیاتی را. باید بپرسد کدام مقدمه پذیرفته شده است.",
+    "explanation": "هر گام می‌تواند جدا نقد شود؛ جهش از نتیجهٔ پایه به خدای ادیان رایج‌ترین گام اثبات‌نشده است.",
+    "conceptIds": ["logos.religion.kal-m-cosmological-argument"],
+    "sourceIds": ["logos.source.sep-cosmological-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.design-argument-by-analogy-definition",
+    "kind": "definition",
+    "prompt": "چهار گام الگوی استدلال تمثیلی نظم را بنویس و بگو نیروی استدلال به چه چیزی وابسته است.",
+    "answer": "موجودی طبیعی در ویژگی‌هایی به مصنوع انسانی شبیه است؛ آن مصنوع این ویژگی‌ها را از طراحی دارد؛ اثرهای مشابه علت‌های مشابه دارند؛ پس آن موجود طبیعی نیز طراحی شده است. نیروی آن به مرتبط‌بودن شباهت‌ها با طراحی وابسته است.",
+    "explanation": "قیاس، استدلالی احتمالی است؛ شباهت در ویژگی نامرتبط، نتیجه را تقویت نمی‌کند.",
+    "conceptIds": ["logos.religion.design-argument-by-analogy"],
+    "sourceIds": ["logos.source.sep-teleological-arguments"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.design-argument-by-analogy-discrimination",
+    "kind": "discrimination",
+    "prompt": "قیاس مصنوع و استنتاج به بهترین تبیین در تبیین نظم چه تفاوتی دارند؟",
+    "answer": "قیاس از شباهت به مصنوع انسانی به طراحی می‌رسد؛ استنتاج به بهترین تبیین طراحی را با تبیین‌های رقیب مقایسه می‌کند. دومی بار استدلال را از شباهت به کفایت تبیین منتقل می‌کند.",
+    "explanation": "در استنتاج به بهترین تبیین باید نشان دهی طراحی از گزینه‌های رقیب بهتر است، نه فقط اینکه طبیعت به ماشین شبیه است.",
+    "conceptIds": ["logos.religion.design-argument-by-analogy"],
+    "sourceIds": ["logos.source.sep-teleological-arguments"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.design-argument-by-analogy-application",
+    "kind": "application",
+    "prompt": "در یک ساحل فرضی ساعتی مکانیکی و سنگی گرد می‌یابی. برای هر دو، کدام گام‌های قیاس مصنوع را می‌سازی و کدام تفاوت، استدلال دربارهٔ ساعت را از سنگ جدا می‌کند؟",
+    "answer": "برای ساعت، چیدمان اجزا برای کارکرد، شباهت مرتبط با طراحی است و به سازنده می‌رسد؛ برای سنگ، گردی با فرسایش موج تبیین می‌شود. تفاوت در کارکرد و وابستگی متقابل اجزاست، نه در هر نظم ظاهری.",
+    "explanation": "قیاس تنها زمانی پیش می‌رود که ویژگی مشترک واقعاً به طراحی مربوط باشد و تبیین طبیعی رقیب کنار گذاشته شود.",
+    "conceptIds": ["logos.religion.design-argument-by-analogy"],
+    "sourceIds": ["logos.source.sep-teleological-arguments"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fine-tuning-argument-definition",
+    "kind": "definition",
+    "prompt": "در استدلال تنظیم دقیق، سه لایهٔ ادعای فیزیکی، ادعای احتمالاتی و نتیجهٔ فلسفی را از هم جدا کن.",
+    "answer": "ادعای فیزیکی می‌گوید شرایط برای حیات به تغییر اندک حساس است؛ ادعای احتمالاتی می‌گوید چنین وضعی نامحتمل است؛ نتیجهٔ فلسفی می‌گوید طراحی، چندجهانی یا انتخاب ناظر بهترین تبیین است. هر لایه پشتیبانی جدا می‌خواهد.",
+    "explanation": "پذیرش حساسیت ثابت‌ها به‌تنهایی نتیجهٔ طراحی را ثابت نمی‌کند؛ برای هر لایه باید دلیل آورد.",
+    "conceptIds": ["logos.religion.fine-tuning-argument"],
+    "sourceIds": ["logos.source.sep-fine-tuning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fine-tuning-argument-discrimination",
+    "kind": "discrimination",
+    "prompt": "اثر انتخاب ناظر چه چیزی را توضیح می‌دهد و چه چیزی را توضیح نمی‌دهد؟ آن را از فرضیهٔ چندجهانی جدا کن.",
+    "answer": "انتخاب ناظر توضیح می‌دهد چرا ما جهانی سازگار با ناظر می‌بینیم؛ دربارهٔ اینکه چند جهان وجود دارد یا چرا ثابت‌ها این مقدارند چیزی نمی‌گوید. چندجهانی فرض وجود جهان‌های متعدد با ثابت‌های متفاوت است؛ این دو می‌توانند با هم جمع شوند اما یکی نیستند.",
+    "explanation": "انتخاب ناظر یک سوگیری مشاهده‌ای است؛ چندجهانی یک فرضیهٔ هستی‌شناختی. یکی‌گرفتن این دو به نتیجه‌گیری نادرست می‌رسد.",
+    "conceptIds": ["logos.religion.fine-tuning-argument"],
+    "sourceIds": ["logos.source.sep-fine-tuning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fine-tuning-argument-application",
+    "kind": "application",
+    "prompt": "در اتاقی فرضی، گیاهی حساس را می‌بینی و دما در محدودهٔ زنده‌ماندن آن است. چهار تبیین ممکن را نام ببر و بگو برای انتخاب میان آنها چه شاهدی لازم است.",
+    "answer": "تنظیم ترموستات توسط کسی، وجود اتاق‌های متعدد با دماهای متفاوت، انتخاب ناظر (فقط در اتاق سازگار می‌توانستی گیاه ببینی)، و قاعدهٔ ثابت ساختمان. برای انتخاب، شاهد دربارهٔ وجود اتاق‌های دیگر، سازوکار تنظیم و استقلال قاعده از مشاهده لازم است.",
+    "explanation": "هر تبیین پیش‌بینی متفاوتی دارد؛ بدون شاهد مستقل، صرفِ مناسب‌بودن دما هیچ تبیینی را انتخاب نمی‌کند.",
+    "conceptIds": ["logos.religion.fine-tuning-argument"],
+    "sourceIds": ["logos.source.sep-fine-tuning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-problem-of-evil-definition",
+    "kind": "definition",
+    "prompt": "صورت‌بندی منطقی مسئلهٔ شر را بنویس و مشخص کن کدام مقدمه رابط است و چرا بدون آن تناقض به دست نمی‌آید.",
+    "answer": "خدا قادر مطلق، عالم مطلق و خیر محض است؛ موجود خیر محض هر شری را که بتواند برمی‌دارد؛ پس شری نباید باشد؛ اما شر هست. مقدمهٔ رابط همان «هر شری را که بتواند برمی‌دارد» است؛ بدون آن، صفات الهی و وجود شر تناقض صوری نمی‌سازند.",
+    "explanation": "توانایی حذف شر و خواستن حذف آن، به شرط نبود مانع اخلاقی مهم‌تر، به جلوگیری می‌رسد؛ این شرط باید جدا اثبات شود.",
+    "conceptIds": ["logos.religion.logical-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-problem-of-evil-discrimination",
+    "kind": "discrimination",
+    "prompt": "مسئلهٔ منطقی شر با مسئلهٔ شواهدی چه تفاوتی دارد، و «دفاع» با «تئودیسه» چه تفاوتی دارد؟",
+    "answer": "منطقی ادعای ناسازگاری منطقی می‌کند؛ شواهدی ادعای نامحتمل‌بودن وجود خدا با توجه به مقدار و توزیع شر. دفاع فقط سازگاری را نشان می‌دهد؛ تئودیسه ادعا می‌کند دلیل واقعی خدا برای اجازه‌دادن به شر را می‌داند.",
+    "explanation": "رفع تناقض ادعایی، مسئلهٔ وزن شواهد را حل نمی‌کند؛ و نشان‌دادن سازگاری، شناخت دلیل واقعی نیست.",
+    "conceptIds": ["logos.religion.logical-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-problem-of-evil-application",
+    "kind": "application",
+    "prompt": "کسی می‌گوید «خدای قادر مطلق و خیر محض با وجود شر جمع نمی‌شود». برای آزمون ادعا، کدام مقدمه را آشکار می‌کنی و چه پرسشی دربارهٔ آزادی می‌پرسی؟",
+    "answer": "مقدمهٔ رابط را آشکار می‌کنم: موجود خیر محض هر شر قابل حذف را بدون دلیل اخلاقی مهم‌تر حذف می‌کند. می‌پرسم آیا فرض آزادی انسان ممکن است جهانی را که در آن همه آزادانه همیشه خوب انتخاب کنند ناممکن کند؛ پاسخ به تعریف آزادی وابسته است.",
+    "explanation": "بدون مقدمهٔ رابط و بدون روشن‌کردن فرض آزادی، ادعای تناقض کامل نیست؛ دفاع ارادهٔ آزاد فقط سازگاری را نشان می‌دهد.",
+    "conceptIds": ["logos.religion.logical-problem-of-evil"],
+    "sourceIds": ["logos.source.sep-problem-of-evil"],
+    "status": "draft"
+  }
+]

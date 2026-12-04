@@ -53,6 +53,7 @@ export const featureFlagsSchema = z.strictObject({
   comparisons: z.boolean(),
   scenarios: z.boolean(),
   challenges: z.boolean(),
+  dossiers: z.boolean(),
   journal: z.boolean(),
   holdout: z.boolean()
 });

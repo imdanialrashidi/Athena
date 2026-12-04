@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.apology-reparation-transfer",
+    "title": "اصلاح گزارش اشتباه",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.apology-reparation"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-reconciliation"],
+    "prompt": "تو عدد اشتباهی در گزارش منتشر کرده‌ای و همکارت بر اساس آن مورد انتقاد قرار گرفته است. یک عذرخواهی بنویس و یک گام برای جبران پیشنهاد کن، بدون اینکه از او بخشش فوری بخواهی.",
+    "sampleAnswer": "من عدد را بدون بررسی منتشر کردم و باعث ارزیابی نادرست کارت شدم؛ متأسفم. اگر موافق باشی، اصلاحیه‌ای برای همان مخاطبان می‌فرستم و دربارهٔ روش مناسب جبران با تو گفت‌وگو می‌کنم.",
+    "rubric": [
+      "خطا و مسئولیت خود را روشن بگو.",
+      "آسیب و پشیمانی را بیان کن.",
+      "جبران متناسب را با مشارکت فرد پیشنهاد کن."
+    ]
+  }
+]

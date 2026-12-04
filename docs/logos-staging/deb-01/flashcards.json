@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.crux-of-disagreement-definition",
+    "kind": "definition",
+    "prompt": "محل اصلی اختلاف چه تفاوتی با خودِ نتیجهٔ بحث دارد؟",
+    "answer": "محل اصلی اختلاف، گزاره یا قیدی است که با روشن‌شدنش دست‌کم یکی از موضع‌ها عوض می‌شود؛ نتیجه، ادعای نهایی است و ممکن است هر دو طرف آن را بخواهند اما بر سر راه رسیدن به آن اختلاف داشته باشند.",
+    "explanation": "برای پیدا کردن محل اختلاف باید مقدمه‌ها و پیوند استدلال را جدا کرد، نه فقط نتیجه‌ها را مقایسه کرد.",
+    "conceptIds": ["logos.dialogue.crux-of-disagreement"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.crux-of-disagreement-discrimination",
+    "kind": "discrimination",
+    "prompt": "دو نفر نتیجهٔ یکسانی می‌خواهند اما بر سر یک مقدمه اختلاف دارند. کدام جمله محل اصلی اختلاف را بهتر نشان می‌دهد؟",
+    "answer": "«اختلاف ما بر سر این است که آیا مسیر جایگزین برای تحویل کالا وجود دارد»؛ زیرا روشن‌شدن همین گزاره می‌تواند موضع یکی از دو طرف را عوض کند.",
+    "explanation": "جملهٔ «ما هر دو موافقیم» یا «تو مخالفی» محل اختلاف را نشان نمی‌دهد؛ باید گزارهٔ تعیین‌کننده را نام برد.",
+    "conceptIds": ["logos.dialogue.crux-of-disagreement"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.crux-of-disagreement-application",
+    "kind": "application",
+    "prompt": "در اختلاف بر سر بستن یک خیابان، یکی از طرف‌ها می‌گوید «ایمنی مهم است» و دیگری «درآمد مغازه مهم است». چه پرسشی برای پیدا کردن محل اصلی اختلاف پیشنهاد می‌کنی؟",
+    "answer": "بپرس: «اگر وجود مسیر جایگزین برای تحویل کالا روشن شود، آیا نظرت عوض می‌شود؟» اگر پاسخ بله باشد، فرض دسترسی به محل اصلی اختلاف نزدیک‌تر است تا بحث کلی دربارهٔ ایمنی در برابر درآمد.",
+    "explanation": "پرسش دربارهٔ تغییر موضع، از پرسش دربارهٔ اهمیت کلی ارزش‌ها دقیق‌تر است.",
+    "conceptIds": ["logos.dialogue.crux-of-disagreement"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-clarification-definition",
+    "kind": "definition",
+    "prompt": "موضع در گفت‌وگو از چه بخش‌هایی ساخته می‌شود و روشن‌سازی آن یعنی چه؟",
+    "answer": "از ادعا، دامنه (چه کسی، کجا، چه زمانی و در مقایسه با چه چیزی) و درجهٔ قطعیت. روشن‌سازی یعنی همان ادعا را با زبان خود بازگو کنی و از گوینده تأیید بگیری.",
+    "explanation": "روشن‌سازی، پیش از پاسخ دادن انجام می‌شود و با موافقت یا تقویت خیرخواهانه یکی نیست.",
+    "conceptIds": ["logos.dialogue.standpoint-clarification"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-clarification-discrimination",
+    "kind": "discrimination",
+    "prompt": "روشن‌سازی موضع چه تفاوتی با تقویت خیرخواهانهٔ ادعا و با موافقت دارد؟",
+    "answer": "در روشن‌سازی، ادعای واقعی گوینده را بازگو می‌کنی و تأیید می‌گیری؛ در تقویت، نسخهٔ قوی‌تری می‌سازی که ممکن است گوینده آن را نپذیرد؛ در موافقت، ادعا را می‌پذیری.",
+    "explanation": "این سه کار می‌توانند پشت سر هم بیایند، اما یکی نیستند و نتیجهٔ هر کدام فرق دارد.",
+    "conceptIds": ["logos.dialogue.standpoint-clarification"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.standpoint-clarification-application",
+    "kind": "application",
+    "prompt": "گوینده می‌گوید «این سیاست بد است». یک بازگویی دقیق پیشنهاد بده و بگو چه چیزی را باید از او بپرسی.",
+    "answer": "مثلاً: «می‌گویی این سیاست در شهر فرضی، برای گروه مشخصی، در یک سال آینده، به احتمال زیاد بد است؟» سپس بپرس آیا دامنه، درجهٔ قطعیت و نتیجهٔ مورد نظرش درست بازگو شده‌اند.",
+    "explanation": "بازگویی باید دامنه و قوت ادعا را روشن کند و ادعای اضافه‌ای به گوینده نسبت ندهد.",
+    "conceptIds": ["logos.dialogue.standpoint-clarification"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.openstax-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stipulative-definition-in-discussion-definition",
+    "kind": "definition",
+    "prompt": "تعریف کاری یا مقرر چیست و چه تعهدی نسبت به کاربردهای پیشین واژه ندارد؟",
+    "answer": "تعریفی است که دو طرف برای یک بحث، معنای مشخصی به واژه می‌دهند؛ ادعا نمی‌کند این معنا همان معنای رایج یا فرهنگ‌نامه‌ای است و باید آشکار، ثابت و مورد توافق باشد.",
+    "explanation": "تعریف کاری یک قرارداد گفت‌وگویی است، نه ادعایی دربارهٔ معنای واقعی واژه.",
+    "conceptIds": ["logos.dialogue.stipulative-definition-in-discussion"],
+    "sourceIds": ["logos.source.sep-definitions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stipulative-definition-in-discussion-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه یک تعریف کاری را از یک تعریف اقناعی جدا می‌کنی؟",
+    "answer": "تعریف اقناعی نتیجه را در دل خود پنهان می‌کند؛ مثلاً «سیاست کارآمد یعنی سیاستی که من طرفدارش هستم». تعریف کاری باید بی‌آنکه نتیجه را از پیش درست کند، مرزهای واژه را روشن کند.",
+    "explanation": "آزمون اصلی این است که آیا تعریف به‌تنهایی نتیجهٔ مورد اختلاف را تأمین می‌کند یا هنوز به شاهد نیاز است.",
+    "conceptIds": ["logos.dialogue.stipulative-definition-in-discussion"],
+    "sourceIds": ["logos.source.sep-definitions"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.stipulative-definition-in-discussion-application",
+    "kind": "application",
+    "prompt": "در بحث دربارهٔ اینکه یک شهریه «مالیات» است یا نه، یک تعریف کاری نسبتاً بی‌طرف پیشنهاد بده و یک آزمون برای بررسی آن بگو.",
+    "answer": "مثلاً: «در این بحث، مالیات را پرداخت اجباری و فراگیر به دولت می‌گیریم که شهروند برای خدمت عمومی می‌پردازد.» سپس یک مورد روشن، یک مورد مرزی و یک مورد خارج از تعریف را بررسی کن و بپرس آیا این تعریف نتیجه را از پیش تعیین می‌کند.",
+    "explanation": "تعریف باید در طول بحث ثابت بماند و بتوان با موردهای مرزی آن را آزمود.",
+    "conceptIds": ["logos.dialogue.stipulative-definition-in-discussion"],
+    "sourceIds": ["logos.source.sep-definitions", "logos.source.sep-ambiguity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.agreed-starting-points-definition",
+    "kind": "definition",
+    "prompt": "نقطهٔ شروع مشترک چیست و با توافق بر نتیجه چه تفاوتی دارد؟",
+    "answer": "گزاره، معیار یا قاعدهٔ رویه‌ای است که دو طرف برای ادامهٔ بحث می‌پذیرند؛ توافق بر نتیجه یعنی هر دو به یک ادعای نهایی برسند، که لازمهٔ نقطهٔ شروع مشترک نیست.",
+    "explanation": "نقطهٔ شروع، پایهٔ بحث است؛ ممکن است دو طرف بر یک ارزش مشترک باشند و همچنان بر سر سیاست اختلاف داشته باشند.",
+    "conceptIds": ["logos.dialogue.agreed-starting-points"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.agreed-starting-points-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه «همه قبول دارند» را از یک نقطهٔ شروع مشترک واقعی جدا می‌کنی؟",
+    "answer": "هر گزاره را جداگانه و صریح می‌پرسم، دامنه‌اش را روشن می‌کنم و تأیید می‌گیرم. اگر کسی آن را نپذیرد یا مشروط کند، به ستون «مورد اختلاف» می‌رود.",
+    "explanation": "تأیید کلی و مبهم، نقطهٔ شروع مشترک نمی‌سازد؛ ممکن است یک ادعای مورد اختلاف را پنهان کند.",
+    "conceptIds": ["logos.dialogue.agreed-starting-points"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.agreed-starting-points-application",
+    "kind": "application",
+    "prompt": "در اختلاف بر سر یک آزمون استخدامی، دو گزارهٔ مشترک و دو گزارهٔ مورد اختلاف پیشنهاد بده.",
+    "answer": "مشترک: «عملکرد شغلی مهم است» و «فرایند باید شفاف باشد». مورد اختلاف: «این آزمون عملکرد را پیش‌بینی می‌کند» و «شفافیت یعنی انتشار نمره‌ها». سپس می‌توان دربارهٔ اعتبار آزمون و معنای شفافیت جداگانه بحث کرد.",
+    "explanation": "جدا کردن گزاره‌های مشترک از مورد اختلاف، بحث را از کلی‌گویی به پرسش‌های قابل بررسی می‌برد.",
+    "conceptIds": ["logos.dialogue.agreed-starting-points"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.openstax-logic"],
+    "status": "draft"
+  }
+]

@@ -40,6 +40,7 @@ const TYPE_LABELS: Record<string, string> = {
   path: 'مسیر',
   scenario: 'سناریو',
   challenge: 'چالش',
+  dossier: 'پروندهٔ مناظره',
   category: 'دسته'
 };
 

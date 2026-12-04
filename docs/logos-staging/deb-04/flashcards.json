@@ -1,0 +1,125 @@
+[
+  {
+    "id": "logos.card.revision-conditions-definition",
+    "kind": "definition",
+    "prompt": "معیار بازنگری موضع چه اجزایی دارد و چه تفاوتی با «باز بودن به شواهد» دارد؟",
+    "answer": "چهار جزء دارد: متغیر قابل مشاهده، جهت انتظار، آستانه یا الگوی روشن، و زمان و منبع بررسی. «باز بودن به شواهد» فقط نیت را می‌گوید؛ معیار بازنگری می‌گوید چه داده‌ای، از کجا، با چه آستانه‌ای و تا چه زمانی موضع را عوض می‌کند.",
+    "explanation": "بدون این اجزا، طرف مقابل نمی‌داند چه چیزی را باید نشان دهد و معیار پس از دیدن داده قابل جابه‌جایی است.",
+    "conceptIds": ["logos.dialogue.revision-conditions"],
+    "sourceIds": ["logos.source.popper-falsifiability", "logos.source.sep-defeasible-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.revision-conditions-discrimination",
+    "kind": "discrimination",
+    "prompt": "کدام جمله شرط بازنگری است و کدام فقط اعلام نیت؟",
+    "answer": "«اگر تا پایان دورهٔ آزمایش، تصادف‌های گزارش‌شده در دو ماه پیاپی از خط پایه بیشتر شود، به برداشتن مسیر رأی می‌دهم» شرط بازنگری است. «اگر شواهد قانع‌کننده باشد، نظرم را عوض می‌کنم» فقط نیت است، چون «قانع‌کننده» معیار مشاهده‌پذیر و زمان‌مندی ندارد.",
+    "explanation": "شرط بازنگری باید آن‌قدر مشخص باشد که دو طرف بتوانند دربارهٔ برآورده شدنش توافق یا اختلاف روشن داشته باشند.",
+    "conceptIds": ["logos.dialogue.revision-conditions"],
+    "sourceIds": ["logos.source.popper-falsifiability", "logos.source.sep-reflective-equilibrium"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.revision-conditions-application",
+    "kind": "application",
+    "prompt": "در جلسهٔ بازبینی، شرط بازنگری برآورده شده است. دو کار درست چیست؟",
+    "answer": "تغییر موضع را صریح اعلام کن و بگو کدام داده آن را ساخت. اگر شرط را ناقص یا نادرست می‌دانی، اصلاح آن را علنی کن و شرط تازه را با همان دقت بنویس؛ بی‌صدا به معیار دیگری نرو.",
+    "explanation": "هدف، نشان‌دادن اثر داده بر موضع است، نه بردن بحث با جابه‌جا کردن معیار.",
+    "conceptIds": ["logos.dialogue.revision-conditions"],
+    "sourceIds": [
+      "logos.source.sep-defeasible-reasoning",
+      "logos.source.sep-reflective-equilibrium"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reflecting-a-concern-in-dialogue-definition",
+    "kind": "definition",
+    "prompt": "بازتاب دادن دغدغه چه سه بخش دارد و با تکرار جملهٔ طرف مقابل چه تفاوتی دارد؟",
+    "answer": "سه بخش دارد: محتوای دغدغه (چه چیزی در خطر است)، نیاز عملی (چه چیزی باید حفظ یا تغییر کند) و پرسش تصحیح. تکرار، واژه‌ها را برمی‌گرداند؛ بازتاب، نیاز پشت واژه‌ها را به‌صورت فرض بازگو می‌کند و فرصت رد یا اصلاح می‌دهد.",
+    "explanation": "بازتاب، فهم را قابل آزمون می‌کند و پاسخ را به نیاز واقعی گره می‌زند.",
+    "conceptIds": ["logos.dialogue.reflecting-a-concern-in-dialogue"],
+    "sourceIds": ["logos.source.sep-empathy", "logos.source.sep-feminist-care"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reflecting-a-concern-in-dialogue-discrimination",
+    "kind": "discrimination",
+    "prompt": "«می‌فهمم ناراحتی» با بازتاب دغدغهٔ عملی چه تفاوتی دارد؟",
+    "answer": "جملهٔ اول فقط هیجان را می‌بیند و چیزی برای تصحیح به طرف مقابل نمی‌دهد. بازتاب دغدغهٔ عملی می‌گوید چه چیزی از دست رفته یا در خطر است و با پرسش «درست فهمیدم؟» فرصت اصلاح می‌دهد؛ مثلاً «نگرانی اصلی نبود زمان روشن برای تعمیر است، نه فقط تأخیر».",
+    "explanation": "همدلی بدون اشاره به نیاز عملی، می‌تواند به تعارف یا تکرار شکایت تبدیل شود.",
+    "conceptIds": ["logos.dialogue.reflecting-a-concern-in-dialogue"],
+    "sourceIds": ["logos.source.sep-empathy", "logos.source.sep-feminist-care"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.reflecting-a-concern-in-dialogue-application",
+    "kind": "application",
+    "prompt": "مشتری می‌گوید «این سومین بار است که تعمیر عقب می‌افتد؛ غیرقابل قبول است». یک بازتاب و یک پرسش تصحیح بنویس.",
+    "answer": "بازتاب: «اگر درست فهمیده باشم، مسئله فقط تأخیر نیست؛ این است که تاریخ روشنی نداری و نمی‌دانی برای مغازه‌ات چه برنامه‌ای بگذاری. درست است؟» پرسش تصحیح: «مهم‌ترین بخش این نگرانی برایت کدام است: زمان روشن، جایگزین موقت، یا هزینه؟»",
+    "explanation": "بازتاب باید فرض باشد و پرسش تصحیح باید نیاز را از راه‌حل پیشنهادی جدا کند.",
+    "conceptIds": ["logos.dialogue.reflecting-a-concern-in-dialogue"],
+    "sourceIds": ["logos.source.sep-empathy"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relevance-rule-definition",
+    "kind": "definition",
+    "prompt": "قاعدهٔ ارتباط دلیل چه می‌گوید و چگونه ارتباط را از صدق جدا می‌کند؟",
+    "answer": "دلیل به یک ادعا مربوط است اگر پذیرفتن آن، ارزیابی تو از آن ادعا را تغییر دهد. یک گزارهٔ صادق می‌تواند بی‌ربط باشد و یک گزارهٔ کاذب می‌تواند به نتیجه مربوط باشد؛ ارتباط به اثر بر ارزیابی نتیجه بستگی دارد، نه به درستی دلیل.",
+    "explanation": "این تفکیک مانع می‌شود که صدق، محبوبیت یا احساسات به‌جای پشتیبانی از نتیجه بنشیند.",
+    "conceptIds": ["logos.dialogue.relevance-rule"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.van-cleave-fallacies-relevance"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relevance-rule-discrimination",
+    "kind": "discrimination",
+    "prompt": "یک دلیل مرتبط اما ضعیف را از یک دلیل نامرتبط با مثال جدا کن.",
+    "answer": "در استخدام، «متقاضی در دو مصاحبه تأخیر داشت» به وقت‌شناسی مربوط است، اما به‌تنهایی ضعیف است. «متقاضی طرفدار تیم فوتبال رقیب است» به توان انجام کار مربوط نیست. اولی وزن دارد، هرچند کم؛ دومی به این ادعا وزن نمی‌دهد.",
+    "explanation": "مرتبط بودن با قوی بودن یکی نیست؛ دلیل مرتبط می‌تواند ضعیف باشد و دلیل نامرتبط می‌تواند جالب یا صادق باشد.",
+    "conceptIds": ["logos.dialogue.relevance-rule"],
+    "sourceIds": ["logos.source.van-cleave-fallacies-relevance", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.relevance-rule-application",
+    "kind": "application",
+    "prompt": "در جلسه دلیلی مطرح می‌شود که به نظر می‌رسد به پرسش اصلی مربوط نیست. چه دو پرسشی می‌پرسی؟",
+    "answer": "«این دلیل برای کدام نتیجه است؟» و «اگر این را صادق فرض کنیم، در ارزیابی چه چیزی عوض می‌شود؟» اگر پاسخ «هیچ» بود، دلیل را به‌عنوان کاذب رد نکن؛ بگو به این پرسش وزن نمی‌دهد و اگر به پرسش دیگری مربوط است، آن را جدا کن.",
+    "explanation": "پرسش‌ها دلیل را به ادعای مشخص گره می‌زنند و از رد یا پذیرش شتاب‌زده جلوگیری می‌کنند.",
+    "conceptIds": ["logos.dialogue.relevance-rule"],
+    "sourceIds": ["logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.qualifiers-and-scope-of-defense-definition",
+    "kind": "definition",
+    "prompt": "قید ادعا و دامنهٔ دفاع چه تفاوتی دارند؟",
+    "answer": "قید، درجه یا شرط ادعاست: «در بیشتر موارد»، «برای این گروه»، «در دورهٔ آزمایش». دامنه، محدودهٔ جمعیت، زمان، مکان، سنجه و مقایسه است. قید می‌گوید ادعا با چه اطمینانی بیان می‌شود؛ دامنه می‌گوید ادعا دربارهٔ چه چیزی است.",
+    "explanation": "بدون دامنه، قید می‌تواند به سپری مبهم تبدیل شود؛ بدون قید، دامنه ممکن است بیش از شاهد ادعا کند.",
+    "conceptIds": ["logos.dialogue.qualifiers-and-scope-of-defense"],
+    "sourceIds": ["logos.source.sep-defeasible-reasoning", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.qualifiers-and-scope-of-defense-discrimination",
+    "kind": "discrimination",
+    "prompt": "محدودکردن ادعا با قید سپر چه تفاوتی دارد؟",
+    "answer": "محدودکردن، ادعا را با شاهد هم‌تراز می‌کند: «برای تیم فروش در آن فصل، رضایت بالا رفت». قید سپر، ادعای فراگیر را نگه می‌دارد و هر اعتراضی را با «در برخی موارد» جذب می‌کند، بدون آنکه بگوید کدام موارد و چه شاهدی.",
+    "explanation": "قید خوب قابل آزمون است؛ قید مبهم ادعا را از آزمون خارج می‌کند.",
+    "conceptIds": ["logos.dialogue.qualifiers-and-scope-of-defense"],
+    "sourceIds": ["logos.source.sep-defeasible-reasoning"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.qualifiers-and-scope-of-defense-application",
+    "kind": "application",
+    "prompt": "مدیر می‌گوید «برنامهٔ آشناسازی کار می‌کند» و اعتراض می‌شود که فقط در تیم فروش و با سنجهٔ رضایت آزموده شده است. ادعا را بازنویسی کن.",
+    "answer": "«برای تیم فروش در دورهٔ آزمایش، برنامه رضایت شرکت‌کنندگان را بالا برد؛ دربارهٔ ماندگاری کارکنان یا تیم‌های دیگر شاهدی ندارم.» سپس بگو برای تعمیم به تیم‌های دیگر به چه شاهدی نیاز است.",
+    "explanation": "ادعای محدود، شکست نیست؛ هم‌ترازی ادعا با شاهد است و مسیر آزمون بعدی را روشن می‌کند.",
+    "conceptIds": ["logos.dialogue.qualifiers-and-scope-of-defense"],
+    "sourceIds": ["logos.source.sep-argument", "logos.source.sep-defeasible-reasoning"],
+    "status": "draft"
+  }
+]

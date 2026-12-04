@@ -1,0 +1,21 @@
+[
+  {
+    "id": "logos.exercise.lying-deception-omission-transfer",
+    "title": "توضیح فروشنده",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.lying-deception-omission"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-lying-definition"],
+    "prompt": "فروشنده می‌داند لپ‌تاپ پس از چند دقیقه خاموش می‌شود. او می‌گوید «دستگاه روشن می‌شود» تا خریدار تصور کند دستگاه سالم کار می‌کند. گفته، قصد، برداشت و اطلاعات حذف‌شده را جدا کن و توضیح بده چرا درست بودن جمله مسئله را حل نمی‌کند.",
+    "sampleAnswer": "روشن شدن ممکن است درست باشد؛ اما فروشنده از خاموش شدن خبر دارد و قصد دارد برداشت عملکرد پایدار ایجاد کند. حذف عیب در این زمینه می‌تواند فریب باشد، حتی اگر جملهٔ گفته‌شده دروغ لفظی نباشد.",
+    "rubric": [
+      "درستی گزاره را از برداشت جدا کن.",
+      "آگاهی و قصد مفروض را شناسایی کن.",
+      "نقش اطلاعات حذف‌شده را توضیح بده."
+    ]
+  }
+]

@@ -1,21 +1,5 @@
 [
   {
-    "id": "logos.skill.analysis",
-    "title": "تحلیل استدلال",
-    "description": "بازسازی استدلال، پیدا کردن مقدمه‌های پنهان و تشخیص تحریف یا نقد نابجا.",
-    "conceptIds": [
-      "logos.logic.argument",
-      "logos.logic.implicit-premise",
-      "logos.logic.necessary-sufficient",
-      "logos.logic.deductive-validity",
-      "logos.logic.soundness",
-      "logos.logic.burden",
-      "logos.logic.straw-man",
-      "logos.logic.counterexample"
-    ],
-    "status": "published"
-  },
-  {
     "id": "logos.skill.evidence",
     "title": "ارزیابی شواهد",
     "description": "سنجش کیفیت منبع، خواندن آمار در بافت و تفکیک همراهی از ادعای علّی.",
@@ -35,48 +19,57 @@
     "status": "published"
   },
   {
-    "id": "logos.skill.dialogue",
-    "title": "گفت‌وگوی سازنده",
-    "description": "فهم منصفانهٔ گفتهٔ طرف مقابل، ساختن نسخهٔ قوی دیدگاه و پیش بردن اختلاف به سمت فهم.",
+    "id": "logos.skill.analysis",
+    "title": "تحلیل استدلال",
+    "description": "بازسازی استدلال، پیدا کردن مقدمه‌های پنهان و تشخیص تحریف یا نقد نابجا.",
     "conceptIds": [
-      "logos.logic.steelman",
-      "logos.dialogue.charity",
-      "logos.dialogue.disagreement",
-      "logos.dialogue.questions"
-    ],
-    "status": "published"
-  },
-  {
-    "id": "logos.skill.transfer",
-    "title": "کاربرد در موقعیت تازه",
-    "description": "بردن مهارت‌های استدلال و ارزیابی شواهد به موقعیت‌های واقعی و تصمیم‌های تازه.",
-    "conceptIds": [
+      "logos.logic.argument",
+      "logos.logic.implicit-premise",
+      "logos.logic.necessary-sufficient",
+      "logos.logic.deductive-validity",
+      "logos.logic.soundness",
+      "logos.logic.burden",
+      "logos.logic.straw-man",
       "logos.logic.counterexample",
-      "logos.economics.opportunity-cost",
-      "logos.evidence.causation",
-      "logos.evidence.statistics",
-      "logos.dialogue.charity",
-      "logos.dialogue.disagreement"
+      "logos.logic.inductive-generalization",
+      "logos.logic.best-explanation",
+      "logos.logic.analogical-argument",
+      "logos.logic.argument-vs-explanation"
     ],
     "status": "published"
   },
   {
-    "id": "logos.skill.economic-choice",
-    "title": "سنجش انتخاب اقتصادی",
-    "description": "مقایسهٔ منافع و هزینه‌ها با توجه به ظرفیت، بودجه و گزینه‌های جایگزین.",
+    "id": "logos.skill.market-analysis",
+    "title": "تحلیل بازار و تولید",
+    "description": "خواندن تغییر قیمت و مقدار، سنجش واکنش خریدار و فروشنده و توضیح اثر قواعد بازار.",
     "conceptIds": [
-      "logos.economics.opportunity-cost",
-      "logos.economics.marginal-analysis",
-      "logos.economics.sunk-cost",
-      "logos.economics.budget-constraint",
-      "logos.economics.economic-incentives",
-      "logos.economics.comparative-advantage",
-      "logos.economics.functions-of-money",
-      "logos.economics.inflation-disinflation",
-      "logos.economics.consumer-price-index",
-      "logos.economics.nominal-real-values",
-      "logos.economics.relative-price-change",
-      "logos.economics.nominal-exchange-rate"
+      "logos.economics.labour-productivity",
+      "logos.economics.economies-of-scale",
+      "logos.economics.supply-demand-equilibrium",
+      "logos.economics.price-elasticity-demand",
+      "logos.economics.substitutes-and-complements",
+      "logos.economics.consumer-producer-surplus",
+      "logos.economics.price-ceilings-floors"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.political-analysis",
+    "title": "تحلیل نهادهای سیاسی",
+    "description": "تفکیک قدرت از صلاحیت و ارزیابی توجیه و دامنهٔ یک تصمیم عمومی.",
+    "conceptIds": [
+      "logos.politics.political-power",
+      "logos.politics.state-government-regime",
+      "logos.politics.political-legitimacy",
+      "logos.politics.political-authority",
+      "logos.politics.sovereignty",
+      "logos.politics.social-contract",
+      "logos.politics.state-capacity",
+      "logos.politics.negative-liberty",
+      "logos.politics.positive-liberty",
+      "logos.politics.non-domination",
+      "logos.politics.harm-principle",
+      "logos.politics.rule-of-law"
     ],
     "status": "published"
   },
@@ -119,21 +112,18 @@
     "status": "published"
   },
   {
-    "id": "logos.skill.political-analysis",
-    "title": "تحلیل نهادهای سیاسی",
-    "description": "تفکیک قدرت از صلاحیت و ارزیابی توجیه و دامنهٔ یک تصمیم عمومی.",
+    "id": "logos.skill.practical-judgment",
+    "title": "داوری عملی و پرورش منش",
+    "description": "تمرین داوری متناسب با موقعیت، پرورش منش و تشخیص حد اختیار در تصمیم فردی.",
     "conceptIds": [
-      "logos.politics.political-power",
-      "logos.politics.state-government-regime",
-      "logos.politics.political-legitimacy",
-      "logos.politics.political-authority",
-      "logos.politics.sovereignty",
-      "logos.politics.social-contract",
-      "logos.politics.state-capacity",
-      "logos.politics.negative-liberty",
-      "logos.politics.positive-liberty",
-      "logos.politics.non-domination",
-      "logos.politics.harm-principle"
+      "logos.philosophy.phronesis",
+      "logos.philosophy.aristotelian-habituation",
+      "logos.philosophy.aristotelian-mean",
+      "logos.philosophy.stoic-control",
+      "logos.philosophy.stoic-impressions-assent",
+      "logos.philosophy.stoic-preferred-indifferents",
+      "logos.philosophy.epicurean-tranquility",
+      "logos.philosophy.epicurean-desires"
     ],
     "status": "published"
   },
@@ -147,34 +137,98 @@
       "logos.religion.omnipotence-logical-possibility",
       "logos.religion.foreknowledge-free-will",
       "logos.religion.analogy-religious-language",
-      "logos.religion.methodological-metaphysical-naturalism"
+      "logos.religion.methodological-metaphysical-naturalism",
+      "logos.religion.faith-trust-belief",
+      "logos.religion.religious-evidentialism",
+      "logos.religion.anselm-ontological-argument",
+      "logos.religion.existence-not-real-predicate",
+      "logos.religion.modal-ontological-argument",
+      "logos.religion.reformed-epistemology"
     ],
     "status": "published"
   },
   {
-    "id": "logos.skill.market-analysis",
-    "title": "تحلیل بازار و تولید",
-    "description": "خواندن تغییر قیمت و مقدار، سنجش واکنش خریدار و فروشنده و توضیح اثر قواعد بازار.",
+    "id": "logos.skill.economic-choice",
+    "title": "سنجش انتخاب اقتصادی",
+    "description": "مقایسهٔ منافع و هزینه‌ها با توجه به ظرفیت، بودجه و گزینه‌های جایگزین.",
     "conceptIds": [
-      "logos.economics.labour-productivity",
-      "logos.economics.economies-of-scale",
-      "logos.economics.supply-demand-equilibrium",
-      "logos.economics.price-elasticity-demand",
-      "logos.economics.substitutes-and-complements",
-      "logos.economics.consumer-producer-surplus",
-      "logos.economics.price-ceilings-floors"
+      "logos.economics.opportunity-cost",
+      "logos.economics.marginal-analysis",
+      "logos.economics.sunk-cost",
+      "logos.economics.budget-constraint",
+      "logos.economics.economic-incentives",
+      "logos.economics.comparative-advantage",
+      "logos.economics.functions-of-money",
+      "logos.economics.inflation-disinflation",
+      "logos.economics.consumer-price-index",
+      "logos.economics.nominal-real-values",
+      "logos.economics.relative-price-change",
+      "logos.economics.nominal-exchange-rate"
     ],
     "status": "published"
   },
   {
-    "id": "logos.skill.practical-judgment",
-    "title": "داوری عملی و پرورش منش",
-    "description": "تمرین داوری متناسب با موقعیت، پرورش منش و تشخیص حد اختیار در تصمیم فردی.",
+    "id": "logos.skill.epistemic-assessment",
+    "title": "سنجش پشتوانهٔ باور",
+    "description": "دانش، شواهد و درجهٔ اطمینان را در گفت‌وگو و تحقیق بررسی کن.",
     "conceptIds": [
-      "logos.philosophy.phronesis",
-      "logos.philosophy.aristotelian-habituation",
-      "logos.philosophy.aristotelian-mean",
-      "logos.philosophy.stoic-control"
+      "logos.epistemology.knowledge-true-belief",
+      "logos.epistemology.gettier-epistemic-luck",
+      "logos.epistemology.epistemic-justification",
+      "logos.epistemology.epistemic-defeater",
+      "logos.epistemology.suspension-of-judgment",
+      "logos.epistemology.evidentialism",
+      "logos.epistemology.process-reliabilism",
+      "logos.epistemology.internalism-externalism",
+      "logos.epistemology.epistemic-foundationalism",
+      "logos.epistemology.truth-vs-desirable-belief",
+      "logos.epistemology.thought-experiment",
+      "logos.epistemology.diachronic-personal-identity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.transfer",
+    "title": "کاربرد در موقعیت تازه",
+    "description": "بردن مهارت‌های استدلال و ارزیابی شواهد به موقعیت‌های واقعی و تصمیم‌های تازه.",
+    "conceptIds": [
+      "logos.logic.counterexample",
+      "logos.economics.opportunity-cost",
+      "logos.evidence.causation",
+      "logos.evidence.statistics",
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.dialogue",
+    "title": "گفت‌وگوی سازنده",
+    "description": "فهم منصفانهٔ گفتهٔ طرف مقابل، ساختن نسخهٔ قوی دیدگاه و پیش بردن اختلاف به سمت فهم.",
+    "conceptIds": [
+      "logos.logic.steelman",
+      "logos.dialogue.charity",
+      "logos.dialogue.disagreement",
+      "logos.dialogue.questions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "logos.skill.market-failure",
+    "title": "نهادها و عملکرد بازار",
+    "description": "اثر مالیات، قدرت بازار و اطلاعات پنهان را در تصمیم اقتصادی توضیح بده.",
+    "conceptIds": [
+      "logos.economics.tax-incidence",
+      "logos.economics.market-power-monopoly",
+      "logos.economics.labour-monopsony",
+      "logos.economics.barriers-to-entry-contestability",
+      "logos.economics.adverse-selection",
+      "logos.economics.moral-hazard-principal-agent",
+      "logos.economics.pareto-efficiency",
+      "logos.economics.public-good",
+      "logos.economics.externality",
+      "logos.economics.transaction-costs",
+      "logos.economics.positive-normative-economics"
     ],
     "status": "published"
   }

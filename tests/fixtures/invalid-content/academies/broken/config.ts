@@ -27,6 +27,7 @@ export default {
     comparisons: false,
     scenarios: false,
     challenges: false,
+    dossiers: false,
     journal: false,
     holdout: false
   },

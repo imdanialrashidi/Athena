@@ -1,0 +1,161 @@
+---
+import AcademyDocument from '@/layouts/AcademyDocument.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-registry';
+import { loadAcademyContent } from '@/engine/content/repository';
+import { academyUrl } from '@/lib/url';
+import { fa } from '@/lib/format';
+
+export function getStaticPaths() {
+  return getPublicAcademies()
+    .filter((academy) => academy.features.dossiers)
+    .map((academy) => ({ params: { academy: academy.slug } }));
+}
+
+const academy = requireAcademy(Astro.params.academy!);
+const content = await loadAcademyContent(academy.slug);
+const label = academy.labels.dossiers ?? 'پرونده‌های مناظره';
+---
+
+<AcademyDocument
+  academy={academy}
+  section="dossiers"
+  title={label}
+  description={`پرونده‌های مناظره برای پرسش‌های تکرارشونده در ${academy.name}.`}
+>
+  <PageHeader
+    eyebrow="اتاق مناظره"
+    title={label}
+    lead="هر پرونده یک پرسش مناقشه‌برانگیز را باز می‌کند: تعریف‌های دقیق، مقدمه‌های مشترک، قوی‌ترین استدلال‌های مواضع رقیب و نقاطی که اختلاف در آن‌ها باقی می‌ماند. هدف، آماده‌شدن برای گفت‌وگویی است که در آن بتوانی تفاوت شواهد و ارزش‌ها را از هم جدا کنی."
+  >
+    <div slot="meta" class="meta-row">
+      <span>{fa(content.dossiers.length)} پرونده</span>
+      <span class="dot-sep">تفکیک واقعیت، ارزش و پیش‌بینی</span>
+    </div>
+  </PageHeader>
+
+  {content.dossiers.length === 0 ? (
+    <div class="empty-state">
+      <h3>هنوز پرونده‌ای منتشر نشده است.</h3>
+      <p>هر پرونده فقط وقتی منتشر می‌شود که تعریف‌ها، مواضع و شواهدش بازبینی شده باشند.</p>
+    </div>
+  ) : (
+    <ul class="dossier-list">
+      {content.dossiers.map((dossier, index) => (
+        <li>
+          <a class="dossier-row" href={academyUrl(academy.slug, `dossier/${dossier.slug}`)}>
+            <span class="dossier-index marker-number">{String(index + 1).padStart(2, '0')}</span>
+            <span class="dossier-main">
+              <span class="dossier-title">{dossier.title}</span>
+              <span class="dossier-question">{dossier.question}</span>
+              <span class="dossier-summary">{dossier.summary}</span>
+              <span class="dossier-meta">
+                {fa(dossier.positions.length)} موضع
+                <span class="dot-sep">{fa(dossier.cruxes.length)} نقطهٔ اختلاف</span>
+                <span class="dot-sep">{fa(dossier.conceptIds.length)} مفهوم مرتبط</span>
+              </span>
+            </span>
+            <Icon name="arrow-left" size={17} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  <p class="dossier-note">
+    پرونده‌ها جای بحث را نمی‌گیرند. قوی‌ترین نسخهٔ هر موضع را می‌خوانی تا بتوانی خودت بررسی کنی کدام
+    مقدمه یا شاهد را می‌پذیری و اختلاف واقعی کجاست.
+  </p>
+</AcademyDocument>
+
+<style>
+  .dossier-list {
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+  }
+  .dossier-list li {
+    border-block-end: 1px solid var(--border);
+  }
+  .dossier-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    min-block-size: 132px;
+    padding-block: 1.1rem;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+  .dossier-row:hover {
+    background: var(--accent-wash);
+  }
+  .dossier-row:hover .dossier-title {
+    color: var(--accent);
+  }
+  .dossier-index {
+    flex: none;
+    inline-size: 1.9rem;
+    padding-block-start: 0.2rem;
+  }
+  .dossier-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-inline-size: 0;
+  }
+  .dossier-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.6;
+    transition: color 140ms var(--ease-out);
+  }
+  .dossier-question {
+    color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    max-inline-size: 72ch;
+  }
+  .dossier-summary {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.85;
+    max-inline-size: 72ch;
+  }
+  .dossier-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.5rem;
+    margin-block-start: 0.15rem;
+    color: var(--faint);
+    font-size: 0.75rem;
+  }
+  .dossier-meta .dot-sep {
+    color: var(--border-strong);
+  }
+  .dossier-row :global(svg) {
+    color: var(--faint);
+    flex: none;
+    margin-block-start: 0.25rem;
+  }
+  .dossier-note {
+    margin-block-start: 1.4rem;
+    color: var(--faint);
+    font-size: 0.8125rem;
+    line-height: 1.9;
+    max-inline-size: 68ch;
+  }
+
+  @media (max-width: 640px) {
+    .dossier-index {
+      display: none;
+    }
+    .dossier-row {
+      min-block-size: 0;
+      gap: 0.5rem;
+    }
+    .dossier-question {
+      font-size: 0.875rem;
+    }
+  }
+</style>

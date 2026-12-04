@@ -1,0 +1,242 @@
+[
+  {
+    "id": "logos.card.double-effect-01",
+    "conceptIds": ["logos.ethics.double-effect"],
+    "kind": "definition",
+    "prompt": "در اصل اثر دوگانه چه تفاوتی در نقش آسیب مهم است؟",
+    "answer": "آسیب ممکن است وسیلهٔ قصدشده یا پیامد جانبیِ پیش‌بینی‌شده باشد.",
+    "explanation": "میزان و تناسب آسیب هنوز بررسی می‌شود.",
+    "sourceIds": ["logos.source.sep-double-effect"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.double-effect-02",
+    "conceptIds": ["logos.ethics.double-effect"],
+    "kind": "application",
+    "prompt": "باز کردن راهی ضروری ممکن است به وسیله‌ای آسیب بزند. پیش از حکم چه چیز را می‌پرسی؟",
+    "answer": "آیا آسیب وسیلهٔ رسیدن به هدف است و آیا راه کم‌زیان‌تر و متناسبی وجود دارد؟",
+    "explanation": "توصیف قصد بدون بررسی گزینه‌ها کافی نیست.",
+    "sourceIds": ["logos.source.sep-double-effect"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.double-effect-03",
+    "conceptIds": ["logos.ethics.double-effect"],
+    "kind": "discrimination",
+    "prompt": "آیا پیش‌بینیِ آسیب ثابت می‌کند عامل آن را به‌عنوان وسیله قصد کرده است؟",
+    "answer": "خیر. باید نقش آسیب در نقشهٔ رسیدن به هدف را بررسی کرد.",
+    "explanation": "تمایز در موارد مرزی می‌تواند محل اختلاف باشد.",
+    "sourceIds": ["logos.source.sep-double-effect"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-luck-01",
+    "conceptIds": ["logos.ethics.moral-luck"],
+    "kind": "definition",
+    "prompt": "مسئلهٔ بخت اخلاقی چه تنشی را بیان می‌کند؟",
+    "answer": "میان محدود کردن سرزنش به کنترل عامل و حساسیت داوری به عوامل خارج از کنترل.",
+    "explanation": "نتیجهٔ متفاوت ممکن است نقش بخت را آشکار کند.",
+    "sourceIds": ["logos.source.sep-moral-luck"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-luck-02",
+    "conceptIds": ["logos.ethics.moral-luck"],
+    "kind": "application",
+    "prompt": "دو نفر آگاهانه خطر یکسانی ایجاد می‌کنند و فقط یکی به دیگری زیان می‌زند. چه چیزی را از هم جدا می‌کنی؟",
+    "answer": "ارزیابی تصمیم و مسئولیت پاسخ به زیانِ واقعی را جدا می‌کنم.",
+    "explanation": "اختلاف بر سر ارتباط این دو ممکن است باقی بماند.",
+    "sourceIds": ["logos.source.sep-moral-luck"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-luck-03",
+    "conceptIds": ["logos.ethics.moral-luck"],
+    "kind": "discrimination",
+    "prompt": "آیا مسئولیت جبران خسارت واقعی به‌تنهایی تفاوتِ سرزنشِ انتخاب را ثابت می‌کند؟",
+    "answer": "خیر. برای پیوند جبران و میزان سرزنش باید استدلال جدا ارائه شود.",
+    "explanation": "ممکن است کسی جبران را بپذیرد و سرزنش برابر را حفظ کند.",
+    "sourceIds": ["logos.source.sep-moral-luck"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-condition-responsibility-01",
+    "conceptIds": ["logos.ethics.epistemic-condition-responsibility"],
+    "kind": "definition",
+    "prompt": "شرط معرفتیِ مسئولیت به چه چیزی می‌پردازد؟",
+    "answer": "به وضع آگاهی یا شناخت عامل دربارهٔ عمل، پیامد یا اهمیت اخلاقی آن.",
+    "explanation": "میزان آگاهی لازم در نظریه‌ها متفاوت است.",
+    "sourceIds": ["logos.source.sep-epistemic-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-condition-responsibility-02",
+    "conceptIds": ["logos.ethics.epistemic-condition-responsibility"],
+    "kind": "application",
+    "prompt": "شخصی هشدار قابل دسترس را دیده و آگاهانه باز نکرده است. پیش از داوری چه چیز را باید پرسید؟",
+    "answer": "فرصت فهم، دسترسی به محتوا و دلیلِ نخواندن را بررسی می‌کنم.",
+    "explanation": "وجود پیوست به‌تنهایی دیدن محتوای آن را اثبات نمی‌کند.",
+    "sourceIds": ["logos.source.sep-epistemic-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-condition-responsibility-03",
+    "conceptIds": ["logos.ethics.epistemic-condition-responsibility"],
+    "kind": "discrimination",
+    "prompt": "چرا دانستن علت پس از حادثه، دانستن آن هنگام تصمیم را اثبات نمی‌کند؟",
+    "answer": "اطلاعات بعدی ممکن است هنگام تصمیم در دسترس عامل نبوده باشد.",
+    "explanation": "برای ارزیابی، ترتیب زمانی و منابع در دسترس را مشخص کن.",
+    "sourceIds": ["logos.source.sep-epistemic-responsibility"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-remainder-01",
+    "conceptIds": ["logos.ethics.moral-remainder"],
+    "kind": "definition",
+    "prompt": "باقی‌ماندهٔ اخلاقی پس از حل تعارض به چه چیزی اشاره دارد؟",
+    "answer": "اهمیتِ دلیلی که با انتخابِ موجه همچنان به توجه یا پاسخ نیاز دارد.",
+    "explanation": "وجود این باقی‌مانده دربارهٔ نظریهٔ دوراهی محل بحث است.",
+    "sourceIds": ["logos.source.sep-moral-dilemmas"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-remainder-02",
+    "conceptIds": ["logos.ethics.moral-remainder"],
+    "kind": "application",
+    "prompt": "قول کمک با رسیدگی فوری به حادثه تعارض دارد و رسیدگی موجه مقدم می‌شود. پس از آن چه می‌کنی؟",
+    "answer": "در صورت امکان خبر می‌دهم و دربارهٔ کارِ باقی‌مانده یا جبران می‌پرسم.",
+    "explanation": "اطلاعات خصوصیِ فردِ آسیب‌دیده را بی‌دلیل منتشر نمی‌کنم.",
+    "sourceIds": ["logos.source.sep-moral-dilemmas"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.moral-remainder-03",
+    "conceptIds": ["logos.ethics.moral-remainder"],
+    "kind": "discrimination",
+    "prompt": "آیا ابراز تأسف همیشه به معنای پذیرشِ تصمیمِ غلط است؟",
+    "answer": "خیر. ممکن است ناظر به هزینه‌ای باشد که با تصمیمِ موجه بر دیگری تحمیل شده است.",
+    "explanation": "توجیه تصمیم و توجه به اثر آن پرسش‌های متفاوتی‌اند.",
+    "sourceIds": ["logos.source.sep-moral-dilemmas"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.informed-consent-01",
+    "conceptIds": ["logos.ethics.informed-consent"],
+    "kind": "definition",
+    "prompt": "سه جزء رضایت آگاهانه در چارچوب بلمونت چیست؟",
+    "answer": "اطلاعات مرتبط، فهم و داوطلبانه بودن.",
+    "explanation": "امضا به‌تنهایی فهم و اختیار را نشان نمی‌دهد.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.informed-consent-02",
+    "conceptIds": ["logos.ethics.informed-consent"],
+    "kind": "application",
+    "prompt": "فرد از ضبط آگاه است ولی نمی‌داند فایل عمومی می‌شود. کدام جزء باید بررسی شود؟",
+    "answer": "اطلاعات دربارهٔ مخاطب و فهم فرد از آن.",
+    "explanation": "پیش از انتشار، ابهام را رفع و فرصت انتخاب بده.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.informed-consent-03",
+    "conceptIds": ["logos.ethics.informed-consent"],
+    "kind": "discrimination",
+    "prompt": "آیا فهم کامل، تهدید برای گرفتن موافقت را جبران می‌کند؟",
+    "answer": "خیر؛ داوطلبانه بودن نیز شرط جداگانه است.",
+    "explanation": "هر جزء را مستقل بررسی کن.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.undue-influence-01",
+    "conceptIds": ["logos.ethics.undue-influence"],
+    "kind": "definition",
+    "prompt": "اجبار در تعریف گزارش بلمونت چه ویژگی دارد؟",
+    "answer": "تهدید آشکار به آسیب برای گرفتن موافقت.",
+    "explanation": "نفوذ ناروا می‌تواند شکل دیگری از فشار باشد.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.undue-influence-02",
+    "conceptIds": ["logos.ethics.undue-influence"],
+    "kind": "application",
+    "prompt": "مدیر می‌گوید رد پژوهش روی ارزیابی شغلی اثر بد دارد. مشکل چیست؟",
+    "answer": "تهدید به پیامد شغلی، داوطلبانه بودن موافقت را مخدوش می‌کند.",
+    "explanation": "رابطهٔ قدرت به فهم اثر تهدید کمک می‌کند.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.undue-influence-03",
+    "conceptIds": ["logos.ethics.undue-influence"],
+    "kind": "discrimination",
+    "prompt": "آیا هر پرداخت به شرکت‌کننده نفوذ نارواست؟",
+    "answer": "خیر؛ تناسب پیشنهاد و شرایط و گزینه‌های فرد باید بررسی شود.",
+    "explanation": "مبلغ به‌تنهایی حکم را تعیین نمی‌کند.",
+    "sourceIds": ["logos.source.belmont-report"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.caring-paternalism-01",
+    "conceptIds": ["logos.ethics.caring-paternalism"],
+    "kind": "definition",
+    "prompt": "مداخلهٔ قیم‌مآبانه برای منفعت چه کسی توجیه می‌شود؟",
+    "answer": "فردی که آزادی یا خودآیینی او برخلاف خواستش محدود می‌شود.",
+    "explanation": "بحث دربارهٔ موجه بودن آن جداست.",
+    "sourceIds": ["logos.source.sep-paternalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.caring-paternalism-02",
+    "conceptIds": ["logos.ethics.caring-paternalism"],
+    "kind": "application",
+    "prompt": "دوستی کمک را رد می‌کند و تو نگران خستگی او هستی. پیش از محدود کردن او چه می‌کنی؟",
+    "answer": "علت ترجیح، شدت خطر و راه کم‌محدودیت با رضایت او را بررسی می‌کنم.",
+    "explanation": "نگرانی به‌تنهایی فوریت را ثابت نمی‌کند.",
+    "sourceIds": ["logos.source.sep-paternalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.caring-paternalism-03",
+    "conceptIds": ["logos.ethics.caring-paternalism"],
+    "kind": "discrimination",
+    "prompt": "آیا پیشنهاد کمکی که فرد آزادانه می‌پذیرد لزوماً قیم‌مآبانه است؟",
+    "answer": "خیر؛ مداخله برخلاف خواست فرد و محدودیت آزادی در تعریف دورکین نقش دارند.",
+    "explanation": "همچنان باید شرایط واقعی رضایت را سنجید.",
+    "sourceIds": ["logos.source.sep-paternalism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contextual-integrity-01",
+    "conceptIds": ["logos.ethics.contextual-integrity"],
+    "kind": "definition",
+    "prompt": "پنج پارامتر جریان اطلاعات در یکپارچگی بافتی چیست؟",
+    "answer": "موضوع داده، فرستنده، گیرنده، نوع اطلاعات و شرط انتقال.",
+    "explanation": "بافت و نقش‌های افراد به معنای هر پارامتر شکل می‌دهند.",
+    "sourceIds": ["logos.source.nissenbaum-contextual-integrity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contextual-integrity-02",
+    "conceptIds": ["logos.ethics.contextual-integrity"],
+    "kind": "application",
+    "prompt": "باشگاه شمارهٔ عضو را برای اطلاع از تمرین گرفته و به تبلیغ‌دهنده می‌دهد؛ چه چیزی تغییر کرده است؟",
+    "answer": "گیرنده و هدف انتقال تغییر کرده‌اند؛ باید شرط انتقال و انتظار مرتبط را بررسی کرد.",
+    "explanation": "دسترسی اولیه به شماره مجوز خودکار برای انتقال تازه نیست.",
+    "sourceIds": ["logos.source.nissenbaum-contextual-integrity"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.contextual-integrity-03",
+    "conceptIds": ["logos.ethics.contextual-integrity"],
+    "kind": "discrimination",
+    "prompt": "آیا هر جریان اطلاعاتی تازه صرفاً به دلیل تفاوت با رسم موجود نادرست است؟",
+    "answer": "خیر؛ ارزش‌ها، هدف بافت و منافع افراد نیز باید سنجیده شوند.",
+    "explanation": "خود هنجار موجود نیز ممکن است نیازمند نقد باشد.",
+    "sourceIds": ["logos.source.nissenbaum-contextual-integrity"],
+    "status": "draft"
+  }
+]

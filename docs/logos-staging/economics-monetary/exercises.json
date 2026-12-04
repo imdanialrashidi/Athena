@@ -1,0 +1,55 @@
+[
+  {
+    "id": "logos.exercise.monetary-policy-transmission-case",
+    "title": "از نرخ تا خرید مسکن",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.monetary-policy-transmission"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.boe-policy-transmission"],
+    "prompt": "نرخ سیاستی بالا می‌رود. دو حلقهٔ ممکن تا خرید مسکن و دو شرطی که می‌تواند سرعت اثر را عوض کند بنویس.",
+    "sampleAnswer": "بانک ممکن است نرخ وام جدید را بالا ببرد و برخی خریداران خرید را عقب بیندازند. دورهٔ تثبیت نرخ و وابستگی مشتریان به وام سرعت اثر را تغییر می‌دهد.",
+    "rubric": ["دو حلقهٔ زنجیره را بنویس.", "دو شرط انتقال را مطرح کن.", "اثر قطعی و فوری فرض نکن."]
+  },
+  {
+    "id": "logos.exercise.bank-money-creation-case",
+    "title": "دو ترازنامه پس از بازپرداخت",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.bank-money-creation"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "advanced",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.boe-money-creation"],
+    "prompt": "بانک وام ۱۰۰ را با ثبت سپردهٔ ۱۰۰ می‌دهد. وام‌گیرنده سپس ۳۰ اصل را از همان سپرده به بانک بازمی‌گرداند. تغییر دارایی و بدهی هر طرف را نسبت به پیش از وام بنویس.",
+    "sampleAnswer": "بانک ۷۰ دارایی وام و ۷۰ بدهی سپرده بیشتر دارد؛ وام‌گیرنده ۷۰ سپرده و ۷۰ بدهی وام بیشتر دارد. بهره و جریان دیگر فرض نشده است.",
+    "rubric": [
+      "چهار قلم دارایی و بدهی را مشخص کن.",
+      "کاهش هم‌زمان وام و سپرده را توضیح بده.",
+      "فرض ساده‌ساز را بگو."
+    ]
+  },
+  {
+    "id": "logos.exercise.aggregate-supply-demand-shocks-case",
+    "title": "دو شوک و دو الگو",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.aggregate-supply-demand-shocks"],
+    "skillIds": ["logos.skill.market-analysis"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.openstax-ad-as-shocks"],
+    "prompt": "در مدل ساده، افزایش هزینهٔ انرژی و افزایش مستقل مخارج خانوار را از نظر جهت اولیهٔ قیمت و تولید مقایسه کن. یک دلیل برای قطعی نبودن تشخیص از دادهٔ واقعی بده.",
+    "sampleAnswer": "شوک نامطلوب عرضه می‌تواند قیمت را بالا و تولید را پایین ببرد؛ شوک مثبت تقاضا می‌تواند هر دو را بالا ببرد. در واقعیت عوامل دیگر ممکن است هم‌زمان تغییر کنند و رابطهٔ زمانی علت را ثابت نمی‌کند.",
+    "rubric": [
+      "دو سازوکار را از هم جدا کن.",
+      "جهت دو متغیر را در هر مدل بگو.",
+      "محدودیت تشخیص را بیان کن."
+    ]
+  }
+]

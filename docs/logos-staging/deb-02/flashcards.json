@@ -1,0 +1,155 @@
+[
+  {
+    "id": "logos.card.types-of-difference-of-opinion-definition",
+    "kind": "definition",
+    "prompt": "تردید، رد، و ادعای مقابل را از هم جدا کن: هر کدام چه چیزی را ایجاب می‌کند؟",
+    "answer": "تردید یعنی ادعا را نپذیرفته‌ای و شاهد می‌خواهی؛ رد یعنی دلیلی علیه ادعا داری؛ ادعای مقابل یعنی خودت ادعایی مثبت ساخته‌ای و باید شاهد آن را بیاوری.",
+    "explanation": "این سه، بار اثبات و وظیفهٔ پاسخ‌گویی را متفاوت می‌کنند.",
+    "conceptIds": ["logos.dialogue.types-of-difference-of-opinion"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.types-of-difference-of-opinion-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی می‌گوید «من قانع نشدم» و کسی دیگر می‌گوید «این ادعا نادرست است». تفاوت ساختاری این دو در چیست؟",
+    "answer": "اولی تردید است و می‌تواند شاهد بخواهد؛ دومی ادعای مقابل است و باید خودش دلیل بیاورد. «قانع نشدم» یعنی ادعا ثابت نشده، نه اینکه نادرستی‌اش ثابت شده است.",
+    "explanation": "تردید و ادعای نفی، دو موضع گفت‌وگویی متفاوت‌اند.",
+    "conceptIds": ["logos.dialogue.types-of-difference-of-opinion"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.types-of-difference-of-opinion-application",
+    "kind": "application",
+    "prompt": "در یک اختلاف، دو پرسش ساختاری را نام ببر که به تو کمک می‌کند بفهمی اختلاف بر سر چیست.",
+    "answer": "آیا فقط یک طرف ادعای مثبت دارد و طرف دیگر تردید می‌کند؟ و آیا هر دو طرف ادعاهای مقابل دارند؟ سپس می‌توانی بررسی کنی که اختلاف بر سر یک ادعا، چند ادعا، یا تعریف یک واژه است.",
+    "explanation": "این پرسش‌ها اختلاف را از سطح کلی به موضع‌های قابل بررسی می‌برد.",
+    "conceptIds": ["logos.dialogue.types-of-difference-of-opinion"],
+    "sourceIds": ["logos.source.van-eemeren-garssen-2023", "logos.source.sep-argument"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-unsupported-assertions-definition",
+    "kind": "definition",
+    "prompt": "ادعای بی‌شاهد چیست و واکنش مناسب به آن چه تفاوتی با ادعای خلاف دارد؟",
+    "answer": "ادعایی است که بدون دلیل یا شاهد ارائه می‌شود. واکنش مناسب، درخواست شاهد مرتبط است؛ ادعای خلاف یعنی خودت ادعایی مثبت می‌سازی و بار اثبات جدیدی می‌بری.",
+    "explanation": "پرسش از شاهد، ادعا را به بررسی می‌کشد؛ ساختن ادعای مقابل، موضوع را عوض می‌کند.",
+    "conceptIds": ["logos.dialogue.responding-to-unsupported-assertions"],
+    "sourceIds": [
+      "logos.source.sep-assertion",
+      "logos.source.van-eemeren-garssen-2023",
+      "logos.source.openstax-informal-fallacies"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-unsupported-assertions-discrimination",
+    "kind": "discrimination",
+    "prompt": "«چون شاهدی برای این ادعا نداری، پس نادرست است» چه خطایی دارد؟",
+    "answer": "این استدلال نبود شاهد را با نادرست‌بودن یکی می‌گیرد؛ نبود شاهد فقط یعنی فعلاً دلیلی برای پذیرش نداریم. این کار توسل به نادانی است و می‌تواند به دو نتیجهٔ متناقض برسد.",
+    "explanation": "نبود شاهد، تعلیق حکم را توجیه می‌کند، نه اثبات خلاف را.",
+    "conceptIds": ["logos.dialogue.responding-to-unsupported-assertions"],
+    "sourceIds": [
+      "logos.source.sep-assertion",
+      "logos.source.van-eemeren-garssen-2023",
+      "logos.source.openstax-informal-fallacies"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.responding-to-unsupported-assertions-application",
+    "kind": "application",
+    "prompt": "برای پاسخ به ادعای بی‌شاهد یک همکار، سه گام بگو و یک جملهٔ نمونه بساز.",
+    "answer": "ادعا را بازگو کن، یک پرسش مشخص برای شاهد مرتبط بپرس، و موضعت را «قانع نشدم» بگو نه «نادرست است». نمونه: «پس می‌گویی این روش بهتر است؛ چه شاهدی نشان می‌دهد و در چه زمینه‌ای؟»",
+    "explanation": "بازگویی ادعا و پرسش مشخص، گفت‌وگو را از تبادل اتهام دور می‌کند.",
+    "conceptIds": ["logos.dialogue.responding-to-unsupported-assertions"],
+    "sourceIds": [
+      "logos.source.sep-assertion",
+      "logos.source.van-eemeren-garssen-2023",
+      "logos.source.openstax-informal-fallacies"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.focused-objection-definition",
+    "kind": "definition",
+    "prompt": "اعتراض متمرکز چه سه ویژگی دارد و چرا با «من مخالفم» یکی نیست؟",
+    "answer": "هدف مشخص (کدام مقدمه یا پیوند)، دلیل (چرا آن بخش مشکل دارد)، و قابلیت پاسخ (چه چیزی اعتراض را پاسخ می‌دهد). «من مخالفم» معلوم نمی‌کند استدلال کجا شکست خورده است.",
+    "explanation": "تمرکز بر یک بخش، اعتراض را قابل بررسی و پاسخ می‌کند.",
+    "conceptIds": ["logos.dialogue.focused-objection"],
+    "sourceIds": [
+      "logos.source.sep-argument",
+      "logos.source.openstax-logic",
+      "logos.source.van-cleave-reasoning"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.focused-objection-discrimination",
+    "kind": "discrimination",
+    "prompt": "اعتراض به یک مقدمه با اعتراض به پیوند استدلال چه تفاوتی دارد؟ یک مثال کوتاه بزن.",
+    "answer": "اعتراض به مقدمه می‌گوید خودِ آن ادعا شاهد کافی ندارد؛ اعتراض به پیوند می‌گوید حتی اگر مقدمه‌ها درست باشند، نتیجه از آن‌ها به دست نمی‌آید. مثال: «شاهد مقدمهٔ اول کافی نیست» در برابر «از استفادهٔ بیشتر به‌تنهایی یادگیری بهتر نتیجه نمی‌شود».",
+    "explanation": "این دو، محل شکست استدلال را متفاوت نشان می‌دهند.",
+    "conceptIds": ["logos.dialogue.focused-objection"],
+    "sourceIds": [
+      "logos.source.sep-argument",
+      "logos.source.openstax-logic",
+      "logos.source.van-cleave-reasoning"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.focused-objection-application",
+    "kind": "application",
+    "prompt": "برای ساختن یک اعتراض قابل پاسخ، پس از بازسازی استدلال چه گام‌هایی برمی‌داری؟",
+    "answer": "ضعیف‌ترین حلقه را انتخاب می‌کنم، هدف را دقیق نام می‌برم، یک دلیل می‌آورم، پیامد را «نتیجه از این مقدمه‌ها به دست نمی‌آید» بیان می‌کنم، و می‌گویم چه شاهدی اعتراض را پاسخ می‌دهد.",
+    "explanation": "اعتراض خوب، هم به ساختار وفادار است و هم راه پاسخ را باز می‌گذارد.",
+    "conceptIds": ["logos.dialogue.focused-objection"],
+    "sourceIds": [
+      "logos.source.sep-argument",
+      "logos.source.openstax-logic",
+      "logos.source.van-cleave-reasoning"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concession-in-argumentation-definition",
+    "kind": "definition",
+    "prompt": "پذیرش موجه یک نکته چه سه بخشی دارد و چرا با تسلیم یکی نیست؟",
+    "answer": "نکتهٔ پذیرفته‌شده، دلیل پذیرش، و تفاوت باقی‌مانده. تسلیم یعنی پذیرش کل نتیجه بدون دلیل؛ پذیرش موجه فقط بخشی را می‌پذیرد و اختلاف باقی‌مانده را دقیق نگه می‌دارد.",
+    "explanation": "پذیرش، دامنهٔ اختلاف را روشن می‌کند؛ تسلیم آن را پاک می‌کند.",
+    "conceptIds": ["logos.dialogue.concession-in-argumentation"],
+    "sourceIds": [
+      "logos.source.van-cleave-assuring-guarding-discounting",
+      "logos.source.sep-argument"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concession-in-argumentation-discrimination",
+    "kind": "discrimination",
+    "prompt": "«در این نکته حق با توست، اما...» چه زمانی پذیرش است و چه زمانی رد اعتراض؟",
+    "answer": "اگر نکته را واقعاً بپذیری و در ادامهٔ استدلال از آن استفاده کنی یا ادعایت را محدود کنی، پذیرش است. اگر فقط اعتراض را ذکر کنی و بی‌پاسخ کنار بگذاری، بیشتر رد اعتراض است، نه پذیرش.",
+    "explanation": "معیار، اثر پذیرش بر استدلال بعدی است، نه وجود جملهٔ تعارفی.",
+    "conceptIds": ["logos.dialogue.concession-in-argumentation"],
+    "sourceIds": [
+      "logos.source.van-cleave-assuring-guarding-discounting",
+      "logos.source.sep-argument"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.concession-in-argumentation-application",
+    "kind": "application",
+    "prompt": "در یک اختلاف، چطور یک پذیرش موجه بسازی و تفاوت باقی‌مانده را دقیق بگویی؟",
+    "answer": "نکتهٔ درست را با جملهٔ روشن بپذیر، دلیل پذیرش را کوتاه بگو، ادعایت را در صورت نیاز محدود کن، و بگو چه چیزی هنوز مورد اختلاف است و چه شاهدی آن را حل می‌کند.",
+    "explanation": "پذیرش بدون روشن‌کردن تفاوت باقی‌مانده، بحث را به تسلیم یا تعارف تبدیل می‌کند.",
+    "conceptIds": ["logos.dialogue.concession-in-argumentation"],
+    "sourceIds": [
+      "logos.source.van-cleave-assuring-guarding-discounting",
+      "logos.source.sep-argument"
+    ],
+    "status": "draft"
+  }
+]

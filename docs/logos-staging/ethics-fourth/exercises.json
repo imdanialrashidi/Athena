@@ -1,0 +1,40 @@
+[
+  {
+    "id": "logos.exercise.loyalty-partiality-transfer",
+    "title": "دو نوع ترجیح",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.loyalty-partiality"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-special-obligations"],
+    "prompt": "شخصی وقت آزادش را به مراقبت از مادر نیازمند اختصاص می‌دهد و همان روز در مقام مسئول استخدام می‌خواهد بدون بررسی، دوستش را انتخاب کند. دلایل مرتبط در هر مورد و یک اقدام برای تعارض استخدامی بنویس.",
+    "sampleAnswer": "نیاز و اتکای مادر به تصمیم دربارهٔ وقت شخصی مربوط است. در استخدام، وظیفهٔ ارزیابی منصفانه و حق فرصت دیگران مطرح است؛ مسئول باید رابطه را اعلام و ارزیابی را واگذار کند.",
+    "rubric": [
+      "رابطه و نیاز را توضیح بده.",
+      "نوع اختیار و اثر بر دیگران را مقایسه کن.",
+      "راه مدیریت تعارض را مشخص کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.forgiveness-accountability-transfer",
+    "title": "خطای تکرارشونده",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.forgiveness-accountability"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-forgiveness"],
+    "prompt": "همکارت دو بار بدون اجازه فایل مشترک را حذف کرده و مسئولیت پذیرفته است. یک پاسخ بنویس که بخشش احتمالی، جبران و مرز همکاری را جداگانه بررسی کند.",
+    "sampleAnswer": "ممکن است از کینه فاصله بگیرم، اما بازیابی فایل و بازبینی تغییرات را بخواهم. ادامهٔ همکاری به اعتماد و رعایت مرز تازه بستگی دارد؛ بخشش مرا مجبور به آشتی فوری نمی‌کند.",
+    "rubric": [
+      "خطا و آسیب را شناسایی کن.",
+      "جبران را از بخشش جدا کن.",
+      "مرزی روشن برای جلوگیری از تکرار پیشنهاد بده."
+    ]
+  }
+]

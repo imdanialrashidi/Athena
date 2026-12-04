@@ -12,6 +12,20 @@ const root = path.join(process.cwd(), 'academies');
 const failures = [];
 const rows = [];
 
+// One retry separates a persistently dead link from a transient DNS/TLS timeout on a slow host.
+// The audit still fails after the second attempt, so reachability is not weakened.
+async function fetchWithRetry(url, options = {}) {
+  let lastError;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      return await fetch(url, { ...options, signal: AbortSignal.timeout(25_000) });
+    } catch (error) {
+      lastError = error;
+    }
+  }
+  throw lastError;
+}
+
 for (const academy of readdirSync(root, { withFileTypes: true })) {
   if (!academy.isDirectory()) continue;
   const directory = path.join(root, academy.name, 'content', 'evidence');
@@ -36,10 +50,9 @@ for (const academy of readdirSync(root, { withFileTypes: true })) {
     }
     let http = 0;
     try {
-      const response = await fetch(data.url, {
+      const response = await fetchWithRetry(data.url, {
         redirect: 'follow',
-        headers: { 'User-Agent': 'Athena source audit' },
-        signal: AbortSignal.timeout(20_000)
+        headers: { 'User-Agent': 'Athena source audit' }
       });
       http = response.status;
     } catch (error) {
@@ -48,9 +61,8 @@ for (const academy of readdirSync(root, { withFileTypes: true })) {
     let crossref = '';
     if (data.doi) {
       try {
-        const response = await fetch(
-          `https://api.crossref.org/works/${encodeURIComponent(data.doi)}`,
-          { signal: AbortSignal.timeout(20_000) }
+        const response = await fetchWithRetry(
+          `https://api.crossref.org/works/${encodeURIComponent(data.doi)}`
         );
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const payload = await response.json();

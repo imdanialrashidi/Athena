@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.inclusive-and-exclusive-disjunction-definition",
+    "kind": "definition",
+    "prompt": "فصل شمولی و انحصاری چه تفاوتی دارند و هر کدام با چه فرمولی بیان می‌شوند؟",
+    "answer": "فصل شمولی وقتی درست است که دست‌کم یکی از دو طرف درست باشد و تنها وقتی کاذب است که هر دو نادرست باشند. فصل انحصاری وقتی درست است که دقیقاً یکی درست باشد، نه هر دو و نه هیچ‌کدام؛ فرمول آن `(P ∨ Q) ∧ ¬(P ∧ Q)` است.",
+    "explanation": "تفاوت در ردیف «هر دو درست» است: شمولی آن را می‌پذیرد، انحصاری رد می‌کند.",
+    "conceptIds": ["logos.logic.inclusive-and-exclusive-disjunction"],
+    "sourceIds": ["logos.source.sep-disjunction", "logos.source.van-cleave-negation-disjunction"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inclusive-and-exclusive-disjunction-discrimination",
+    "kind": "discrimination",
+    "prompt": "در جملهٔ «فایل را با ایمیل یا پیام‌رسان بفرست»، چطور تشخیص می‌دهی خوانش شمولی است یا انحصاری؟",
+    "answer": "بپرس آیا حالتی هست که هر دو طرف درست باشند و جمله همچنان قابل دفاع بماند. اگر بتوانی بدون تناقض بگویی «یا هر دو»، خوانش انحصاری استنباطی قابل‌لغو است و معنای پایه شمولی است. اگر بافت روشن کند که هر دو ممنوع است، خوانش انحصاری مقصود است و باید صریح گفته شود.",
+    "explanation": "خود واژهٔ «یا» به‌تنهایی خوانش را قطعی نمی‌کند؛ امکان لغو و بافت گفت‌وگو تعیین‌کننده است.",
+    "conceptIds": ["logos.logic.inclusive-and-exclusive-disjunction"],
+    "sourceIds": ["logos.source.sep-disjunction"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.inclusive-and-exclusive-disjunction-application",
+    "kind": "application",
+    "prompt": "آگهی استخدامی می‌گوید «مدرک کارشناسی یا سه سال سابقه». متقاضی هر دو را دارد. در خوانش شمولی و انحصاری چه حکمی دارد؟",
+    "answer": "در خوانش شمولی واجد شرط است، چون دست‌کم یکی از دو شرط را دارد. در خوانش انحصاری واجد شرط نیست، چون شرط را «دقیقاً یکی» می‌فهمد و او هر دو را دارد. اگر آگهی روشن نیست، باید از کارفرما پرسید یا شرط را صریح بازنویسی کرد.",
+    "explanation": "همین مثال نشان می‌دهد چرا خوانش «یا» در شرایط قراردادی باید پیش از تصمیم روشن شود.",
+    "conceptIds": ["logos.logic.inclusive-and-exclusive-disjunction"],
+    "sourceIds": ["logos.source.van-cleave-negation-disjunction"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.negation-of-compound-statements-definition",
+    "kind": "definition",
+    "prompt": "نقیض `P ∧ Q` و نقیض `P ∨ Q` چه می‌شود؟",
+    "answer": "`¬(P ∧ Q)` هم‌ارز `¬P ∨ ¬Q` است: دست‌کم یکی نادرست است. `¬(P ∨ Q)` هم‌ارز `¬P ∧ ¬Q` است: هر دو نادرست‌اند. در هر دو، عملگر عوض می‌شود و نقیض به هر دو طرف می‌رسد.",
+    "explanation": "قواعد دمورگان نشان می‌دهند که نقیض روی عطف و فصل به‌سادگی با چسباندن نقیض به هر جزء به دست نمی‌آید.",
+    "conceptIds": ["logos.logic.negation-of-compound-statements"],
+    "sourceIds": ["logos.source.sep-negation", "logos.source.van-cleave-not-both-neither-nor"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.negation-of-compound-statements-discrimination",
+    "kind": "discrimination",
+    "prompt": "نقیض `P → Q` را بنویس و دو بازنویسی نادرست را نام ببر.",
+    "answer": "نقیض درست `P ∧ ¬Q` است: مقدم درست و تالی نادرست. دو بازنویسی نادرست، `¬P ∧ ¬Q` و `¬P → ¬Q` هستند. اولی هر دو طرف را نفی می‌کند و دومی نقیض را به مقدم و تالی می‌برد، نه به کل شرط.",
+    "explanation": "شرط مادی تنها در حالتی کاذب است که مقدم درست و تالی نادرست باشد؛ نقیض آن باید همان حالت را برجسته کند.",
+    "conceptIds": ["logos.logic.negation-of-compound-statements"],
+    "sourceIds": ["logos.source.sep-classical-logic", "logos.source.sep-negation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.negation-of-compound-statements-application",
+    "kind": "application",
+    "prompt": "قاعدهٔ فرضی می‌گوید اگر پروژه تحویل داده شود و فرم امضا شود، بورس پرداخت می‌شود. کدام حالت این قاعده را نقض می‌کند؟",
+    "answer": "حالتی که پروژه تحویل داده شده، فرم امضا شده و بورس پرداخت نشده است. به بیان صوری، اگر قاعده `(A ∧ B) → C` باشد، ناقض آن `A ∧ B ∧ ¬C` است. صرف تحویل‌ندادن پروژه یا امضا نکردن فرم، ناقض قاعده نیست.",
+    "explanation": "نقیض شرط، مقدم را درست و تالی را نادرست می‌خواهد؛ نقیض‌کردن اجزای مقدم خطای رایج است.",
+    "conceptIds": ["logos.logic.negation-of-compound-statements"],
+    "sourceIds": ["logos.source.sep-classical-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.truth-table-definition",
+    "kind": "definition",
+    "prompt": "جدول ارزش برای دو گزارهٔ پایه چند ردیف دارد و چرا؟",
+    "answer": "چهار ردیف دارد، چون هر گزاره دو ارزش ممکن دارد و ترکیب دو گزاره چهار حالت می‌سازد: هر دو درست، اولی درست و دومی نادرست، اولی نادرست و دومی درست، هر دو نادرست. با افزودن هر گزارهٔ پایه، شمار ردیف‌ها دو برابر می‌شود.",
+    "explanation": "ردیف‌ها همهٔ تخصیص‌های ممکن ارزش را نشان می‌دهند و هیچ ترکیبی نباید جا بیفتد.",
+    "conceptIds": ["logos.logic.truth-table"],
+    "sourceIds": ["logos.source.van-cleave-truth-table"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.truth-table-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت جدول ارزش یک همان‌گویی و یک تناقض چیست؟",
+    "answer": "در همان‌گویی، ستون نهایی در همهٔ ردیف‌ها درست است. در تناقض، ستون نهایی در همهٔ ردیف‌ها نادرست است. اگر در برخی ردیف‌ها درست و در برخی نادرست باشد، گزاره نه همان‌گویی است و نه تناقض؛ در برخی حالت‌ها درست و در برخی نادرست است.",
+    "explanation": "همان‌گویی و تناقض به الگوی ستون نهایی در همهٔ حالت‌ها بستگی دارند، نه به یک ردیف تنها.",
+    "conceptIds": ["logos.logic.truth-table"],
+    "sourceIds": ["logos.source.van-cleave-truth-table"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.truth-table-application",
+    "kind": "application",
+    "prompt": "جدول ارزش `(P ∨ Q) ∧ ¬(P ∧ Q)` را در چهار حالت توضیح بده.",
+    "answer": "وقتی هر دو درست‌اند، فصل درست و «نه هر دو» نادرست است، پس کل جمله نادرست می‌شود. وقتی دقیقاً یکی درست است، فصل درست و «نه هر دو» درست است، پس کل جمله درست می‌شود. وقتی هر دو نادرست‌اند، فصل نادرست است و کل جمله نادرست می‌شود. پس این گزاره در دو حالت درست و در دو حالت نادرست است.",
+    "explanation": "این همان فصل انحصاری است و نشان می‌دهد چگونه ارزش زیرعبارت‌ها را به ترتیب محاسبه می‌کنیم.",
+    "conceptIds": ["logos.logic.truth-table"],
+    "sourceIds": ["logos.source.van-cleave-truth-table", "logos.source.sep-classical-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-consistency-definition",
+    "kind": "definition",
+    "prompt": "سازگاری منطقی یک مجموعه یعنی چه و با صدق واقعی چه تفاوتی دارد؟",
+    "answer": "یعنی دست‌کم یک حالت باشد که در آن همهٔ گزاره‌های مجموعه با هم درست باشند. این با صدق واقعی یکی نیست: مجموعه می‌تواند در جهان واقعی نادرست باشد و همچنان سازگار بماند، چون فقط به امکان هم‌زیستی گزاره‌ها نیاز دارد.",
+    "explanation": "سازگاری دربارهٔ وجود دست‌کم یک مدل است، نه دربارهٔ اینکه جهان واقعی چه چیزی را صادق می‌کند.",
+    "conceptIds": ["logos.logic.logical-consistency"],
+    "sourceIds": ["logos.source.sep-classical-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-consistency-discrimination",
+    "kind": "discrimination",
+    "prompt": "چرا `A → M`، `A` و `¬M` ناسازگارند، در حالی که هیچ‌کدام به‌تنهایی تناقض نیست؟",
+    "answer": "از `A` و `A → M` نتیجه می‌شود `M`، اما شرط سوم `¬M` را می‌خواهد. پس هیچ حالتی نیست که هر سه با هم درست باشند. ناسازگاری به کل مجموعه مربوط است، نه به وجود یک تناقض صریح در یکی از گزاره‌ها.",
+    "explanation": "ناسازگاری می‌تواند از ترکیب چند گزارهٔ بی‌عیب پدید بیاید؛ همین نکته آن را از تناقض یک گزاره جدا می‌کند.",
+    "conceptIds": ["logos.logic.logical-consistency"],
+    "sourceIds": ["logos.source.sep-classical-logic"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.logical-consistency-application",
+    "kind": "application",
+    "prompt": "سه شرط `A → M`، `A` و `¬M` را داری. چگونه با جدول ارزش نشان می‌دهی که ناسازگارند؟",
+    "answer": "دو گزارهٔ پایه `A` و `M` را می‌گیرم و چهار ردیف می‌سازم. در هر ردیف ارزش `A → M`، `A` و `¬M` را حساب می‌کنم. هیچ ردیفی پیدا نمی‌شود که هر سه درست باشند؛ پس مجموعه ناسازگار است. اگر ردیفی با هر سه درست پیدا می‌شد، مجموعه سازگار بود.",
+    "explanation": "آزمون سازگاری با جدول ارزش، جست‌وجوی ردیفی است که همهٔ گزاره‌ها در آن درست باشند.",
+    "conceptIds": ["logos.logic.logical-consistency"],
+    "sourceIds": ["logos.source.van-cleave-truth-table", "logos.source.sep-classical-logic"],
+    "status": "draft"
+  }
+]

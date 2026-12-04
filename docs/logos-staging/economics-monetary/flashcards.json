@@ -1,0 +1,92 @@
+[
+  {
+    "id": "logos.card.monetary-policy-transmission-definition",
+    "kind": "definition",
+    "prompt": "یک زنجیرهٔ ممکن انتقال افزایش نرخ سیاستی چیست؟",
+    "answer": "نرخ سیاستی، نرخ وام و اعتبار، مخارج، فعالیت اقتصادی و در ادامه فشار قیمت‌ها.",
+    "explanation": "هر حلقه و زمان انتقال به شرایط وابسته است.",
+    "conceptIds": ["logos.economics.monetary-policy-transmission"],
+    "sourceIds": ["logos.source.boe-policy-transmission"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.monetary-policy-transmission-application",
+    "kind": "application",
+    "prompt": "چرا قسط وام مسکن با نرخ ثابت ممکن است فوراً تغییر نکند؟",
+    "answer": "چون قرارداد نرخ را برای دوره‌ای تثبیت کرده است.",
+    "explanation": "شرایط تجدید قرارداد را بررسی کن.",
+    "conceptIds": ["logos.economics.monetary-policy-transmission"],
+    "sourceIds": ["logos.source.boe-policy-transmission"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.monetary-policy-transmission-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا افزایش نرخ سیاستی اندازهٔ افت فروش یک بنگاه را تعیین می‌کند؟",
+    "answer": "خیر؛ وابستگی مشتریان به وام و عوامل دیگر نیز مهم‌اند.",
+    "explanation": "برای اندازه‌گیری به دادهٔ بنگاه و بازار نیاز است.",
+    "conceptIds": ["logos.economics.monetary-policy-transmission"],
+    "sourceIds": ["logos.source.boe-policy-transmission"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bank-money-creation-definition",
+    "kind": "definition",
+    "prompt": "با اعطای وام جدید و ثبت سپرده، ترازنامهٔ بانک چگونه تغییر می‌کند؟",
+    "answer": "دارایی وام و بدهی سپرده هم‌زمان افزایش می‌یابند.",
+    "explanation": "وام‌گیرنده نیز سپرده و بدهی دارد.",
+    "conceptIds": ["logos.economics.bank-money-creation"],
+    "sourceIds": ["logos.source.boe-money-creation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bank-money-creation-application",
+    "kind": "application",
+    "prompt": "وام و سپرده هر دو ۱۰۰ هستند. بازپرداخت ۳۰ واحد اصل به همان بانک چه می‌کند؟",
+    "answer": "هر دو به ۷۰ کاهش می‌یابند، با فرض نبود جریان دیگر.",
+    "explanation": "بهره و کارمزد در این مثال حذف شده‌اند.",
+    "conceptIds": ["logos.economics.bank-money-creation"],
+    "sourceIds": ["logos.source.boe-money-creation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bank-money-creation-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا انتقال ۳۰ واحد بین دو مشتری همان بانک به‌تنهایی مجموع سپرده را کم می‌کند؟",
+    "answer": "خیر؛ سپردهٔ یکی کم و سپردهٔ دیگری به همان میزان زیاد می‌شود.",
+    "explanation": "انتقال را از بازپرداخت اصل وام جدا کن.",
+    "conceptIds": ["logos.economics.bank-money-creation"],
+    "sourceIds": ["logos.source.boe-money-creation"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aggregate-supply-demand-shocks-definition",
+    "kind": "definition",
+    "prompt": "شوک نامطلوب عرضه در مدل ساده چه جهت‌هایی برای قیمت و تولید دارد؟",
+    "answer": "با ثابت بودن سایر عوامل می‌تواند قیمت را بالا و تولید را پایین ببرد.",
+    "explanation": "این پیش‌بینی مدل است، نه تشخیص قطعی علت.",
+    "conceptIds": ["logos.economics.aggregate-supply-demand-shocks"],
+    "sourceIds": ["logos.source.openstax-ad-as-shocks"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aggregate-supply-demand-shocks-application",
+    "kind": "application",
+    "prompt": "افزایش قیمت انرژی را با چه داده‌ای بهتر بررسی می‌کنی؟",
+    "answer": "زمان تغییر هزینهٔ انرژی و تفاوت اثر بر صنایع پرمصرف و کم‌مصرف.",
+    "explanation": "عوامل هم‌زمان را نیز بررسی کن.",
+    "conceptIds": ["logos.economics.aggregate-supply-demand-shocks"],
+    "sourceIds": ["logos.source.openstax-ad-as-shocks"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.aggregate-supply-demand-shocks-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا افزایش قیمت یک کالا به معنای افزایش قطعی سطح عمومی قیمت‌هاست؟",
+    "answer": "خیر؛ برای سطح عمومی باید شاخص گسترده‌تری از قیمت‌ها را دید.",
+    "explanation": "قیمت نسبی با شاخص عمومی فرق دارد.",
+    "conceptIds": ["logos.economics.aggregate-supply-demand-shocks"],
+    "sourceIds": ["logos.source.openstax-ad-as-shocks"],
+    "status": "draft"
+  }
+]

@@ -33,18 +33,18 @@ Use a transparent editorial rubric to select concepts: practical usefulness in e
 
 Provide 10 coherent paths with free exploration alongside them. These are outcome requirements; Codex researches their precise ordering, modules and content IDs:
 
-| Path | Exit capability |
-|---|---|
-| P01 — قدرت استدلال پایه | Reconstruct claims, premises and inference; formulate an objection or counterexample. |
-| P02 — مناظره و تفکر انتقادی | Distinguish fallacies from legitimate arguments; defend and revise an argument aloud. |
-| P03 — چگونه بدانیم؟ | Justify beliefs, evaluate sources, interpret uncertainty and causal evidence. |
-| P04 — فلسفه زندگی و آزادی فردی | Compare competing accounts of meaning, autonomy, flourishing and responsibility; apply them to choices. |
-| P05 — اخلاق در زندگی واقعی | Analyze a dilemma through multiple ethical frameworks and explain trade-offs. |
-| P06 — سیاست، آزادی و نهادها | Compare political ideas and institutions across dimensions; distinguish values from empirical outcomes. |
-| P07 — اقتصاد برای زندگی و کار | Evaluate purchasing power, inflation, incentives, opportunities, risk and policy claims. |
-| P08 — فلسفه دین و جهان‌بینی | Reconstruct and evaluate serious arguments for and against religious and nonreligious views. |
-| P09 — شناخت جهان و آینده | Interpret progress, setbacks, AI forecasts and social change using dated evidence. |
-| P10 — تصمیم‌گیری و مناظره پیشرفته | Integrate the prior skills in novel practical decisions and multi-round debates. |
+| Path                              | Exit capability                                                                                         |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| P01 — قدرت استدلال پایه           | Reconstruct claims, premises and inference; formulate an objection or counterexample.                   |
+| P02 — مناظره و تفکر انتقادی       | Distinguish fallacies from legitimate arguments; defend and revise an argument aloud.                   |
+| P03 — چگونه بدانیم؟               | Justify beliefs, evaluate sources, interpret uncertainty and causal evidence.                           |
+| P04 — فلسفه زندگی و آزادی فردی    | Compare competing accounts of meaning, autonomy, flourishing and responsibility; apply them to choices. |
+| P05 — اخلاق در زندگی واقعی        | Analyze a dilemma through multiple ethical frameworks and explain trade-offs.                           |
+| P06 — سیاست، آزادی و نهادها       | Compare political ideas and institutions across dimensions; distinguish values from empirical outcomes. |
+| P07 — اقتصاد برای زندگی و کار     | Evaluate purchasing power, inflation, incentives, opportunities, risk and policy claims.                |
+| P08 — فلسفه دین و جهان‌بینی       | Reconstruct and evaluate serious arguments for and against religious and nonreligious views.            |
+| P09 — شناخت جهان و آینده          | Interpret progress, setbacks, AI forecasts and social change using dated evidence.                      |
+| P10 — تصمیم‌گیری و مناظره پیشرفته | Integrate the prior skills in novel practical decisions and multi-round debates.                        |
 
 Suggested routine: 15–20 minutes/day, e.g. 5 minutes due-card review, 4 minutes new learning, 8 minutes practical scenario and 2 minutes reflection. Reduce new items during high backlog. Introduce essentials before advanced mixed practice. Weekly transfer practice and periodic reassessment with unused items. The schedule is a design suggestion, not a validated dosage. Map to existing session/settings support.
 
@@ -52,38 +52,38 @@ Suggested routine: 15–20 minutes/day, e.g. 5 minutes due-card review, 4 minute
 
 Exactly 520 unique planned concepts across 14 primary domains. Cross-tags are encouraged, but each concept counts once. Preserve all categories and a coherent reasoning core while increasing the four priority domains. The quotas are approved editorial targets for this revision, not a fixed chapter list; do not silently change them.
 
-| Code | Primary domain | Previous | Revised | Ordinary applied exercises |
-|---|---|---:|---:|---:|
-| LOG | منطق و مغالطات | 55 | **45** | 18 |
-| EPI | فلسفه کاربردی، فلسفه زندگی و معرفت‌شناسی | 45 | **70** | 28 |
-| ETH | فلسفه اخلاق و اخلاق کاربردی | 40 | **55** | 24 |
-| POL | علوم سیاسی، فلسفه سیاسی و ایدئولوژی‌ها | 40 | **65** | 26 |
-| ECO | اقتصاد نظری و کاربردی | 35 | **65** | 26 |
-| PSY | روان‌شناسی و سوگیری‌های شناختی | 40 | **30** | 12 |
-| STA | احتمال و آمار | 35 | **25** | 12 |
-| SCI | روش علمی و ارزیابی شواهد | 35 | **25** | 12 |
-| REL | فلسفه دین و نقد ادعاهای دینی | 35 | **35** | 12 |
-| PRO | پیشرفت بشریت و تمدن | 30 | **20** | 8 |
-| DEB | مناظره و اقناع | 35 | **30** | 12 |
-| AI | هوش مصنوعی و آینده بشریت | 30 | **20** | 8 |
-| MOD | مدل‌های ذهنی و تصمیم‌گیری | 30 | **20** | 6 |
-| HIS | تاریخ و جامعه‌شناسی | 35 | **15** | 6 |
-| **Total** | | **520** | **520** | **210** |
+| Code      | Primary domain                           | Previous | Revised | Ordinary applied exercises |
+| --------- | ---------------------------------------- | -------: | ------: | -------------------------: |
+| LOG       | منطق و مغالطات                           |       55 |  **45** |                         18 |
+| EPI       | فلسفه کاربردی، فلسفه زندگی و معرفت‌شناسی |       45 |  **70** |                         28 |
+| ETH       | فلسفه اخلاق و اخلاق کاربردی              |       40 |  **55** |                         24 |
+| POL       | علوم سیاسی، فلسفه سیاسی و ایدئولوژی‌ها   |       40 |  **65** |                         26 |
+| ECO       | اقتصاد نظری و کاربردی                    |       35 |  **65** |                         26 |
+| PSY       | روان‌شناسی و سوگیری‌های شناختی           |       40 |  **30** |                         12 |
+| STA       | احتمال و آمار                            |       35 |  **25** |                         12 |
+| SCI       | روش علمی و ارزیابی شواهد                 |       35 |  **25** |                         12 |
+| REL       | فلسفه دین و نقد ادعاهای دینی             |       35 |  **35** |                         12 |
+| PRO       | پیشرفت بشریت و تمدن                      |       30 |  **20** |                          8 |
+| DEB       | مناظره و اقناع                           |       35 |  **30** |                         12 |
+| AI        | هوش مصنوعی و آینده بشریت                 |       30 |  **20** |                          8 |
+| MOD       | مدل‌های ذهنی و تصمیم‌گیری                |       30 |  **20** |                          6 |
+| HIS       | تاریخ و جامعه‌شناسی                      |       35 |  **15** |                          6 |
+| **Total** |                                          |  **520** | **520** |                    **210** |
 
 EPI + ETH + POL + ECO: **255/520 (49.0%)**, up from 160/520 (30.8%). REL adds 35 concepts on philosophy of religion, bringing philosophical, ethical, political and economic topics together to 290/520 (55.8%). These percentages describe content allocation, not study time or measured effectiveness.
 
-| Artifact | Minimum | Counting rule |
-|---|---:|---|
-| Concept pages | 520 | exactly 520 unique mapped targets; no alias pages counted twice |
-| Flashcards | 1,560 | >=3 distinct cards per concept |
-| Applied practice | 250 | 210 ordinary items above + 40 distinct multi-step scenarios |
-| Unseen transfer items | 60 | separate assessment pool; not routine training |
-| Comparisons | 30 | genuine axes and meaningful distinctions |
-| Debate dossiers | 30 | balanced arguments, evidence, replies and crux |
-| Evidence library entries | 100 | distinct, verified scholarly/data records; not unexamined links |
-| Learning paths | 10 | paths above |
-| Playbook techniques | 15 | practical techniques; distinct from dossiers |
-| Real-world challenges | 14 | at least one per domain; report if unsupported by current contract |
+| Artifact                 | Minimum | Counting rule                                                      |
+| ------------------------ | ------: | ------------------------------------------------------------------ |
+| Concept pages            |     520 | exactly 520 unique mapped targets; no alias pages counted twice    |
+| Flashcards               |   1,560 | >=3 distinct cards per concept                                     |
+| Applied practice         |     250 | 210 ordinary items above + 40 distinct multi-step scenarios        |
+| Unseen transfer items    |      60 | separate assessment pool; not routine training                     |
+| Comparisons              |      30 | genuine axes and meaningful distinctions                           |
+| Debate dossiers          |      30 | balanced arguments, evidence, replies and crux                     |
+| Evidence library entries |     100 | distinct, verified scholarly/data records; not unexamined links    |
+| Learning paths           |      10 | paths above                                                        |
+| Playbook techniques      |      15 | practical techniques; distinct from dossiers                       |
+| Real-world challenges    |      14 | at least one per domain; report if unsupported by current contract |
 
 For the 40 scenarios, 30 comparisons, 30 dossiers and 100 evidence entries, allocate at least half of each inventory to the four priority domains combined, while ensuring all 14 domains are represented in each inventory. Cross-link instead of duplicating material. Do not use quotas to justify weak citations or artificial topics. At least three independent transfer-style ordinary practice exercises per domain, separate from the 60 holdouts.
 
@@ -245,13 +245,13 @@ If research access is blocked, record the missing evidence, keep unverified entr
 
 ## 13. Acceptance criteria and completion report
 
-| Criterion | Required evidence |
-|---|---|
-| A1 — Coverage | exactly 520 mapped and at least 520 verified published unique concepts, all 14 revised quotas and supporting minima; validated inventory and ID map; no duplicate/placeholder inflation |
+| Criterion                            | Required evidence                                                                                                                                                                                                                                         |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A1 — Coverage                        | exactly 520 mapped and at least 520 verified published unique concepts, all 14 revised quotas and supporting minima; validated inventory and ID map; no duplicate/placeholder inflation                                                                   |
 | A2 — Pedagogy and practical transfer | each concept linked to at least 3 distinct recall/application/contrast cards; explicit practical use, objective answers and feedback, open-response rubrics, 40 multi-step cases, 60 separate holdouts; actual learning-session tests and editorial audit |
-| A3 — Research and intellectual rigor | agent-authored research manifest and claim-to-source ledger with inspected references, source checks and editorial audit; accurate treatment of opposing views; dated quantitative evidence, no fabricated citations or unsupported claims |
-| A4 — Integration | existing schemas, IDs, published routes, paths, search, review and practice work in current Athena and non-root static deployment; actual build and browser evidence where available |
-| A5 — Scope & integrity | changes restricted to Logos content and necessary repository-owned documentation/content indexes; no data loss, destructive changes, hidden engine rewrite, private profile disclosure or other academy content; full diff review and relevant tests |
-| A6 — Persian editorial quality | fluent Persian, usable mobile/RTL lessons, readable tables/math and clear hierarchy using existing design; no placeholders; screenshots/interaction checks if browser exists, report unexecuted otherwise |
+| A3 — Research and intellectual rigor | agent-authored research manifest and claim-to-source ledger with inspected references, source checks and editorial audit; accurate treatment of opposing views; dated quantitative evidence, no fabricated citations or unsupported claims                |
+| A4 — Integration                     | existing schemas, IDs, published routes, paths, search, review and practice work in current Athena and non-root static deployment; actual build and browser evidence where available                                                                      |
+| A5 — Scope & integrity               | changes restricted to Logos content and necessary repository-owned documentation/content indexes; no data loss, destructive changes, hidden engine rewrite, private profile disclosure or other academy content; full diff review and relevant tests      |
+| A6 — Persian editorial quality       | fluent Persian, usable mobile/RTL lessons, readable tables/math and clear hierarchy using existing design; no placeholders; screenshots/interaction checks if browser exists, report unexecuted otherwise                                                 |
 
 Report each criterion and actual check using `passed`, `failed`, `blocked`, `unproven`, or `unexecuted`; include real command, cwd, exit code/output or blocker. Include counts by type/domain/status, manifest and source ledger locations, baseline vs final build result, notable editorial decisions, review findings and remaining risk. Do not claim completion based on file creation or a build alone. Completion = all verified published targets, real integration, documented residual limitations. If one session cannot finish, leave a precise resumable report including completed/pending keys, actual commands, blockers and next coherent slice; partial completion is not final acceptance.

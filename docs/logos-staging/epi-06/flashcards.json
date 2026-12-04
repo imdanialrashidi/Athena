@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.jamess-pragmatic-account-of-truth-definition",
+    "kind": "definition",
+    "prompt": "تقریر جیمز از صدق چه چیزی را معیار می‌داند و چه قیدی بر «سودمندی» می‌گذارد؟",
+    "answer": "صدق را «خوب در راه باور، به دلایل مشخص و قابل ذکر» می‌داند و آن را سودمند در بلندمدت و در مجموع می‌فهمد، نه سود فوری. ایده‌ها تا آنجا صادق‌اند که به رابطهٔ رضایت‌بخش با تجربه کمک کنند و با باورهای دیگر سازگار بمانند.",
+    "explanation": "قید «بلندمدت» و «دلایل قابل ذکر» همان چیزی است که خوانش «هر باور آرام‌بخش صادق است» را رد می‌کند.",
+    "conceptIds": ["logos.philosophy.jamess-pragmatic-account-of-truth"],
+    "sourceIds": ["logos.source.sep-pragmatism", "logos.source.sep-james"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.jamess-pragmatic-account-of-truth-discrimination",
+    "kind": "discrimination",
+    "prompt": "«این باور به من آرامش می‌دهد» با «این باور در آزمون تجربه دوام می‌آورد» چه تفاوتی دارد؟",
+    "answer": "اولی گزارشی دربارهٔ حال باورمند است؛ دومی ادعایی دربارهٔ رابطهٔ باور با تجربه و پیش‌بینی. جیمز آرامش را حداکثر مرتبط با صدق می‌داند، اما آزمون تجربی و سازگاری با دیگر باورها را شرط صدق کامل می‌شمارد.",
+    "explanation": "یکی‌گرفتن این دو، همان خطایی است که نقد راسل به جیمز نسبت می‌دهد؛ خود جیمز این یکی‌گرفتن را نمی‌پذیرد.",
+    "conceptIds": ["logos.philosophy.jamess-pragmatic-account-of-truth"],
+    "sourceIds": ["logos.source.sep-pragmatism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.jamess-pragmatic-account-of-truth-application",
+    "kind": "application",
+    "prompt": "همکاری می‌گوید باور به تحویل پروژه تا پایان ماه به او انرژی می‌دهد و پس باور او صادق است. با کدام دو پرسش ادعای او را می‌سنجی؟",
+    "answer": "اول می‌پرسم اگر این باور صادق باشد چه تفاوت عملی در برنامه و پیش‌بینی‌ها ایجاد می‌شود و چه چیزی آن را نقض می‌کند. دوم می‌پرسم آیا با سابقهٔ تحویل، منابع و باورهای دیگرش سازگار می‌ماند یا فقط با امید او سازگار است.",
+    "explanation": "انرژی و امید می‌توانند انگیزهٔ بررسی باشند، اما جای شاهد دربارهٔ تحویل را نمی‌گیرند.",
+    "conceptIds": ["logos.philosophy.jamess-pragmatic-account-of-truth"],
+    "sourceIds": ["logos.source.sep-pragmatism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.secular-humanism-definition",
+    "kind": "definition",
+    "prompt": "انسان‌گرایی سکولار اخلاق را بر چه مبنایی استوار می‌کند و «سکولار» در این اصطلاح چه معنایی دارد؟",
+    "answer": "بر رفاه و توان رنج‌بردن و شکوفاشدن موجودات زنده، با تکیه بر عقل و همدلی و مسئولیت در برابر دیگران و نسل‌های آینده. «سکولار» یعنی مبنای اخلاق به مرجعیت فرابشری واگذار نمی‌شود، نه اینکه انسان‌گرا لزوماً با دین خصومت داشته باشد.",
+    "explanation": "این تعریف از اعلامیهٔ آمستردام ۲۰۲۲ گرفته شده است؛ سکولار بودن دربارهٔ منبع توجیه است، نه دربارهٔ دشمنی با دین.",
+    "conceptIds": ["logos.philosophy.secular-humanism"],
+    "sourceIds": ["logos.source.amsterdam-declaration-2022"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.secular-humanism-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت انسان‌گرایی سکولار با نیهیلیسم و با علم‌پرستی چیست؟",
+    "answer": "نیهیلیسم داوری ارزشی را بی‌مبنا می‌داند یا کنار می‌گذارد؛ انسان‌گرایی سکولار ارزش‌ها را بر رنج و شکوفایی بنا می‌کند. علم‌پرستی علم را منبع هدف می‌داند؛ انسان‌گرایی سکولار علم را وسیله و ارزش‌های انسانی را تعیین‌کنندهٔ هدف می‌شمارد.",
+    "explanation": "هر دو تفاوت در متن اعلامیه ریشه دارد: اخلاق بدون منبع فرابشری، و علم به‌عنوان وسیله نه هدف.",
+    "conceptIds": ["logos.philosophy.secular-humanism"],
+    "sourceIds": ["logos.source.amsterdam-declaration-2022"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.secular-humanism-application",
+    "kind": "application",
+    "prompt": "در تصمیم دربارهٔ بودجهٔ یک برنامهٔ مراقبتی، چگونه سه رشتهٔ عقل، همدلی و مسئولیت را جداگانه به کار می‌بری؟",
+    "answer": "با عقل، شواهد و ادعاهای علّی دربارهٔ اثر برنامه را می‌سنجم. با همدلی، می‌پرسم چه کسی رنج می‌برد یا شکوفا می‌شود و چه کسی در محاسبه غایب است. با مسئولیت، مشخص می‌کنم چه کسی پاسخ‌گو است، چه کسانی آسیب می‌بینند و تصمیم چگونه بازبینی می‌شود.",
+    "explanation": "جدا کردن این سه رشته مانع می‌شود که کارایی، دلسوزی یا پاسخ‌گویی به‌تنهایی تصمیم را قبضه کند.",
+    "conceptIds": ["logos.philosophy.secular-humanism"],
+    "sourceIds": ["logos.source.amsterdam-declaration-2022"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.personal-autonomy-definition",
+    "kind": "definition",
+    "prompt": "خودآیینی شخصی چه تفاوتی با آزادی به معنای نبود مانع بیرونی دارد؟",
+    "answer": "آزادی بیشتر به توان عمل کردن بدون مانع مربوط است؛ خودآیینی به استقلال و اصالت خواسته‌ها و ارزش‌هایی مربوط است که شخص را به عمل برمی‌انگیزند. خودآیینی دو شرط دارد: شایستگی برای تصمیم و تأیید تأملی یا شناسایی خواسته‌ها.",
+    "explanation": "می‌توان مانع بیرونی نداشت و باز هم در یک تصمیم خاص خودآیین نبود، یا گزینه‌های محدودی داشت و در همان چارچوب خودآیین بود.",
+    "conceptIds": ["logos.philosophy.personal-autonomy"],
+    "sourceIds": ["logos.source.sep-autonomy-moral", "logos.source.berlin-two-concepts"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.personal-autonomy-discrimination",
+    "kind": "discrimination",
+    "prompt": "کسی هیچ مانع بیرونی ندارد اما فقط خواستهٔ خانواده را تکرار می‌کند. آیا می‌توان گفت خودآیین است؟",
+    "answer": "نبود مانع به‌تنهایی کافی نیست. باید بپرسی آیا می‌تواند دلیل خودش را توضیح بدهد، گزینه‌های دیگر را سنجیده و انتخاب را تأیید می‌کند، و با چه شاهدی نظرش را عوض می‌کند. اگر فقط از ترس یا عادت تن داده باشد، در این تصمیم خودآیین نیست.",
+    "explanation": "هم‌راستایی با خواستهٔ خانواده به‌خودی‌خود خودآیینی را نقض نمی‌کند؛ آنچه مهم است فرایند تأمل و امکان بازبینی است.",
+    "conceptIds": ["logos.philosophy.personal-autonomy"],
+    "sourceIds": ["logos.source.sep-autonomy-moral"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.personal-autonomy-application",
+    "kind": "application",
+    "prompt": "پیش از یک انتخاب مهم، کدام سه پرسش را برای سنجش خودآیینی می‌پرسی؟",
+    "answer": "دلیل من چیست و می‌توانم آن را برای مخالف توضیح بدهم؟ آیا دست‌کم دو گزینهٔ دیگر و هزینه‌شان را سنجیده‌ام؟ آیا این خواسته را تأیید می‌کنم یا از ترس و فشار به آن تن داده‌ام؟ پرسش چهارم این است که چه شاهد یا اتفاقی مرا به بازبینی وامی‌دارد.",
+    "explanation": "این پرسش‌ها نبود مانع را با تأیید تأملی و امکان بازبینی ترکیب می‌کنند.",
+    "conceptIds": ["logos.philosophy.personal-autonomy"],
+    "sourceIds": ["logos.source.sep-autonomy-moral"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-desires-definition",
+    "kind": "definition",
+    "prompt": "خواستهٔ مرتبهٔ دوم چیست و با خواستهٔ ارادی چه تفاوتی دارد؟",
+    "answer": "خواستهٔ مرتبهٔ دوم خواسته‌ای دربارهٔ یک خواستهٔ دیگر است، مثل «می‌خواهم بخواهم ورزش کنم». خواستهٔ ارادی خواسته‌ای است که یک خواستهٔ مرتبهٔ اول واقعاً ارادهٔ شخص شود و عمل را به راه بیندازد. هر خواستهٔ ارادی یک خواستهٔ مرتبهٔ دوم است، اما هر خواستهٔ مرتبهٔ دومی خواستهٔ ارادی نیست.",
+    "explanation": "تفاوت در اثرگذاری است: خواستهٔ ارادی به حاکمیت خواسته بر عمل متعهد است، خواستهٔ مرتبهٔ دوم نه.",
+    "conceptIds": ["logos.philosophy.second-order-desires"],
+    "sourceIds": ["logos.source.sep-autonomy-moral", "logos.source.sep-freewill"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-desires-discrimination",
+    "kind": "discrimination",
+    "prompt": "«می‌خواهم بخواهم ورزش کنم» با «می‌خواهم خواستهٔ ورزش بر رفتارم حاکم باشد» چه تفاوتی دارد؟",
+    "answer": "اولی خواستهٔ مرتبهٔ دوم بدون خواستهٔ ارادی است؛ شخص ممکن است برایش مهم نباشد که این خواسته بر عملش اثر بگذارد. دومی خواستهٔ ارادی است و به اثرگذاری متعهد می‌شود. تنها دومی است که اگر خواستهٔ رقیب غالب شود، شکست می‌خورد.",
+    "explanation": "صرفِ خواستنِ خواستن، خودآیینی یا آزادی را تضمین نمی‌کند؛ باید دید کدام خواسته ارادهٔ شخص شده است.",
+    "conceptIds": ["logos.philosophy.second-order-desires"],
+    "sourceIds": ["logos.source.sep-autonomy-moral"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.second-order-desires-application",
+    "kind": "application",
+    "prompt": "در مورد کسی که هم می‌خواهد پیام را جواب بدهد و هم می‌خواهد نخواهد جواب بدهد، سه سطح خواسته را چگونه جدا می‌کنی؟",
+    "answer": "خواستهٔ اول: «می‌خواهم جواب بدهم.» خواستهٔ دوم: «می‌خواهم نخواهم جواب بدهم.» خواستهٔ ارادی: «می‌خواهم خواستهٔ خواب بر رفتارم حاکم باشد.» اگر او جواب بدهد، خواستهٔ ارادی‌اش شکست خورده و در این عمل، از دید فرانکفورت، آزادی کامل ندارد.",
+    "explanation": "این تحلیل سه سطح را از هم جدا می‌کند و نشان می‌دهد چرا «خواستنِ نخواستن» با «حاکم کردن خواستهٔ دیگر» یکی نیست.",
+    "conceptIds": ["logos.philosophy.second-order-desires"],
+    "sourceIds": ["logos.source.sep-autonomy-moral", "logos.source.sep-freewill"],
+    "status": "draft"
+  }
+]

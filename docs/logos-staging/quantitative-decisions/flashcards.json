@@ -1,0 +1,161 @@
+[
+  {
+    "id": "logos.card.bayes-rule-definition",
+    "kind": "definition",
+    "prompt": "برای محاسبهٔ احتمالِ نقص به شرط مشاهدهٔ هشدار، مخرج چه کسانی را در بر می‌گیرد؟",
+    "answer": "همهٔ مواردی که هشدار گرفته‌اند، چه ناقص و چه کامل.",
+    "explanation": "صورت، هشدارهای مربوط به موارد ناقص است.",
+    "conceptIds": ["logos.evidence.bayes-rule"],
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics",
+      "logos.source.gigerenzer-hoffrage-1995"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bayes-rule-application",
+    "kind": "application",
+    "prompt": "از ۴۰۰ بسته، ۴۰ بسته ناقص‌اند. ابزار نیمی از ناقص‌ها و یک‌دهم بقیه را علامت می‌زند. سهمِ ناقص‌ها از علامت‌خورده‌ها چیست؟",
+    "answer": "۲۰ از ۵۶، حدود ۳۵٫۷ درصد.",
+    "explanation": "در جمع ۵۶ علامت، ۳۶ علامتِ موارد سالم هم هست.",
+    "conceptIds": ["logos.evidence.bayes-rule"],
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics",
+      "logos.source.gigerenzer-hoffrage-1995"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.bayes-rule-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر هیچ موردی در مدلِ علامت‌گذاری امکانِ هشدار ندارد، احتمال نقص به شرط هشدار چه می‌شود؟",
+    "answer": "برای این شرط در مدل تعریف نشده است.",
+    "explanation": "احتمالِ شرط در مخرج صفر می‌شود.",
+    "conceptIds": ["logos.evidence.bayes-rule"],
+    "sourceIds": [
+      "logos.source.openstax-intro-statistics",
+      "logos.source.gigerenzer-hoffrage-1995"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.expected-value-distribution-definition",
+    "kind": "definition",
+    "prompt": "وزن هر پیامد در محاسبهٔ امید ریاضی چیست؟",
+    "answer": "احتمالِ همان پیامد در توزیعِ مورد استفاده.",
+    "explanation": "برای پیامدهای مجزا و کامل، جمع احتمال‌ها یک است.",
+    "conceptIds": ["logos.evidence.expected-value-distribution"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.expected-value-distribution-application",
+    "kind": "application",
+    "prompt": "هزینه با احتمال سه‌چهارم صفر و با احتمال یک‌چهارم ۱۲۰ واحد است. امیدِ هزینه چیست؟",
+    "answer": "۳۰ واحد پول.",
+    "explanation": "از حاصل‌ضرب ۱۲۰ در یک‌چهارم به دست می‌آید.",
+    "conceptIds": ["logos.evidence.expected-value-distribution"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.expected-value-distribution-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر هیچ پیامدِ ممکنی دقیقاً برابر امید نیست، حساب چه نوع اطلاعاتی دارد؟",
+    "answer": "میانگینِ وزنیِ توزیع را نشان می‌دهد و یکی از پیامدهای الزامی نیست.",
+    "explanation": "برای ریسکِ تک‌بار هنوز دامنه و بزرگی پیامدها مهم‌اند.",
+    "conceptIds": ["logos.evidence.expected-value-distribution"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.absolute-relative-risk-definition",
+    "kind": "definition",
+    "prompt": "تفاضل ریسک به واحد درصد و نسبت ریسک چگونه محاسبه می‌شوند؟",
+    "answer": "برای تفاضل دو احتمال را از هم کم می‌کنیم. برای نسبت ریسک گروه مورد نظر را بر ریسک مرجع تقسیم می‌کنیم.",
+    "explanation": "مرجع و جهت مقایسه را مشخص کن.",
+    "conceptIds": ["logos.evidence.absolute-relative-risk"],
+    "sourceIds": ["logos.source.cochrane-effect-measures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.absolute-relative-risk-application",
+    "kind": "application",
+    "prompt": "در ثبت ماهانه، نرخ خطا از ۴۰ به ۳۰ در هزار رسیده است. تفاضل و نسبت کدام‌اند؟",
+    "answer": "منفی یک واحد درصد و ۰٫۷۵.",
+    "explanation": "کاهش نسبی ۲۵ درصد است و اختلاف ده در هزار.",
+    "conceptIds": ["logos.evidence.absolute-relative-risk"],
+    "sourceIds": ["logos.source.cochrane-effect-measures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.absolute-relative-risk-discrimination",
+    "kind": "discrimination",
+    "prompt": "برای ۱۰ رخداد در میان ۲۰۰ مورد، مخرجِ ریسک و شانس آماری چه‌اند؟",
+    "answer": "مخرج ریسک ۲۰۰ و مخرج شانس ۱۹۰ است.",
+    "explanation": "ریسک بر کل و شانس بر موارد بدون پیامد تقسیم می‌شود.",
+    "conceptIds": ["logos.evidence.absolute-relative-risk"],
+    "sourceIds": ["logos.source.cochrane-effect-measures"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.graphical-integrity-definition",
+    "kind": "definition",
+    "prompt": "چرا در یک نمودار میله‌ای ساده، مبدأ صفر برای مقایسهٔ مقدار اهمیت دارد؟",
+    "answer": "طول هر میله به میزانِ مقدار مربوط است و حذف ابتدای مقیاس نسبت طول‌ها را تغییر می‌دهد.",
+    "explanation": "هنگام خواندن شکل، برچسب محور و مقدار را کنترل کن.",
+    "conceptIds": ["logos.evidence.graphical-integrity"],
+    "sourceIds": ["logos.source.ons-chart-axes", "logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.graphical-integrity-application",
+    "kind": "application",
+    "prompt": "دو نمودارِ خطی دادهٔ یکسان دارند ولی یکی عمودی کشیده‌تر است. نرخ تغییر را با چه چیزی می‌خوانی؟",
+    "answer": "تغییرِ عددیِ مقدار تقسیم بر فاصلهٔ واقعیِ زمان.",
+    "explanation": "شیب دیداری با نسبت ابعاد تصویر هم عوض می‌شود.",
+    "conceptIds": ["logos.evidence.graphical-integrity"],
+    "sourceIds": ["logos.source.ons-chart-axes", "logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.graphical-integrity-discrimination",
+    "kind": "discrimination",
+    "prompt": "آیا هر نمودار خطی با مبدأ غیرصفر را باید کنار گذاشت؟",
+    "answer": "خیر. اگر دامنه و واحد روشن باشند، محور محدودتر می‌تواند تغییر کوچک را خواناتر کند.",
+    "explanation": "در مقایسهٔ دو نمودار باید فرض‌های نمایش و مقیاس را جدا بررسی کرد.",
+    "conceptIds": ["logos.evidence.graphical-integrity"],
+    "sourceIds": ["logos.source.ons-chart-axes", "logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sampling-standard-error-definition",
+    "kind": "definition",
+    "prompt": "خطای استاندارد میانگین، پراکندگیِ چه چیزی است؟",
+    "answer": "پراکندگی میانگین‌ها در نمونه‌گیری تکراری با همان طرح.",
+    "explanation": "انحراف معیار افراد به مجموعهٔ دیگری تعلق دارد.",
+    "conceptIds": ["logos.evidence.sampling-standard-error"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sampling-standard-error-application",
+    "kind": "application",
+    "prompt": "انحراف معیار جامعه ۱۲ است و ۳۶ مشاهدهٔ مستقل داریم. خطای استانداردِ میانگین چند است؟",
+    "answer": "۲ واحد.",
+    "explanation": "۱۲ را بر ریشهٔ دوم ۳۶ تقسیم می‌کنیم.",
+    "conceptIds": ["logos.evidence.sampling-standard-error"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.sampling-standard-error-discrimination",
+    "kind": "discrimination",
+    "prompt": "اگر حجم نمونه بیشتر و چارچوب نمونه‌گیری همچنان ناقص باشد، چه چیزی ممکن است باقی بماند؟",
+    "answer": "سوگیری ناشی از پوشش ناقص.",
+    "explanation": "خطای استانداردِ کم لزوماً خطای کل را کوچک نمی‌کند.",
+    "conceptIds": ["logos.evidence.sampling-standard-error"],
+    "sourceIds": ["logos.source.openstax-intro-statistics"],
+    "status": "draft"
+  }
+]

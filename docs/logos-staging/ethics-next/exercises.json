@@ -1,0 +1,40 @@
+[
+  {
+    "id": "logos.exercise.professional-confidentiality-transfer",
+    "title": "گزارش نقص دسترسی",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.professional-confidentiality"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "intermediate",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.acm-code-confidentiality"],
+    "prompt": "همکاری متوجه شده پروندهٔ خصوصی کاربر در یک سامانه برای افراد غیرمجاز قابل مشاهده است. او می‌خواهد تصویر کامل پرونده را در گروه عمومی تیم بفرستد. یک روش گزارش و دلیل آن را بیان کن.",
+    "sampleAnswer": "گزارش نوع و محل نقص را به مسئول صلاحیت‌دار بفرستد و تصویر کامل را تا روشن شدن ضرورت منتشر نکند. اگر بررسی به بخشی از پرونده نیاز داشت، میزان و گیرندهٔ آن را محدود کند.",
+    "rubric": [
+      "هدف رسیدگی و مخاطب مناسب را مشخص کن.",
+      "ضرورت و دامنهٔ اطلاعات را بسنج.",
+      "یک گزینهٔ کم‌ضررتر پیشنهاد کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.promising-assurance-transfer",
+    "title": "برنامهٔ مراقبت",
+    "type": "free-response",
+    "conceptIds": ["logos.ethics.promising-assurance"],
+    "skillIds": ["logos.skill.ethical-reasoning"],
+    "difficulty": "beginner",
+    "estimatedMinutes": 5,
+    "status": "draft",
+    "holdout": false,
+    "sourceIds": ["logos.source.sep-promises"],
+    "prompt": "دوستت بر پایهٔ قول تو برای مراقبت از حیوانش برنامهٔ سفر چیده است. اکنون مانعی جدی پیش آمده است. سه قدم مسئولانه و یک نکته دربارهٔ حدود قول نام ببر.",
+    "sampleAnswer": "مانع را زود اطلاع می‌دهم، دربارهٔ نیازهای مراقبت می‌پرسم و در یافتن جایگزین کمک می‌کنم. مانع ممکن است دلیل موجهی برای تغییر باشد، اما سکوت دوست را رضایت به لغو تلقی نمی‌کنم.",
+    "rubric": [
+      "انتظار و اتکای طرف مقابل را تشخیص بده.",
+      "اقدام برای کاهش زیان را مشخص کن.",
+      "امکان توجیه خاص و لزوم گفت‌وگو را لحاظ کن."
+    ]
+  }
+]

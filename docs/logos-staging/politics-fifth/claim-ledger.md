@@ -1,0 +1,7 @@
+# POL-031 claim-to-source ledger
+
+Inspected 2026-12-03. Institutional changes are fictional and no real jurisdiction is classified.
+
+| Claim                                                                                   | Source and limit                                                                                                                                                                                                                                                                                                                                                                          |
+| --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Competing definitions of democratic backsliding, indicators and measurement uncertainty | Little and Meng, [Measuring Democratic Backsliding](https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/measuring-democratic-backsliding/9EE2044CDA598BD815349912E61189D8), 2024, sections on definitions and measurement. The authors' analysis of different measures is itself debated; this lesson does not assert a global trend or classify a country. |

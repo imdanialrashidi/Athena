@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.epistemology-of-testimony-definition",
+    "kind": "definition",
+    "prompt": "گواهی در معرفت‌شناسی چه چیزی است و چرا پرسش از توجیه آن اهمیت دارد؟",
+    "answer": "گواهی هر گزارش گفتاری یا نوشتاری است که کسی آن را به‌عنوان دلیل یا اطلاعات به دیگری ارائه می‌دهد؛ نه فقط شهادت رسمی. پرسش از توجیه مهم است چون بخش بزرگی از باورهای ما بر پایهٔ گزارش دیگران است و باید بدانیم چه چیزی پذیرش را معقول می‌کند.",
+    "explanation": "گواهی می‌تواند منبع دانش باشد، اما پرسش این است که اتکا به آن چه شرایطی دارد.",
+    "conceptIds": ["logos.philosophy.epistemology-of-testimony"],
+    "sourceIds": ["logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemology-of-testimony-discrimination",
+    "kind": "discrimination",
+    "prompt": "فروکاست‌گرایی و دیدگاه مقابل در معرفت‌شناسی گواهی چه تفاوتی دارند؟",
+    "answer": "فروکاست‌گرایی می‌گوید شنونده برای توجیه باید دلیل مثبتی بر قابلیت اعتماد گوینده داشته باشد. دیدگاه مقابل می‌گوید گواهی منبع پایه است و نبود دلیل نقض‌کننده برای پذیرش کافی است. این دو دربارهٔ بار اثبات و خطر باورپذیری بی‌قید اختلاف دارند.",
+    "explanation": "هیچ‌یک پاسخ نهایی نیست؛ هر دو به امکان خطا و دلیل نقض‌کننده توجه می‌کنند.",
+    "conceptIds": ["logos.philosophy.epistemology-of-testimony"],
+    "sourceIds": ["logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemology-of-testimony-application",
+    "kind": "application",
+    "prompt": "همسایه‌ای می‌گوید لولهٔ اصلی ساختمان ترکیده است. چه دو کاری پذیرش این گزارش را معقول‌تر می‌کند؟",
+    "answer": "پرسیدن اینکه خودش دیده یا از کسی شنیده، و بررسی مستقل مانند بستن شیر اصلی یا پرسیدن از لوله‌کش. همچنین باید مشخص کنی کدام بخش ادعا را می‌پذیری و کدام را معلق می‌گذاری.",
+    "explanation": "دسترسی گوینده و امکان وارسی، پذیرش را از حدس جدا می‌کند.",
+    "conceptIds": ["logos.philosophy.epistemology-of-testimony"],
+    "sourceIds": ["logos.source.sep-testimony-problems"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-dependence-on-experts-definition",
+    "kind": "definition",
+    "prompt": "تقسیم کار معرفتی چه معنایی دارد و چرا وابستگی به خبره را نمی‌توان صرفاً ضعف دانست؟",
+    "answer": "یعنی دانش و بررسی میان افراد تقسیم شده و هیچ‌کس نمی‌تواند همه چیز را خودش وارسی کند. وابستگی به خبره شرط زندگی در جامعهٔ پیچیده است، اما باید شرایط اعتماد و انتخاب خبره را بسنجیم.",
+    "explanation": "وابستگی معرفتی طبیعی است؛ مسئله، کیفیت انتخاب و پاسخ‌گویی است.",
+    "conceptIds": ["logos.philosophy.epistemic-dependence-on-experts"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-dependence-on-experts-discrimination",
+    "kind": "discrimination",
+    "prompt": "تفاوت داوری مستقیم دربارهٔ یک ادعای تخصصی با انتخاب خبره چیست؟",
+    "answer": "داوری مستقیم یعنی خودت محتوا را با شواهد و دانش حوزه می‌سنجی. انتخاب خبره یعنی می‌سنجی چه کسی برای این ادعا صلاحیت، دسترسی و استقلال دارد. کسی که در آن حوزه متخصص نیست معمولاً در کار دوم بهتر عمل می‌کند.",
+    "explanation": "این دو مهارت متفاوت‌اند و یکی جای دیگری را نمی‌گیرد.",
+    "conceptIds": ["logos.philosophy.epistemic-dependence-on-experts"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemic-dependence-on-experts-application",
+    "kind": "application",
+    "prompt": "دو مهندس دربارهٔ ایمنی یک ساختمان اختلاف دارند. سه معیار برای انتخاب ارزیابی معتبرتر نام ببر.",
+    "answer": "تناسب حوزهٔ تخصص با ادعا، سابقهٔ حرفه‌ای و شواهد عملکرد، و استقلال و پاسخ‌گویی. می‌توانی دسترسی به نقشه‌ها، شفافیت محاسبه و نظر خبرگان مستقل دیگر را هم بررسی کنی.",
+    "explanation": "مدرک و اعتبار عمومی به‌تنهایی کافی نیست؛ باید به همین ادعا و همین شواهد مربوط باشد.",
+    "conceptIds": ["logos.philosophy.epistemic-dependence-on-experts"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.peer-disagreement-definition",
+    "kind": "definition",
+    "prompt": "همتای معرفتی چه کسی است و چرا همتایی به یک پرسش و موقعیت وابسته است؟",
+    "answer": "همتا کسی است که در موقعیت معرفتی مشابهی نسبت به یک گزاره قرار دارد: شواهد، مهارت، زمان و شرایط مشابه. همتایی مطلق نیست؛ دو نفر می‌توانند در یک موضوع همتا و در موضوع دیگر ناهمتا باشند.",
+    "explanation": "همتایی دربارهٔ موقعیت معرفتی است، نه جایگاه اجتماعی یا دوستی.",
+    "conceptIds": ["logos.philosophy.peer-disagreement"],
+    "sourceIds": ["logos.source.sep-disagreement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.peer-disagreement-discrimination",
+    "kind": "discrimination",
+    "prompt": "دیدگاه وزن برابر و دیدگاه ایستادگی چه پاسخ متفاوتی به اختلاف همتایان می‌دهند؟",
+    "answer": "وزن برابر می‌گوید اختلاف با همتا دلیلی برای کاهش اطمینان است و باید آن را جدی گرفت. ایستادگی می‌گوید می‌توان بر موضع خود ماند. هر دو در طیف پاسخ‌ها قرار دارند و هیچ‌کدام اجماع نیستند.",
+    "explanation": "اختلاف بر سر این است که آیا اختلاف همتا، خودش دلیل مستقلی برای تعدیل باور است.",
+    "conceptIds": ["logos.philosophy.peer-disagreement"],
+    "sourceIds": ["logos.source.sep-disagreement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.peer-disagreement-application",
+    "kind": "application",
+    "prompt": "دو حسابرس با شواهد و مهارت مشابه به دو رقم متفاوت می‌رسند. چه کاری پیش از کاهش اطمینان باید بکنی؟",
+    "answer": "باید همتایی را بررسی کنی: آیا شواهد، زمان، دسترسی و استقلال واقعاً مشابه است؟ سپس برای خطای مشترک یا شاهد ناهمگون جست‌وجو کن. اگر واقعاً همتا باشند و اختلاف باقی بماند، کاهش اطمینان یا تعلیق داوری معقول‌تر است.",
+    "explanation": "نخست باید تشخیص دهی اختلاف از همتایی می‌آید یا از تفاوت شواهد و خطا.",
+    "conceptIds": ["logos.philosophy.peer-disagreement"],
+    "sourceIds": ["logos.source.sep-disagreement"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.testimonial-injustice-definition",
+    "kind": "definition",
+    "prompt": "بی‌عدالتی در اعتبار گواهی چه چیزی است و چه تفاوتی با بی‌عدالتی تفسیری دارد؟",
+    "answer": "وقتی شنونده به دلیل پیش‌داوری هویتی به گوینده کمتر از شایستگی‌اش اعتبار می‌دهد. در بی‌عدالتی تفسیری، فرد مفهوم‌های لازم برای فهم یا بیان تجربه‌اش را ندارد؛ در بی‌عدالتی گواهی، گزارش می‌دهد اما اعتبارش کم شمرده می‌شود.",
+    "explanation": "در یکی اعتبار گزارش کم می‌شود، در دیگری ابزار فهم و بیان غایب است.",
+    "conceptIds": ["logos.philosophy.testimonial-injustice"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.testimonial-injustice-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه تردید مبتنی بر شاهد را از کاهش اعتبار مبتنی بر پیش‌داوری هویتی جدا می‌کنی؟",
+    "answer": "دلیل تردید را بدون تکیه بر هویت بیان کن؛ ارتباط ویژگی هویتی با موضوع را بسنج؛ و ببین آیا همان معیار را برای گوینده‌ای با جایگاه بالاتر هم به کار می‌بری. سابقهٔ خطا، تناقض یا منفعت می‌تواند شاهد موجه باشد.",
+    "explanation": "تردید مجاز به شاهد مربوط نیاز دارد، نه به برچسب هویتی.",
+    "conceptIds": ["logos.philosophy.testimonial-injustice"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.testimonial-injustice-application",
+    "kind": "application",
+    "prompt": "در جلسه‌ای گزارش ایمنی یک کارآموز دربارهٔ ترک یک ستون را جدی نمی‌گیرند چون «جوان و بی‌تجربه» است. چه پرسشی این ارزیابی را به چالش می‌کشد؟",
+    "answer": "بپرس آیا تجربهٔ کم به دیدن و ثبت همین ترک مربوط است یا فقط برچسب سن است؛ آیا عکس و اندازه‌گیری بررسی شده؛ و آیا سابقهٔ مدیر هم با همان دقت سنجیده شده است. سپس بخواه دلیل پذیرش یا رد مکتوب شود.",
+    "explanation": "پرسش، ارزیابی را از هویت گوینده به شواهد و استاندارد یکسان برمی‌گرداند.",
+    "conceptIds": ["logos.philosophy.testimonial-injustice"],
+    "sourceIds": ["logos.source.sep-social-epistemology"],
+    "status": "draft"
+  }
+]

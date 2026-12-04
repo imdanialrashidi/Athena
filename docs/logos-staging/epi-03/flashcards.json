@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logos.card.epistemological-skepticism-definition",
+    "kind": "definition",
+    "prompt": "شکاکیت معرفتی چه ادعایی دربارهٔ دانش و توجیه دارد و سه صورت هیومی، دکارتی و پیرونی در دامنهٔ ادعا چه فرقی می‌کنند؟",
+    "answer": "شکاکیت معرفتی می‌گوید در دامنه‌ای از گزاره‌ها که معمولاً دانسته شمرده می‌شوند، دانش نداریم یا تنها نگرش موجه تعلیق داوری است. صورت هیومی استنتاج غیرقیاسی را هدف می‌گیرد، صورت دکارتی جهان بیرون را، و صورت پیرونی همهٔ گزاره‌ها را.",
+    "explanation": "تفاوت اصلی در دامنه است، نه در شدت تردید؛ شکاکیت معرفتی با تردید عادی دربارهٔ چیزهایی که باور نداریم یکی نیست.",
+    "conceptIds": ["logos.philosophy.epistemological-skepticism"],
+    "sourceIds": ["logos.source.sep-skepticism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemological-skepticism-discrimination",
+    "kind": "discrimination",
+    "prompt": "«نمی‌دانم چند ستاره در کهکشان است» را از «نمی‌دانی دست داری» در شکاکیت فلسفی جدا کن. چه چیزی این دو را متفاوت می‌کند؟",
+    "answer": "اولی شکاکیت عادی است: گزاره‌ای که آن را باور نداریم یا شاهدش را نداریم. دومی گزاره‌ای است که عقل متعارف آن را دانش می‌داند و شکاک فلسفی همان را هدف می‌گیرد. تفاوت در جایگاه معرفتی و دامنه است.",
+    "explanation": "شکاکیت فلسفی گزاره‌های عادی و روزمره را هدف می‌گیرد، نه گزاره‌هایی که از پیش نمی‌دانیم.",
+    "conceptIds": ["logos.philosophy.epistemological-skepticism"],
+    "sourceIds": ["logos.source.sep-skepticism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.epistemological-skepticism-application",
+    "kind": "application",
+    "prompt": "در برابر کسی که می‌گوید «ممکن است همهٔ اسناد جعل شده باشند»، چگونه بدون ادعای رد شکاکیت عام پاسخ عملی می‌دهی؟",
+    "answer": "فرض عام را از فرض موضعی جدا می‌کنم؛ نشانه‌های خاص همین سند مانند مهر، مسیر تحویل و دفتر ثبت را می‌سنجم؛ و می‌گویم این بررسی فرض عام را رد نمی‌کند، فقط برای این تصمیم شاهد فراهم می‌کند. همچنین هزینهٔ پذیرش فرض عام را روی میز می‌گذارم.",
+    "explanation": "پاسخ موضعی به یک باور عملی، با رد کردن شکاکیت عام یکی نیست؛ این دو را نباید به هم آمیخت.",
+    "conceptIds": ["logos.philosophy.epistemological-skepticism"],
+    "sourceIds": ["logos.source.sep-skepticism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallibilism-definition",
+    "kind": "definition",
+    "prompt": "خطاپذیری معرفتی چه می‌گوید و چرا با «هر باوری به یک اندازه موجه است» یکی نیست؟",
+    "answer": "می‌گوید توجیه لازم نیست صدق را تضمین کند؛ می‌توان با شاهد معتبر موجه بود و اشتباه کرد. اما استاندارد شاهد باقی می‌ماند: یک دیدگاه می‌تواند شاهد قوی‌تر و دیدگاه دیگر شاهد ضعیف‌تر داشته باشد. خطاپذیری با بی‌تفاوتی معرفتی یکی نیست.",
+    "explanation": "خطاپذیری شرط قطعیت را برمی‌دارد، نه شرط شاهد و توجیه را.",
+    "conceptIds": ["logos.philosophy.fallibilism"],
+    "sourceIds": ["logos.source.sep-certainty", "logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallibilism-discrimination",
+    "kind": "discrimination",
+    "prompt": "خطاپذیری توجیه، خطاپذیری دانش و ابطال‌پذیری را با یک مثال از هم جدا کن.",
+    "answer": "در مثال جدول اتوبوس: باور به اینکه اتوبوس ساعت ۸ می‌آید، بر اساس جدول رسمی، ممکن است کاذب باشد (خطاپذیری توجیه)؛ اگر درست باشد، دانستن آن به یقین نیاز ندارد (خطاپذیری دانش)؛ و اگر خبر تازه‌ای از تغییر جدول برسد، باور تضعیف می‌شود (ابطال‌پذیری).",
+    "explanation": "این سه ادعا به هم مربوط‌اند اما یکی نیستند؛ ابطال‌پذیری دربارهٔ امکان تضعیف توجیه با شاهد تازه است.",
+    "conceptIds": ["logos.philosophy.fallibilism"],
+    "sourceIds": ["logos.source.sep-certainty", "logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.fallibilism-application",
+    "kind": "application",
+    "prompt": "پیش‌بینی ۷۰ درصدی بارش را چگونه در تصمیم آبیاری به کار می‌بری، بدون آنکه آن را یقین بگیری؟",
+    "answer": "هزینهٔ تأخیر و آبیاری را می‌سنجم؛ اگر تأخیر پرهزینه است، آبیاری می‌کنم حتی با احتمال بارش، و برنامهٔ بازنگری می‌گذارم. می‌نویسم چه شاهدی، مانند گزارش تازه یا تغییر پیش‌بینی، مرا از تصمیم برمی‌گرداند. ۷۰ درصد را یقین نمی‌گیرم و آن را به دقت کاذب هم تبدیل نمی‌کنم.",
+    "explanation": "پذیرش یک گزاره برای عمل با پذیرش آن به‌عنوان یقین یکی نیست؛ آستانه و شاهد ابطال‌کننده بخشی از تصمیم‌اند.",
+    "conceptIds": ["logos.philosophy.fallibilism"],
+    "sourceIds": ["logos.source.sep-certainty", "logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.a-priori-and-a-posteriori-justification-definition",
+    "kind": "definition",
+    "prompt": "توجیه پیشینی و پسینی بر چه مبنایی از هم جدا می‌شوند و چرا پیشینی به معنای قطعی نیست؟",
+    "answer": "بر مبنای وابستگی دلیل به تجربه: پیشینی از فهم خود گزاره می‌آید و پسینی به مشاهده، اندازه‌گیری یا گواهی وابسته است. پیشینی قطعی نیست، چون توجیه پیشینی می‌تواند خطا کند و با بررسی یا شاهد تازه از کار بیفتد.",
+    "explanation": "این تقسیم دربارهٔ منبع توجیه است، نه دربارهٔ درجهٔ یقین یا زمان شکل‌گیری باور.",
+    "conceptIds": ["logos.philosophy.a-priori-and-a-posteriori-justification"],
+    "sourceIds": ["logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.a-priori-and-a-posteriori-justification-discrimination",
+    "kind": "discrimination",
+    "prompt": "در مثال مجموع زوایای مثلث، دلیل برهانی را از خواندن نقاله جدا کن: کدام پیشینی است، کدام پسینی، و چرا؟",
+    "answer": "برهان از تعریف‌ها و اصول هندسه نتیجه می‌گیرد و به اندازه‌گیری وابسته نیست؛ پیشینی است. خواندن ۶۰، ۶۰ و ۶۰ با نقاله و جمع کردن آن‌ها به دقت دستگاه و مشاهده وابسته است؛ پسینی است. هر دو به ۱۸۰ می‌رسند، اما اگر دستگاه خراب باشد فقط باور دوم آسیب می‌بیند.",
+    "explanation": "یکسان بودن نتیجه، یکسان بودن دلیل را نشان نمی‌دهد؛ منبع توجیه تفاوت اصلی است.",
+    "conceptIds": ["logos.philosophy.a-priori-and-a-posteriori-justification"],
+    "sourceIds": ["logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.a-priori-and-a-posteriori-justification-application",
+    "kind": "application",
+    "prompt": "برای دو ادعا — «هر مربع مستطیل است» و «این مربع روی کاغذ سه سانتی‌متر است» — کدام دلیل به تجربه وابسته است و چه شاهدی می‌آوری؟",
+    "answer": "اولی از معنای واژه‌ها فهمیده می‌شود و توجیه پیشینی دارد؛ شاهدش تعریف و برهان مفهومی است. دومی بدون مشاهده یا اندازه‌گیری موجه نمی‌شود؛ شاهدش خط‌کش، تصویر یا گزارش اندازه‌گیری است. نمی‌توان دومی را با تعریف «مربع» حل کرد.",
+    "explanation": "تعریف مفهومی می‌تواند نسبت میان مفاهیم را روشن کند، اما اندازهٔ یک شیء واقعی را تعیین نمی‌کند.",
+    "conceptIds": ["logos.philosophy.a-priori-and-a-posteriori-justification"],
+    "sourceIds": ["logos.source.sep-apriori"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.problem-of-induction-definition",
+    "kind": "definition",
+    "prompt": "مسئلهٔ استقرا در صورت‌بندی هیوم چه پرسشی است و چرا استنتاج استقرایی قطعی نیست؟",
+    "answer": "پرسش این است که چه دلیلی گذر از موارد مشاهده‌شده به موارد مشاهده‌نشده را موجه می‌کند. استنتاج قطعی نیست چون مقدمه‌های درست با نتیجهٔ کاذب سازگارند و نقیض نتیجه تناقض نیست. هیوم می‌گوید این گذر اصل یکنواختی طبیعت را پیش‌فرض می‌گیرد و هیچ استدلال غیردوری برای آن اصل نیست.",
+    "explanation": "مسئله دربارهٔ توجیه است، نه دربارهٔ این واقعیت که ما در عمل انتظار تکرار را می‌سازیم.",
+    "conceptIds": ["logos.philosophy.problem-of-induction"],
+    "sourceIds": ["logos.source.sep-induction-problem", "logos.source.sep-skepticism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.problem-of-induction-discrimination",
+    "kind": "discrimination",
+    "prompt": "چگونه «استقرا تا حالا کار کرده» به دور توجیه می‌رسد؟ زنجیره را در سه گام نشان بده.",
+    "answer": "گام یک: برای توجیه استقرا به موفقیت گذشته تکیه می‌کنی. گام دو: از «تا حالا» به «همیشه» فقط با یک استنتاج استقرایی می‌رسی. گام سه: آن استنتاج هم به اصل یکنواختی تکیه دارد؛ پس همان اصل را پیش‌فرض گرفته‌ای که می‌خواستی ثابت کنی.",
+    "explanation": "دور آشکار است: موفقیت گذشته خودش نمونه‌ای از استنتاجی است که توجیهش مسئله است.",
+    "conceptIds": ["logos.philosophy.problem-of-induction"],
+    "sourceIds": ["logos.source.sep-induction-problem", "logos.source.sep-skepticism"],
+    "status": "draft"
+  },
+  {
+    "id": "logos.card.problem-of-induction-application",
+    "kind": "application",
+    "prompt": "روشی در ۱۲ سال، ۹ سال موفق بوده است. برای تصمیم سال آینده چه سه حدی بر استناد به این سابقه می‌گذاری؟",
+    "answer": "حد نمونه: ۹ از ۱۲ با تنوع اندک تضمین قوی نیست. حد سازوکار: باید بدانم چرا روش کار می‌کند و چه تغییری آن را از کار می‌اندازد. حد گزینش: اگر روش پس از دیدن نتیجه انتخاب شده، سابقه می‌تواند اثر انتخاب باشد. سپس برنامهٔ پایش و گزینهٔ جایگزین می‌گذارم.",
+    "explanation": "سابقهٔ گذشته شاهد مشروط است، نه تضمین؛ حد آن به شباهت شرایط و وجود سازوکار وابسته است.",
+    "conceptIds": ["logos.philosophy.problem-of-induction"],
+    "sourceIds": ["logos.source.sep-induction-problem", "logos.source.sep-skepticism"],
+    "status": "draft"
+  }
+]

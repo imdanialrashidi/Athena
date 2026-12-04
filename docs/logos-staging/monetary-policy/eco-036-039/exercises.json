@@ -1,0 +1,188 @@
+[
+  {
+    "id": "logos.exercise.nominal-real-interest-rates-fixed-repayment",
+    "title": "یک بازپرداخت و دو تورم",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.nominal-real-interest-rates"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": ["logos.source.fed-real-interest-rates"],
+    "difficulty": "intermediate",
+    "status": "draft",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "prompt": "وام ۲٬۰۰۰ واحدی را پس از دقیقاً یک سال با نرخ ثابت ۱۰ درصد و بدون کارمزد برمی‌گردانی. هنگام قرارداد تورم ۴ درصد فرض شده بود؛ تورمِ ثبت‌شدهٔ همان سال ۱۶ درصد شد. نرخ واقعی را در هر دو حالت پیدا کن و تفاوت آن‌ها را در یک جمله توضیح بده.",
+    "sampleAnswer": "مبلغ اسمی در هر دو حساب ۲٬۲۰۰ است. با فرض ۴ درصد، ۱٫۱۰ بر ۱٫۰۴ تقسیم می‌شود و پس از کسر یک، حدود ۵٫۷۷ درصد به دست می‌آید. با تورم ۱۶ درصد، حاصلِ ۱٫۱۰ تقسیم بر ۱٫۱۶ منهای یک حدود منفی ۵٫۱۷ درصد است. اولی برآورد هنگام تصمیم و دومی تغییر قدرت خریدِ مبلغ ثابت با شاخص ثبت‌شده است.",
+    "rubric": [
+      "مبلغ اسمی ثابت و دورهٔ مشترک را مشخص کن.",
+      "دو نرخ را با نسبت عوامل رشد به دست بیاور.",
+      "تورم مورد انتظار را از تورم تحقق‌یافته جدا کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.nominal-real-interest-rates-balance-holdout",
+    "title": "ماندهٔ اسمی و قدرت خرید",
+    "type": "single-choice",
+    "conceptIds": ["logos.economics.nominal-real-interest-rates"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": ["logos.source.fed-real-interest-rates"],
+    "difficulty": "intermediate",
+    "status": "draft",
+    "holdout": true,
+    "estimatedMinutes": 5,
+    "prompt": "ماندهٔ حساب فرضی در یک سال ۵ درصد افزایش یافته است. سبد مرجع در همان سال ۸ درصد گران‌تر شده است. تغییر دقیقِ قدرت خریدِ مانده نسبت به سبد چقدر است؟",
+    "options": [
+      {
+        "id": "subtract",
+        "text": "دقیقاً منفی ۳ درصد"
+      },
+      {
+        "id": "exact",
+        "text": "حدود منفی ۲٫۷۸ درصد"
+      },
+      {
+        "id": "positive",
+        "text": "مثبت ۵ درصد"
+      },
+      {
+        "id": "nominal",
+        "text": "مثبت ۸ درصد"
+      }
+    ],
+    "correctOptionId": "exact",
+    "explanation": "عامل رشدِ قدرت خرید ۱٫۰۵ تقسیم بر ۱٫۰۸ است. پس از کم کردن یک، حدود منفی ۲٫۷۸ درصد به دست می‌آید. تفریق دو نرخ فقط تقریب است."
+  },
+  {
+    "id": "logos.exercise.annual-percentage-rate-origination-charges",
+    "title": "دو قرارداد با نرخ یکسان",
+    "type": "worked-example",
+    "conceptIds": ["logos.economics.annual-percentage-rate"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": [
+      "logos.source.cfpb-annual-percentage-rate",
+      "logos.source.openstax-time-value-money"
+    ],
+    "difficulty": "intermediate",
+    "status": "draft",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "workedExample": {
+      "problem": "دو وام فرضی ۶۰۰ واحد اسمی، نرخ ۸ درصد، و یک بازپرداخت ۶۴۸ واحدی یک سال بعد دارند. وام الف کارمزدی ندارد. در وام ب ۴۸ واحد کارمزدِ قطعی هنگام پرداخت کسر می‌شود.",
+      "steps": [
+        {
+          "title": "دریافتی خالص",
+          "body": "الف ۶۰۰ و ب ۵۵۲ واحد پولِ قابل استفاده می‌دهد."
+        },
+        {
+          "title": "هزینهٔ پولی",
+          "body": "به نسبت دریافتی، پرداخت آخر برای الف ۴۸ و برای ب ۹۶ واحد بیشتر است."
+        },
+        {
+          "title": "مقایسهٔ سالانه",
+          "body": "۴۸ بر ۶۰۰ برابر ۸ درصد است. ۹۶ بر ۵۵۲ حدود ۱۷٫۳۹ درصد می‌شود."
+        }
+      ]
+    },
+    "followUp": {
+      "prompt": "اگر با همان دریافتی، بخشی از بازپرداخت ب از پایان سال به ماه ششم منتقل شود و مجموع بازپرداخت ثابت بماند، کدام گزاره دقیق است؟",
+      "options": [
+        {
+          "id": "same",
+          "text": "چون جمع پرداخت ثابت است، زمان در هزینهٔ سالانه نقشی ندارد."
+        },
+        {
+          "id": "timeline",
+          "text": "برای سنجش نرخ باید جریان‌ها را با دو تاریخ تازه حساب کرد؛ نسبت سادهٔ هزینه به دریافتی دیگر روش کافی نیست."
+        },
+        {
+          "id": "zero",
+          "text": "نرخ مؤثر به صفر می‌رسد چون بازپرداخت زودتر شروع می‌شود."
+        }
+      ],
+      "correctOptionId": "timeline",
+      "explanation": "محاسبهٔ نخست به وجود فقط یک بازپرداخت پس از یک سال تکیه داشت. با انتقال قسمتی از پرداخت به ماه ششم، ارزش زمانی جریان‌ها عوض می‌شود."
+    }
+  },
+  {
+    "id": "logos.exercise.cash-flow-invoice-delay",
+    "title": "اجاره پیش از وصول سفارش",
+    "type": "free-response",
+    "conceptIds": ["logos.economics.cash-flow"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": ["logos.source.openstax-cash-financial-health"],
+    "difficulty": "beginner",
+    "status": "draft",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "prompt": "کارگاه هفتهٔ اول را با ۱۵۰ واحد پول آغاز می‌کند. هفتهٔ اول باید ۱۹۰ واحد بپردازد و دریافتی ندارد. هفتهٔ دوم ۲۴۰ واحد صورت‌حساب وصول می‌شود و ۷۰ واحد پرداخت دارد. هفتهٔ سوم ۶۰ واحد خرج دارد. ماندهٔ پیش‌بینی‌شدهٔ هر سه هفته را حساب و زودترین موعد کسری را مشخص کن.",
+    "sampleAnswer": "بدون تأمین تازه، ماندهٔ پیش‌بینی‌شدهٔ هفتهٔ اول منفی ۴۰ است. هفتهٔ دوم به ۱۳۰ و هفتهٔ سوم به ۷۰ می‌رسد، اگر همهٔ پرداخت‌های برنامه در تاریخ‌های خود فرض شوند. نخستین کسری در هفتهٔ اول و به اندازهٔ ۴۰ است. نزدیک بودن وصول هفتهٔ دوم این پرداخت زودتر را خودبه‌خود ممکن نمی‌کند.",
+    "rubric": [
+      "مانده‌های پی‌درپی را با رابطهٔ یکسان حساب کن.",
+      "زمان و اندازهٔ کسری را مشخص کن.",
+      "ماندهٔ پیش‌بینی‌شده را از پولی که واقعاً برای پرداخت در دسترس است جدا کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.liquidity-solvency-forced-sale",
+    "title": "پرداخت فوری یا حفظ ارزش دارایی",
+    "type": "scenario",
+    "conceptIds": ["logos.economics.liquidity-solvency"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": [
+      "logos.source.openstax-cash-financial-health",
+      "logos.source.imf-liquidity-solvency"
+    ],
+    "difficulty": "intermediate",
+    "status": "draft",
+    "holdout": false,
+    "estimatedMinutes": 5,
+    "context": "یک خانواده ۲۵ وجه، یک دارایی با ارزش فروش عادی ۱۲۵ و بدهی ۱۱۰ واحد دارد که ۶۰ واحدش تا فردا سررسید می‌شود. فروش عجولانهٔ دارایی فقط ۷۰ واحد پول فراهم می‌کند. درآمد تازه‌ای تا فردا در کار نیست.",
+    "prompt": "کسریِ موعد و ارزش خالص اولیه را حساب کن. اگر دارایی فروخته شود، توان پرداختِ فردا و ارزش خالص را دوباره مقایسه کن.",
+    "constraints": [
+      "برای فروش فوری هزینهٔ جداگانه‌ای فرض نشده است.",
+      "تمام بدهیِ فردا بخشی از همان ۱۱۰ واحد بدهی است."
+    ],
+    "alternatives": ["فروش همین امروز به قیمت ۷۰", "بررسی امکان یک توافق واقعی برای تغییر سررسید"],
+    "sampleAnswer": "قبل از فروش، ارزش خالص ۴۰ و کسریِ پرداخت فردا ۳۵ واحد است. با فروشِ ۷۰ واحدی وجه به ۹۵ می‌رسد و برای پرداخت فردا کافی می‌شود. ارزش خالص جدید ۹۵ منهای ۱۱۰، یعنی منفی ۱۵ است. پس از پرداخت ۶۰، وجه ۳۵ و بدهی ۵۰ است و ارزش خالص هنوز منفی ۱۵ می‌ماند.",
+    "rubric": [
+      "تنها بدهیِ نزدیک به سررسید را برای محاسبهٔ کسری استفاده کن.",
+      "افت ارزش فروش را در سنجهٔ ارزش خالص وارد کن.",
+      "اثر پرداخت را روی وجه و ماندهٔ بدهی هر دو ثبت کن."
+    ]
+  },
+  {
+    "id": "logos.exercise.liquidity-solvency-prompt-payment-holdout",
+    "title": "دارایی کافی، خرجِ زودرس",
+    "type": "single-choice",
+    "conceptIds": ["logos.economics.liquidity-solvency"],
+    "skillIds": ["logos.skill.economic-choice"],
+    "sourceIds": [
+      "logos.source.openstax-cash-financial-health",
+      "logos.source.imf-liquidity-solvency"
+    ],
+    "difficulty": "intermediate",
+    "status": "draft",
+    "holdout": true,
+    "estimatedMinutes": 5,
+    "prompt": "داده‌های فرضی یک کارگاه: کل دارایی به ارزش قابل فروش معمول ۳۰۰، از آن ۳۰ وجه نقد است. کل بدهی ۲۵۰ و قسط فردا ۷۰ است. فردا نه وصولی داریم نه امکان فروش یا وام تازه. کدام تشخیص درست است؟",
+    "options": [
+      {
+        "id": "both",
+        "text": "وجوه امروز کافی‌اند و ارزش خالص منفی است."
+      },
+      {
+        "id": "gap",
+        "text": "کسری فردا ۴۰ واحد است و ارزش خالص به قیمت فرضی هنوز مثبت ۵۰ است."
+      },
+      {
+        "id": "all",
+        "text": "کسری فردا ۲۲۰ واحد است."
+      },
+      {
+        "id": "cash",
+        "text": "به دلیل مثبت بودن ارزش خالص، کسری فردا وجود ندارد."
+      }
+    ],
+    "correctOptionId": "gap",
+    "explanation": "برای قسط فردا وجه ۳۰ را با ۷۰ مقایسه کن. برای ارزش خالص، کل دارایی منهای تمام بدهی، یعنی ۵۰ است. دو افق پاسخ‌های متفاوت دارند."
+  }
+]

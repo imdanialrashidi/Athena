@@ -8,7 +8,8 @@ export type ContentKind =
   | 'evidence'
   | 'playbook'
   | 'scenario'
-  | 'challenge';
+  | 'challenge'
+  | 'dossier';
 
 const SEGMENTS: Record<ContentKind, string> = {
   category: 'learn/category',
@@ -18,7 +19,8 @@ const SEGMENTS: Record<ContentKind, string> = {
   evidence: 'evidence',
   playbook: 'playbook',
   scenario: 'practice',
-  challenge: 'challenges'
+  challenge: 'challenges',
+  dossier: 'dossier'
 };
 
 function cleanRef(value: string): string {
