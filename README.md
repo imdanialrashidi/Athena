@@ -6,15 +6,16 @@ Athena is a static-first, local-first personal learning engine. It is not a cour
 
 **Live:** <https://imdanialrashidi.github.io/Athena/> — deployed to GitHub Pages on the default `github.io` domain.
 
-Version 1.0 ships one complete demo academy on the engine:
+Version 1.0 ships two public academies on the engine:
 
 - **Logos** — logic, evidence, and fair disagreement
+- **Midas** — sales, negotiation, pricing, cash flow, and building a small business
 
-The engine itself stays multi-academy: adding a second `academies/<slug>/config.ts` restores the hub, the academy switcher, and the multi-academy backup scopes without an engine edit. The root route redirects straight into the only academy while there is exactly one.
+The engine itself stays multi-academy: each `academies/<slug>/config.ts` is discovered by glob, and the hub, academy switcher, and multi-academy backup scopes render from data. The root route redirects straight into the only public academy while there is exactly one; with two or more it opens the editorial hub.
 
 ## What is implemented
 
-- **Academy entry** that opens the only academy directly (the editorial hub returns automatically once a second academy exists), and a native Persian RTL shell.
+- **Academy entry** with a data-driven hub and academy switcher; with a single public academy the root opens it directly. Native Persian RTL shell throughout.
 - **Today** with a real daily plan, due-review status, featured path, and a primary start action.
 - **Knowledge library** with categories, levels, priorities, estimated reading time, filters, sorting, aliases in Persian and English, and concept pages with objectives, sources, notes, and bookmarks.
 - **Learning paths** with ordered real units, prerequisite recommendations, and completion based on reviews — not page visits.
@@ -146,7 +147,7 @@ pnpm academy:new studio --name "Studio" --title "هنر ساخت"
 
 The scaffold is created in QA/draft state. Replace the draft content, add real sources, run `pnpm content:validate`, and only then set `release: 'public'` in its config and publish the content. The engine discovers the academy from `academies/*/config.ts`.
 
-Reuse is proven in the test suite: the synthetic `beta` academy in the Vitest storage and backup suites exercises per-academy review, note, preference, and backup-key isolation, and `scripts/verify-public-build.mjs` asserts that the public artifact contains exactly one academy (one offline manifest, no QA or retired catalog entries, no design gallery, and base-aware links).
+Reuse is proven in the test suite: the synthetic `beta` academy in the Vitest storage and backup suites exercises per-academy review, note, preference, and backup-key isolation, and `scripts/verify-public-build.mjs` asserts that the public artifact contains exactly the configured public academies (one offline manifest per public academy, no QA or retired catalog entries, no design gallery, and base-aware links).
 
 ## Data, privacy, and offline limits
 

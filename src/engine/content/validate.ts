@@ -113,12 +113,13 @@ const EXERCISE_TYPES = [
 
 const CARD_KINDS = ['definition', 'reverse', 'discrimination', 'application', 'production'];
 
-const OBJECTIVE_HOLDOUT_TYPES = new Set([
+const HOLDOUT_TYPES = new Set([
   'single-choice',
   'multiple-choice',
   'comparison',
   'worked-example',
-  'multi-step-scenario'
+  'multi-step-scenario',
+  'free-response'
 ]);
 
 /**
@@ -557,10 +558,11 @@ function validateAcademy(
       errors
     );
     validateExerciseOptions(exercise, errors);
-    if (exercise.data.holdout && !OBJECTIVE_HOLDOUT_TYPES.has(exercise.data.type)) {
+    if (exercise.data.holdout && !HOLDOUT_TYPES.has(exercise.data.type)) {
       errors.push({
         file: exercise.file,
-        message: 'آیتم‌های holdout باید پاسخ عینی داشته باشند.'
+        message:
+          'آیتم‌های holdout باید عینی یا پاسخ آزاد با rubric خودارزیابی باشند؛ انواع تأملی/سناریوی آزاد پشتیبانی نمی‌شوند.'
       });
     }
   }

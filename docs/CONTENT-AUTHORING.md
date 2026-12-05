@@ -156,7 +156,7 @@ Objective item rules:
 - Options need stable ids, and the correct id(s) must exist. `shuffleOptions` is deterministic and only changes display order; correctness is by id.
 - Explain why the wrong options are plausible. Do not rely on “all of the above” or tricks.
 - The attempt is recorded only after successful commit; feedback is then revealed. For free text, the written answer is committed before the sample/rubric; self-rating is a separate idempotent update.
-- The public demo requires at least 16 regular exercises covering all eight renderers, 6 unseen holdout items, and no holdout references outside the assessment bank.
+- The public demo requires at least 16 regular exercises covering all eight renderers, 6 unseen holdout items, and no holdout references outside the assessment bank. A holdout may be objective or a free-response item with an explicit rubric; objective holdout accuracy is reported separately from rubric self-assessment.
 
 Example objective item:
 
@@ -234,7 +234,7 @@ Exactly two concepts. Each dimension must include a non-empty cell for both conc
 }
 ```
 
-Paths use real ordered concepts. Completion is calculated from reviewed cards for those concepts, not page visits. A prerequisite is a recommendation, not a lock. The featured path in config must exist and be published in public builds.
+Paths use real ordered concepts and may list up to 120 concepts; the path page renders long paths as a linear list. Completion is calculated from reviewed cards for those concepts, not page visits. A prerequisite is a recommendation, not a lock. The featured path in config must exist and be published in public builds.
 
 ## Evidence (`evidence/*.md`)
 

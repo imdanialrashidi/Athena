@@ -2,6 +2,22 @@
 
 Final workspace inventory as of **2026-12-04** (Asia/Tehran). The [Logos final report](LOGOS-CONTENT-REPORT.md) records the release evidence, and the [claim-to-source ledger](LOGOS-RESEARCH-LEDGER.md) gives passage-level support for the authored slices.
 
+## Current public inventory (2026-12-05)
+
+The public build now ships two academies. MIDAS is the second public academy; its canonical curriculum is [`MIDAS-CURRICULUM.md`](MIDAS-CURRICULUM.md) and the implementation/evidence summary is [`MIDAS-CONTENT-REPORT.md`](MIDAS-CONTENT-REPORT.md).
+
+| Academy | Release | Categories | Concepts | Cards | Ordinary practice | Holdouts | Scenarios | Paths | Evidence | Comparisons | Playbooks | Challenges | Dossiers |
+| ------- | ------- | ---------: | -------: | ----: | ----------------: | -------: | --------: | ----: | -------: | ----------: | --------: | ---------: | -------: |
+| Logos   | public  |         13 |      520 | 1,560 |               530 |       60 |        40 |    10 |      467 |          30 |        15 |         14 |       30 |
+| Midas   | public  |         12 |      500 | 1,524 |               280 |       60 |        50 |    12 |       51 |          30 |        24 |         24 |       30 |
+
+- MIDAS covers exactly the 500 canonical manifest targets, one-to-one, across 100 modules and 12 domains. Its source-backed content is in `academies/midas/content/`; the evidence library contains 51 checked records.
+- MIDAS has 1,500 core cards (three per concept) plus 24 reverse/production coverage cards; all five card kinds are present.
+- 280 ordinary exercises include all eight renderers; 170 are numeric/data-bearing and 80 are open-response or scenario/reflection. 60 held-out items: four objective + one rubric-scored free-response per domain. Objective accuracy is reported separately from rubric self-assessment.
+- 50 scenarios, 30 comparisons (each linked to a non-holdout distinction exercise), 30 business-case dossiers, 24 playbooks, 24 field challenges, and 12 paths. The paths follow the 12 curriculum module sequences and include every concept in those sequences; the path contract now allows up to 120 concepts, and the UI renders them as a linear list.
+- The 51 evidence records support general principles; specific heuristics are framed as original practical rules. The 2026-12-05 reachability audit checked all 51 with 0 blocking failures (33 HTTP 200, 18 publisher 403s treated as access limits/Crossref or archive verified where applicable).
+- Logos inventory and research ledger are unchanged; this section is additive.
+
 ## Final Logos inventory
 
 Measured with `pnpm content:inventory` and `node --import tsx scripts/validate-content.ts --academy logos --no-demo`.
@@ -32,7 +48,7 @@ Inventory date: **2026-12-01** (Asia/Tehran). Generated from the repository with
 - **Exercises** excludes the 6 holdout items; Logos has 23 practice items in total (17 regular + 6 holdout).
 - **12 concepts, 36 cards, 17 regular exercises, 6 holdout items, 3 scenarios, 2 paths, 4 evidence entries, 2 comparisons, 4 playbooks, 3 challenges.**
 - Every published concept has at least one practice item, and no holdout item is referenced outside the holdout bank. `pnpm content:validate` is the authoritative check.
-- The inventory previously covered a second public academy (Midas) and a QA fixture (Aletheia). Both were removed at the owner's request so v1 ships a single academy; the engine and the validator still discover any number of academies from `academies/*/config.ts`.
+- The inventory previously covered a second public academy (Midas) and a QA fixture (Aletheia). Both were removed at the owner's request so v1 shipped a single academy at that time; the engine and the validator still discover any number of academies from `academies/*/config.ts`. Midas is public again as of 2026-12-05 (current section above).
 
 ### Renderer and card coverage
 

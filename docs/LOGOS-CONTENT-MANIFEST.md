@@ -29,7 +29,7 @@ Neighboring targets have separate tasks. In EPI-004, learners revise a belief wh
 
 ## Guided paths
 
-These are ordered anchor lessons. Athena displays at most 16 lessons per path and one prerequisite path. Prerequisite keys in the manifest can be followed through the library. Existing P01 and P02 IDs are retained. The other paths below require their anchors to be authored before publication.
+These are ordered anchor lessons. At the time of this manifest, Athena displayed at most 16 lessons per path (the current shared cap is 120) and one prerequisite path. Prerequisite keys in the manifest can be followed through the library. Existing P01 and P02 IDs are retained. The other paths below require their anchors to be authored before publication.
 
 | Key | Path                        | Exit task                                                                                                                  | Ordered anchors                                                                                                                                |
 | --- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |

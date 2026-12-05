@@ -271,7 +271,7 @@ export const pathSchema = z.strictObject({
   title: shortText,
   description: z.string().trim().min(20).max(600),
   objectives: z.array(z.string().trim().min(5).max(240)).min(2).max(6),
-  conceptIds: z.array(idSchema).min(1).max(16),
+  conceptIds: z.array(idSchema).min(1).max(120),
   prerequisitePathIds: z.array(idSchema).max(3).optional(),
   estimatedMinutes: z.number().int().min(10).max(600),
   status: statusSchema

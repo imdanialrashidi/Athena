@@ -1,0 +1,98 @@
+[
+  {
+    "id": "midas.sales",
+    "slug": "sales",
+    "title": "فروش حرفه‌ای و B2B",
+    "description": "از تشخیص مسئلهٔ خریدار تا بستن، تحویل و تمدید؛ مهارت‌هایی برای فروش مشاوره‌ای B2B، نه حفظ کردن جمله‌های آماده.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "id": "midas.acquisition",
+    "slug": "acquisition",
+    "title": "جذب مشتری و ارتباط اولیه",
+    "description": "پیدا کردن مشتری مناسب، تحقیق محترمانه، پیام اول، پیگیری محدود و سنجش اینکه کدام جلسه ارزش واقعی دارد.",
+    "order": 2,
+    "status": "published"
+  },
+  {
+    "id": "midas.negotiation",
+    "slug": "negotiation",
+    "title": "مذاکره، قیمت‌گذاری و قرارداد",
+    "description": "آماده‌سازی BATNA، تعیین قیمت، مدل قرارداد، کنترل دامنه و وصول مطالبات؛ مذاکره‌ای که ارزش را حفظ کند.",
+    "order": 3,
+    "status": "published"
+  },
+  {
+    "id": "midas.offers",
+    "slug": "offers",
+    "title": "طراحی پیشنهاد و جایگاه‌یابی",
+    "description": "انتخاب بخش هدف، ساختن پیشنهاد قابل تصمیم‌گیری و بسته‌بندی خدمتی که مشتری بتواند ریسک و نتیجه‌اش را بفهمد.",
+    "order": 4,
+    "status": "published"
+  },
+  {
+    "id": "midas.marketing",
+    "slug": "marketing",
+    "title": "بازاریابی، کپی‌رایتینگ و تبدیل",
+    "description": "پیام روشن، لندینگ صادقانه، تبدیل قابل اندازه‌گیری و مرزهای اخلاقی تبلیغ؛ بازاریابی برای فروش واقعی.",
+    "order": 5,
+    "status": "published"
+  },
+  {
+    "id": "midas.research",
+    "slug": "research",
+    "title": "شناخت بازار و کشف نیاز",
+    "description": "گفت‌وگو با مشتری واقعی، آزمون فرضیه، انتخاب نیچ و تصمیم ادامه یا توقف بر پایهٔ شواهد، نه اشتیاق.",
+    "order": 6,
+    "status": "published"
+  },
+  {
+    "id": "midas.finance",
+    "slug": "finance",
+    "title": "مدیریت مالی و جریان نقدی",
+    "description": "سود، نقدینگی و ریسک را جدا ببین؛ از حاشیهٔ مشارکت و قیمت کف تا پیش‌بینی سیزده‌هفته‌ای و تورم.",
+    "order": 7,
+    "status": "published"
+  },
+  {
+    "id": "midas.operations",
+    "slug": "operations",
+    "title": "عملیات تحویل و سیستم‌سازی",
+    "description": "تحویل تکرارپذیر، ظرفیت واقعی، کیفیت قابل سنجش و سیستم‌هایی که کسب‌وکار را از یک نفر جدا می‌کنند.",
+    "order": 8,
+    "status": "published"
+  },
+  {
+    "id": "midas.strategy",
+    "slug": "strategy",
+    "title": "استراتژی و مدل کسب‌وکار",
+    "description": "انتخاب بازار، مزیت دفاع‌پذیر، مسیر رشد و تصمیم‌های تخصیص منابع با چشم باز به ریسک و عدم قطعیت.",
+    "order": 9,
+    "status": "published"
+  },
+  {
+    "id": "midas.product",
+    "slug": "product",
+    "title": "محصول استارتاپ و SaaS",
+    "description": "از مسئله و MVP تا اقتصاد واحد SaaS؛ تصمیم محصول با شواهد مشتری و محدودیت‌های واقعی.",
+    "order": 10,
+    "status": "published"
+  },
+  {
+    "id": "midas.wealth",
+    "slug": "wealth",
+    "title": "مدیریت پول و ثروت شخصی",
+    "description": "پول شخصی بدون وعدهٔ بازده؛ بودجه، صندوق اضطراری، ریسک، نقدشوندگی و تصمیم‌های مالی محافظه‌کارانه.",
+    "order": 11,
+    "status": "published"
+  },
+  {
+    "id": "midas.automation",
+    "slug": "automation",
+    "title": "هوش مصنوعی و اتوماسیون کسب‌وکار",
+    "description": "انتخاب کار درست برای اتوماسیون، کنترل خطا و حریم داده، و سنجش صرفه‌جویی واقعی پیش از گسترش.",
+    "order": 12,
+    "status": "published"
+  }
+]

@@ -63,7 +63,7 @@ content/
 
 The registry (`src/engine/content/academy-registry.ts`) discovers `academies/*/config.ts` with `import.meta.glob`, validates it, and sorts by Latin name. Adding an academy requires no engine edit. Only `release: 'public'` academies ship; `release: 'qa'` academies are filtered by `PUBLIC_INCLUDE_FIXTURE=true`, and without the flag neither their pages nor their catalog/offline manifests are generated.
 
-With exactly one public academy the root route renders an instant redirect into it and the shell drops the academy switcher, the multi-academy backup scopes, and the all-academy search scope. Every one of those returns as soon as a second public academy exists; no component branches on a specific academy slug.
+With exactly one public academy the root route renders an instant redirect into it and the shell drops the academy switcher, the multi-academy backup scopes, and the all-academy search scope. Every one of those returns as soon as a second public academy exists; no component branches on a specific academy slug. The 2026-12-05 build has two public academies (Logos and Midas), so the hub and switcher are active.
 
 Theme presets map to CSS custom properties in `src/styles/global.css`; arbitrary CSS or HTML from config is not accepted. Logo SVGs are inlined by `AcademyMark.astro` after stripping script/event attributes because repository assets are still treated as build input, not trusted runtime data.
 

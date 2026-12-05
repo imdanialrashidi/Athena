@@ -77,7 +77,7 @@ The screenshots are the reference; this document does not duplicate pixel values
 
 ## 5. Signature screens
 
-1. **Root entry** — with one public academy the root renders an instant, accessible redirect into it. The editorial hub (asymmetric hero, numbered academy rows with real counts) returns automatically at two or more.
+1. **Root entry** — with one public academy the root renders an instant, accessible redirect into it; with two or more (current release: Logos and Midas) it renders the editorial hub (asymmetric hero, numbered academy rows with real counts, academy switcher).
 2. **Today** — eyebrow, one dominant CTA, a single-column four-step daily plan with real durations and links, one live due-count line, and a featured path. Due counts are populated from local data, not hardcoded, and the page carries no second column of duplicated suggestions.
 3. **Concept** — editorial reading: category breadcrumb, Persian title + English term, objectives, sticky TOC, Markdown prose with fine rules and accent-backed blockquotes, sources, practice/review actions, note/bookmark tools.
 4. **Review** — calm centered card, prompt before answer, explicit reveal, rating bar with interval previews after reveal, slim progress line, keyboard hints, duplicate-safe rating, completion summary with rating distribution.

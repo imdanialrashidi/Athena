@@ -68,7 +68,7 @@ The manifest’s planned keys, prerequisite graph, and runtime-ID mapping are co
 - **The holdout bank is not secret.** Holdout items are published in a static JSON asset. The UI excludes them from ordinary practice and search, but the separation is presentational, not cryptographic. All 60 holdouts are objective; open-response synthesis holdouts are not supported.
 - **No learner-outcome study.** Completion, retention, transfer, and learning gains were not measured with learners. The release proves content and runtime contracts, not efficacy.
 - Scenario steps grade fixed choices and allow a final self-reflection; per-round open responses with rubrics are not supported.
-- A path lists at most 16 concepts and the app does not enforce per-concept prerequisites. The 10 published paths cover 129 concepts; the full prerequisite graph remains authoring metadata.
+- At the time of the Logos release, a path listed at most 16 concepts (the current shared cap is 120) and the app does not enforce per-concept prerequisites. The 10 published paths cover 129 concepts; the full prerequisite graph remains authoring metadata.
 - Evidence access was verified, not every interpretation: full texts behind 403/paywalls were not read end-to-end, and no single fresh independent review sampled 50 bundles across all 14 domains.
 - Field INP, real-device/PWA installation, and a screen-reader session were not measured; lab Lighthouse, emulated Chrome, axe, and keyboard tests are the current evidence.
 

@@ -31,7 +31,10 @@ describe('content validation CLI', () => {
     expect(result.stdout).toContain(
       '| Logos | public | 13 | 520 | 1560 | 530 | 40 | 10 | 467 | 30 | 15 | 14 | 30 | 60 |'
     );
-    expect(result.stdout).not.toContain('Midas');
+    expect(result.stdout).toContain(
+      '| Midas | public | 12 | 500 | 1524 | 280 | 50 | 12 | 51 | 30 | 24 | 24 | 30 | 60 |'
+    );
+    expect(result.stdout).not.toContain('sample |');
   });
 
   it('fails on a negative fixture and reports file-level reasons', () => {

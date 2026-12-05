@@ -31,18 +31,33 @@ check(!existsSync(path.join(dist, 'design')), 'design gallery is not in the publ
 const manifests = existsSync(path.join(dist, 'offline-manifests'))
   ? readdirSync(path.join(dist, 'offline-manifests')).filter((name) => name.endsWith('.json'))
   : [];
-check(manifests.length === 1, `one public offline manifest (found ${manifests.length})`);
-const publicSlugs = manifests.map((name) => name.slice(0, -'.json'.length));
+const expectedPublicSlugs = readdirSync(path.join(root, 'academies'), { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .filter((entry) => {
+    const configPath = path.join(root, 'academies', entry.name, 'config.ts');
+    return existsSync(configPath) && /release:\s*'public'/.test(readFileSync(configPath, 'utf8'));
+  })
+  .map((entry) => entry.name)
+  .sort();
+check(
+  manifests.length === expectedPublicSlugs.length,
+  `one public offline manifest per public academy (found ${manifests.length}, expected ${expectedPublicSlugs.length})`
+);
+const publicSlugs = manifests.map((name) => name.slice(0, -'.json'.length)).sort();
+check(
+  JSON.stringify(publicSlugs) === JSON.stringify(expectedPublicSlugs),
+  `public manifests match public academies (${publicSlugs.join(', ') || 'none'})`
+);
 for (const slug of publicSlugs) {
   check(existsSync(path.join(dist, slug, 'index.html')), `${slug} Today exists`);
 }
 
 if (existsSync(path.join(dist, 'data', 'catalog.json'))) {
   const catalog = readFileSync(path.join(dist, 'data', 'catalog.json'), 'utf8');
-  check(
-    !catalog.includes('midas') && !catalog.includes('sample/'),
-    'catalog contains no retired academy entries'
-  );
+  check(!catalog.includes('sample/'), 'catalog contains no retired academy entries');
+  for (const slug of expectedPublicSlugs) {
+    check(catalog.includes(`"academyId":"${slug}"`), `catalog contains ${slug} entries`);
+  }
 }
 
 const html = readFileSync(path.join(dist, 'index.html'), 'utf8');

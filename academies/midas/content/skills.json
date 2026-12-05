@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "midas.skill.aut-01",
+    "title": "انتخاب کاربرد",
+    "description": "نقشه‌برداری از وظیفه‌های یک فرایند، تشخیص کار حساس به خطا با شدت و برگشت‌پذیری، ثبت خط مبنای زمان و کیفیت، محاسبهٔ هزینهٔ کل AI و انتخاب حالت انسان، AI یا ترکیبی با مسئول مشخص.",
+    "conceptIds": [
+      "midas.aut.automatable-work-map",
+      "midas.aut.error-sensitive-work",
+      "midas.aut.time-quality-baseline",
+      "midas.aut.total-ai-cost",
+      "midas.aut.human-ai-decision"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.aut-02",
+    "title": "تحقیق مشتری",
+    "description": "استخراج حداقلی دادهٔ عمومی مجاز با ثبت منبع، خلاصه‌سازی شواهد مشتری با مخرج و خلاف‌شاهد، تشخیص ادعای ساختگی AI، اعتبارسنجی ساختاری و محتوایی خروجی و حداقل‌سازی اطلاعات شخصی.",
+    "conceptIds": [
+      "midas.aut.public-data-extraction",
+      "midas.aut.customer-evidence-summary",
+      "midas.aut.fabricated-ai-claim",
+      "midas.aut.output-data-validation",
+      "midas.aut.personal-data-minimization"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.aut-03",
+    "title": "فروش با AI",
+    "description": "تولید پیش‌نویس شخصی‌سازی‌شده از برگهٔ شواهد، کنترل کیفیت لحن با چک‌لیست، طبقه‌بندی پاسخ با لایهٔ قطعی و احتمالی، پیشنهاد گام بعدی با مالک و مهلت، و بازبینی انسانی با شرط توقف ارسال.",
+    "conceptIds": [
+      "midas.aut.personalized-draft",
+      "midas.aut.tone-quality-control",
+      "midas.aut.reply-classification",
+      "midas.aut.next-step-suggestion",
+      "midas.aut.human-review-stop"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.aut-04",
+    "title": "اتوماسیون عملیات",
+    "description": "ورود داده به CRM با کلید پایدار و رد به‌جای حدس، حذف تکرار رکورد و عملیات با کلید یکتا، مرحلهٔ تأیید انسانی با پیش‌فرض رد، ثبت رخداد و خطا با شناسهٔ همبستگی، و بازیابی دستی با تطبیق و اولویت.",
+    "conceptIds": [
+      "midas.aut.crm-data-entry",
+      "midas.aut.operations-deduplication",
+      "midas.aut.human-approval-step",
+      "midas.aut.event-error-logging",
+      "midas.aut.manual-recovery"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.aut-05",
+    "title": "کیفیت و امنیت",
+    "description": "شناسایی توهم مدل، تشخیص تزریق دستور از محتوای خارجی، محدودکردن دادهٔ مشتری، ارزیابی خروجی روی نمونهٔ ثابت و طراحی مجوز کمینه با سقف هزینه.",
+    "conceptIds": [
+      "midas.aut.model-hallucination",
+      "midas.aut.prompt-injection",
+      "midas.aut.customer-data-confidentiality",
+      "midas.aut.fixed-sample-evaluation",
+      "midas.aut.least-privilege-cost-control"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.aut-06",
+    "title": "ارزیابی اقتصادی",
+    "description": "اندازه‌گیری صرفه‌جویی خالص زمان، محاسبهٔ هزینهٔ نظارت و اصلاح، تفکیک خطای مثبت و منفی، اجرای آزمایش کنترل‌شده و تصمیم مرحله‌ای گسترش یا توقف.",
+    "conceptIds": [
+      "midas.aut.real-time-savings",
+      "midas.aut.oversight-correction-cost",
+      "midas.aut.automation-error-types",
+      "midas.aut.controlled-process-test",
+      "midas.aut.scale-or-stop-automation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-01",
+    "title": "صورت‌های مالی",
+    "description": "تفکیک درآمد از وصول و هزینه از پرداخت، خواندن صورت سود و زیان، ترازنامه و صورت جریان نقدی، و تشخیص اینکه سود دفتری با پول نقد یکی نیست.",
+    "conceptIds": [
+      "midas.fin.revenue-vs-collection",
+      "midas.fin.expense-vs-payment",
+      "midas.fin.income-statement",
+      "midas.fin.balance-sheet",
+      "midas.fin.cash-flow-statement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-02",
+    "title": "سود و هزینه",
+    "description": "تفکیک هزینهٔ ثابت و متغیر، محاسبهٔ بهای تمام‌شدهٔ خدمت، حاشیهٔ سود ناخالص و حاشیهٔ مشارکت، و استفاده از آن‌ها در قیمت‌گذاری، سربه‌سر و تصمیم ظرفیت.",
+    "conceptIds": [
+      "midas.fin.fixed-cost",
+      "midas.fin.variable-cost",
+      "midas.fin.cost-of-service-delivered",
+      "midas.fin.gross-margin",
+      "midas.fin.contribution-margin"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-03",
+    "title": "اقتصاد پروژه",
+    "description": "محاسبهٔ هزینهٔ زمان بنیان‌گذار، هزینهٔ فرصت ظرفیت، سود پروژه پس از دوباره‌کاری، نقطهٔ سربه‌سر و نرخ مؤثر درآمد ساعتی برای تصمیم درست دربارهٔ قیمت، ظرفیت و پذیرش پروژه.",
+    "conceptIds": [
+      "midas.fin.founder-time-cost",
+      "midas.fin.capacity-opportunity-cost",
+      "midas.fin.project-profit-after-rework",
+      "midas.fin.break-even",
+      "midas.fin.effective-hourly-rate"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-04",
+    "title": "جریان نقدی",
+    "description": "ساختن پیش‌بینی نقدینگی سیزده‌هفته‌ای، مدیریت مطالبات و بدهی‌های پرداختنی، محاسبهٔ سرمایه در گردش و تشخیص کسری نقدی در کسب‌وکار سودآور.",
+    "conceptIds": [
+      "midas.fin.thirteen-week-cash-forecast",
+      "midas.fin.accounts-receivable",
+      "midas.fin.accounts-payable",
+      "midas.fin.working-capital",
+      "midas.fin.cash-shortfall-despite-profit"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-05",
+    "title": "درآمد پایدار",
+    "description": "تفکیک درآمد تکرارشونده از یک‌باره، سنجش تمرکز درآمد مشتری، محاسبهٔ نرخ تمدید تعداد و درآمد، ارزیابی کیفیت درآمد و محاسبهٔ پوشش هزینهٔ ثابت با درآمد تکراری.",
+    "conceptIds": [
+      "midas.fin.recurring-vs-one-time-revenue",
+      "midas.fin.customer-revenue-concentration",
+      "midas.fin.renewal-rate",
+      "midas.fin.revenue-quality",
+      "midas.fin.recurring-coverage-of-fixed-costs"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-06",
+    "title": "برنامه‌ریزی",
+    "description": "ساختن بودجهٔ عملیاتی محرک‌محور، تحلیل انحراف بودجه، ساخت سناریوی نقدینگی با محرک نام‌دار، رتبه‌بندی حساسیت هزینه و تعیین ذخیرهٔ عملیاتی با قاعدهٔ استفاده.",
+    "conceptIds": [
+      "midas.fin.operating-budget",
+      "midas.fin.budget-variance",
+      "midas.fin.cash-scenario",
+      "midas.fin.cost-sensitivity",
+      "midas.fin.operating-reserve"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-07",
+    "title": "تورم و سنجش",
+    "description": "تبدیل درآمد اسمی به واقعی، برآورد ذخیرهٔ جایگزینی تجهیزات، محاسبهٔ حاشیهٔ واقعی، تنزیل اقساط و تطبیق ارز درآمد و هزینه برای تصمیم‌های قیمت‌گذاری و نقدینگی.",
+    "conceptIds": [
+      "midas.fin.nominal-vs-real-revenue",
+      "midas.fin.equipment-replacement-cost",
+      "midas.fin.real-margin-under-inflation",
+      "midas.fin.discounted-installments",
+      "midas.fin.currency-matching"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.fin-08",
+    "title": "کنترل مالی",
+    "description": "جداسازی حساب شخصی و تجاری، ثبت سند و رسید، تطبیق حساب‌ها، ذخیرهٔ تعهدات مالیاتی و تشخیص نشانه‌های بحران نقدینگی برای حفظ کنترل و شفافیت مالی.",
+    "conceptIds": [
+      "midas.fin.personal-business-account-separation",
+      "midas.fin.document-and-receipt-record",
+      "midas.fin.account-reconciliation",
+      "midas.fin.tax-obligation-reserve",
+      "midas.fin.liquidity-crisis-signals"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-01",
+    "title": "بنیان بازاریابی",
+    "description": "تحلیل آمیختهٔ بازاریابی برای یک بخش، ترسیم سفر مشتری با مالک و معیار خروج، تفکیک آگاهی از تقاضا، تشخیص جذب از تبدیل و سنجش ارزش برنامهٔ رابطه با حاشیهٔ مشارکت.",
+    "conceptIds": [
+      "midas.mkt.marketing-mix",
+      "midas.mkt.customer-journey",
+      "midas.mkt.awareness-vs-demand",
+      "midas.mkt.acquisition-vs-conversion",
+      "midas.mkt.relationship-marketing"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-02",
+    "title": "پیام و تحقیق زبان",
+    "description": "جمع‌آوری صدای مشتری با منبع و تاریخ، تشخیص سطح آگاهی مخاطب، بازنویسی مسئله به زبان مشتری و ساختن پیام منفعت‌محور با شاهد قابل بررسی.",
+    "conceptIds": [
+      "midas.mkt.voice-of-customer",
+      "midas.mkt.awareness-level",
+      "midas.mkt.customer-language-problem",
+      "midas.mkt.benefit-led-message",
+      "midas.mkt.proof-led-message"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-03",
+    "title": "کپی‌رایتینگ",
+    "description": "نوشتن تیتر روشن، چیدن مسئله پیش از راه‌حل، استفادهٔ آگاهانه از AIDA، نوشتن دعوت به اقدام مشخص و ویرایش متن برای وضوح و تصمیم‌گیری خواننده.",
+    "conceptIds": [
+      "midas.mkt.clear-headline",
+      "midas.mkt.problem-solution-structure",
+      "midas.mkt.aida-as-template",
+      "midas.mkt.call-to-action",
+      "midas.mkt.editing-for-clarity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-04",
+    "title": "لندینگ",
+    "description": "هم‌راستا کردن وعدهٔ ورودی با صفحهٔ فرود، اولویت‌بندی اطلاعات، استفاده از اثبات اجتماعی واقعی و دارای اجازه، کاهش اصطکاک فرم و شفاف کردن هویت و راه‌های تماس.",
+    "conceptIds": [
+      "midas.mkt.message-match",
+      "midas.mkt.information-hierarchy",
+      "midas.mkt.real-social-proof",
+      "midas.mkt.form-friction",
+      "midas.mkt.contact-transparency"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-05",
+    "title": "تبدیل",
+    "description": "تعریف رویداد تبدیل و مخرج نرخ، محاسبهٔ ریزش مرحله‌ای قیف، مقایسهٔ لید باکیفیت با حجم لید و طراحی پیگیری محدود بعد از ثبت فرم.",
+    "conceptIds": [
+      "midas.mkt.conversion-event",
+      "midas.mkt.conversion-denominator",
+      "midas.mkt.funnel-dropoff",
+      "midas.mkt.lead-quality-vs-volume",
+      "midas.mkt.post-form-follow-up"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-06",
+    "title": "محتوا و جستجو",
+    "description": "تشخیص قصد جستجو، ساخت نقشهٔ موضوعی، نوشتن صفحهٔ خدمات محلی، اجرای بررسی فنی پایه و تولید محتوای پاسخ به سؤال خرید.",
+    "conceptIds": [
+      "midas.mkt.search-intent",
+      "midas.mkt.topic-map",
+      "midas.mkt.local-service-page",
+      "midas.mkt.technical-seo-basics",
+      "midas.mkt.buyer-question-content"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-07",
+    "title": "تبلیغات",
+    "description": "تعیین بودجهٔ آزمون تبلیغ، محاسبهٔ CPC و CPA با مخرج روشن، خواندن ROAS در کنار حاشیه و تفکیک بازدید از درآمد افزایشی برای تصمیم بودجه.",
+    "conceptIds": [
+      "midas.mkt.ad-test-budget",
+      "midas.mkt.cpc",
+      "midas.mkt.cpa",
+      "midas.mkt.roas-limits",
+      "midas.mkt.visits-vs-incremental-revenue"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-08",
+    "title": "اندازه‌گیری",
+    "description": "برچسب‌گذاری UTM، انتخاب مدل انتساب، تفکیک انتساب از علیت، تعیین افق زمانی آزمون A/B و کنترل اثر فصل و ترکیب ترافیک در گزارش.",
+    "conceptIds": [
+      "midas.mkt.utm-parameters",
+      "midas.mkt.channel-attribution",
+      "midas.mkt.attribution-vs-causation",
+      "midas.mkt.ab-test-timeframe",
+      "midas.mkt.seasonality-mix"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.mkt-09",
+    "title": "اخلاق بازاریابی",
+    "description": "تشخیص ادعای قابل اثبات از اغراق، نوشتن افشای رابطهٔ تجاری در نقطهٔ اثر، سنجش کمیابی واقعی با ظرفیت و عدد، نقد الگوهای فریبنده و طراحی مسیر رضایت و دسترس‌پذیر.",
+    "conceptIds": [
+      "midas.mkt.provable-claim",
+      "midas.mkt.commercial-disclosure",
+      "midas.mkt.authentic-scarcity",
+      "midas.mkt.deceptive-patterns",
+      "midas.mkt.consent-accessibility"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-01",
+    "title": "آمادگی مذاکره",
+    "description": "ساختن BATNA واقعی، محاسبهٔ قیمت ترک از آن، تعیین هدف مستدل، برآورد ZOPA و ترسیم نقشهٔ منافع و مواضع پیش از ورود به مذاکره.",
+    "conceptIds": [
+      "midas.neg.batna",
+      "midas.neg.reservation-price",
+      "midas.neg.negotiation-target",
+      "midas.neg.zopa",
+      "midas.neg.interests-vs-positions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-02",
+    "title": "خلق و تقسیم ارزش",
+    "description": "تشخیص مذاکرهٔ توزیعی و تلفیقی، طراحی تبادل امتیاز بر پایهٔ اولویت، استناد به معیار عینی و نوشتن توافق مشروط با معیار اندازه‌گیری روشن.",
+    "conceptIds": [
+      "midas.neg.distributive-negotiation",
+      "midas.neg.integrative-negotiation",
+      "midas.neg.priority-tradeoff",
+      "midas.neg.objective-criteria",
+      "midas.neg.contingent-agreement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-03",
+    "title": "پیشنهاد اولیه",
+    "description": "ساختن پیشنهاد اول با مرجع قابل دفاع، مدیریت لنگر، ارائهٔ چند بستهٔ هم‌ارزش، پاسخ مستدل به پیشنهاد طرف مقابل و معاوضهٔ امتیازها با شرط متقابل.",
+    "conceptIds": [
+      "midas.neg.price-anchor",
+      "midas.neg.first-offer-tradeoffs",
+      "midas.neg.multi-option-offer",
+      "midas.neg.reasoned-counteroffer",
+      "midas.neg.reciprocal-concession"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-04",
+    "title": "تعیین قیمت",
+    "description": "محاسبهٔ قیمت هزینه‌محور و کف پروژه، مقایسهٔ نرمال‌شدهٔ قیمت‌های بازار، برآورد ارزش محافظه‌کارانه و قیمت‌گذاری پروژهٔ نامطمئن با بازه، فرض و ذخیرهٔ ریسک.",
+    "conceptIds": [
+      "midas.neg.cost-based-pricing",
+      "midas.neg.market-based-pricing",
+      "midas.neg.value-based-pricing",
+      "midas.neg.project-floor-price",
+      "midas.neg.uncertainty-pricing"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-05",
+    "title": "مدل قرارداد",
+    "description": "انتخاب و ترکیب مدل‌های نرخ ساعتی، قیمت ثابت، پرداخت مرحله‌ای، قرارداد ماهانه و قرارداد مبتنی بر نتیجه؛ محاسبهٔ نرخ مؤثر، حاشیه و شکاف نقدی و روشن کردن مرز میان مبنای قیمت و زمان‌بندی پرداخت.",
+    "conceptIds": [
+      "midas.neg.hourly-rate",
+      "midas.neg.fixed-price",
+      "midas.neg.milestone-payment",
+      "midas.neg.monthly-retainer",
+      "midas.neg.outcome-based-contract"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-06",
+    "title": "کنترل دامنه",
+    "description": "نوشتن شرح محدوده کار با اقلام خارج از محدوده و مسئولیت‌های خریدار؛ تعریف معیار پذیرش آزمون‌پذیر، ثبت درخواست تغییر با اثر قیمت و زمان، و محدود کردن دورهای اصلاح برای کنترل دامنه.",
+    "conceptIds": [
+      "midas.neg.statement-of-work",
+      "midas.neg.out-of-scope-items",
+      "midas.neg.acceptance-criteria",
+      "midas.neg.change-request",
+      "midas.neg.revision-limits"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-07",
+    "title": "مدیریت وصول",
+    "description": "طراحی پیش‌پرداخت بر پایهٔ هزینهٔ شروع، تعریف نقاط عطف قابل پذیرش، زمان‌بندی صدور صورت‌حساب، شرط توقف کار و نردبان پیگیری محترمانهٔ مطالبات.",
+    "conceptIds": [
+      "midas.neg.upfront-payment",
+      "midas.neg.measurable-milestones",
+      "midas.neg.invoicing-timing",
+      "midas.neg.stop-work-condition",
+      "midas.neg.default-risk-follow-up"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-08",
+    "title": "تورم و پرداخت",
+    "description": "ساختن پیش‌فاکتور با اعتبار روشن، محاسبهٔ ارزش واقعی اقساط، تنظیم بند تعدیل با شاخص مرجع، تقسیم صریح ریسک ارزی و یکدست کردن واحد ریال و تومان.",
+    "conceptIds": [
+      "midas.neg.quote-validity",
+      "midas.neg.installment-real-value",
+      "midas.neg.price-adjustment-index",
+      "midas.neg.currency-risk-contract",
+      "midas.neg.rial-toman-clarity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-09",
+    "title": "بندهای تجاری",
+    "description": "جدا کردن مالکیت فکری از مجوز استفاده، ساختن نقشهٔ داده و محرمانگی، تعریف تعهد پشتیبانی قابل اندازه‌گیری، بستن مسیر خاتمه با پیامدهای روشن، و کشیدن مرز میان تضمین عملکرد و تضمین نتیجه.",
+    "conceptIds": [
+      "midas.neg.ip-transfer",
+      "midas.neg.data-confidentiality",
+      "midas.neg.support-sla",
+      "midas.neg.termination-clause",
+      "midas.neg.performance-vs-outcome-guarantee"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.neg-10",
+    "title": "مذاکره دشوار",
+    "description": "پاسخ به درخواست تخفیف با امتیاز متقابل و محاسبهٔ سود، مقایسهٔ منصفانه با رقیب ارزان، مدیریت تغییر دامنهٔ بعد از توافق، وصول با برنامهٔ تاریخ‌دار، و خروج محترمانه از معاملهٔ بد.",
+    "conceptIds": [
+      "midas.neg.discount-request",
+      "midas.neg.cheaper-competitor",
+      "midas.neg.post-agreement-scope-change",
+      "midas.neg.late-payment",
+      "midas.neg.walking-away"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-01",
+    "title": "بخش هدف",
+    "description": "تشخیص و انتخاب بخش هدف با معیارهای قابل مشاهده، نوشتن پروفایل مشتری ایده‌آل و فهرست مشتری نامناسب، و انتخاب نیچ بر پایهٔ شواهد پرداخت و دسترسی.",
+    "conceptIds": [
+      "midas.off.market-segmentation",
+      "midas.off.primary-target-market",
+      "midas.off.ideal-customer-profile",
+      "midas.off.poor-fit-customer",
+      "midas.off.evidence-based-niche"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-02",
+    "title": "ارزش پیشنهادی",
+    "description": "تشخیص مسئلهٔ قابل پرداخت، نوشتن کار مورد انتظار و نتیجهٔ مطلوب قابل اندازه‌گیری، ترجمهٔ ویژگی به ارزش و ساختن بیانیهٔ ارزش پیشنهادی قابل آزمون.",
+    "conceptIds": [
+      "midas.off.payable-problem",
+      "midas.off.customer-jobs",
+      "midas.off.desired-outcome",
+      "midas.off.value-vs-feature",
+      "midas.off.value-proposition-statement"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-03",
+    "title": "جایگاه‌یابی",
+    "description": "تشخیص دستهٔ ذهنی خریدار، فهرست‌کردن جایگزین‌های واقعی، ساختن تمایز قابل اثبات، انتخاب محور مقایسه و نوشتن پیام جایگاه‌یابی سازگار با شاهد.",
+    "conceptIds": [
+      "midas.off.mental-category",
+      "midas.off.real-alternatives",
+      "midas.off.provable-differentiation",
+      "midas.off.positioning-axis",
+      "midas.off.positioning-message"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-04",
+    "title": "بسته‌بندی خدمات",
+    "description": "تعریف خدمت محصول‌سازی‌شده، ساختن بستهٔ پایه و توسعهٔ سودآور، قیمت‌گذاری افزونهٔ اختیاری و تعیین حدود مکتوب سفارشی‌سازی.",
+    "conceptIds": [
+      "midas.off.productized-service",
+      "midas.off.base-package",
+      "midas.off.growth-package",
+      "midas.off.optional-add-on",
+      "midas.off.customization-limits"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-05",
+    "title": "طراحی پیشنهاد",
+    "description": "ساختن پیشنهاد تصمیم‌محور از تحلیل وضعیت فعلی تا محدوده، برآورد بازه‌ای با فرضیات و گام بعدی زمان‌دار؛ جدا کردن شاهد از وعده و بستن پیشنهاد با یک اقدام روشن.",
+    "conceptIds": [
+      "midas.off.proposal-structure",
+      "midas.off.current-state-analysis",
+      "midas.off.solution-and-scope",
+      "midas.off.estimate-and-assumptions",
+      "midas.off.clear-next-step"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-06",
+    "title": "کاهش ریسک خرید",
+    "description": "کم کردن ریسک تصمیم خریدار با پایلوت پولی، نمونه‌کار معتبر، مطالعهٔ موردی شفاف، مرجع با اجازه و تضمین محدود؛ تشخیص شاهد قابل بررسی از ادعای نتیجه و وعدهٔ تضمین‌نشده.",
+    "conceptIds": [
+      "midas.off.paid-pilot",
+      "midas.off.credible-portfolio",
+      "midas.off.transparent-case-study",
+      "midas.off.permissioned-reference",
+      "midas.off.limited-guarantee"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-07",
+    "title": "ارزش اقتصادی",
+    "description": "برآورد ارزش مشتری با فرمول و واحد، ساختن دامنهٔ بدبینانه تا خوش‌بینانه، ثبت مفروضات نرخ تبدیل، محاسبهٔ هزینهٔ کل مالکیت و جداکردن ROI پیش‌بینی‌شده از مشاهده‌شده.",
+    "conceptIds": [
+      "midas.off.customer-value-estimate",
+      "midas.off.scenario-range",
+      "midas.off.conversion-assumptions",
+      "midas.off.total-cost-of-ownership",
+      "midas.off.predicted-vs-observed-roi"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-08",
+    "title": "تمایز خدمات دیجیتال",
+    "description": "طراحی پیشنهادهای محدود برای ممیزی مسیر مشتری، لندینگ جذب، ثبت و پیگیری لید، بهبود دوره‌ای و پشتیبانی مبتنی بر محدوده، با معیار موفقیت و مرزهای روشن.",
+    "conceptIds": [
+      "midas.off.customer-journey-audit",
+      "midas.off.landing-acquisition-offer",
+      "midas.off.lead-capture-follow-up-offer",
+      "midas.off.periodic-improvement-offer",
+      "midas.off.scoped-support-offer"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.off-09",
+    "title": "بازنگری پیشنهاد",
+    "description": "جمع‌آوری بازخورد تصمیم از پیشنهاد ردشده، آزمون تمایل به پرداخت با تعهد واقعی، مقایسهٔ بسته‌ها، محاسبهٔ سود و ساعت هر بسته و بازنشسته‌کردن منظم پیشنهاد ضعیف.",
+    "conceptIds": [
+      "midas.off.rejected-proposal-feedback",
+      "midas.off.willingness-to-pay-test",
+      "midas.off.package-test",
+      "midas.off.package-profit-analysis",
+      "midas.off.retiring-weak-offer"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-01",
+    "title": "فرایند تحویل",
+    "description": "ترسیم نقشهٔ فرایند خدمت، برگزاری جلسهٔ شروع با تصمیم‌های ثبت‌شده، مدیریت وابستگی به اطلاعات مشتری، نوشتن تعریف پایان کار قابل آزمون و تحویل همراه با آموزش و پذیرش.",
+    "conceptIds": [
+      "midas.ops.service-process-map",
+      "midas.ops.project-kickoff",
+      "midas.ops.customer-information-dependency",
+      "midas.ops.definition-of-done",
+      "midas.ops.handover-and-training"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-02",
+    "title": "ظرفیت",
+    "description": "محاسبهٔ ظرفیت قابل فروش، کنترل WIP، تشخیص گلوگاه تحویل، برآورد با بازه و نگه‌داشتن بافر عدم قطعیت با قاعدهٔ آزادسازی.",
+    "conceptIds": [
+      "midas.ops.sellable-capacity",
+      "midas.ops.work-in-progress",
+      "midas.ops.delivery-bottleneck",
+      "midas.ops.range-estimation",
+      "midas.ops.uncertainty-buffer"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-03",
+    "title": "کیفیت",
+    "description": "نوشتن چک‌لیست تحویل شاهددار، تعریف معیار پذیرش قابل سنجش، اجرای بازبینی مستقل پیش از انتشار، محاسبهٔ هزینهٔ دوباره‌کاری و تحلیل علت ریشه‌ای با اقدام قابل آزمون.",
+    "conceptIds": [
+      "midas.ops.delivery-checklist",
+      "midas.ops.measurable-quality-criteria",
+      "midas.ops.pre-release-review",
+      "midas.ops.cost-of-error-rework",
+      "midas.ops.root-cause-analysis"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-04",
+    "title": "مدیریت ارتباط",
+    "description": "نوشتن گزارش وضعیت در برابر برنامه، ثبت تصمیم‌های مؤثر با دلیل و گزینه‌ها، هم‌تراز کردن انتظار مشتری، اعلام زودهنگام تأخیر با گزینه‌ها و اجرای بازنگری پایان پروژه با حداکثر سه اقدام.",
+    "conceptIds": [
+      "midas.ops.project-status-report",
+      "midas.ops.decision-log",
+      "midas.ops.expectation-management",
+      "midas.ops.early-delay-notice",
+      "midas.ops.project-retrospective"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-05",
+    "title": "سیستم‌سازی",
+    "description": "نوشتن SOP یک‌صفحه‌ای، ساختن قالب قابل استفادهٔ مجدد، اندازه‌گیری پیش از اتوماسیون، تعریف معیار پذیرش برای واگذاری و کنترل نسخهٔ دارایی‌های تکرارشونده.",
+    "conceptIds": [
+      "midas.ops.standard-operating-procedure",
+      "midas.ops.reusable-template",
+      "midas.ops.automate-after-standardize",
+      "midas.ops.delegation-acceptance-criteria",
+      "midas.ops.asset-version-control"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-06",
+    "title": "همکاران",
+    "description": "انتخاب پیمانکار با شاهد، اجرای نمونهٔ آزمایشی پول‌دار، توافق خروجی و پرداخت، بازبینی ساختاریافتهٔ کار همکار و کاهش ریسک وابستگی به یک فرد.",
+    "conceptIds": [
+      "midas.ops.contractor-selection",
+      "midas.ops.paid-trial-task",
+      "midas.ops.output-payment-agreement",
+      "midas.ops.contractor-work-review",
+      "midas.ops.single-person-dependency-risk"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.ops-07",
+    "title": "تاب‌آوری",
+    "description": "شناسایی نقطه شکست واحد با زمان تحمل، طراحی پشتیبان و بازیابی آزمون‌پذیر، تعیین جایگزین ابزار و کانال، نوشتن طرح تداوم حداقلی و اجرای مرور دوره‌ای ریسک عملیاتی با مالک و شاهد.",
+    "conceptIds": [
+      "midas.ops.single-point-of-failure",
+      "midas.ops.data-backup-recovery",
+      "midas.ops.tool-channel-fallback",
+      "midas.ops.business-continuity-plan",
+      "midas.ops.operational-risk-review"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-01",
+    "title": "استراتژی جذب",
+    "description": "تشخیص کانال ورودی از خروجی، انتخاب کانال متناسب با حضور خریدار و اقتصاد واحد، خواندن قیف جذب خدمات، اولویت‌بندی حساب‌ها با شواهد و تعیین ظرفیت پیگیری بر پایهٔ زمان واقعی.",
+    "conceptIds": [
+      "midas.out.inbound-vs-outbound",
+      "midas.out.channel-fit",
+      "midas.out.service-acquisition-funnel",
+      "midas.out.account-prioritization",
+      "midas.out.follow-up-capacity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-02",
+    "title": "فهرست مشتریان",
+    "description": "ساختن فهرست سرنخ از منابع عمومی مجاز، اعتبارسنجی هویت شرکت، تشخیص نقش شغلی مخاطب، سنجش کیفیت داده و حذف رکوردهای تکراری با حفظ سابقه و وضعیت رضایت.",
+    "conceptIds": [
+      "midas.out.public-business-sources",
+      "midas.out.company-identity-verification",
+      "midas.out.contact-role",
+      "midas.out.lead-data-quality",
+      "midas.out.duplicate-removal"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-03",
+    "title": "تحقیق پیش از تماس",
+    "description": "خواندن نشانه‌های نیاز از منابع عمومی، ترسیم و شمارش مسیر تماس، نوشتن فرضیهٔ اصطکاک با معیار رد، تشخیص سیگنال زمانی خرید و برچسب‌زدن جمله‌ها به مشاهده، استنباط و ناشناخته.",
+    "conceptIds": [
+      "midas.out.website-need-signals",
+      "midas.out.contact-path-analysis",
+      "midas.out.conversion-friction-hypothesis",
+      "midas.out.buying-timing-signals",
+      "midas.out.observation-vs-inference"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-04",
+    "title": "شخصی‌سازی",
+    "description": "ساختن پیام کوتاه و مرتبط با یک شاهد عمومی، جدا کردن شاهد از حدس، بیان ارزش به زبان نتیجه و سنجه، و بستن پیام با یک دعوت به اقدام کم‌اصطکاک و راه خروج.",
+    "conceptIds": [
+      "midas.out.topical-relevance",
+      "midas.out.evidence-based-personalization",
+      "midas.out.short-opening",
+      "midas.out.tailored-value-proposition",
+      "midas.out.low-friction-cta"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-05",
+    "title": "پیام نخست",
+    "description": "تشخیص پیام اول محترمانه از ارسال انبوه، نوشتن موضوع و ساختار پیام کوتاه، مقایسهٔ کنترل‌شدهٔ دو نسخه و اجرای بازبینی انسانی پیش از ارسال.",
+    "conceptIds": [
+      "midas.out.respectful-cold-message",
+      "midas.out.email-subject-line",
+      "midas.out.short-message-structure",
+      "midas.out.message-variant-comparison",
+      "midas.out.human-review-before-send"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-06",
+    "title": "پیگیری",
+    "description": "تعریف توالی پیگیری محدود، زمان‌بندی و کانال مناسب، افزودن ارزش تازه، ثبت عدم علاقه و توقف کامل پس از مخالفت صریح.",
+    "conceptIds": [
+      "midas.out.bounded-follow-up-sequence",
+      "midas.out.channel-timing",
+      "midas.out.fresh-value-follow-up",
+      "midas.out.recording-disinterest",
+      "midas.out.stop-after-objection"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-07",
+    "title": "مکالمه اولیه",
+    "description": "تبدیل پاسخ علاقه، درخواست اطلاعات یا عدم نیاز به یک گام بعدی روشن؛ دعوت به جلسهٔ کوتاه با هدف و زمان مشخص و تأیید و یادآوری جزئیات آن.",
+    "conceptIds": [
+      "midas.out.responding-to-interest",
+      "midas.out.responding-to-info-request",
+      "midas.out.responding-to-no-need",
+      "midas.out.meeting-invitation",
+      "midas.out.meeting-confirmation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-08",
+    "title": "کانال‌های رابطه‌ای",
+    "description": "ساختن جریان ورودی از معرفی، همکاری مکمل، رویداد، محتوای مسئله‌محور و بازفعال‌سازی مجاز، با احترام به رضایت، پرهیز از پیام انبوه و پیگیری مشخص.",
+    "conceptIds": [
+      "midas.out.referral-network",
+      "midas.out.complementary-business-partnership",
+      "midas.out.professional-event-networking",
+      "midas.out.problem-led-content",
+      "midas.out.permissioned-reactivation"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-09",
+    "title": "سنجش جذب",
+    "description": "محاسبهٔ نرخ تحویل، پاسخ مثبت، رزرو و حضور جلسه با مخرج درست؛ تفکیک رزرو از حضور و برآورد هزینهٔ کامل هر جلسهٔ واجد شرایط برای تصمیم دربارهٔ کانال.",
+    "conceptIds": [
+      "midas.out.message-delivery-rate",
+      "midas.out.positive-reply-rate",
+      "midas.out.meeting-booking-rate",
+      "midas.out.meeting-attendance-rate",
+      "midas.out.cost-per-qualified-meeting"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-10",
+    "title": "آزمایش جذب",
+    "description": "نوشتن فرضیهٔ ابطال‌پذیر، تغییر یک متغیر در هر آزمایش، ساختن گروه مقایسه، تشخیص نویز نمونهٔ کوچک و تعیین قاعدهٔ ادامه یا توقف پیش از اجرا.",
+    "conceptIds": [
+      "midas.out.messaging-hypothesis",
+      "midas.out.single-variable-test",
+      "midas.out.comparison-group",
+      "midas.out.small-sample-noise",
+      "midas.out.experiment-stop-rule"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.out-11",
+    "title": "حریم و اعتبار",
+    "description": "تشخیص حداقل دادهٔ لازم برای تماس، ثبت مبنای مجاز، تعیین سیاست کانال و سقف ارسال، نگهداری فهرست عدم تماس و پایش ریسک اعتبار فرستنده پیش از هر کمپین.",
+    "conceptIds": [
+      "midas.out.contact-data-minimization",
+      "midas.out.lawful-contact-basis",
+      "midas.out.channel-sending-policy",
+      "midas.out.do-not-contact-list",
+      "midas.out.sender-reputation-risk"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-01",
+    "title": "کشف محصول",
+    "description": "تعریف مسئلهٔ قابل آزمون، تشخیص شاهد تناسب مسئله و راه‌حل، نوشتن فرضیهٔ مشتری اولیه، محدودکردن دامنهٔ MVP و اجرای آزمون قابلیت استفاده.",
+    "conceptIds": [
+      "midas.prd.product-problem",
+      "midas.prd.problem-solution-fit",
+      "midas.prd.initial-customer-hypothesis",
+      "midas.prd.mvp-scope",
+      "midas.prd.usability-test"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-02",
+    "title": "اعتبارسنجی محصول",
+    "description": "طراحی نمونهٔ دستی و Wizard of Oz با افشا، اجرای پایلوت زمان‌دار، تعیین معیار موفقیت پیش از آزمون و تفسیر شواهد چندگانهٔ تناسب محصول و بازار بدون ادعای قطعی.",
+    "conceptIds": [
+      "midas.prd.concierge-prototype",
+      "midas.prd.wizard-of-oz-test",
+      "midas.prd.product-pilot",
+      "midas.prd.mvp-success-criteria",
+      "midas.prd.product-market-fit-evidence"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-03",
+    "title": "قیمت و درآمد SaaS",
+    "description": "توانایی انتخاب و اجرای مدل اشتراکی، مصرفی یا پلکانی و محاسبهٔ MRR و ARR از قراردادهای واقعی، با تفکیک درآمد تکرارشونده از پول نقد.",
+    "conceptIds": [
+      "midas.prd.subscription-model",
+      "midas.prd.usage-based-pricing",
+      "midas.prd.tiered-pricing",
+      "midas.prd.mrr",
+      "midas.prd.arr"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-04",
+    "title": "رفتار مشتری",
+    "description": "توانایی تعریف فعال‌سازی و زمان رسیدن به ارزش، خواندن ماندگاری کوهورت و تشخیص تفاوت ریزش مشتری با ریزش درآمد برای تصمیم‌های حفظ مشتری.",
+    "conceptIds": [
+      "midas.prd.activation",
+      "midas.prd.time-to-value",
+      "midas.prd.cohort-retention",
+      "midas.prd.customer-churn",
+      "midas.prd.revenue-churn"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-05",
+    "title": "اقتصاد واحد",
+    "description": "توانایی محاسبهٔ CAC با هزینهٔ کامل، ساختن LTV با فرض‌های صریح، محاسبهٔ دورهٔ بازگشت از سود ناخالص، خواندن حاشیهٔ ناخالص SaaS و تحلیل نسبت LTV به CAC بدون آستانهٔ جهانی.",
+    "conceptIds": [
+      "midas.prd.cac",
+      "midas.prd.ltv-assumptions",
+      "midas.prd.cac-payback",
+      "midas.prd.saas-gross-margin",
+      "midas.prd.ltv-cac-ratio"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-06",
+    "title": "رشد محصول",
+    "description": "توانایی طراحی ورود اولیه کاربر با کانال باریک، گرفتن بازخورد از مشتریان پولی، سنجش رشد از طریق محصول با رویداد فعال‌سازی، اندازه‌گیری حلقهٔ معرفی و محاسبهٔ گسترش حساب مشتری.",
+    "conceptIds": [
+      "midas.prd.initial-user-entry",
+      "midas.prd.paying-customer-feedback",
+      "midas.prd.product-led-growth",
+      "midas.prd.referral-loop",
+      "midas.prd.account-expansion"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.prd-07",
+    "title": "تصمیم محصول",
+    "description": "تصمیم‌گیری دربارهٔ ترتیب و ظرفیت نقشه راه، سنجش هزینهٔ فرصت هر فیچر، تعریف معیار North Star با نگهبان، بازنشستگی آگاهانهٔ قابلیت و انتخاب مسیر بوت‌استرپ یا سرمایه‌پذیری.",
+    "conceptIds": [
+      "midas.prd.roadmap-prioritization",
+      "midas.prd.feature-opportunity-cost",
+      "midas.prd.north-star-metric",
+      "midas.prd.feature-retirement",
+      "midas.prd.bootstrap-vs-venture"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-01",
+    "title": "تعریف بازار",
+    "description": "تعریف بازار از سمت خریدار و بدیل‌ها، محاسبهٔ TAM و SAM و SOM با فرض‌های شفاف، و ساختن برآورد پایین‌به‌بالا با بازه و روش دوم.",
+    "conceptIds": [
+      "midas.res.market-vs-industry",
+      "midas.res.tam",
+      "midas.res.sam",
+      "midas.res.som",
+      "midas.res.bottom-up-market-estimate"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-02",
+    "title": "مسئله مشتری",
+    "description": "تشخیص مسئله از راه‌حل، اندازه‌گیری فراوانی و شدت با واحد، مستندسازی راهکار فعلی و برآورد هزینهٔ تغییر برای تصمیم خرید.",
+    "conceptIds": [
+      "midas.res.problem-vs-solution",
+      "midas.res.problem-frequency",
+      "midas.res.problem-severity",
+      "midas.res.current-workaround",
+      "midas.res.switching-cost"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-03",
+    "title": "مصاحبه",
+    "description": "طراحی نمونهٔ هدفمند، پرسش غیرالقایی و رفتارمحور، ثبت جداشدهٔ مشاهده از تفسیر و تشخیص قصد واقعی از تعارف محترمانه در گفت‌وگوی کشف مشتری.",
+    "conceptIds": [
+      "midas.res.purposive-sampling",
+      "midas.res.non-leading-interview",
+      "midas.res.past-behavior-questions",
+      "midas.res.interview-notes",
+      "midas.res.politeness-vs-intent"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-04",
+    "title": "تحقیق کیفی",
+    "description": "کدگذاری سیستماتیک پاسخ‌ها، تشخیص الگوی تکرارشده در سازمان‌های مستقل، جست‌وجوی شواهد مخالف، تعریف عملیاتی اشباع و ترکیب یافته‌های کیفی با سنجه‌های کمی.",
+    "conceptIds": [
+      "midas.res.qualitative-coding",
+      "midas.res.recurring-problem-pattern",
+      "midas.res.disconfirming-evidence",
+      "midas.res.qualitative-saturation",
+      "midas.res.mixed-methods"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-05",
+    "title": "رقابت",
+    "description": "شناسایی رقیب مستقیم و غیرمستقیم، وارد کردن گزینهٔ انجام ندادن در مقایسه، ساختن نقشهٔ جایگزین بر پایهٔ معیار خریدار و هم‌ترازی قیمت و شرایط رقبا.",
+    "conceptIds": [
+      "midas.res.direct-competitor",
+      "midas.res.indirect-competitor",
+      "midas.res.do-nothing-option",
+      "midas.res.alternatives-map",
+      "midas.res.competitor-price-terms"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-06",
+    "title": "اعتبارسنجی",
+    "description": "نوشتن فرضیهٔ قابل ابطال، طراحی آزمایش کم‌هزینه با سقف بودجه، اجرای پیش‌فروش شفاف، سنجش تعهد واقعی و تعیین معیار رد پیش از آزمون.",
+    "conceptIds": [
+      "midas.res.falsifiable-hypothesis",
+      "midas.res.low-cost-experiment",
+      "midas.res.transparent-presale",
+      "midas.res.commitment-signal",
+      "midas.res.hypothesis-rejection-rule"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-07",
+    "title": "انتخاب فرصت",
+    "description": "سنجش جذابیت بخش با شاهد، ترسیم مسیر دسترسی به تصمیم‌گیر، برآورد توان پرداخت و هزینهٔ خدمت‌رسانی، و ساختن امتیاز فرصت با وزن و عدم قطعیت.",
+    "conceptIds": [
+      "midas.res.segment-attractiveness",
+      "midas.res.decision-maker-access",
+      "midas.res.segment-ability-to-pay",
+      "midas.res.cost-to-serve-segment",
+      "midas.res.opportunity-scoring"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.res-08",
+    "title": "تصمیم بازار",
+    "description": "مقایسهٔ دو یا سه بخش با واحد یکسان، تشخیص ریسک نمونه‌گیری، جدا کردن اندازهٔ اثر از اهمیت عملی، تعیین آستانهٔ ادامه یا توقف و بازبینی دوره‌ای فرضیات.",
+    "conceptIds": [
+      "midas.res.segment-comparison",
+      "midas.res.sampling-risk",
+      "midas.res.effect-size-practical-significance",
+      "midas.res.continue-or-stop",
+      "midas.res.periodic-assumption-review"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-01",
+    "title": "فروش مشاوره‌ای",
+    "description": "تشخیص تفاوت فروش تراکنشی و رابطه‌ای، تنظیم رفتار با موقعیت خریدار و حفظ مرز اخلاقی در انتخاب مشتری مناسب.",
+    "conceptIds": [
+      "midas.sal.transactional-vs-relational",
+      "midas.sal.consultative-selling",
+      "midas.sal.adaptive-selling",
+      "midas.sal.product-industry-knowledge",
+      "midas.sal.ethical-fit-selling"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-02",
+    "title": "چرخه فروش",
+    "description": "تعریف پنج مرحلهٔ چرخه فروش با شاهد خروج، جدا کردن سرنخ از فرصت با چهار شرط، بازبینی هفتگی قیف و محاسبهٔ پیش‌بینی فروش وزن‌دار با احتمال و مخرج صریح.",
+    "conceptIds": [
+      "midas.sal.sales-cycle-stages",
+      "midas.sal.lead-vs-opportunity",
+      "midas.sal.stage-exit-criteria",
+      "midas.sal.pipeline-management",
+      "midas.sal.weighted-forecast"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-03",
+    "title": "آمادگی تماس",
+    "description": "تعیین هدف قابل مشاهده برای جلسه، ساختن برگهٔ تحقیق حساب، نوشتن فرضیهٔ مسئله با معیار رد، تنظیم دستور جلسهٔ زمان‌دار و شروع روشن جلسه.",
+    "conceptIds": [
+      "midas.sal.meeting-objective",
+      "midas.sal.account-research",
+      "midas.sal.business-problem-hypothesis",
+      "midas.sal.meeting-agenda",
+      "midas.sal.professional-opening"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-04",
+    "title": "کشف مسئله",
+    "description": "تشخیص سؤال باز و بسته، پرسش موقعیت برای واقعیت‌های فعلی، پرسش مسئله برای نمونهٔ مشخص، پرسش پیامد برای اندازه‌گیری هزینه و پرسش ارزش راه‌حل از زبان مشتری.",
+    "conceptIds": [
+      "midas.sal.open-vs-closed-questions",
+      "midas.sal.situation-questions",
+      "midas.sal.problem-questions",
+      "midas.sal.implication-questions",
+      "midas.sal.need-payoff-questions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-05",
+    "title": "شنیدن و تشخیص",
+    "description": "ثبت واژه‌های مشتری و پرسش پیگیر، بازتاب و خلاصهٔ مرحله‌ای، تبدیل خواسته به نیاز، تشخیص علت ریشه‌ای و ساختن هزینهٔ ماهانهٔ وضع موجود با واحد روشن.",
+    "conceptIds": [
+      "midas.sal.active-listening",
+      "midas.sal.reflecting-and-summarizing",
+      "midas.sal.need-vs-want",
+      "midas.sal.root-cause",
+      "midas.sal.cost-of-status-quo"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-06",
+    "title": "صلاحیت‌سنجی",
+    "description": "تعیین بودجه و توان پرداخت، جداسازی اختیار از نفوذ، سنجش ضرورت و زمان‌بندی، نقشه‌برداری فرایند خرید سازمانی و رد محترمانهٔ فرصت نامتناسب با معیار روشن.",
+    "conceptIds": [
+      "midas.sal.budget-and-ability-to-pay",
+      "midas.sal.decision-authority",
+      "midas.sal.need-and-timing",
+      "midas.sal.buying-process",
+      "midas.sal.respectful-disqualification"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-07",
+    "title": "ذی‌نفعان",
+    "description": "تشخیص خریدار اقتصادی، کاربر نهایی، حامی و مخالف داخلی؛ ساختن و به‌روزرسانی نقشهٔ ذی‌نفعان با منفعت، نفوذ، موضع و شاهد؛ و تبدیل نقشه به گام بعدی زمان‌دار.",
+    "conceptIds": [
+      "midas.sal.economic-buyer",
+      "midas.sal.end-user",
+      "midas.sal.internal-champion",
+      "midas.sal.internal-blocker",
+      "midas.sal.stakeholder-map"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-08",
+    "title": "ارائه و دمو",
+    "description": "ساختن ارائهٔ مسئله‌محور، ترجمهٔ ویژگی به منفعت قابل سنجش، اجرای دموی سناریومحور با مشارکت کاربر، اثبات ارزش با پایه و روش اندازه‌گیری، و مدیریت محدودیت‌های دمو.",
+    "conceptIds": [
+      "midas.sal.problem-led-presentation",
+      "midas.sal.feature-to-benefit",
+      "midas.sal.scenario-demo",
+      "midas.sal.evidence-of-value",
+      "midas.sal.demo-constraints"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-09",
+    "title": "اعتراضات",
+    "description": "تشخیص اعتراض واقعی از سطحی، تفکیک قیمت از بودجه، پاسخ به نگرانی اعتماد، جداکردن زمان از اولویت و مدیریت مشورت، بدون فشار یا وعدهٔ تضمینی.",
+    "conceptIds": [
+      "midas.sal.real-objection",
+      "midas.sal.price-vs-budget-objection",
+      "midas.sal.trust-objection",
+      "midas.sal.timing-objection",
+      "midas.sal.consultation-objection"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-10",
+    "title": "بستن معامله",
+    "description": "تشخیص سیگنال خرید، درخواست گام بعدی مشخص، ساختن برنامهٔ اقدام مشترک، ثبت مکتوب توافق و مرور ساختاریافتهٔ فرصت ازدست‌رفته.",
+    "conceptIds": [
+      "midas.sal.buying-signals",
+      "midas.sal.next-step-ask",
+      "midas.sal.mutual-action-plan",
+      "midas.sal.written-confirmation",
+      "midas.sal.lost-opportunity-review"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-11",
+    "title": "حفظ مشتری",
+    "description": "برنامه‌ریزی تحویل بدون ابهام، مرور ارزش با شاهد، پیشنهاد مکمل با حق رد، تمدید مبتنی بر نتیجه و درخواست معرفی با اجازه؛ پنج تصمیم پس از فروش.",
+    "conceptIds": [
+      "midas.sal.sales-to-delivery-handoff",
+      "midas.sal.value-review-meeting",
+      "midas.sal.relevant-upsell",
+      "midas.sal.outcome-based-renewal",
+      "midas.sal.referral-ask"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.sal-12",
+    "title": "تحلیل عملکرد",
+    "description": "محاسبه و تفسیر نرخ تبدیل مرحله‌ای، نرخ برد و باخت، طول چرخه، ارزش متوسط معامله و مرور مکالمه برای مربیگری؛ تصمیم از داده، نه از یک عدد کلی.",
+    "conceptIds": [
+      "midas.sal.stage-conversion-rate",
+      "midas.sal.win-loss-rate",
+      "midas.sal.sales-cycle-length",
+      "midas.sal.average-deal-value",
+      "midas.sal.call-review-coaching"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-01",
+    "title": "مدل کسب‌وکار",
+    "description": "تفکیک خلق، تحویل و تصاحب ارزش؛ ترسیم بوم مدل با اتصال‌های روشن؛ و نوشتن فرضیات اقتصادی با مقدار، شاهد و آستانهٔ توقف.",
+    "conceptIds": [
+      "midas.str.value-creation",
+      "midas.str.value-delivery",
+      "midas.str.value-capture",
+      "midas.str.business-model-canvas",
+      "midas.str.model-economic-assumptions"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-02",
+    "title": "مزیت رقابتی",
+    "description": "انتخاب میان هزینه و تمایز، تمرکز و مبادلهٔ راهبردی، ساختن قابلیت از منابع، و سنجش دفاع‌پذیری مزیت با زمان کپی و هزینهٔ جابه‌جایی.",
+    "conceptIds": [
+      "midas.str.cost-vs-differentiation",
+      "midas.str.strategic-focus",
+      "midas.str.strategic-tradeoff",
+      "midas.str.resources-capabilities",
+      "midas.str.defensible-advantage"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-03",
+    "title": "تحلیل صنعت",
+    "description": "خواندن پنج نیروی صنعت با شاهد؛ تفکیک قدرت خریدار و تأمین‌کننده از تهدید ورود، جایگزین و رقابت؛ و تبدیل تحلیل به پرسش‌های قابل آزمون، نه پیش‌بینی.",
+    "conceptIds": [
+      "midas.str.buyer-power",
+      "midas.str.supplier-power",
+      "midas.str.threat-of-entry",
+      "midas.str.threat-of-substitutes",
+      "midas.str.competitive-rivalry"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-04",
+    "title": "انتخاب راهبرد",
+    "description": "نوشتن تشخیص مسئله، سیاست راهنما و اقدام منسجم؛ سنجش هزینهٔ فرصت برای رد کردن فرصت ناسازگار؛ و انتخاب شاخص پیشرو و پسرو برای بازبینی.",
+    "conceptIds": [
+      "midas.str.strategic-problem-diagnosis",
+      "midas.str.guiding-policy",
+      "midas.str.coherent-action",
+      "midas.str.opportunity-refusal",
+      "midas.str.leading-lagging-indicators"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-05",
+    "title": "مسیر رشد",
+    "description": "تشخیص اقتصاد هر مرحله از مسیر رشد؛ محاسبهٔ حاشیهٔ خدمات سفارشی، نقطهٔ سربه‌سر استانداردسازی، پوشش هزینه با قرارداد تکرارشونده و بازگشت هزینهٔ دارایی محصولی؛ و انتخاب گام بعدی با شرط توقف.",
+    "conceptIds": [
+      "midas.str.custom-services",
+      "midas.str.service-standardization",
+      "midas.str.recurring-contracts",
+      "midas.str.team-partner-network",
+      "midas.str.scalable-product-asset"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-06",
+    "title": "تخصیص منابع",
+    "description": "محاسبهٔ هزینهٔ فرصت تخصیص زمان و سرمایه، ارزش مورد انتظار سناریوها، جدا کردن هزینهٔ برگشت‌ناپذیر، مقایسهٔ هزینهٔ کل ساخت و خرید و نوشتن معیار توقف یا تغییر مسیر.",
+    "conceptIds": [
+      "midas.str.time-capital-allocation",
+      "midas.str.expected-value-project",
+      "midas.str.sunk-cost",
+      "midas.str.build-vs-buy",
+      "midas.str.stop-or-pivot"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.str-07",
+    "title": "تاب‌آوری راهبردی",
+    "description": "اندازه‌گیری سهم مشتری، کانال و ابزار حیاتی؛ مقایسهٔ تعهد یک‌مرحله‌ای با آزمون کوچک به‌عنوان گزینهٔ واقعی؛ و نوشتن سناریوی بقا و رشد با آستانهٔ اقدام.",
+    "conceptIds": [
+      "midas.str.market-concentration-risk",
+      "midas.str.channel-dependency-risk",
+      "midas.str.external-tool-risk",
+      "midas.str.real-options-testing",
+      "midas.str.growth-survival-scenarios"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-01",
+    "title": "پایه مالی",
+    "description": "محاسبهٔ ارزش خالص دارایی، ساختن بودجه با درآمد نامنظم، تفکیک هزینهٔ ضروری از اختیاری، تعیین صندوق اضطراری و تبدیل هدف مالی به مبلغ و افق زمانی قابل اجرا.",
+    "conceptIds": [
+      "midas.wea.net-worth",
+      "midas.wea.irregular-income-budget",
+      "midas.wea.essential-vs-discretionary",
+      "midas.wea.emergency-fund",
+      "midas.wea.financial-goal-horizon"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-02",
+    "title": "ریسک و زمان",
+    "description": "مقایسهٔ جریان‌های نقدی در زمان‌های مختلف، محاسبهٔ اثر مرکب و کارمزد، تبدیل بازده اسمی به واقعی، سنجش نقدشوندگی و کمی کردن ریسک کاهش سرمایه پیش از تصمیم.",
+    "conceptIds": [
+      "midas.wea.personal-time-value-of-money",
+      "midas.wea.compound-return-fees",
+      "midas.wea.real-return",
+      "midas.wea.liquidity",
+      "midas.wea.capital-loss-risk"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-03",
+    "title": "بدهی و تصمیم",
+    "description": "سنجش هزینهٔ مؤثر بدهی، محاسبهٔ توان بازپرداخت و پوشش قسط، ارزیابی اهرم و زیان سرمایه، برآورد هزینهٔ مالکیت خرید بزرگ و مقایسهٔ درآمد شغل، فریلنس و کسب‌وکار روی یک مبنا.",
+    "conceptIds": [
+      "midas.wea.effective-debt-cost",
+      "midas.wea.repayment-capacity",
+      "midas.wea.leverage-risk",
+      "midas.wea.large-purchase-ownership-cost",
+      "midas.wea.employment-freelance-business"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-04",
+    "title": "دارایی",
+    "description": "تشخیص سرمایهٔ انسانی و دارایی کسب‌وکاری، محاسبهٔ سهم مالکیت و رقیق‌سازی، ارزیابی ریسک اعتباری اوراق بدهی و تفکیک وجه نقد از معادل نقد بر پایهٔ دسترسی و قطعیت مبلغ.",
+    "conceptIds": [
+      "midas.wea.human-capital",
+      "midas.wea.business-asset",
+      "midas.wea.equity-ownership",
+      "midas.wea.debt-securities-credit-risk",
+      "midas.wea.cash-equivalents"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-05",
+    "title": "مدیریت سبد",
+    "description": "ساختن سبد متناسب با هدف و افق، تشخیص تمرکز پنهان، بازتنظیم بر پایهٔ قاعده، سنجش مواجههٔ ارزی و کشوری و محاسبهٔ بازده خالص پس از کارمزد و مالیات.",
+    "conceptIds": [
+      "midas.wea.diversification",
+      "midas.wea.asset-allocation",
+      "midas.wea.rebalancing",
+      "midas.wea.currency-country-concentration",
+      "midas.wea.fees-taxes-return"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "midas.skill.wea-06",
+    "title": "حفاظت از ثروت",
+    "description": "تشخیص نشانه‌های فریب و وعدهٔ بازده تضمینی، سنجش ریسک طرف مقابل و نگهداری، ساختن سناریوی قدرت خرید و نوشتن سیاست مالی شخصی با شرط بازبینی.",
+    "conceptIds": [
+      "midas.wea.financial-fraud",
+      "midas.wea.guaranteed-return-promise",
+      "midas.wea.counterparty-custody-risk",
+      "midas.wea.purchasing-power-scenario",
+      "midas.wea.personal-financial-policy"
+    ],
+    "status": "published"
+  }
+]

@@ -9,8 +9,14 @@ function content<T>(academy: string, file: string): T {
 }
 
 test.describe('learning journey', () => {
-  test('the root opens the only academy and Today shows the real plan', async ({ page }) => {
+  test('the hub offers both public academies and Logos Today shows the real plan', async ({
+    page
+  }) => {
     await page.goto('');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('دانش را به مهارت');
+    await expect(page.getByRole('link', { name: /Logos/ }).first()).toBeVisible();
+    await expect(page.getByRole('link', { name: /Midas/ }).first()).toBeVisible();
+    await page.getByRole('link', { name: /Logos/ }).first().click();
     await expect(page).toHaveURL(/\/athena\/logos\/$/);
     await expect(page.getByRole('heading', { level: 1 })).toContainText('امروز');
     await expect(page.getByRole('link', { name: /شروع مرور امروز/ })).toBeVisible();
@@ -19,7 +25,7 @@ test.describe('learning journey', () => {
   });
 
   test('the Today reflection step opens a working, persisted composer', async ({ page }) => {
-    await page.goto('');
+    await page.goto('logos/');
     await page.getByRole('link', { name: /ثبت بازنگری/ }).click();
     await expect(page).toHaveURL(/\/athena\/logos\/progress\/\?reflect=1$/);
 
@@ -66,6 +72,17 @@ test.describe('learning journey', () => {
     await expect(page.locator('.review-prompt')).toHaveText(/\S+/);
     await expect(page.locator('.review-progress-row')).toContainText('۲ از ۵');
     await expect.poll(async () => readEventCount(page, 'logos')).toBe(1);
+  });
+
+  test('MIDAS is selectable from the hub and opens its own Today plan', async ({ page }) => {
+    await page.goto('');
+    await page.getByRole('link', { name: /Midas/ }).first().click();
+    await expect(page).toHaveURL(/\/athena\/midas\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(
+      'امروز یک تصمیم کسب‌وکار را دقیق‌تر کن'
+    );
+    await expect(page.getByRole('link', { name: /شروع مرور امروز/ })).toBeVisible();
+    await expect(page.getByText('کتابخانه کسب‌وکار').first()).toBeVisible();
   });
 
   test('single-choice practice validates feedback before advancing', async ({ page }) => {
