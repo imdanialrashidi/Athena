@@ -21,6 +21,21 @@ const featuredPath =
 const pathConcepts = featuredPath ? graph.conceptsForPath(featuredPath) : [];
 const firstConcept = pathConcepts[0];
 const firstCategory = firstConcept ? graph.categoryOfConcept(firstConcept.data.id) : undefined;
+const cardIdsByConcept = new Map<string, string[]>();
+for (const card of content.cards) {
+  for (const conceptId of card.conceptIds) {
+    const rows = cardIdsByConcept.get(conceptId) ?? [];
+    rows.push(card.id);
+    cardIdsByConcept.set(conceptId, rows);
+  }
+}
+const todayPathSteps = pathConcepts.map((concept) => ({
+  id: concept.data.id,
+  slug: concept.data.slug,
+  title: concept.data.title,
+  cardIds: cardIdsByConcept.get(concept.data.id) ?? [],
+  href: academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)
+}));
 const plan = [
   {
     key: 'review',
@@ -73,7 +88,9 @@ const plan = [
 >
   <div class="today">
     <header class="today-head">
-      <p class="eyebrow">امروز · {minutesFa(academy.learning.dailyMinutes)}</p>
+      <p class="eyebrow" data-today-duration-aria>
+        امروز · <span data-today-duration>{minutesFa(academy.learning.dailyMinutes)}</span>
+      </p>
       <h1>{academy.copy.todayHeadline}</h1>
       <p class="lede">{academy.copy.todayLead}</p>
       <div class="today-actions">
@@ -93,11 +110,13 @@ const plan = [
           academyId={academy.id}
           cardIds={content.cards.map((card) => card.id)}
           reviewUrl={academyUrl(academy.slug, 'review')}
+          baseDailyMinutes={academy.learning.dailyMinutes}
+          pathSteps={todayPathSteps}
         />
       </div>
       <ol class="plan-list">
         {plan.map((step, index) => (
-          <li>
+          <li data-plan-step={step.key}>
             <a class="plan-step" href={step.href}>
               <span class="plan-index marker-number">{String(index + 1).padStart(2, '0')}</span>
               <span class="plan-body">
@@ -105,7 +124,9 @@ const plan = [
                   <span class="plan-label">{step.label}</span>
                   <span class="plan-time">{minutesFa(step.minutes)}</span>
                 </span>
-                <span class="plan-text">{step.text}</span>
+                <span class="plan-text" data-plan-text={step.key}>
+                  {step.text}
+                </span>
               </span>
               <span class="plan-cta">
                 {step.cta}
@@ -124,6 +145,9 @@ const plan = [
             <p class="eyebrow">ادامهٔ مسیر</p>
             <h2 id="path-title">{featuredPath.title}</h2>
             <p class="path-description">{featuredPath.description}</p>
+            <p class="path-count" data-today-path-progress>
+              {fa(pathConcepts.length)} گام
+            </p>
           </div>
           <a
             class="btn btn-secondary"
@@ -138,6 +162,8 @@ const plan = [
             <li>
               <a
                 class="path-step"
+                data-today-path-step={concept.data.id}
+                data-cards={(cardIdsByConcept.get(concept.data.id) ?? []).join(' ')}
                 href={academyUrl(academy.slug, `learn/concept/${concept.data.slug}`)}
               >
                 <span class="path-step-index marker-number">
@@ -154,6 +180,18 @@ const plan = [
           <p class="path-footnote">
             این مسیر از دستهٔ «{firstCategory.title}» شروع می‌شود و با تمرین همین دسته ادامه پیدا
             می‌کند.
+          </p>
+        )}
+        {firstConcept && (
+          <p class="path-next">
+            <a
+              class="btn btn-secondary btn-sm"
+              data-today-path-next
+              href={academyUrl(academy.slug, `learn/concept/${firstConcept.data.slug}`)}
+            >
+              <span data-today-path-next-label>ادامه از {firstConcept.data.title}</span>
+              <Icon name="arrow-left" size={15} />
+            </a>
           </p>
         )}
       </section>
@@ -301,6 +339,14 @@ const plan = [
     color: var(--faint);
     font-size: var(--text-small);
     line-height: 1.8;
+  }
+  .path-count {
+    margin-block-start: 0.35rem;
+    color: var(--faint);
+    font-size: var(--text-small);
+  }
+  .path-next {
+    margin-block-start: 1rem;
   }
 
   @media (max-width: 900px) {

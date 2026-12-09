@@ -30,7 +30,9 @@ import {
   type Skill
 } from '../../schemas/content.ts';
 import { parseAcademyConfig, type AcademyDefinition } from '../../schemas/academy.ts';
+import type { AcademyFeature } from '../../schemas/shared.ts';
 import { gatedKindLabel, selectPublished } from './publish.ts';
+import { assertSafeAcademyMark } from './svg.ts';
 
 export interface Loaded<T> {
   data: T;
@@ -100,6 +102,33 @@ const DEMO_TARGETS = {
   holdout: 6
 };
 
+/**
+ * Coverage minima are approved release assertions for fixtures that ship the
+ * feature. A feature that is intentionally off must not be required to
+ * publish records of its type.
+ */
+const DEMO_FEATURE_TARGETS: Partial<Record<keyof typeof DEMO_TARGETS, AcademyFeature>> = {
+  scenarios: 'scenarios',
+  evidence: 'evidence',
+  comparisons: 'comparisons',
+  playbooks: 'playbook',
+  challenges: 'challenges',
+  dossiers: 'dossiers',
+  holdout: 'holdout'
+};
+
+/** Exposed so the feature-gated coverage rule can be tested in isolation. */
+export function requiredDemoMinimums(
+  features: Record<AcademyFeature, boolean>
+): Array<[keyof typeof DEMO_TARGETS, number]> {
+  return (Object.entries(DEMO_TARGETS) as Array<[keyof typeof DEMO_TARGETS, number]>).filter(
+    ([key]) => {
+      const feature = DEMO_FEATURE_TARGETS[key];
+      return !feature || features[feature];
+    }
+  );
+}
+
 const EXERCISE_TYPES = [
   'single-choice',
   'multiple-choice',
@@ -159,6 +188,7 @@ export async function validateContentRepository(
         default: unknown;
       };
       const config = parseAcademyConfig(module.default, { sourceDir: `academies/${folder}` });
+      await assertAcademyMark(root, config, errors);
       const academy = await loadAcademy(root, folder, config, errors);
       loaded.push(academy);
     } catch (error) {
@@ -183,6 +213,23 @@ export async function validateContentRepository(
   }
 
   return { ok: errors.length === 0, errors, warnings, inventory, academies: loaded };
+}
+
+async function assertAcademyMark(
+  root: string,
+  config: AcademyDefinition,
+  errors: ValidationIssue[]
+): Promise<void> {
+  const markPath = path.join(root, config.assetsDir, config.theme.logo);
+  try {
+    const source = await readFile(markPath, 'utf8');
+    assertSafeAcademyMark(source);
+  } catch (error) {
+    errors.push({
+      file: markPath,
+      message: error instanceof Error ? error.message : 'نشان آکادمی خوانده یا اعتبارسنجی نشد.'
+    });
+  }
 }
 
 async function loadAcademy(
@@ -231,15 +278,9 @@ async function loadAcademy(
 
   const loadMarkdown = async <T>(directory: string, schema: z.ZodType<T>): Promise<Loaded<T>[]> => {
     const absoluteDir = path.join(contentDir, directory);
-    let names: string[];
-    try {
-      names = (await readdir(absoluteDir)).filter((name) => name.endsWith('.md')).sort();
-    } catch {
-      return [];
-    }
+    const files = await listMarkdownFiles(absoluteDir);
     const records: Loaded<T>[] = [];
-    for (const name of names) {
-      const absolute = path.join(absoluteDir, name);
+    for (const absolute of files) {
       const raw = await readFile(absolute, 'utf8');
       const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
       if (!match) {
@@ -314,6 +355,27 @@ async function loadAcademy(
     evidence,
     playbooks
   };
+}
+
+/**
+ * Astro's collection loaders read `**\/*.md`, so the CLI must validate the
+ * same corpus. Matching the discovery rule is safer than assuming a flat
+ * authoring layout that the build does not enforce.
+ */
+async function listMarkdownFiles(directory: string): Promise<string[]> {
+  let entries;
+  try {
+    entries = await readdir(directory, { withFileTypes: true });
+  } catch {
+    return [];
+  }
+  const files: string[] = [];
+  for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
+    const absolute = path.join(directory, entry.name);
+    if (entry.isDirectory()) files.push(...(await listMarkdownFiles(absolute)));
+    else if (entry.isFile() && entry.name.endsWith('.md')) files.push(absolute);
+  }
+  return files;
 }
 
 function validateEditorialBody(
@@ -777,18 +839,13 @@ function validateAcademy(
   };
 
   if (target) {
-    for (const [key, minimum] of Object.entries(DEMO_TARGETS) as Array<
-      [keyof typeof DEMO_TARGETS, number]
-    >) {
+    for (const [key, minimum] of requiredDemoMinimums(config.features)) {
       if (publishedCounts[key] < minimum) {
         errors.push({
           file: path.join(config.sourceDir, 'content'),
           message: `هدف محتوای نسخهٔ اول: ${key} باید دست‌کم ${minimum} باشد؛ اکنون ${publishedCounts[key]} است.`
         });
       }
-    }
-    if (config.features.evidence && publishedCounts.evidence < DEMO_TARGETS.evidence) {
-      errors.push({ file: config.sourceDir, message: 'کتابخانهٔ شواهد کمتر از حد نسخهٔ اول است.' });
     }
     const types = new Set(selection.exercises.map((exercise) => exercise.data.type));
     for (const type of EXERCISE_TYPES) {

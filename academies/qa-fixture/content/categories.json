@@ -1,0 +1,10 @@
+[
+  {
+    "id": "qa-fixture.category.one",
+    "slug": "one",
+    "title": "دستهٔ آزمایشی",
+    "description": "تنها دستهٔ آکادمی آزمایشی برای بررسی ساخت آزمون.",
+    "order": 1,
+    "status": "published"
+  }
+]

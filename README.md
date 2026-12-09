@@ -24,8 +24,8 @@ The engine itself stays multi-academy: each `academies/<slug>/config.ts` is disc
 - **Comparisons, evidence library, playbooks, real-world challenges, reflections, and a holdout transfer assessment.**
 - **Progress** with separate objective accuracy, free-response self-assessment, review counts, due forecasts, skill breakdowns, sample sizes, mistakes, notes, and bookmarks — never a single opaque mastery score.
 - **Static search** with Pagefind and a local normalized catalog fallback. Persian/Arabic letter variants, ZWNJ, and digit variants are normalized for lookup while original text is preserved for display.
-- **Settings and data ownership** with theme, daily capacity, new-card limit, offline downloads, backup/import, preview, automatic pre-import backup, reset scopes, and storage diagnostics.
-- **PWA offline** with a scoped service worker, per-academy content downloads, verification before "ready", old-version retention, a Persian offline fallback, and prompt-based updates that never reload an active session without consent.
+- **Settings and data ownership** with theme, daily capacity, new-card limit, offline downloads, backup/import, preview, a transactional restore point before replacement, legacy full-file extraction, reset scopes, and storage diagnostics.
+- **PWA offline** with a scoped service worker, digest-verified per-academy packs published through a worker-readable pointer, old-version retention, a Persian offline fallback, and prompt-based updates that never reload an active session without consent.
 - **Build discipline** with Zod content validation, negative fixtures, internal link checking, first-load JavaScript budgets, axe accessibility tests, Playwright journeys, and Lighthouse budgets.
 
 ## Stack
@@ -86,26 +86,26 @@ pnpm preview:qa
 
 ## Commands
 
-| Command                             | What it does                                                                                                       |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `pnpm dev`                          | Astro development server                                                                                           |
-| `pnpm build`                        | Content validation + static build + post-build search/offline/link checks                                          |
-| `pnpm preview`                      | Serve `dist/` locally with the small no-framework static server                                                    |
-| `pnpm content:validate`             | Schema, cross-reference, editorial-body, uniqueness, route, and inventory validation                               |
-| `pnpm content:inventory`            | Print the real demo-content inventory                                                                              |
-| `pnpm check`                        | Astro/TypeScript template and type check                                                                           |
-| `pnpm lint`                         | ESLint                                                                                                             |
-| `pnpm format:check` / `pnpm format` | Prettier check / write                                                                                             |
-| `pnpm test`                         | Vitest unit and integration tests                                                                                  |
-| `pnpm test:e2e`                     | Playwright browser, accessibility, offline, and update tests (builds the QA site automatically)                    |
-| `pnpm verify`                       | Content validation, type check, lint, formatting, unit/integration tests, and build                                |
-| `pnpm verify:public`                | Verify the built public artifact (one manifest, no QA/design routes, base paths, PWA scope; base is auto-detected) |
-| `pnpm audit:a11y`                   | Axe accessibility suite in both themes plus responsive overflow checks                                             |
-| `pnpm audit:bundle`                 | First-load JavaScript gzip measurements from the built HTML                                                        |
-| `pnpm audit:perf`                   | Three-run mobile Lighthouse median for the first academy and its first catalog concept (base auto-detected)        |
-| `pnpm audit:sources`                | URL/DOI/Crossref reachability audit for shipped sources (network required, read-only)                              |
-| `pnpm audit:visual`                 | Capture the responsive screenshot audit (server must be running)                                                   |
-| `pnpm academy:new <id>`             | Scaffold a new QA/draft academy without overwriting anything                                                       |
+| Command                             | What it does                                                                                                                                                                     |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                          | Astro development server                                                                                                                                                         |
+| `pnpm build`                        | Content validation + static build + post-build search/offline/link checks                                                                                                        |
+| `pnpm preview`                      | Serve `dist/` locally with the small no-framework static server                                                                                                                  |
+| `pnpm content:validate`             | Schema, cross-reference, editorial-body, uniqueness, route, and inventory validation                                                                                             |
+| `pnpm content:inventory`            | Print the real demo-content inventory                                                                                                                                            |
+| `pnpm check`                        | Astro/TypeScript template and type check                                                                                                                                         |
+| `pnpm lint`                         | ESLint                                                                                                                                                                           |
+| `pnpm format:check` / `pnpm format` | Prettier check / write                                                                                                                                                           |
+| `pnpm test`                         | Vitest unit and integration tests                                                                                                                                                |
+| `pnpm test:e2e`                     | Playwright browser, accessibility, offline, and update tests (builds the QA site automatically)                                                                                  |
+| `pnpm verify`                       | Content validation, type check, lint, formatting, unit/integration tests, and build                                                                                              |
+| `pnpm verify:public`                | Verify the built public artifact (exact public set in routes/data/catalog/manifests, digest-pinned manifests, no QA/design routes, base paths, PWA scope; base is auto-detected) |
+| `pnpm audit:a11y`                   | Axe accessibility suite in both themes plus responsive overflow checks                                                                                                           |
+| `pnpm audit:bundle`                 | Eager and interaction-inclusive JavaScript gzip estimates plus runtime-data budgets from the built artifact                                                                      |
+| `pnpm audit:perf`                   | Three-run mobile Lighthouse medians computed independently per gated metric (base auto-detected)                                                                                 |
+| `pnpm audit:sources`                | Public-build URL/DOI/Crossref audit with live/blocked/gone/metadata-only/unreachable outcomes (network, read-only)                                                               |
+| `pnpm audit:visual`                 | Capture the responsive screenshot audit (server must be running)                                                                                                                 |
+| `pnpm academy:new <id>`             | Scaffold a new QA/draft academy without overwriting anything                                                                                                                     |
 
 The latest executed evidence, including statuses and exact outputs, is in [`docs/VERIFICATION.md`](docs/VERIFICATION.md). The verification policy and risk map are in [`docs/QUALITY.md`](docs/QUALITY.md).
 
@@ -147,7 +147,7 @@ pnpm academy:new studio --name "Studio" --title "هنر ساخت"
 
 The scaffold is created in QA/draft state. Replace the draft content, add real sources, run `pnpm content:validate`, and only then set `release: 'public'` in its config and publish the content. The engine discovers the academy from `academies/*/config.ts`.
 
-Reuse is proven in the test suite: the synthetic `beta` academy in the Vitest storage and backup suites exercises per-academy review, note, preference, and backup-key isolation, and `scripts/verify-public-build.mjs` asserts that the public artifact contains exactly the configured public academies (one offline manifest per public academy, no QA or retired catalog entries, no design gallery, and base-aware links).
+Reuse is proven in the test suite: the synthetic `beta` academy in the Vitest storage and backup suites exercises per-academy review, note, preference, and backup-key isolation; `academies/qa-fixture/` proves config/content discovery in the QA build; and `scripts/verify-public-build.mjs` asserts that the public artifact contains exactly the configured public academies (routes, data namespaces, catalog, offline manifests), no QA or design output, digest-pinned manifests, and base-aware links.
 
 ## Data, privacy, and offline limits
 

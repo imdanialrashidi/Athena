@@ -7,6 +7,8 @@ export interface PracticeRequest {
   exerciseId?: string;
   focusConceptId?: string;
   assessment?: boolean;
+  /** Items already exposed in a previous transfer run; a fresh run excludes them. */
+  assessedExerciseIds?: string[];
 }
 
 const SELF_ASSESSED_TYPES = new Set<Exercise['type']>(['free-response', 'scenario']);
@@ -31,7 +33,10 @@ export function planPractice(
   now = Date.now(),
   limit = 6
 ): Exercise[] {
-  if (request.assessment) return [...exercises];
+  if (request.assessment) {
+    const assessed = new Set(request.assessedExerciseIds ?? []);
+    return exercises.filter((exercise) => !assessed.has(exercise.id));
+  }
 
   if (request.exerciseId) {
     const found = exercises.find((exercise) => exercise.id === request.exerciseId);

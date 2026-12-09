@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import path from 'node:path';
 import { detectBuiltBase, normalizeBase } from './lib/base.mjs';
+import { evaluatePerformanceGates, summarizeRuns } from './lib/stats.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
 const base = normalizeBase(
@@ -73,13 +74,18 @@ try {
         tbt: report.audits['total-blocking-time'].numericValue
       });
     }
-    values.sort((a, b) => a.performance - b.performance);
-    const median = values[Math.floor(values.length / 2)];
-    const pagePass = median.performance >= 95 && median.lcp <= 2500 && median.cls <= 0.1;
+    const summary = summarizeRuns(values);
+    const pagePass = evaluatePerformanceGates(summary);
     if (!pagePass) failed = true;
-    results.push({ page: page.name, runs: values, median, pass: pagePass });
+    // Raw samples are preserved; each gated metric carries its own median.
+    results.push({
+      page: page.name,
+      runs: values,
+      medians: summary,
+      pass: pagePass
+    });
     console.log(
-      `${page.name}: median perf ${median.performance.toFixed(0)}, LCP ${(median.lcp / 1000).toFixed(2)}s, CLS ${median.cls.toFixed(3)}, TBT ${median.tbt.toFixed(0)}ms — ${pagePass ? 'passed' : 'failed'}`
+      `${page.name}: median perf ${summary.performance.toFixed(0)}, LCP ${(summary.lcp / 1000).toFixed(2)}s, CLS ${summary.cls.toFixed(3)}, TBT ${summary.tbt.toFixed(0)}ms — ${pagePass ? 'passed' : 'failed'}`
     );
   }
   const { writeFile } = await import('node:fs/promises');

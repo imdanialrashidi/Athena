@@ -53,6 +53,7 @@ export default function CommandPalette({
   const inputRef = useRef<HTMLInputElement | null>(null);
   const listRef = useRef<HTMLDivElement | null>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
+  const catalogCache = useRef(new Map<string, Catalog>());
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [scope, setScope] = useState<'current' | 'all'>('current');
@@ -170,15 +171,32 @@ export default function CommandPalette({
   }, []);
 
   useEffect(() => {
-    if (!open || catalog || catalogError) return;
+    if (!open) return;
+    // The default scope loads only this academy's shard; the global catalog is
+    // fetched only for an explicit all-academy search.
+    const url =
+      scope === 'current' && currentAcademySlug
+        ? `data/${currentAcademySlug}/catalog.json`
+        : 'data/catalog.json';
+    const cached = catalogCache.current.get(url);
+    if (cached) {
+      setCatalog(cached);
+      setCatalogError(false);
+      return;
+    }
     let cancelled = false;
-    fetch(withBase('data/catalog.json'))
+    setCatalog(null);
+    fetch(withBase(url))
       .then((response) => {
         if (!response.ok) throw new Error('catalog unavailable');
         return response.json() as Promise<Catalog>;
       })
       .then((data) => {
-        if (!cancelled) setCatalog(data);
+        catalogCache.current.set(url, data);
+        if (!cancelled) {
+          setCatalog(data);
+          setCatalogError(false);
+        }
       })
       .catch(() => {
         if (!cancelled) setCatalogError(true);
@@ -186,7 +204,7 @@ export default function CommandPalette({
     return () => {
       cancelled = true;
     };
-  }, [catalog, catalogError, open]);
+  }, [currentAcademySlug, open, scope]);
 
   useEffect(() => {
     if (!open) return;

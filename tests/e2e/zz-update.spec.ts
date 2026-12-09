@@ -1,55 +1,59 @@
-import { execFileSync } from 'node:child_process';
 import { expect, test } from '@playwright/test';
+import { startLiveRelease } from './support/live-release';
 
-test.describe.configure({ timeout: 150_000 });
+test.describe.configure({ timeout: 240_000 });
 
 test('a new shell waits for consent and does not lose an active review session', async ({
   page
 }) => {
-  await page.goto('logos/review/');
-  await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
-  await page.getByRole('button', { name: 'نمایش پاسخ' }).click();
-  await page.getByRole('button', { name: /^خوب/ }).click();
-  await expect.poll(async () => readEventCount(page, 'logos')).toBe(1);
+  const release = await startLiveRelease();
+  try {
+    await page.goto(`${release.origin}/athena/logos/review/`);
+    await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
+    await page.getByRole('button', { name: 'نمایش پاسخ' }).click();
+    await page.getByRole('button', { name: /^خوب/ }).click();
+    await expect.poll(async () => readEventCount(page, 'logos')).toBe(1);
 
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
-  await page.reload({ waitUntil: 'networkidle' });
-  await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
-  await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+    });
+    await page.reload({ waitUntil: 'networkidle' });
+    await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
+    await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
 
-  execFileSync('pnpm', ['build:qa'], {
-    cwd: process.cwd(),
-    env: { ...process.env, ATHENA_BUILD_STAMP: 'e2e-update' },
-    stdio: 'pipe',
-    timeout: 120_000
-  });
+    // Deploy the next release to the same origin without rebuilding dist/.
+    release.switchToV2();
 
-  await page.evaluate(async () => {
-    const registration = await navigator.serviceWorker.getRegistration();
-    await registration?.update();
-  });
-  await expect
-    .poll(
-      async () =>
-        page.evaluate(async () => {
-          const registration = await navigator.serviceWorker.getRegistration();
-          return Boolean(registration?.waiting);
-        }),
-      { timeout: 30_000 }
-    )
-    .toBe(true);
+    await page.evaluate(async () => {
+      const registration = await navigator.serviceWorker.getRegistration();
+      await registration?.update();
+    });
+    await expect
+      .poll(
+        async () =>
+          page.evaluate(async () => {
+            const registration = await navigator.serviceWorker.getRegistration();
+            return Boolean(registration?.waiting);
+          }),
+        { timeout: 30_000 }
+      )
+      .toBe(true);
 
-  await expect(page.getByText('نسخهٔ تازهٔ آتنا آماده است.')).toBeVisible({ timeout: 20_000 });
-  // The session remains readable while the update waits.
-  await expect(page.locator('.review-prompt')).toHaveText(/\S+/);
+    await expect(page.getByText('نسخهٔ تازهٔ آتنا آماده است.')).toBeVisible({ timeout: 20_000 });
+    // The session remains readable while the update waits.
+    await expect(page.locator('.review-prompt')).toHaveText(/\S+/);
 
-  await page.getByRole('button', { name: 'به‌روزرسانی' }).click();
-  await page.waitForLoadState('networkidle');
-  await expect(page.locator('meta[name="athena-build"]')).toHaveAttribute('content', 'e2e-update');
-  await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
-  await expect.poll(async () => readEventCount(page, 'logos')).toBe(1);
+    await page.getByRole('button', { name: 'به‌روزرسانی' }).click();
+    await page.waitForLoadState('networkidle');
+    await expect(page.locator('meta[name="athena-build"]')).toHaveAttribute(
+      'content',
+      'e2e-update'
+    );
+    await expect(page.getByRole('button', { name: 'نمایش پاسخ' })).toBeVisible({ timeout: 20_000 });
+    await expect.poll(async () => readEventCount(page, 'logos')).toBe(1);
+  } finally {
+    release.stop();
+  }
 });
 
 async function readEventCount(

@@ -25,10 +25,13 @@ import {
   backupBytes,
   exportBackup,
   importBackup,
+  listRestorePoints,
   MAX_BACKUP_BYTES,
+  planLegacyExtraction,
   planRestore,
   previewBackup,
-  resetLearningData
+  resetLearningData,
+  restoreFromPoint
 } from '../../src/engine/storage/backup';
 import { totalCounts, type BackupFile } from '../../src/schemas/backup';
 
@@ -374,6 +377,24 @@ describe('backup export and restore', () => {
     expect(rows[0]?.cursor).toBe(0);
   });
 
+  it('exports a completed session whose queue was shortened by content removal', async () => {
+    await seedData();
+    const db = getDb();
+    const [stored] = await db.sessions.toArray();
+    // Reconciling removed content shifts the cursor back while the historical
+    // counts stay on the row; this must remain restorable.
+    await saveSession({
+      ...stored!,
+      queue: [stored!.queue[0]!],
+      cursor: 1,
+      status: 'complete',
+      counts: { ...stored!.counts, good: 2 }
+    });
+    const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    expect(backup.academies[0]?.sessions[0]?.counts.good).toBe(2);
+    expect(previewBackup(backup, [ACADEMY]).ok).toBe(true);
+  });
+
   it('rejects a backup with an invalid FSRS instant before writing', async () => {
     await seedData();
     const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
@@ -534,5 +555,309 @@ describe('backup export and restore', () => {
     ).rejects.toThrow(/۲۰ مگابایت/);
     expect((await getNotes(ACADEMY))[0]?.text).toBe(existingNote);
     expect(await getReviewStates(ACADEMY)).toHaveLength(1);
+  });
+});
+
+describe('replacement safety', () => {
+  function twoCardSession(sessionId: string) {
+    return createSession({
+      academyId: ACADEMY,
+      kind: 'review',
+      mode: 'scheduled',
+      queue: [
+        { kind: 'review', cardId: 'card-1', origin: 'new' },
+        { kind: 'review', cardId: 'card-2', origin: 'new' }
+      ],
+      now: NOW,
+      idFactory: () => sessionId
+    });
+  }
+
+  it('exports one consistent snapshot while reviews commit', async () => {
+    const adapter = await createTestAdapter();
+    const session = twoCardSession('snapshot-session');
+    await saveSession(session);
+
+    const exporting = exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    const first = await commitReview({
+      academyId: ACADEMY,
+      sessionId: session.sessionId,
+      cardId: 'card-1',
+      rating: 'good',
+      mode: 'scheduled',
+      now: NOW + 1,
+      expectedCursor: 0,
+      expectedStateUpdatedAt: null,
+      nextState: adapter.review(adapter.newState('card-1', new Date(NOW)), 'good', new Date(NOW))
+        .state
+    });
+    expect(first.status).toBe('committed');
+    if (first.status !== 'committed') return;
+    const second = await commitReview({
+      academyId: ACADEMY,
+      sessionId: session.sessionId,
+      cardId: 'card-2',
+      rating: 'good',
+      mode: 'scheduled',
+      now: NOW + 2,
+      expectedCursor: first.session.cursor,
+      expectedStateUpdatedAt: null,
+      nextState: adapter.review(adapter.newState('card-2', new Date(NOW)), 'good', new Date(NOW))
+        .state
+    });
+    expect(second.status).toBe('committed');
+
+    const backup = await exporting;
+    const academy = backup.academies[0]!;
+    const scheduled = academy.reviewEvents.filter((event) => event.mode === 'scheduled');
+    const sessionRow = academy.sessions.find((row) => row.sessionId === session.sessionId);
+    expect(sessionRow).toBeDefined();
+    // Event, FSRS state and cursor are either all from before or all from
+    // after each commit; a torn snapshot would violate one of these relations.
+    expect(academy.reviewStates).toHaveLength(new Set(scheduled.map((event) => event.cardId)).size);
+    expect(sessionRow!.cursor).toBe(scheduled.length);
+    expect([0, 1, 2]).toContain(sessionRow!.cursor);
+    expect(backup.counts.reviewEvents).toBe(academy.reviewEvents.length);
+  });
+
+  it('refuses replacement when another write lands after the snapshot, then restores the point', async () => {
+    await seedData();
+    const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    const planned = planRestore(backup, {
+      target: { kind: 'academy', academyId: ACADEMY },
+      allowedAcademyIds: [ACADEMY]
+    });
+    expect(planned.ok).toBe(true);
+    if (!planned.ok) return;
+
+    await expect(
+      applyRestore(planned.plan, {
+        now: NOW + 100,
+        beforeCommit: async () => {
+          await saveNote({
+            academyId: ACADEMY,
+            contentId: 'logos.logic.argument',
+            kind: 'note',
+            text: 'نوشتهٔ تب دوم',
+            now: NOW + 99
+          });
+        }
+      })
+    ).rejects.toThrow(/تغییر کرده/);
+
+    // Nothing was replaced: both the original and the concurrent note exist.
+    const afterFailure = await getNotes(ACADEMY);
+    expect(afterFailure.map((note) => note.text)).toEqual(
+      expect.arrayContaining(['یادداشت پشتیبان', 'نوشتهٔ تب دوم'])
+    );
+    const points = await listRestorePoints();
+    expect(points).toHaveLength(1);
+    const point = points[0]!;
+
+    // The pre-image is a usable recovery artifact.
+    await restoreFromPoint(point.id, { allowedAcademyIds: [ACADEMY], now: NOW + 200 });
+    const restored = await getNotes(ACADEMY);
+    expect(restored.map((note) => note.text)).toEqual(['یادداشت پشتیبان']);
+    expect(await getReviewStates(ACADEMY)).toHaveLength(1);
+    expect(await listRestorePoints()).toHaveLength(2);
+  });
+
+  it('extracts one academy from a historical single-academy full file without touching the other', async () => {
+    await seedData();
+    const beta = await seedBetaRows();
+    const legacyFull = await exportBackup({
+      academyIds: [ACADEMY],
+      scope: 'all',
+      now: NOW
+    });
+
+    // Strict rules still reject this file as a full replacement.
+    expect(
+      planRestore(legacyFull, {
+        target: { kind: 'all' },
+        allowedAcademyIds: [ACADEMY, 'beta']
+      })
+    ).toMatchObject({ ok: false });
+    expect(
+      planRestore(legacyFull, {
+        target: { kind: 'academy', academyId: ACADEMY },
+        allowedAcademyIds: [ACADEMY, 'beta']
+      })
+    ).toMatchObject({ ok: false });
+
+    const extraction = planLegacyExtraction(legacyFull, {
+      academyId: ACADEMY,
+      allowedAcademyIds: [ACADEMY, 'beta']
+    });
+    expect(extraction.ok).toBe(true);
+    if (!extraction.ok) return;
+
+    await resetLearningData({ academyIds: [ACADEMY] });
+    await applyRestore(extraction.plan, { now: NOW + 300 });
+
+    expect(await getNotes(ACADEMY)).toHaveLength(1);
+    // The other academy's rows are byte-for-byte untouched.
+    expect((await getNotes('beta'))[0]?.text).toBe(BETA_NOTE_TEXT);
+    expect(await getReviewEvents('beta')).toHaveLength(1);
+    expect(await getAttempts('beta')).toHaveLength(1);
+    expect((await getSession(beta.sessionId))?.cursor).toBe(1);
+  });
+});
+
+describe('writer and backup contract agreement', () => {
+  it('stores writer boundaries that export and import accept', async () => {
+    await seedData();
+    const challenge = await setChallengeState({
+      academyId: ACADEMY,
+      challengeId: 'logos.challenge.boundary',
+      status: 'started',
+      reflection: 'ر'.repeat(8_010),
+      now: NOW
+    });
+    expect(challenge.reflection).toHaveLength(8_000);
+
+    const note = await saveNote({
+      academyId: ACADEMY,
+      contentId: 'logos.logic.argument',
+      kind: 'note',
+      text: 'ن'.repeat(12_010),
+      now: NOW
+    });
+    expect(note.text).toHaveLength(12_000);
+
+    await toggleBookmark({
+      academyId: ACADEMY,
+      contentId: 'logos.logic.boundary',
+      type: 'concept',
+      title: 'ع'.repeat(340),
+      url: 'learn/concept/boundary/',
+      createdAt: NOW
+    });
+    const bookmark = (await getBookmarks(ACADEMY)).find(
+      (row) => row.contentId === 'logos.logic.boundary'
+    );
+    expect(bookmark?.title).toHaveLength(300);
+
+    const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    expect(previewBackup(backup, [ACADEMY]).ok).toBe(true);
+    await resetLearningData({ academyIds: [ACADEMY] });
+    await importBackup(backup, {
+      target: { kind: 'academy', academyId: ACADEMY },
+      allowedAcademyIds: [ACADEMY],
+      now: NOW + 1
+    });
+    expect((await getNotes(ACADEMY)).find((row) => row.noteId === note.noteId)?.text).toHaveLength(
+      12_000
+    );
+    expect((await getChallenges(ACADEMY)).length).toBeGreaterThan(0);
+  });
+
+  it('keeps a legacy over-limit challenge reflection importable without truncating it', async () => {
+    await seedData();
+    const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    const legacyText = 'ل'.repeat(9_000);
+    const crafted = structuredClone(backup);
+    crafted.academies[0]!.challenges[0]!.reflection = legacyText;
+    expect(previewBackup(crafted, [ACADEMY]).ok).toBe(true);
+    await resetLearningData({ academyIds: [ACADEMY] });
+    await importBackup(crafted, {
+      target: { kind: 'academy', academyId: ACADEMY },
+      allowedAcademyIds: [ACADEMY],
+      now: NOW + 1
+    });
+    expect((await getChallenges(ACADEMY))[0]?.reflection).toHaveLength(9_000);
+  });
+
+  it.each([
+    {
+      name: 'an active session at the end of its queue',
+      craft: (session: ReturnType<typeof craftedSession>) => ({ ...session, cursor: 1 })
+    },
+    {
+      name: 'a session whose kind and queue disagree',
+      craft: (session: ReturnType<typeof craftedSession>) => ({
+        ...session,
+        queue: [{ kind: 'exercise' as const, exerciseId: 'exercise-1' }]
+      })
+    },
+    {
+      name: 'a duplicate queue item',
+      craft: (session: ReturnType<typeof craftedSession>) => ({
+        ...session,
+        queue: [
+          { kind: 'review' as const, cardId: 'card-1', origin: 'new' as const },
+          { kind: 'review' as const, cardId: 'card-1', origin: 'due' as const }
+        ]
+      })
+    },
+    {
+      name: 'a completed session that is not at its end',
+      craft: (session: ReturnType<typeof craftedSession>) => ({
+        ...session,
+        queue: [
+          { kind: 'review' as const, cardId: 'card-1', origin: 'new' as const },
+          { kind: 'review' as const, cardId: 'card-2', origin: 'new' as const }
+        ],
+        status: 'complete' as const,
+        cursor: 1
+      })
+    }
+  ])('rejects $name before any write', async ({ craft }) => {
+    await seedData();
+    const backup = await exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW });
+    const session = craftedSession('invalid-session');
+    const invalid: BackupFile = {
+      ...backup,
+      academies: [
+        {
+          ...backup.academies[0]!,
+          sessions: [craft(session) as never]
+        }
+      ]
+    };
+    invalid.counts = totalCounts(invalid.academies);
+    expect(previewBackup(invalid, [ACADEMY]).ok).toBe(false);
+    await expect(
+      importBackup(invalid, {
+        target: { kind: 'academy', academyId: ACADEMY },
+        allowedAcademyIds: [ACADEMY],
+        now: NOW + 1
+      })
+    ).rejects.toThrow();
+    expect((await getNotes(ACADEMY))[0]?.text).toBe('یادداشت پشتیبان');
+  });
+
+  it('rejects a cross-academy session reference inside one file', async () => {
+    await seedData();
+    const beta = await seedBetaRows();
+    const full = await exportBackup({ academyIds: [ACADEMY, 'beta'], scope: 'all', now: NOW });
+    const crafted = structuredClone(full);
+    const logoAcademy = crafted.academies.find((academy) => academy.academyId === ACADEMY)!;
+    const betaAcademy = crafted.academies.find((academy) => academy.academyId === 'beta')!;
+    expect(betaAcademy.sessions.some((session) => session.sessionId === beta.sessionId)).toBe(true);
+    logoAcademy.attempts = [
+      {
+        attemptId: 'cross-attempt',
+        academyId: ACADEMY,
+        exerciseId: 'exercise-1',
+        mode: 'practice',
+        sessionId: beta.sessionId,
+        response: ['x'],
+        correct: true,
+        timestamp: NOW
+      }
+    ];
+    crafted.counts = totalCounts(crafted.academies);
+    expect(previewBackup(crafted, [ACADEMY, 'beta']).ok).toBe(false);
+  });
+
+  it('refuses to export a row that the importer would reject', async () => {
+    await seedData();
+    const db = getDb();
+    const [stored] = await db.sessions.toArray();
+    await db.sessions.put({ ...stored!, status: 'active', cursor: stored!.queue.length });
+    await expect(
+      exportBackup({ academyIds: [ACADEMY], scope: 'academy', now: NOW })
+    ).rejects.toThrow(/ساختار پشتیبان داخلی/);
   });
 });

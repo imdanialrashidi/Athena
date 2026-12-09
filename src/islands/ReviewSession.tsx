@@ -6,16 +6,19 @@ import type {
   ReviewStateRecord,
   SessionRecord
 } from '../engine/learning/types';
-import { createSession, reconcileSessionQueue } from '../engine/learning/session';
+import { createSession } from '../engine/learning/session';
 import { buildReviewQueue } from '../engine/review/queue';
 import { getFsrsAdapter } from '../engine/review/fsrs';
 import {
   commitReview,
+  finishSession,
   getActiveSession,
   getIntroducedToday,
   getPreferences,
   getReviewStates,
-  saveSession
+  reconcileSessionBudget,
+  reconcileStoredSession,
+  startSession
 } from '../engine/storage/repository';
 import { storageErrorMessage } from '../engine/storage/db';
 import { Icon } from '../components/ui/Icon';
@@ -23,6 +26,7 @@ import { fa, formatIntervalMs } from '../lib/format';
 import { academyUrl, withBase } from '../lib/url';
 import { parseReviewEntry } from '../lib/content-url';
 import { ratingHints, ratingKeys, ratingLabels } from '../lib/labels';
+import { shortcutsAllowed } from '../lib/keyboard';
 
 type ReviewDataset = {
   academyId: string;
@@ -60,6 +64,7 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
   const [empty, setEmpty] = useState(false);
   const [error, setError] = useState('');
   const [conflict, setConflict] = useState(false);
+  const [budgetNotice, setBudgetNotice] = useState('');
   const [bootNonce, setBootNonce] = useState(0);
   const promptRef = useRef<HTMLHeadingElement | null>(null);
   const answerRef = useRef<HTMLHeadingElement | null>(null);
@@ -101,11 +106,19 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
       let nextSession: SessionRecord | undefined;
 
       if (active) {
-        nextSession = reconcileSessionQueue(
-          active,
+        const reconciled = await reconcileStoredSession(
+          active.sessionId,
           (item) => item.kind === 'review' && cardIds.has(item.cardId)
         );
-        if (nextSession !== active) await saveSession(nextSession);
+        if (reconciled) {
+          const cap = preferences?.newCardsPerDay ?? defaultNewCards;
+          const remaining = Math.max(0, cap - introduced);
+          const trimmed = await reconcileSessionBudget(reconciled.sessionId, remaining);
+          nextSession = trimmed ?? reconciled;
+          if (nextSession !== active) {
+            setBudgetNotice('صف این جلسه بر اساس محتوای فعلی و سقف کارت امروز به‌روز شد.');
+          }
+        }
       } else {
         const conceptById = new Map(dataset.concepts.map((concept) => [concept.id, concept]));
         const queueCards = dataset.cards.map((card) => ({
@@ -143,7 +156,7 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
             })),
             focusConceptId: useFocus ? (focus ?? undefined) : undefined
           });
-          await saveSession(nextSession);
+          await startSession(nextSession);
         }
       }
 
@@ -224,11 +237,16 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
       const target = event.target as HTMLElement | null;
-      if (event.key === 'Escape' && !document.querySelector('dialog[open]')) {
+      const editable = Boolean(
+        target?.closest?.('input, textarea, select, [contenteditable="true"]')
+      );
+      const dialogOpen = Boolean(document.querySelector('dialog[open]'));
+      if (event.key === 'Escape') {
+        if (!shortcutsAllowed(event, { dialogOpen, editable })) return;
         window.location.assign(academyUrl(academySlug));
         return;
       }
-      if (target?.closest?.('input, textarea, select, [contenteditable="true"]')) return;
+      if (!shortcutsAllowed(event, { dialogOpen, editable })) return;
       if (!revealed && (event.key === ' ' || event.key === 'Enter')) {
         if (target?.closest('button, a')) return;
         event.preventDefault();
@@ -311,9 +329,23 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
         }, 30);
       } else if (result.status === 'duplicate') {
         setError('این مرور قبلاً ثبت شده است و دوباره شمرده نشد.');
+      } else if (result.status === 'limit') {
+        const finished = await finishSession(session.sessionId, now);
+        if (finished) setSession(finished);
+        setRevealed(false);
+        setPreviews([]);
+        setBudgetNotice(
+          'سقف کارت‌های تازهٔ امروز پر شده است. بقیهٔ کارت‌های صف برای روزهای بعد باقی می‌مانند و این جلسه به پایان رسید.'
+        );
+        window.setTimeout(() => summaryRef.current?.focus(), 30);
       } else {
+        const reason = result.status === 'conflict' ? result.reason : undefined;
         setConflict(true);
-        setError('جلسه در جای دیگری تغییر کرده است. برای ادامه، جلسه را دوباره بارگذاری کن.');
+        setError(
+          reason === 'item' || reason === 'kind'
+            ? 'این کارت دیگر جایگاه فعلی جلسه نیست. جلسه را دوباره بارگذاری کن تا از دادهٔ ذخیره‌شده ادامه دهی.'
+            : 'جلسه در جای دیگری تغییر کرده است. برای ادامه، جلسه را دوباره بارگذاری کن.'
+        );
       }
     } catch (cause) {
       setError(storageErrorMessage(cause));
@@ -355,7 +387,7 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
           origin: 'free' as const
         }))
       });
-      await saveSession(next);
+      await startSession(next);
       setSession(next);
       setEmpty(false);
       setRevealed(false);
@@ -417,6 +449,7 @@ export default function ReviewSession({ academyId, academySlug, defaultNewCards 
             ? `${fa(rated)} کارت را بازیابی و رتبه‌دهی کردی. رتبه‌ها همیشه بعد از دیدن پاسخ ثبت شده‌اند.`
             : 'همهٔ آیتم‌های صف انجام شدند.'}
         </p>
+        {budgetNotice && <p class="review-note">{budgetNotice}</p>}
         {rated > 0 && (
           <div class="summary-grid" aria-label="توزیع رتبه‌ها">
             {(['again', 'hard', 'good', 'easy'] as RatingName[]).map((rating) => {

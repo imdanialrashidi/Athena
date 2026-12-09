@@ -202,5 +202,19 @@ export interface ProgressSnapshot {
     answered: number;
     rate: number | null;
     lastAt: number | null;
+    /** Additional attempts beyond the first exposure per current item. */
+    retries: number;
+    /** Attempts against items that are no longer in the current bank. */
+    retired: {
+      seen: number;
+      answered: number;
+      correct: number;
+    };
+    /** Self-assessed rubric outcomes, reported separately from objective accuracy. */
+    rubric: {
+      rated: number;
+      average: number | null;
+      counts: Record<1 | 2 | 3 | 4, number>;
+    };
   };
 }

@@ -1,8 +1,65 @@
 # Verification evidence
 
-Latest release verification: **2026-12-05** (Asia/Tehran), MIDAS integration and content pass; the 2026-12-04 Logos-only section below is retained as historical evidence. Latest deployment run: **2026-12-02** (Asia/Tehran), GitHub Pages deployment pass; the mobile/copy and architecture batches and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). Commit `06a8821` was pushed to `main` and deployed by run `46950684349`; the 2026-12-04 final content remains uncommitted and undeployed.
+Latest release verification: **2026-12-08** (Asia/Tehran), engineering-review remediation; the 2026-12-05 MIDAS integration pass and the 2026-12-04 Logos-only section below are retained as historical evidence. Latest deployment run: **2026-12-02** (Asia/Tehran), GitHub Pages deployment pass; the mobile/copy and architecture batches and the deferred-findings batch **W1–W15** remain below as earlier executed evidence. Workspace: `/home/danial/Documents/GitHub/Athena-template`. Node **v26.13.1**, pnpm **12.22.0**, Chrome **158.0.8127.36** (channel `chrome`). Commit `06a8821` was pushed to `main` and deployed by run `46950684349`; the 2026-12-04 final content remains uncommitted and undeployed.
 
 This document records what was actually executed and what remains unproven. The policy is in [`QUALITY.md`](QUALITY.md). Sections marked **historical** are retained for the record; where their counts conflict with the 2026-12-04 evidence, the current section above them wins.
+
+## 2026-12-08 engineering-review remediation
+
+Every finding in [`ENGINEERING-REVIEW.md`](ENGINEERING-REVIEW.md) was addressed; the finding-by-finding
+change and test map is [`REMEDIATION-2026-12-08.md`](REMEDIATION-2026-12-08.md). This pass ran against
+the uncommitted working tree on baseline `c8d316a`; nothing was committed, pushed, deployed, or
+published.
+
+**Changed contracts:** offline publication now uses digest-pinned pack caches plus a worker-readable
+pointer; mutable data/search files are network-first; readiness requires a controlling worker and a
+verified pack. Backup export is a single read transaction and replacement creates a transactional
+restore point plus a concurrency signature; historical single-academy full files use an explicit
+extraction flow. Review/attempt transactions enforce session slot, kind, mode, item, cursor and the
+day's new-card budget; session start/finish and reconciliation are transactional. Multi-step drafts are
+persisted before feedback in a new v3 `drafts` table. Holdout metrics are bounded to the current bank.
+Search applies one 0/1/2+ policy and scopes before truncating. Progress reads a lightweight projection
+and per-academy catalog shards. The public verifier parses configs independently and checks exact sets,
+QA exclusion and manifest digests. Source audit outcomes and Lighthouse medians are now classified and
+computed per metric.
+
+| Command (cwd = repository root)                                          | Result                                                                                                                                                                                                                                                                                                  |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm content:validate`                                                  | **exit 0**; 3 academies (Logos, Midas, QA fixture), 1,021 concepts, 3,085 cards, 811 exercises, 120 holdouts.                                                                                                                                                                                           |
+| `pnpm check`                                                             | **exit 0**; 156 files, 0 errors, 0 warnings, 10 hints.                                                                                                                                                                                                                                                  |
+| `pnpm lint`                                                              | **exit 0**.                                                                                                                                                                                                                                                                                             |
+| `pnpm format:check`                                                      | **exit 0**.                                                                                                                                                                                                                                                                                             |
+| `pnpm test`                                                              | **exit 0**; 176 tests across 27 files, including offline race/abort/eviction, slot and budget invariants, restore point/concurrent write/legacy extraction, writer→schema boundaries, v3 migration repair, search policy, destinations, drafts, keyboard guard, SVG allowlist and source-status matrix. |
+| `BASE_PATH=/Athena-template SITE_URL=https://example.invalid pnpm build` | **exit 0**; 1,859 pages, Pagefind 1,727 pages, two offline manifests with SHA-256 rows (Logos 3,052 files/71.87 MiB; Midas 2,636 files/52.37 MiB), 1,872 catalog links and 94,776 internal links checked.                                                                                               |
+| `BASE_PATH=/Athena-template pnpm verify:public`                          | **exit 0**; exact public set in routes/data/catalog/manifests; QA academy absent from routes/data/catalog/manifests/HTML; digest-pinned in-base manifest rows; base path and Persian/RTL PWA scope.                                                                                                     |
+| `BASE_PATH=/Athena-template pnpm audit:bundle`                           | **exit 0**; interaction-inclusive gzip: settings 63.9/90, review 69.4/75, practice 61.6/65, concept 16.5/40, path 15.9/40; runtime data within new budgets (progress 463.9/512 KiB Logos, 337.3/512 Midas; catalog shards 739/1024 and 502/1024); shared offline bytes 8.54 MiB reported.               |
+| `pnpm test:e2e`                                                          | **exit 0**; **84/84 passed in 10.9 min** (journey, interactions, settings, axe/overflow, offline, isolated-artifact update, review recovery, Today/Midas/QA, keyboard, drafts, notes, mistake destinations) on the QA build at `/athena/`.                                                              |
+
+Not executed in this pass: `pnpm audit:perf` (three-run Lighthouse medians), `pnpm audit:sources`
+(network source audit), `pnpm audit:visual`, Firefox/Safari, physical devices and screen readers.
+Source classification and median math are unit-tested, but the network/profiling claims remain
+unproven until those lanes run.
+
+### Residual limitations (2026-12-08)
+
+- **Offline bytes:** shared immutable bytes remain duplicated in each academy pack by design (8.54 MiB
+  across the two current packs), measured by `audit:bundle`; refcounted deduplication is an explicit
+  deferred decision.
+- **Pre-pointer offline packs:** a legacy pack is adopted only when its hash matches and files verify;
+  otherwise re-download is required. Partial legacy caches are never served.
+- **Holdout evidence:** the bank remains static and presentational; rubric outcomes are self-assessed
+  and reported separately. Retiring a bank item is measured against the current bank, but a resumed
+  in-flight assessment is not a security boundary.
+- **Editorial/device/performance:** native Persian human proof, complete citation reading, real
+  devices, screen readers, reduced-motion inspection, field INP and Lighthouse medians were not run in
+  this pass.
+- **Mixed-version offline:** online pages read current network data while a pack upgrades; offline they
+  read one internally compatible pack. Cross-academy offline results mark undownloaded destinations,
+  but a link that the user forces from history can still land on the offline fallback. The combined
+  Logos-V1 + Midas-V2 disconnected browser script was not executed; pointer selection and network-first
+  behavior are unit/artifact-tested.
+- **CI lanes:** no browser lane was added to CI; deterministic build/unit gates stay in CI while browser,
+  axe, source and Lighthouse lanes remain local release evidence.
 
 ## 2026-12-05 MIDAS integration and content release
 

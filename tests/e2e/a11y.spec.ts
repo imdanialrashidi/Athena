@@ -2,7 +2,9 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 const keyPages = [
+  { name: 'hub', path: '' },
   { name: 'today', path: 'logos/' },
+  { name: 'midas today', path: 'midas/' },
   { name: 'library', path: 'logos/learn/' },
   { name: 'category', path: 'logos/learn/category/logic/' },
   { name: 'concept', path: 'logos/learn/concept/argument/' },
@@ -16,6 +18,8 @@ const keyPages = [
   { name: 'playbook', path: 'logos/playbook/' },
   { name: 'playbook detail', path: 'logos/playbook/reconstruct-argument/' },
   { name: 'comparison', path: 'logos/learn/compare/causation-vs-statistics/' },
+  { name: 'path', path: 'logos/learn/path/everyday-ethics/' },
+  { name: 'dossier', path: 'logos/dossier/free-speech-limits/' },
   { name: 'challenges', path: 'logos/challenges/' },
   { name: 'scenario', path: 'logos/practice/news-claim/' }
 ];

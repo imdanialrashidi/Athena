@@ -1,5 +1,6 @@
 ---
 import type { AcademyDefinition } from '../../schemas/academy';
+import { assertSafeAcademyMark } from '../../engine/content/svg';
 
 interface Props {
   academy: AcademyDefinition;
@@ -15,11 +16,9 @@ const assets = import.meta.glob('/academies/*/assets/*.svg', {
   import: 'default'
 }) as Record<string, string>;
 const raw = assets[`/academies/${academy.id}/assets/${academy.theme.logo}`];
-const safe = (raw ?? '')
-  .replace(/<script[\s\S]*?<\/script>/gi, '')
-  .replace(/\son\w+="[^"]*"/gi, '')
-  .replace(/\son\w+='[^']*'/gi, '')
-  .replace(/javascript:/gi, '');
+// Constrained at build time by the content validator; the same allowlist runs
+// here so a direct `astro build` cannot inline unvalidated markup.
+const safe = assertSafeAcademyMark(raw ?? '');
 ---
 
 <span

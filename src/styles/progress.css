@@ -328,3 +328,49 @@
     padding-inline: 0.7rem;
   }
 }
+
+/* Manageable note/bookmark rows: local actions and archived history. */
+.note-actions {
+  display: flex;
+  gap: 0.15rem;
+}
+.note-actions .icon-btn {
+  inline-size: 32px;
+  block-size: 32px;
+  color: var(--faint);
+}
+.note-actions .icon-btn:hover {
+  color: var(--accent);
+}
+.note-actions .note-delete:hover {
+  color: var(--danger);
+}
+.note-edit {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.note-edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.mistake-archived,
+.bookmark-archived {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding-block: 0.55rem;
+  border-block-end: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.bookmark-archived .badge,
+.mistake-archived .badge {
+  white-space: nowrap;
+  font-size: 0.68rem;
+}

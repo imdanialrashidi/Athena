@@ -12,13 +12,19 @@ import type {
   WorkedExampleExercise
 } from '../schemas/content';
 import type { ExerciseMode, Attempt, SessionRecord } from '../engine/learning/types';
-import { createSession, reconcileSessionQueue, sessionStage } from '../engine/learning/session';
+import { createSession, sessionStage } from '../engine/learning/session';
 import {
   commitAttempt,
+  deleteDraft,
+  draftId,
   getActiveSession,
+  getAttempts,
   getAttemptsBySession,
-  saveSession,
-  setAttemptSelfRating
+  getDraft,
+  reconcileStoredSession,
+  saveDraft,
+  setAttemptSelfRating,
+  startSession
 } from '../engine/storage/repository';
 import { storageErrorMessage } from '../engine/storage/db';
 import { Icon } from '../components/ui/Icon';
@@ -35,6 +41,8 @@ import { fa } from '../lib/format';
 import { attemptKey, needsSelfRating, planPractice } from '../engine/practice/session';
 import { academyUrl, withBase } from '../lib/url';
 import { parsePracticeEntry } from '../lib/content-url';
+import { shortcutsAllowed } from '../lib/keyboard';
+import { draftRevision, mergeFeedback, saveBeforeReveal } from '../engine/practice/draft';
 
 type Skill = { id: string; title: string };
 type ConceptMeta = { id: string; title: string };
@@ -45,7 +53,13 @@ type Dataset = {
 };
 
 type AttemptPayload = { response: string[]; correct: boolean | null };
-type AttemptResult = { ok: boolean; error?: string; attemptId?: string };
+type AttemptResult = {
+  ok: boolean;
+  error?: string;
+  attemptId?: string;
+  duplicate?: boolean;
+  canonicalResponse?: string[];
+};
 
 interface ViewProps<T extends Exercise> {
   exercise: T;
@@ -71,6 +85,7 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
   const [resumeAttempt, setResumeAttempt] = useState<Attempt | null>(null);
   const [mode, setMode] = useState<ExerciseMode>('practice');
   const [error, setError] = useState('');
+  const [errorKind, setErrorKind] = useState<'content' | 'network' | 'storage'>('storage');
   const [resumed, setResumed] = useState(false);
   const [viewKey, setViewKey] = useState(0);
   const runId = useRef(
@@ -120,31 +135,53 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
 
       if (next) {
         const activeStage = sessionStage(next, await getAttemptsBySession(next.sessionId));
-        // An explicit exercise link starts a fresh session, but a written answer
-        // that is still waiting for its self-rating must not be thrown away.
-        if (explicitSelection && activeStage.phase !== 'awaitingRating') {
+        // An explicit link starts a fresh run only when the active session is a
+        // different selection. Reloading the same exercise (or a focus run)
+        // resumes the stored queue, so persisted step drafts stay attached to
+        // their session. A pending self-rating is never discarded.
+        const currentItem = next.queue[next.cursor];
+        const matchesExercise =
+          entry.exercise !== undefined &&
+          currentItem?.kind === 'exercise' &&
+          currentItem.exerciseId === entry.exercise;
+        const matchesFocus = entry.focus !== undefined && next.focusConceptId === entry.focus;
+        const awaitingRating = activeStage.phase === 'awaitingRating';
+        if (explicitSelection && !awaitingRating && !matchesExercise && !matchesFocus) {
           next = undefined;
         } else {
           const validExerciseIds = new Set(loaded.exercises.map((exercise) => exercise.id));
-          const reconciled = reconcileSessionQueue(
-            next,
+          const reconciled = await reconcileStoredSession(
+            next.sessionId,
             (item) => item.kind === 'exercise' && validExerciseIds.has(item.exerciseId)
           );
-          if (reconciled !== next) {
-            await saveSession(reconciled);
-            next = reconciled;
-          }
+          if (reconciled) next = reconciled;
         }
       }
 
       if (!next) {
+        let assessedExerciseIds: string[] = [];
+        if (isAssessment) {
+          const attemptRows = await getAttempts(academyId);
+          assessedExerciseIds = [
+            ...new Set(
+              attemptRows
+                .filter((attempt) => attempt.mode === 'assessment')
+                .map((attempt) => attempt.exerciseId)
+            )
+          ];
+        }
         const selected = planPractice(loaded.exercises, {
           exerciseId: entry.exercise,
           focusConceptId: entry.focus,
-          assessment: isAssessment
+          assessment: isAssessment,
+          assessedExerciseIds
         });
         if (selected.length === 0) {
-          throw new Error('برای این انتخاب تمرینی پیدا نشد. فیلتر دیگری را امتحان کن.');
+          throw new Error(
+            isAssessment
+              ? 'همهٔ پرسش‌های انتقال این بانک دیده شده‌اند. برای سنجش تازه، نسخهٔ تازه‌ای از محتوا لازم است.'
+              : 'برای این انتخاب تمرینی پیدا نشد. فیلتر دیگری را امتحان کن.'
+          );
         }
         next = createSession({
           academyId,
@@ -153,7 +190,7 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
           queue: selected.map((item) => ({ kind: 'exercise' as const, exerciseId: item.id })),
           focusConceptId: entry.focus
         });
-        await saveSession(next);
+        await startSession(next);
       } else {
         setResumed(true);
       }
@@ -189,11 +226,21 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
 
     boot().catch((cause) => {
       if (cancelled) return;
-      setError(
-        cause instanceof Error && cause.message.includes('دادهٔ تمرین')
-          ? cause.message
-          : storageErrorMessage(cause)
-      );
+      const message = cause instanceof Error ? cause.message : '';
+      if (message.includes('دادهٔ تمرین') || message.includes('دریافت نشد')) {
+        setErrorKind('network');
+        setError(message);
+      } else if (
+        message.includes('تمرینی پیدا نشد') ||
+        message.includes('پرسش‌های انتقال') ||
+        message.includes('دیده شده')
+      ) {
+        setErrorKind('content');
+        setError(message);
+      } else {
+        setErrorKind('storage');
+        setError(storageErrorMessage(cause));
+      }
       setPhase('fatal');
     });
 
@@ -205,9 +252,16 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
   useEffect(() => {
     if (phase !== 'ready') return;
     function onKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape' && !document.querySelector('dialog[open]')) {
-        window.location.assign(academyUrl(academySlug, 'practice'));
-      }
+      if (event.key !== 'Escape') return;
+      const target = event.target as HTMLElement | null;
+      const editable = Boolean(
+        target?.closest?.('input, textarea, select, [contenteditable="true"]')
+      );
+      const dialogOpen = Boolean(document.querySelector('dialog[open]'));
+      // An Escape while writing is never destructive; the draft is persisted
+      // and the page stays.
+      if (!shortcutsAllowed(event, { dialogOpen, editable })) return;
+      window.location.assign(academyUrl(academySlug, 'practice'));
     }
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -224,7 +278,11 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
     if (!session || !exercise) return { ok: false, error: 'جلسه در دسترس نیست.' };
     try {
       const attemptMode = assessment.current ? 'assessment' : 'practice';
-      const attemptId = attemptKey(attemptMode, runId.current, exercise.id);
+      // The logical slot, not a per-tab run, owns the attempt id: two tabs at
+      // the same cursor produce one attempt and a second submission is a
+      // duplicate that returns the canonical answer.
+      const owner = session ? `${session.sessionId}:${session.cursor}` : runId.current;
+      const attemptId = attemptKey(attemptMode, owner, exercise.id);
       const result = await commitAttempt({
         attemptId,
         academyId,
@@ -234,6 +292,7 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
         response: payload.response,
         correct: payload.correct,
         expectedCursor: session.cursor,
+        expectedKind: assessment.current ? 'assessment' : 'practice',
         finalize: needsSelfRating(exercise) ? 'awaitRating' : 'advance'
       });
       if (result.status === 'committed') {
@@ -241,7 +300,24 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
         return { ok: true, attemptId };
       }
       if (result.status === 'duplicate') {
-        return { ok: true, attemptId };
+        return {
+          ok: true,
+          attemptId: result.attempt.attemptId,
+          duplicate: true,
+          canonicalResponse: result.attempt.response
+        };
+      }
+      if (result.status === 'missing-session') {
+        setError('جلسهٔ ذخیره‌شده پیدا نشد؛ پاسخ جدیدی ثبت نشد.');
+        return { ok: false, error: 'جلسهٔ ذخیره‌شده پیدا نشد.' };
+      }
+      if (result.reason === 'slot') {
+        setError('این تمرین دیگر جایگاه فعلی جلسه نیست. صفحه را دوباره بارگذاری کن.');
+        return { ok: false, error: 'این تمرین دیگر جایگاه فعلی جلسه نیست.' };
+      }
+      if (result.reason === 'kind') {
+        setError('این جلسه از نوع دیگری است و پاسخ در آن ثبت نشد.');
+        return { ok: false, error: 'این جلسه از نوع دیگری است.' };
       }
       setError('جلسه در جای دیگری تغییر کرده است. صفحه را دوباره بارگذاری کن.');
       return { ok: false, error: 'جلسه در جای دیگری تغییر کرده است.' };
@@ -307,18 +383,39 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
   }
 
   if (phase === 'fatal') {
+    const title =
+      errorKind === 'content'
+        ? 'این تمرین در این نسخه در دسترس نیست.'
+        : errorKind === 'network'
+          ? 'دادهٔ تمرین دریافت نشد.'
+          : 'تمرین شروع نشد.';
+    const lead =
+      errorKind === 'content'
+        ? error || 'ممکن است این تمرین حذف یا جایگزین شده باشد. یک تمرین تازه انتخاب کن.'
+        : errorKind === 'network'
+          ? 'اتصال را بررسی کن، یا آکادمی را از تنظیمات برای مطالعهٔ آفلاین دانلود کن.'
+          : error;
     return (
       <div class="practice-runner">
         <div class="empty-state">
           <span class="empty-icon">
             <Icon name="alert" size={18} />
           </span>
-          <h2>تمرین شروع نشد.</h2>
-          <p>{error}</p>
+          <h2>{title}</h2>
+          <p>{lead}</p>
           <div class="practice-actions">
+            {errorKind === 'network' ? (
+              <a class="btn btn-secondary btn-sm" href={academyUrl(academySlug, 'settings')}>
+                تنظیمات آفلاین
+              </a>
+            ) : (
+              <a class="btn btn-secondary btn-sm" href={academyUrl(academySlug, 'practice')}>
+                فهرست تمرین‌ها
+              </a>
+            )}
             <button
               type="button"
-              class="btn btn-secondary btn-sm"
+              class="btn btn-ghost btn-sm"
               onClick={() => {
                 setPhase('idle');
                 window.location.reload();
@@ -326,9 +423,6 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
             >
               تلاش دوباره
             </button>
-            <a class="btn btn-ghost btn-sm" href={academyUrl(academySlug, 'practice')}>
-              بازگشت به تمرین‌ها
-            </a>
           </div>
         </div>
       </div>
@@ -528,6 +622,8 @@ export default function PracticeRunner({ academyId, academySlug }: PracticeProps
             onContinue={advance}
             continueLabel={continueLabel}
             academyId={academyId}
+            draftOwner={session.sessionId}
+            draftSessionId={session.sessionId}
           />
         )}
         {exercise.type === 'reflection' && (
@@ -1168,6 +1264,8 @@ function FreeResponseView({
     const result = await onAttempt({ response: [text.trim()], correct: null });
     setPending(false);
     if (result.ok) {
+      const canonical = result.canonicalResponse?.[0];
+      if (result.duplicate && canonical && canonical !== text.trim()) setText(canonical);
       setAttemptId(result.attemptId ?? null);
       setSubmitted(true);
     } else {
@@ -1267,6 +1365,8 @@ function ScenarioView({
     const result = await onAttempt({ response: [text.trim()], correct: null });
     setPending(false);
     if (result.ok) {
+      const canonical = result.canonicalResponse?.[0];
+      if (result.duplicate && canonical && canonical !== text.trim()) setText(canonical);
       setAttemptId(result.attemptId ?? null);
       setSubmitted(true);
     } else {
@@ -1365,25 +1465,85 @@ function MultiStepView({
   onAttempt,
   onContinue,
   continueLabel,
-  academyId
-}: ViewProps<MultiStepExercise> & { academyId: string }) {
+  academyId,
+  draftOwner,
+  draftSessionId
+}: ViewProps<MultiStepExercise> & {
+  academyId: string;
+  draftOwner: string;
+  draftSessionId: string | null;
+}) {
   const [stepIndex, setStepIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [stepChecked, setStepChecked] = useState(false);
+  const [feedbackShown, setFeedbackShown] = useState<string[]>([]);
   const [completed, setCompleted] = useState(false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState('');
   const [reflection, setReflection] = useState('');
   const [reflectionSaving, setReflectionSaving] = useState(false);
+  const [draftReady, setDraftReady] = useState(false);
   const feedbackRef = useFeedbackFocus(completed);
+  const revision = useMemo(() => draftRevision(exercise), [exercise]);
+  const draftKey = draftId('practice', draftOwner, exercise.id);
   const step = exercise.steps[stepIndex]!;
   const isLast = stepIndex === exercise.steps.length - 1;
+  const stepChecked = feedbackShown.includes(step.id);
   const allCorrect = gradeMultiStep(exercise, answers);
 
+  useEffect(() => {
+    let cancelled = false;
+    setDraftReady(false);
+    getDraft(draftKey)
+      .then((row) => {
+        if (cancelled) return;
+        if (row && row.revision === revision) {
+          setStepIndex(Math.min(Math.max(row.stepIndex, 0), exercise.steps.length - 1));
+          setAnswers(row.answers);
+          setFeedbackShown(row.feedbackShown);
+        }
+        setDraftReady(true);
+      })
+      .catch(() => {
+        if (!cancelled) setDraftReady(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [draftKey, revision, exercise.steps.length]);
+
+  async function persistDraft(
+    nextIndex: number,
+    nextAnswers: Record<string, string>,
+    shown: string[]
+  ): Promise<boolean> {
+    const outcome = await saveBeforeReveal(() =>
+      saveDraft({
+        draftId: draftKey,
+        academyId,
+        scope: 'practice',
+        sessionId: draftSessionId,
+        exerciseId: exercise.id,
+        revision,
+        stepIndex: nextIndex,
+        answers: nextAnswers,
+        feedbackShown: shown
+      })
+    );
+    if (!outcome.ok) {
+      setError(storageErrorMessage(outcome.error));
+      return false;
+    }
+    return true;
+  }
+
   async function checkStep() {
-    if (!answers[step.id] || pending) return;
+    if (!answers[step.id] || pending || !draftReady) return;
     if (!isLast) {
-      setStepChecked(true);
+      const shown = mergeFeedback(feedbackShown, step.id);
+      // The explanation is revealed only after the step state is durable; a
+      // failed write leaves the answer and feedback unexposed.
+      if (!(await persistDraft(stepIndex, answers, shown))) return;
+      setFeedbackShown(shown);
       return;
     }
     setPending(true);
@@ -1394,17 +1554,19 @@ function MultiStepView({
     });
     setPending(false);
     if (result.ok) {
-      setStepChecked(true);
+      setFeedbackShown(mergeFeedback(feedbackShown, step.id));
       setCompleted(true);
+      await deleteDraft(draftKey).catch(() => undefined);
     } else {
       setError(result.error ?? 'ثبت پاسخ انجام نشد.');
     }
   }
 
-  function nextStep() {
+  async function nextStep() {
     if (isLast) return;
-    setStepIndex((index) => index + 1);
-    setStepChecked(false);
+    const nextIndex = stepIndex + 1;
+    if (!(await persistDraft(nextIndex, answers, feedbackShown))) return;
+    setStepIndex(nextIndex);
   }
 
   async function finish() {
@@ -1446,11 +1608,15 @@ function MultiStepView({
           ))}
         </div>
       </div>
+      {!draftReady && <p class="review-note">در حال خواندن پیشرفت گام‌ها…</p>}
       <h2 class="exercise-prompt" tabIndex={-1}>
         {step.title}
       </h2>
       <p class="exercise-guidance">{step.prompt}</p>
-      <fieldset class="exercise-options" disabled={stepChecked || completed || pending}>
+      <fieldset
+        class="exercise-options"
+        disabled={!draftReady || stepChecked || completed || pending}
+      >
         <legend class="sr-only">یک گزینه را انتخاب کن</legend>
         {step.options.map((option) => {
           const state = stepChecked
@@ -1497,7 +1663,7 @@ function MultiStepView({
             <button
               type="button"
               class="btn btn-primary"
-              disabled={!answers[step.id] || pending}
+              disabled={!answers[step.id] || pending || !draftReady}
               onClick={checkStep}
             >
               {pending ? 'در حال ثبت…' : isLast ? 'ثبت پاسخ نهایی' : 'ثبت این گام'}

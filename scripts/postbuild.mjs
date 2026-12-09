@@ -6,7 +6,9 @@ import path from 'node:path';
 import { detectBuiltBase } from './lib/base.mjs';
 
 const root = process.cwd();
-const dist = path.join(root, 'dist');
+// The browser test suite builds each release into its own directory so two
+// versions never overwrite one another while a test compares them.
+const dist = path.resolve(root, process.env.DIST_DIR ?? 'dist');
 
 function normalizeBase(value) {
   if (!value || value === '/') return '/';
@@ -45,7 +47,7 @@ async function runPagefind() {
   try {
     execFileSync(
       binary,
-      ['--site', 'dist', '--force-language', 'fa', '--output-subdir', 'pagefind', '--quiet'],
+      ['--site', dist, '--force-language', 'fa', '--output-subdir', 'pagefind', '--quiet'],
       { cwd: root, stdio: 'inherit' }
     );
   } catch (error) {
@@ -159,12 +161,21 @@ async function generateOfflineManifests() {
   await mkdir(outputDir, { recursive: true });
 
   const summaries = [];
+  const digestCache = new Map();
   for (const slug of academySlugs) {
     const files = new Map();
     const addFile = async (absolutePath, urlOverride, bytesOverride) => {
       const bytes = bytesOverride ?? (await stat(absolutePath)).size;
       const url = urlOverride ?? path.relative(dist, absolutePath).split(path.sep).join('/');
-      if (!files.has(url)) files.set(url, { url, absolutePath, bytes });
+      if (files.has(url)) return;
+      let sha256 = digestCache.get(absolutePath);
+      if (!sha256) {
+        sha256 = createHash('sha256')
+          .update(await readFile(absolutePath))
+          .digest('hex');
+        digestCache.set(absolutePath, sha256);
+      }
+      files.set(url, { url, absolutePath, bytes, sha256 });
     };
 
     await addFile(path.join(dist, 'index.html'), '');
@@ -194,19 +205,19 @@ async function generateOfflineManifests() {
     for (const file of sorted) {
       hash.update(file.url);
       hash.update('\0');
-      hash.update(await readFile(file.absolutePath));
+      hash.update(file.sha256);
     }
     const contentHash = hash.digest('hex').slice(0, 16);
     const totalBytes = sorted.reduce((sum, file) => sum + file.bytes, 0);
     const manifest = {
-      formatVersion: 1,
+      formatVersion: 2,
       appId: 'athena',
       academyId: slug,
       academySlug: slug,
       contentHash,
       generatedAt: new Date().toISOString(),
       base,
-      files: sorted.map((file) => ({ url: file.url, bytes: file.bytes })),
+      files: sorted.map((file) => ({ url: file.url, bytes: file.bytes, sha256: file.sha256 })),
       totalBytes
     };
     await writeFile(path.join(outputDir, `${slug}.json`), `${JSON.stringify(manifest)}\n`);

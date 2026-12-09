@@ -46,6 +46,9 @@ describe('content validation CLI', () => {
     expect(output).toContain('گزینهٔ صحیح');
     expect(output).toContain('Invalid discriminator value');
     expect(output).toContain('content/concepts/one.md');
+    // Astro loads `**/*.md`; the CLI must validate nested records too.
+    expect(output).toContain('content/concepts/nested/deep.md');
+    expect(output).toContain('broken.source.nested-missing');
     expect(output).toContain('content/paths.json');
     expect(output).toContain('HTML خام');
     expect(output).toContain('منتشر نشده');

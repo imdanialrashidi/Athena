@@ -7,6 +7,7 @@ export default tseslint.config(
     ignores: [
       'dist/**',
       '.astro/**',
+      '.tmp/**',
       'node_modules/**',
       'artifacts/**',
       'test-results/**',

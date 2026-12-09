@@ -1,19 +1,26 @@
 /**
  * Read-only citation reachability audit. It verifies that every published
- * evidence entry has a resolvable URL/DOI and, for DOIs, a Crossref record.
+ * evidence entry in the public artifact's academies has a resolvable URL/DOI
+ * and records the access outcome per source:
+ *
+ *   live / live-verified  — the URL answered and (if present) Crossref matched
+ *   metadata-only         — the URL is access-limited, but DOI metadata verified
+ *   blocked / gone / unreachable / error-status / doi-unverified — blocking
+ *
  * It cannot prove that a source supports every sentence in a lesson; that
  * remains an editorial review responsibility.
  */
-import { readFileSync, readdirSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
+import { readAcademyConfigs } from './lib/academy-config.mjs';
+import { classifySource } from './lib/source-status.mjs';
 
-const root = path.join(process.cwd(), 'academies');
+const root = process.cwd();
+const includeQa = process.argv.includes('--all');
 const failures = [];
 const rows = [];
 
-// One retry separates a persistently dead link from a transient DNS/TLS timeout on a slow host.
-// The audit still fails after the second attempt, so reachability is not weakened.
 async function fetchWithRetry(url, options = {}) {
   let lastError;
   for (let attempt = 1; attempt <= 2; attempt += 1) {
@@ -26,17 +33,27 @@ async function fetchWithRetry(url, options = {}) {
   throw lastError;
 }
 
-for (const academy of readdirSync(root, { withFileTypes: true })) {
-  if (!academy.isDirectory()) continue;
-  const directory = path.join(root, academy.name, 'content', 'evidence');
-  let files;
+function listMarkdown(directory) {
+  let entries;
   try {
-    files = readdirSync(directory).filter((file) => file.endsWith('.md'));
+    entries = readdirSync(directory, { withFileTypes: true });
   } catch {
-    continue;
+    return [];
   }
-  for (const file of files) {
-    const absolute = path.join(directory, file);
+  const files = [];
+  for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
+    const absolute = path.join(directory, entry.name);
+    if (entry.isDirectory()) files.push(...listMarkdown(absolute));
+    else if (entry.isFile() && entry.name.endsWith('.md')) files.push(absolute);
+  }
+  return files;
+}
+
+const configs = await readAcademyConfigs(root);
+for (const config of configs) {
+  if (!includeQa && config.release !== 'public') continue;
+  const directory = path.join(root, 'academies', config.folder, 'content', 'evidence');
+  for (const absolute of listMarkdown(directory)) {
     const raw = readFileSync(absolute, 'utf8');
     const frontmatter = raw.match(/^---\n([\s\S]*?)\n---/)?.[1];
     if (!frontmatter) {
@@ -44,21 +61,25 @@ for (const academy of readdirSync(root, { withFileTypes: true })) {
       continue;
     }
     const data = parse(frontmatter);
+    if (data?.status !== 'published') continue;
     if (!data?.url) {
       failures.push(`${absolute}: missing url`);
       continue;
     }
-    let http = 0;
+    let status;
+    let fetchError;
     try {
       const response = await fetchWithRetry(data.url, {
         redirect: 'follow',
         headers: { 'User-Agent': 'Athena source audit' }
       });
-      http = response.status;
+      status = response.status;
     } catch (error) {
-      failures.push(`${data.id}: URL request failed (${error.message})`);
+      fetchError = error instanceof Error ? error.message : String(error);
     }
+
     let crossref = '';
+    let crossrefOk = false;
     if (data.doi) {
       try {
         const response = await fetchWithRetry(
@@ -68,31 +89,60 @@ for (const academy of readdirSync(root, { withFileTypes: true })) {
         const payload = await response.json();
         const message = payload.message;
         crossref = `${message.title?.[0] ?? 'untitled'} — ${message.DOI}`;
-        if (message.DOI !== data.doi) failures.push(`${data.id}: Crossref DOI mismatch`);
+        crossrefOk = message.DOI === data.doi;
+        if (!crossrefOk) fetchError = 'Crossref DOI mismatch';
       } catch (error) {
-        failures.push(`${data.id}: Crossref lookup failed (${error.message})`);
+        fetchError = `Crossref lookup failed (${error instanceof Error ? error.message : error})`;
       }
-    } else if (http === 404 || http >= 500) {
-      failures.push(`${data.id}: URL returned HTTP ${http}`);
+    }
+
+    const classification = classifySource({
+      status,
+      doi: data.doi,
+      crossrefOk,
+      fetchError: fetchError && !data.doi ? `URL request failed (${fetchError})` : fetchError
+    });
+    // A live URL with a Crossref mismatch must still block.
+    const blocking =
+      data.doi && crossref && classification.outcome === 'live' && crossrefOk === false
+        ? true
+        : classification.blocking;
+    if (blocking) {
+      failures.push(`${data.id}: ${classification.outcome} (${classification.reason})`);
     }
     rows.push({
-      academy: academy.name,
+      academy: config.slug,
       id: data.id,
-      http,
+      url: data.url,
+      http: status ?? null,
       doi: data.doi ?? '',
-      crossref
+      crossref,
+      outcome: classification.outcome,
+      blocking
     });
-    console.log(`${data.id} | HTTP ${http}${crossref ? ` | Crossref ${crossref}` : ''}`);
+    console.log(
+      `${data.id} | ${classification.outcome} | HTTP ${status ?? 'n/a'}${crossref ? ` | Crossref ${crossref}` : ''}`
+    );
   }
 }
 
-console.log(`\n${rows.length} sources checked; ${failures.length} blocking failure(s).`);
+const counts = rows.reduce((result, row) => {
+  result[row.outcome] = (result[row.outcome] ?? 0) + 1;
+  return result;
+}, {});
+
+mkdirSync('artifacts', { recursive: true });
+writeFileSync(
+  'artifacts/source-audit.json',
+  `${JSON.stringify({ checkedAt: new Date().toISOString(), includeQa, counts, rows }, null, 2)}\n`
+);
+
+console.log(`\n${rows.length} published sources checked; ${failures.length} blocking failure(s).`);
+for (const [outcome, count] of Object.entries(counts)) {
+  console.log(`  ${outcome}: ${count}`);
+}
 if (failures.length > 0) {
   for (const failure of failures) console.error(`- ${failure}`);
   process.exit(1);
 }
-if (rows.some((row) => row.http === 403)) {
-  console.log(
-    'Note: 403 responses are publisher bot protection; DOI metadata was checked via Crossref.'
-  );
-}
+console.log('Every audited source is reachable, metadata-verified, or explicitly metadata-only.');

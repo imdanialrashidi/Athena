@@ -489,8 +489,7 @@ Quiet intelligence + editorial precision + contemporary product design. Athena �
 
 - اثبات reuse فعلی: آکادمی synthetic با نام `beta` در تست‌های Vitest storage/backup ساخته می‌شود و جداسازی review، note، preference و کلیدهای backup را بدون تغییر کد موتور بررسی می‌کند؛ `scripts/verify-public-build.mjs` نیز یک manifest برای هر آکادمی عمومی (Logos و Midas)، نبود مسیرهای QA/design و ماندن لینک‌ها در base را تأیید می‌کند.
 - آزمون isolation: فعالیت Logos نباید داده یا موعد مرور آکادمی دوم را تغییر دهد؛ تغییر هویت بصری آکادمی دوم نباید تم Logos را به‌جز تنظیم سراسری light/dark/system تغییر دهد.
-- هر fixture سوم/QA فقط در تست یا build صریح QA می‌ماند و هرگز وارد خروجی عمومی نمی‌شود. نسخه عمومی دو آکادمی مصوب دارد: Logos و Midas.
-- اثبات مرورگر کامل با یک آکادمی سوم واقعی (صفحه Today، جست‌وجو، review و feature flag) در این دور اجرا نشده و باز است.
+- هر fixture سوم/QA فقط در تست یا build صریح QA می‌ماند و هرگز وارد خروجی عمومی نمی‌شود. نسخه عمومی دو آکادمی مصوب دارد: Logos و Midas. `academies/qa-fixture/` یک آکادمی سوم ساختگی است که مسیر Today، کتابخانه، تمرین و علمکردن feature flag را در build آزمون بررسی می‌کند و بازرسی خروجی عمومی نبود آن را در مسیرها، داده، کاتالوگ و manifest تأیید می‌کند.
 
 ## 13. Testing & acceptance criteria
 

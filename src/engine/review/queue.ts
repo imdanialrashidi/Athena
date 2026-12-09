@@ -59,7 +59,9 @@ export function buildReviewQueue(input: QueueInput): QueueResult {
     .filter((card) => !stateById.has(card.id))
     .sort((a, b) => a.id.localeCompare(b.id));
 
-  const selectedNew = interleaveByGroup(newCards.slice(0, effectiveNewLimit));
+  // Pick across groups before filling the remaining slots. Slicing the sorted
+  // list first could concentrate every new card in one category.
+  const selectedNew = selectAcrossGroups(newCards, effectiveNewLimit);
 
   return {
     items: [
@@ -78,11 +80,49 @@ export function buildReviewQueue(input: QueueInput): QueueResult {
  * Round-robin by group while preserving the order inside each group. This is a
  * bounded interleaving policy, not a claim of an optimal learning sequence.
  */
-export function interleaveByGroup<T extends { conceptIds: string[]; id: string }>(cards: T[]): T[] {
+function groupKey(card: { conceptIds: string[]; group?: string }): string {
+  return card.group ?? card.conceptIds[0] ?? 'ungrouped';
+}
+
+function groupCards<T extends { conceptIds: string[]; group?: string }>(cards: T[]): T[][] {
   const groups = new Map<string, T[]>();
   const order: string[] = [];
   for (const card of cards) {
-    const group = card.conceptIds[0] ?? 'ungrouped';
+    const key = groupKey(card);
+    if (!groups.has(key)) {
+      groups.set(key, []);
+      order.push(key);
+    }
+    groups.get(key)?.push(card);
+  }
+  return order.map((key) => groups.get(key) ?? []);
+}
+
+/** Deterministic round-robin selection across groups before a slot cap. */
+export function selectAcrossGroups<T extends { conceptIds: string[]; id: string; group?: string }>(
+  cards: T[],
+  limit: number
+): T[] {
+  if (limit <= 0) return [];
+  const buckets = groupCards(cards);
+  const selected: T[] = [];
+  let cursor = 0;
+  while (selected.length < limit && buckets.some((bucket) => bucket.length > 0)) {
+    const bucket = buckets[cursor % buckets.length];
+    cursor += 1;
+    const next = bucket?.shift();
+    if (next) selected.push(next);
+  }
+  return selected;
+}
+
+export function interleaveByGroup<T extends { conceptIds: string[]; id: string; group?: string }>(
+  cards: T[]
+): T[] {
+  const groups = new Map<string, T[]>();
+  const order: string[] = [];
+  for (const card of cards) {
+    const group = groupKey(card);
     if (!groups.has(group)) {
       groups.set(group, []);
       order.push(group);
@@ -105,6 +145,15 @@ export function interleaveByGroup<T extends { conceptIds: string[]; id: string }
     if (order.every((name) => (groups.get(name)?.length ?? 0) === 0)) break;
   }
   return result;
+}
+
+/** How many of today's new-card budget remain, from durable review history. */
+export function remainingNewBudget(
+  events: Array<{ wasNew: boolean; mode: string; timestamp: number }>,
+  newCardsPerDay: number,
+  now: number
+): number {
+  return Math.max(0, newCardsPerDay - countIntroducedToday(events, now));
 }
 
 export function countIntroducedToday(

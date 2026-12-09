@@ -23,6 +23,8 @@ jobs:
     name: Build and verify
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      public_academies: ${{ steps.public.outputs.slugs }}
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -79,6 +81,13 @@ jobs:
       - name: Verify the public artifact
         run: node scripts/verify-public-build.mjs
 
+      - name: Record the verified public academy routes
+        id: public
+        run: |
+          slugs="$(ls dist/offline-manifests/*.json | xargs -n1 basename | sed 's/\.json$//' | tr '\n' ' ')"
+          echo "slugs=${slugs}" >> "$GITHUB_OUTPUT"
+          echo "Verified public academies: ${slugs}"
+
       - name: Enforce first-load JavaScript budget
         run: node scripts/audit-bundle.mjs
 
@@ -107,11 +116,16 @@ jobs:
       - name: Confirm the deployed site responds
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          PUBLIC_ACADEMIES: ${{ needs.build.outputs.public_academies }}
         run: |
           url="${PAGE_URL%/}/"
           for attempt in $(seq 1 18); do
             ok=true
-            for path in "" manifest.webmanifest sw.js logos/; do
+            paths=("" manifest.webmanifest sw.js)
+            for slug in ${PUBLIC_ACADEMIES}; do
+              paths+=("${slug}/")
+            done
+            for path in "${paths[@]}"; do
               code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 "${url}${path}" || true)"
               if [ "$code" != "200" ]; then
                 echo "Waiting for ${url}${path} (HTTP ${code:-error}), attempt ${attempt}"

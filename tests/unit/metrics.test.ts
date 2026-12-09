@@ -168,6 +168,70 @@ describe('progress metrics', () => {
     expect(skill1).toMatchObject({ correct: 1, incorrect: 1, total: 2, rate: 0.5 });
   });
 
+  it('bounds holdout exposure to the current bank and labels retries and rubric outcomes', () => {
+    const attempts = [
+      attempt({
+        attemptId: 'h1',
+        exerciseId: 'holdout-current',
+        mode: 'assessment',
+        correct: true
+      }),
+      attempt({
+        attemptId: 'h2',
+        exerciseId: 'holdout-current',
+        mode: 'assessment',
+        correct: false,
+        timestamp: NOW - 100
+      }),
+      attempt({
+        attemptId: 'h3',
+        exerciseId: 'holdout-retired',
+        mode: 'assessment',
+        correct: false
+      }),
+      attempt({
+        attemptId: 'r1',
+        exerciseId: 'holdout-rubric',
+        mode: 'assessment',
+        correct: null,
+        selfRating: 4
+      }),
+      attempt({
+        attemptId: 'r2',
+        exerciseId: 'holdout-rubric',
+        mode: 'assessment',
+        correct: null,
+        selfRating: 1,
+        timestamp: NOW - 100
+      })
+    ];
+    const snapshot = computeProgress({
+      now: NOW,
+      events: [],
+      attempts,
+      states: [],
+      cards: [],
+      exercises: [],
+      skills: [],
+      conceptsTotal: 2,
+      holdoutExerciseIds: ['holdout-current', 'holdout-rubric']
+    });
+    expect(snapshot.holdout.total).toBe(2);
+    expect(snapshot.holdout.seen).toBe(2);
+    expect(snapshot.holdout.seen).toBeLessThanOrEqual(snapshot.holdout.total);
+    // Only the first objective outcome counts for accuracy.
+    expect(snapshot.holdout.answered).toBe(1);
+    expect(snapshot.holdout.correct).toBe(1);
+    expect(snapshot.holdout.rate).toBe(1);
+    expect(snapshot.holdout.retries).toBe(2);
+    expect(snapshot.holdout.retired).toEqual({ seen: 1, answered: 1, correct: 0 });
+    // Rubric evidence is reported separately and never enters objective rate.
+    expect(snapshot.holdout.rubric.rated).toBe(1);
+    expect(snapshot.holdout.rubric.average).toBe(4);
+    expect(snapshot.holdout.rubric.counts[4]).toBe(1);
+    expect(snapshot.holdout.rubric.counts[1]).toBe(0);
+  });
+
   it('does not divide by zero when there is no data', () => {
     const snapshot = computeProgress({
       now: NOW,

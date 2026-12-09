@@ -7,6 +7,7 @@ import { getPublicAcademies, requireAcademy } from '@/engine/content/academy-reg
 import { loadAcademyContent } from '@/engine/content/repository';
 import { buildContentGraph } from '@/engine/content/graph';
 import { academyUrl } from '@/lib/url';
+import { practiceEntry } from '@/lib/content-url';
 import { fa, minutesFa } from '@/lib/format';
 import { difficultyLabels } from '@/lib/labels';
 
@@ -39,7 +40,7 @@ const totalMinutes = content.concepts.reduce(
     lead="مفهوم‌ها را به ترتیب مسیر بخوان، یا آزادانه دنبال چیزی برو که الان به آن نیاز داری. هر درس با تمرین و مرور به هم وصل است."
   >
     <div slot="actions">
-      <a class="btn btn-primary btn-sm" href={academyUrl(academy.slug, 'practice')}>
+      <a class="btn btn-primary btn-sm" href={practiceEntry(academy.slug, { mode: 'mixed' })}>
         تمرین آمیخته
         <Icon name="arrow-left" size={15} />
       </a>

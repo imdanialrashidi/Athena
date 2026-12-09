@@ -18,6 +18,7 @@ export interface ProgressCard {
 export interface ProgressExercise {
   id: string;
   title?: string;
+  slug?: string;
   skillIds: string[];
   conceptIds: string[];
   holdout?: boolean;
@@ -165,12 +166,55 @@ export function computeProgress(input: ComputeProgressInput): ProgressSnapshot {
     card?.conceptIds.forEach((conceptId) => studiedConcepts.add(conceptId));
   }
 
+  // Holdout evidence is bounded by the current bank. Retired items and repeat
+  // attempts stay visible under separate labels instead of inflating the
+  // denominator or the sample size.
   const holdoutAttempts = input.attempts.filter(
     (attempt) => attempt.mode === 'assessment' || holdout.has(attempt.exerciseId)
   );
-  const seen = new Set(holdoutAttempts.map((attempt) => attempt.exerciseId));
-  const holdoutObjective = holdoutAttempts.filter((attempt) => attempt.correct !== null);
-  const holdoutCorrect = holdoutObjective.filter((attempt) => attempt.correct === true).length;
+  const holdoutByExercise = new Map<string, Attempt[]>();
+  for (const attempt of [...holdoutAttempts].sort((a, b) => a.timestamp - b.timestamp)) {
+    const rows = holdoutByExercise.get(attempt.exerciseId) ?? [];
+    rows.push(attempt);
+    holdoutByExercise.set(attempt.exerciseId, rows);
+  }
+  let seenCurrent = 0;
+  let answeredCurrent = 0;
+  let correctCurrent = 0;
+  let retries = 0;
+  let retiredSeen = 0;
+  let retiredAnswered = 0;
+  let retiredCorrect = 0;
+  const rubricCounts: Record<1 | 2 | 3 | 4, number> = { 1: 0, 2: 0, 3: 0, 4: 0 };
+  let rubricRated = 0;
+  let rubricSum = 0;
+  for (const [exerciseId, rows] of holdoutByExercise) {
+    if (!holdout.has(exerciseId)) {
+      retiredSeen += 1;
+      const firstObjective = rows.find((row) => row.correct !== null);
+      if (firstObjective) {
+        retiredAnswered += 1;
+        if (firstObjective.correct === true) retiredCorrect += 1;
+      }
+      continue;
+    }
+    seenCurrent += 1;
+    retries += Math.max(0, rows.length - 1);
+    const firstObjective = rows.find((row) => row.correct !== null);
+    if (firstObjective) {
+      answeredCurrent += 1;
+      if (firstObjective.correct === true) correctCurrent += 1;
+    }
+    const firstRated = rows.find(
+      (row) => row.correct === null && typeof row.selfRating === 'number'
+    );
+    if (firstRated && typeof firstRated.selfRating === 'number') {
+      const value = Math.min(4, Math.max(1, Math.round(firstRated.selfRating))) as 1 | 2 | 3 | 4;
+      rubricCounts[value] += 1;
+      rubricRated += 1;
+      rubricSum += value;
+    }
+  }
   const holdoutLastAt = holdoutAttempts.reduce(
     (latest, attempt) => Math.max(latest, attempt.timestamp),
     0
@@ -199,11 +243,18 @@ export function computeProgress(input: ComputeProgressInput): ProgressSnapshot {
     conceptsTotal: input.conceptsTotal,
     holdout: {
       total: input.holdoutExerciseIds.length,
-      seen: seen.size,
-      correct: holdoutCorrect,
-      answered: holdoutObjective.length,
-      rate: holdoutObjective.length > 0 ? holdoutCorrect / holdoutObjective.length : null,
-      lastAt: holdoutLastAt > 0 ? holdoutLastAt : null
+      seen: seenCurrent,
+      correct: correctCurrent,
+      answered: answeredCurrent,
+      rate: answeredCurrent > 0 ? correctCurrent / answeredCurrent : null,
+      lastAt: holdoutLastAt > 0 ? holdoutLastAt : null,
+      retries,
+      retired: { seen: retiredSeen, answered: retiredAnswered, correct: retiredCorrect },
+      rubric: {
+        rated: rubricRated,
+        average: rubricRated > 0 ? rubricSum / rubricRated : null,
+        counts: rubricCounts
+      }
     }
   };
 }
@@ -278,7 +329,10 @@ export function emptyProgress(conceptsTotal: number, now = Date.now()): Progress
       correct: 0,
       answered: 0,
       rate: null,
-      lastAt: null
+      lastAt: null,
+      retries: 0,
+      retired: { seen: 0, answered: 0, correct: 0 },
+      rubric: { rated: 0, average: null, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } }
     }
   };
 }

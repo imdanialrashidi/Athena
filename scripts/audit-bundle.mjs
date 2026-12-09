@@ -89,6 +89,41 @@ for (const page of pages) {
       failed = true;
     }
   }
+  // The audit reports two distinct measures: eager entry cost (static import
+  // edges only) and the interaction-inclusive estimate (static + dynamic
+  // imports). The budget is enforced on the stricter interaction-inclusive
+  // measure, and the eager number is reported separately.
+  const eager = walkModules(roots, false);
+  const interactive = walkModules(roots, true);
+  const eagerKiB = gzipBytes(eager) / 1024;
+  const gzipKiB = gzipBytes(interactive) / 1024;
+  const budget = page.budget ?? null;
+  const pass = budget === null || gzipKiB <= budget;
+  if (!pass) failed = true;
+  results.push({
+    ...page,
+    files: interactive.size,
+    eagerFiles: eager.size,
+    eagerGzipKiB: Number(eagerKiB.toFixed(1)),
+    gzipKiB: Number(gzipKiB.toFixed(1)),
+    budgetKiB: budget,
+    measure: 'transitively reachable estimate (static + dynamic imports), not measured transfer',
+    pass,
+    assets: [...interactive].map((file) => {
+      const raw = readFileSync(path.join(dist, file));
+      return {
+        file: path.basename(file),
+        gzipBytes: gzipSync(raw, { level: 9 }).length,
+        rawBytes: raw.length
+      };
+    })
+  });
+  console.log(
+    `base ${base} — ${page.label}: ${eager.size} eager / ${interactive.size} reachable JS files, ${eagerKiB.toFixed(1)} KiB eager, ${gzipKiB.toFixed(1)} KiB interaction-inclusive gzip${budget ? ` (budget ${budget} KiB)` : ''} ${pass ? 'ok' : 'FAIL'}`
+  );
+}
+
+function walkModules(roots, includeDynamic) {
   const seen = new Set();
   const queue = [...roots];
   while (queue.length > 0) {
@@ -103,42 +138,103 @@ for (const page of pages) {
     }
     for (const match of content.matchAll(/from"\.\/([^"]+\.js)"/g))
       queue.push(`_astro/${match[1]}`);
-    for (const match of content.matchAll(/import\("\.\/([^"]+\.js)"\)/g))
-      queue.push(`_astro/${match[1]}`);
-  }
-  let bytes = 0;
-  const assets = [];
-  for (const file of seen) {
-    try {
-      const raw = readFileSync(path.join(dist, file));
-      const gzip = gzipSync(raw, { level: 9 }).length;
-      bytes += gzip;
-      assets.push({ file: path.basename(file), gzipBytes: gzip, rawBytes: raw.length });
-    } catch {
-      /* ignore missing optional asset */
+    if (includeDynamic) {
+      for (const match of content.matchAll(/import\("\.\/([^"]+\.js)"/g))
+        queue.push(`_astro/${match[1]}`);
     }
   }
-  const gzipKiB = bytes / 1024;
-  const budget = page.budget ?? null;
-  const pass = budget === null || gzipKiB <= budget;
+  return seen;
+}
+
+function gzipBytes(files) {
+  let bytes = 0;
+  for (const file of files) {
+    try {
+      bytes += gzipSync(readFileSync(path.join(dist, file)), { level: 9 }).length;
+    } catch {
+      /* ignore optional asset */
+    }
+  }
+  return bytes;
+}
+
+const dataBudgets = [];
+const manifestDir = path.join(dist, 'offline-manifests');
+const academySlugs = existsSync(manifestDir)
+  ? readdirSync(manifestDir)
+      .filter((name) => name.endsWith('.json'))
+      .map((name) => name.slice(0, -'.json'.length))
+      .sort()
+  : [];
+for (const slug of academySlugs) {
+  dataBudgets.push({ file: `data/${slug}/progress.json`, budgetKiB: 512 });
+  dataBudgets.push({ file: `data/${slug}/catalog.json`, budgetKiB: 1024 });
+  dataBudgets.push({ file: `data/${slug}/review.json`, budgetKiB: 1536 });
+  dataBudgets.push({ file: `data/${slug}/practice.json`, budgetKiB: 1536 });
+}
+dataBudgets.push({ file: 'data/catalog.json', budgetKiB: 1536 });
+
+const dataResults = [];
+for (const entry of dataBudgets) {
+  const absolute = path.join(dist, entry.file);
+  if (!existsSync(absolute)) {
+    console.error(`missing runtime data file: ${entry.file}`);
+    failed = true;
+    continue;
+  }
+  const raw = readFileSync(absolute);
+  const gzip = gzipSync(raw, { level: 9 }).length;
+  const sizeKiB = raw.length / 1024;
+  const pass = sizeKiB <= entry.budgetKiB;
   if (!pass) failed = true;
-  results.push({
-    ...page,
-    files: seen.size,
-    gzipKiB: Number(gzipKiB.toFixed(1)),
-    budgetKiB: budget,
-    pass,
-    assets
+  dataResults.push({
+    file: entry.file,
+    rawKiB: Number(sizeKiB.toFixed(1)),
+    gzipKiB: Number((gzip / 1024).toFixed(1)),
+    budgetKiB: entry.budgetKiB,
+    pass
   });
   console.log(
-    `base ${base} — ${page.label}: ${seen.size} JS files, ${gzipKiB.toFixed(1)} KiB gzip${budget ? ` (budget ${budget} KiB)` : ''} ${pass ? 'ok' : 'FAIL'}`
+    `runtime data ${entry.file}: ${sizeKiB.toFixed(1)} KiB raw / ${(gzip / 1024).toFixed(1)} KiB gzip (budget ${entry.budgetKiB} KiB) ${pass ? 'ok' : 'FAIL'}`
+  );
+}
+
+// Shared immutable bytes are intentionally duplicated per academy pack so a
+// single academy can be deleted without breaking the other. Report the cost
+// instead of deduplicating ownership across caches.
+const manifests = academySlugs
+  .map((slug) => {
+    try {
+      return {
+        slug,
+        manifest: JSON.parse(readFileSync(path.join(manifestDir, `${slug}.json`), 'utf8'))
+      };
+    } catch {
+      return undefined;
+    }
+  })
+  .filter(Boolean);
+let sharedBytes = 0;
+if (manifests.length > 1) {
+  const [first, ...rest] = manifests;
+  const otherUrls = rest.map((entry) => new Set(entry.manifest.files.map((file) => file.url)));
+  for (const file of first.manifest.files) {
+    if (otherUrls.every((urls) => urls.has(file.url))) sharedBytes += file.bytes;
+  }
+}
+if (manifests.length > 1) {
+  console.log(
+    `shared offline bytes: ${(sharedBytes / 1024 / 1024).toFixed(2)} MiB are included in every pack by design`
   );
 }
 
 mkdirSync('artifacts', { recursive: true });
-writeFileSync('artifacts/bundle-budget.json', `${JSON.stringify(results, null, 2)}\n`);
+writeFileSync(
+  'artifacts/bundle-budget.json',
+  `${JSON.stringify({ pages: results, data: dataResults, sharedOfflineBytes: sharedBytes }, null, 2)}\n`
+);
 if (failed) {
-  console.error('bundle budget failed');
+  console.error('bundle and runtime-data budgets failed');
   process.exit(1);
 }
-console.log('bundle budget passed.');
+console.log('bundle and runtime-data budgets passed.');

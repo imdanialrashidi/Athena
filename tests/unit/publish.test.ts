@@ -89,3 +89,41 @@ describe('selectPublished', () => {
     expect(isPublished(loaded('reviewed'))).toBe(false);
   });
 });
+
+describe('feature-gated demo minima', () => {
+  it('does not demand records for features that are intentionally disabled', async () => {
+    const { requiredDemoMinimums } = await import('../../src/engine/content/validate');
+    const enabled = requiredDemoMinimums({
+      evidence: true,
+      playbook: true,
+      comparisons: true,
+      scenarios: true,
+      challenges: true,
+      dossiers: true,
+      journal: false,
+      holdout: true
+    });
+    const keys = enabled.map(([key]) => key);
+    expect(keys).toContain('evidence');
+    expect(keys).toContain('scenarios');
+    expect(keys).toContain('holdout');
+    const disabled = requiredDemoMinimums({
+      evidence: false,
+      playbook: false,
+      comparisons: false,
+      scenarios: false,
+      challenges: false,
+      dossiers: false,
+      journal: true,
+      holdout: false
+    });
+    const disabledKeys = disabled.map(([key]) => key);
+    expect(disabledKeys).not.toContain('evidence');
+    expect(disabledKeys).not.toContain('scenarios');
+    expect(disabledKeys).not.toContain('holdout');
+    // Universal collections remain required.
+    expect(disabledKeys).toEqual(
+      expect.arrayContaining(['categories', 'concepts', 'flashcards', 'exercises', 'paths'])
+    );
+  });
+});

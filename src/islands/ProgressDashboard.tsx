@@ -10,6 +10,7 @@ import {
   deleteNote,
   getAttempts,
   getBookmarks,
+  getNoteForContent,
   getNotes,
   getReviewEvents,
   getReviewStates,
@@ -17,26 +18,21 @@ import {
 } from '../engine/storage/repository';
 import type { BookmarkRecord, NoteRecord } from '../engine/storage/db';
 import { storageErrorMessage } from '../engine/storage/db';
+import { writeStudyMirror } from '../engine/storage/mirror';
 import { Icon } from '../components/ui/Icon';
 import { fa, faPercent, formatDateShort, formatDateTime } from '../lib/format';
 import { academyUrl, withBase } from '../lib/url';
-import { practiceEntry, storedContentPath, wantsReflection } from '../lib/content-url';
+import { practiceEntry, wantsReflection } from '../lib/content-url';
+import { bookmarkHref, contentDestination } from '../lib/destinations';
 
-type ReviewData = {
+type ProgressData = {
   cards: Array<{ id: string; conceptIds: string[] }>;
   concepts: Array<{ id: string; title: string; slug: string }>;
   skills: ProgressSkill[];
-};
-
-type PracticeData = {
   exercises: ProgressExercise[];
   scenarios: ProgressExercise[];
-  skills: ProgressSkill[];
-};
-
-type HoldoutData = {
   holdout: ProgressExercise[];
-  skills: ProgressSkill[];
+  links: Record<string, string>;
 };
 
 interface Props {
@@ -45,13 +41,13 @@ interface Props {
   journalEnabled: boolean;
 }
 
+const PAGE_SIZE = 6;
+
 const dayLabel = (timestamp: number) =>
   new Intl.DateTimeFormat('fa-IR', { day: 'numeric' }).format(timestamp);
 
 export default function ProgressDashboard({ academyId, academySlug, journalEnabled }: Props) {
-  const [reviewData, setReviewData] = useState<ReviewData | null>(null);
-  const [practiceData, setPracticeData] = useState<PracticeData | null>(null);
-  const [holdoutData, setHoldoutData] = useState<HoldoutData | null>(null);
+  const [data, setData] = useState<ProgressData | null>(null);
   const [states, setStates] = useState<ReviewStateRecord[]>([]);
   const [events, setEvents] = useState<ReviewEvent[]>([]);
   const [attempts, setAttempts] = useState<Attempt[]>([]);
@@ -62,6 +58,12 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
   const [reflectionError, setReflectionError] = useState('');
   const [reflectionBusy, setReflectionBusy] = useState(false);
   const reflectionRef = useRef<HTMLTextAreaElement | null>(null);
+  const [noteError, setNoteError] = useState('');
+  const [noteBusy, setNoteBusy] = useState<string | null>(null);
+  const [editingNoteId, setEditingNoteId] = useState<string | null>(null);
+  const [editText, setEditText] = useState('');
+  const [bookmarkLimit, setBookmarkLimit] = useState(PAGE_SIZE);
+  const [noteLimit, setNoteLimit] = useState(PAGE_SIZE);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
   const [now] = useState(() => Date.now());
@@ -71,17 +73,9 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
     setLoading(true);
     setError('');
     Promise.all([
-      fetch(withBase(`data/${academySlug}/review.json`)).then((response) => {
-        if (!response.ok) throw new Error('review');
-        return response.json() as Promise<ReviewData>;
-      }),
-      fetch(withBase(`data/${academySlug}/practice.json`)).then((response) => {
-        if (!response.ok) throw new Error('practice');
-        return response.json() as Promise<PracticeData>;
-      }),
-      fetch(withBase(`data/${academySlug}/holdout.json`)).then((response) => {
-        if (!response.ok) throw new Error('holdout');
-        return response.json() as Promise<HoldoutData>;
+      fetch(withBase(`data/${academySlug}/progress.json`)).then((response) => {
+        if (!response.ok) throw new Error('progress');
+        return response.json() as Promise<ProgressData>;
       }),
       getReviewStates(academyId),
       getReviewEvents(academyId),
@@ -89,29 +83,16 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
       getBookmarks(academyId),
       getNotes(academyId)
     ])
-      .then(
-        ([
-          review,
-          practice,
-          holdout,
-          stateRows,
-          eventRows,
-          attemptRows,
-          bookmarkRows,
-          noteRows
-        ]) => {
-          if (cancelled) return;
-          setReviewData(review);
-          setPracticeData(practice);
-          setHoldoutData(holdout);
-          setStates(stateRows);
-          setEvents(eventRows);
-          setAttempts(attemptRows);
-          setBookmarks(bookmarkRows);
-          setNotes(noteRows);
-          setLoading(false);
-        }
-      )
+      .then(([progress, stateRows, eventRows, attemptRows, bookmarkRows, noteRows]) => {
+        if (cancelled) return;
+        setData(progress);
+        setStates(stateRows);
+        setEvents(eventRows);
+        setAttempts(attemptRows);
+        setBookmarks(bookmarkRows);
+        setNotes(noteRows);
+        setLoading(false);
+      })
       .catch((cause) => {
         if (cancelled) return;
         setError(storageErrorMessage(cause));
@@ -123,32 +104,77 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
   }, [academyId, academySlug]);
 
   const snapshot = useMemo(() => {
-    if (!reviewData || !practiceData || !holdoutData) return null;
-    const exercises = [
-      ...practiceData.exercises,
-      ...(practiceData.scenarios ?? []),
-      ...holdoutData.holdout
-    ];
+    if (!data) return null;
+    const exercises = [...data.exercises, ...(data.scenarios ?? []), ...data.holdout];
     return computeProgress({
       now,
       windowDays: 30,
       events,
       attempts,
       states,
-      cards: reviewData.cards as ProgressCard[],
+      cards: data.cards as ProgressCard[],
       exercises,
-      skills: practiceData.skills,
-      conceptsTotal: reviewData.concepts.length,
-      holdoutExerciseIds: holdoutData.holdout.map((exercise) => exercise.id)
+      skills: data.skills,
+      conceptsTotal: data.concepts.length,
+      holdoutExerciseIds: data.holdout.map((exercise) => exercise.id)
     });
-  }, [attempts, events, holdoutData, now, practiceData, reviewData, states]);
+  }, [attempts, data, events, now, states]);
 
   async function removeNote(noteId: string) {
+    if (noteBusy) return;
+    const note = notes.find((item) => item.noteId === noteId);
+    setNoteBusy(noteId);
+    setNoteError('');
     try {
       await deleteNote(noteId);
-      setNotes((current) => current.filter((note) => note.noteId !== noteId));
+      setNotes((current) => current.filter((item) => item.noteId !== noteId));
+      if (note?.contentId) {
+        // Reconcile the non-authoritative mirror from IndexedDB instead of
+        // assuming the deleted note was the last one for this concept.
+        const remaining = await getNoteForContent(academyId, note.contentId);
+        writeStudyMirror(academyId, note.contentId, { hasNote: Boolean(remaining) });
+      }
+      if (editingNoteId === noteId) {
+        setEditingNoteId(null);
+        setEditText('');
+      }
     } catch (cause) {
-      setError(storageErrorMessage(cause));
+      setNoteError(storageErrorMessage(cause));
+    } finally {
+      setNoteBusy(null);
+    }
+  }
+
+  function startEditing(note: NoteRecord) {
+    setNoteError('');
+    setEditingNoteId(note.noteId);
+    setEditText(note.text);
+  }
+
+  async function saveEdit(note: NoteRecord) {
+    const text = editText.trim();
+    if (!text) {
+      setNoteError('یادداشت خالی را نمی‌شود ذخیره کرد.');
+      return;
+    }
+    setNoteBusy(note.noteId);
+    setNoteError('');
+    try {
+      const updated = await saveNote({
+        noteId: note.noteId,
+        academyId,
+        contentId: note.contentId,
+        kind: note.kind,
+        text
+      });
+      setNotes((current) => [updated, ...current.filter((item) => item.noteId !== updated.noteId)]);
+      if (note.contentId) writeStudyMirror(academyId, note.contentId, { hasNote: true });
+      setEditingNoteId(null);
+      setEditText('');
+    } catch (cause) {
+      setNoteError(storageErrorMessage(cause));
+    } finally {
+      setNoteBusy(null);
     }
   }
 
@@ -198,7 +224,7 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
     );
   }
 
-  if (error || !snapshot || !reviewData) {
+  if (error || !snapshot || !data) {
     return (
       <div class="empty-state">
         <span class="empty-icon">
@@ -225,6 +251,10 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
     notes.length > 0;
   const maxActivity = Math.max(1, ...snapshot.activity.map((day) => day.reviews + day.attempts));
   const holdoutSeen = snapshot.holdout.seen > 0;
+  const destinations = {
+    exercises: data.exercises,
+    scenarios: data.scenarios ?? []
+  };
 
   const reflectionComposer = journalEnabled && (
     <div class="reflection-composer" id="reflection">
@@ -423,14 +453,28 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
             <p class="progress-muted">در ۳۰ روز گذشته پاسخ عینی نادرستی ثبت نشده است.</p>
           ) : (
             <ul class="mistake-list">
-              {snapshot.mistakes.slice(0, 5).map((mistake) => (
-                <li>
-                  <a href={practiceEntry(academySlug, { exercise: mistake.exerciseId })}>
-                    <span>{mistake.title}</span>
-                    <span class="mistake-date">{formatDateTime(mistake.timestamp)}</span>
-                  </a>
-                </li>
-              ))}
+              {snapshot.mistakes.slice(0, 5).map((mistake) => {
+                const destination = contentDestination(
+                  academySlug,
+                  mistake.exerciseId,
+                  destinations
+                );
+                return (
+                  <li>
+                    {destination.kind === 'archived' ? (
+                      <div class="mistake-archived">
+                        <span>{mistake.title}</span>
+                        <span class="badge">{destination.label}</span>
+                      </div>
+                    ) : (
+                      <a href={destination.href}>
+                        <span>{mistake.title}</span>
+                        <span class="mistake-date">{formatDateTime(mistake.timestamp)}</span>
+                      </a>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           )}
         </section>
@@ -443,13 +487,30 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
             {snapshot.holdout.total === 0
               ? 'این آکادمی بانک انتقال جداگانه ندارد.'
               : holdoutSeen
-                ? `این پرسش‌ها دیده شده‌اند. ${fa(snapshot.holdout.seen)} از ${fa(snapshot.holdout.total)} مورد آشکار شده است.`
+                ? `این پرسش‌ها دیده شده‌اند. ${fa(snapshot.holdout.seen)} از ${fa(snapshot.holdout.total)} مورد از بانک فعلی آشکار شده است.`
                 : `${fa(snapshot.holdout.total)} پرسش دیده‌نشده برای سنجش انتقال، جدا از تمرین عادی.`}
           </p>
           {holdoutSeen && snapshot.holdout.rate !== null && (
             <p class="holdout-result">
-              {faPercent(snapshot.holdout.rate)} درست در نمونهٔ {fa(snapshot.holdout.answered)}{' '}
-              پرسشی.
+              {faPercent(snapshot.holdout.rate)} درست در نمونهٔ {fa(snapshot.holdout.answered)} پرسشی
+              (نخستین نتیجهٔ هر آیتم).
+            </p>
+          )}
+          {snapshot.holdout.rubric.rated > 0 && (
+            <p class="metric-definition">
+              خودارزیابی پاسخ آزاد: میانگین{' '}
+              {new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(
+                snapshot.holdout.rubric.average ?? 0
+              )}{' '}
+              از ۴ در {fa(snapshot.holdout.rubric.rated)} آیتم. این عدد از دقت عینی جدا است.
+            </p>
+          )}
+          {(snapshot.holdout.retries > 0 || snapshot.holdout.retired.seen > 0) && (
+            <p class="metric-definition">
+              {snapshot.holdout.retries > 0 &&
+                `${fa(snapshot.holdout.retries)} تلاش تکراری روی بانک فعلی ثبت شده و در دقت فعلی شمرده نمی‌شود. `}
+              {snapshot.holdout.retired.seen > 0 &&
+                `${fa(snapshot.holdout.retired.seen)} آیتم از بانک بازنشسته هم در تاریخچه هست؛ جدا از مخرج فعلی.`}
             </p>
           )}
           {snapshot.holdout.total > 0 && snapshot.holdout.seen < snapshot.holdout.total && (
@@ -463,8 +524,8 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
           )}
           {holdoutSeen && (
             <p class="metric-definition">
-              پس از دیدن بازخورد، این پرسش‌ها دیگر «دیده‌نشده» نیستند. سنجش دوباره به نسخهٔ تازه‌ای
-              از محتوا نیاز دارد.
+              پس از دیدن بازخورد، این پرسش‌ها دیگر «دیده‌نشده» نیستند. سنجش دوباره فقط با نسخهٔ
+              تازه‌ای از محتوا ممکن است.
             </p>
           )}
         </section>
@@ -479,16 +540,37 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
           {bookmarks.length === 0 ? (
             <p class="progress-muted">هنوز چیزی را نشانک نکرده‌ای.</p>
           ) : (
-            <ul class="bookmark-list">
-              {bookmarks.slice(0, 6).map((bookmark) => (
-                <li>
-                  <a href={withBase(storedContentPath(bookmark.academyId, bookmark.url))}>
-                    <span>{bookmark.title}</span>
-                    <span>{formatDateShort(bookmark.createdAt)}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <>
+              <ul class="bookmark-list">
+                {bookmarks.slice(0, bookmarkLimit).map((bookmark) => {
+                  const href = bookmarkHref(data.links, bookmark.contentId);
+                  return (
+                    <li>
+                      {href ? (
+                        <a href={withBase(href)}>
+                          <span>{bookmark.title}</span>
+                          <span>{formatDateShort(bookmark.createdAt)}</span>
+                        </a>
+                      ) : (
+                        <div class="bookmark-archived">
+                          <span>{bookmark.title}</span>
+                          <span class="badge">از محتوای فعلی حذف شده</span>
+                        </div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+              {bookmarks.length > bookmarkLimit && (
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm"
+                  onClick={() => setBookmarkLimit((value) => value + PAGE_SIZE)}
+                >
+                  نمایش {fa(Math.min(PAGE_SIZE, bookmarks.length - bookmarkLimit))} نشانک دیگر
+                </button>
+              )}
+            </>
           )}
         </section>
 
@@ -498,31 +580,98 @@ export default function ProgressDashboard({ academyId, academySlug, journalEnabl
             <span class="section-count">{fa(notes.length)} مورد</span>
           </div>
           {reflectionComposer}
+          {noteError && (
+            <p class="form-error" role="alert">
+              {noteError}
+            </p>
+          )}
           {notes.length === 0 ? (
             <p class="progress-muted">
               هنوز یادداشت یا بازنگری‌ای ذخیره نکرده‌ای. در صفحهٔ هر مفهوم می‌توانی یادداشت بنویسی یا
               از همین‌جا بازنگری ثبت کنی.
             </p>
           ) : (
-            <ul class="note-list">
-              {notes.slice(0, 6).map((note) => (
-                <li>
-                  <div class="note-copy">
-                    <p>{note.text}</p>
-                    <span>{formatDateTime(note.updatedAt)}</span>
-                    {note.kind === 'reflection' && <span class="note-kind">بازنگری</span>}
-                  </div>
-                  <button
-                    type="button"
-                    class="icon-btn note-delete"
-                    aria-label="حذف یادداشت"
-                    onClick={() => removeNote(note.noteId)}
-                  >
-                    <Icon name="trash" size={15} />
-                  </button>
-                </li>
-              ))}
-            </ul>
+            <>
+              <ul class="note-list">
+                {notes.slice(0, noteLimit).map((note) => (
+                  <li>
+                    {editingNoteId === note.noteId ? (
+                      <div class="note-edit">
+                        <label class="sr-only" for={`note-edit-${note.noteId}`}>
+                          ویرایش یادداشت
+                        </label>
+                        <textarea
+                          id={`note-edit-${note.noteId}`}
+                          class="textarea"
+                          maxLength={12000}
+                          value={editText}
+                          onInput={(event) =>
+                            setEditText((event.target as HTMLTextAreaElement).value)
+                          }
+                        />
+                        <div class="note-edit-actions">
+                          <button
+                            type="button"
+                            class="btn btn-primary btn-sm"
+                            disabled={noteBusy === note.noteId}
+                            onClick={() => void saveEdit(note)}
+                          >
+                            {noteBusy === note.noteId ? 'در حال ذخیره…' : 'ذخیره'}
+                          </button>
+                          <button
+                            type="button"
+                            class="btn btn-ghost btn-sm"
+                            onClick={() => {
+                              setEditingNoteId(null);
+                              setEditText('');
+                            }}
+                          >
+                            انصراف
+                          </button>
+                        </div>
+                      </div>
+                    ) : (
+                      <div class="note-copy">
+                        <p>{note.text}</p>
+                        <span>{formatDateTime(note.updatedAt)}</span>
+                        {note.kind === 'reflection' && <span class="note-kind">بازنگری</span>}
+                      </div>
+                    )}
+                    {editingNoteId !== note.noteId && (
+                      <div class="note-actions">
+                        <button
+                          type="button"
+                          class="icon-btn"
+                          aria-label="ویرایش یادداشت"
+                          disabled={noteBusy !== null}
+                          onClick={() => startEditing(note)}
+                        >
+                          <Icon name="pen" size={15} />
+                        </button>
+                        <button
+                          type="button"
+                          class="icon-btn note-delete"
+                          aria-label="حذف یادداشت"
+                          disabled={noteBusy !== null}
+                          onClick={() => void removeNote(note.noteId)}
+                        >
+                          <Icon name="trash" size={15} />
+                        </button>
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              {notes.length > noteLimit && (
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm"
+                  onClick={() => setNoteLimit((value) => value + PAGE_SIZE)}
+                >
+                  نمایش {fa(Math.min(PAGE_SIZE, notes.length - noteLimit))} یادداشت دیگر
+                </button>
+              )}
+            </>
           )}
         </section>
       </div>

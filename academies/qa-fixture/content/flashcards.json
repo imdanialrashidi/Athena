@@ -1,0 +1,11 @@
+[
+  {
+    "id": "qa-fixture.card.one",
+    "conceptIds": ["qa-fixture.concept.one"],
+    "kind": "definition",
+    "prompt": "هدف این کارت آزمایشی چیست؟",
+    "answer": "بررسی اینکه کارت‌های آکادمی آزمایشی فقط در ساخت آزمون ظاهر می‌شوند.",
+    "explanation": "این کارت بخشی از محتوای آزمایشی است و هرگز به خروجی عمومی نمی‌رسد.",
+    "status": "published"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "qa-fixture.skill.one",
+    "title": "مهارت آزمایشی",
+    "conceptIds": ["qa-fixture.concept.one"],
+    "status": "published",
+    "description": "مهارت آزمایشی برای بررسی ساخت آزمون و جداسازی خروجی عمومی."
+  }
+]

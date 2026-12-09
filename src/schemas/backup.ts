@@ -1,14 +1,32 @@
 import { z } from 'zod';
+import {
+  MAX_ATTEMPT_RESPONSES,
+  MAX_BOOKMARK_TITLE,
+  MAX_BOOKMARK_URL,
+  MAX_LEGACY_CHALLENGE_REFLECTION,
+  MAX_NOTE_TEXT,
+  MAX_RESPONSE_TEXT,
+  MAX_SESSION_QUEUE
+} from './limits.ts';
 
 const ratingSchema = z.enum(['again', 'hard', 'good', 'easy']);
 const reviewModeSchema = z.enum(['scheduled', 'free']);
 const exerciseModeSchema = z.enum(['practice', 'daily', 'assessment']);
 
+const CANONICAL_INSTANT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/;
+
+/**
+ * Strict, documented instant format: ISO-8601 UTC with an optional millisecond
+ * part. Legacy values without milliseconds are normalized to the canonical
+ * form on import; anything else (bare dates, offsets, random text) is rejected.
+ */
 const instantString = z
   .string()
-  .min(1)
-  .max(40)
-  .refine((value) => !Number.isNaN(Date.parse(value)), 'invalid instant');
+  .min(20)
+  .max(24)
+  .refine((value) => CANONICAL_INSTANT.test(value), 'invalid instant format')
+  .refine((value) => !Number.isNaN(Date.parse(value)), 'invalid instant')
+  .transform((value) => new Date(value).toISOString());
 
 const fsrsStateSchema = z.strictObject({
   cardId: z.string().min(1).max(200),
@@ -52,7 +70,7 @@ const attemptSchema = z.strictObject({
   exerciseId: z.string().min(1).max(200),
   mode: exerciseModeSchema,
   sessionId: z.string().min(1).max(200).optional(),
-  response: z.array(z.string().max(12_000)).max(50),
+  response: z.array(z.string().max(MAX_RESPONSE_TEXT)).max(MAX_ATTEMPT_RESPONSES),
   correct: z.boolean().nullable(),
   selfRating: z.number().int().min(1).max(4).optional(),
   durationMs: z.number().int().nonnegative().optional(),
@@ -77,7 +95,7 @@ const sessionSchema = z
     academyId: z.string().min(1).max(64),
     kind: z.enum(['review', 'practice', 'assessment']),
     mode: z.enum(['scheduled', 'free', 'mixed']),
-    queue: z.array(queueItemSchema).max(300),
+    queue: z.array(queueItemSchema).max(MAX_SESSION_QUEUE),
     cursor: z.number().int().nonnegative(),
     status: z.enum(['active', 'complete']),
     counts: z.strictObject({
@@ -95,19 +113,76 @@ const sessionSchema = z
     completedAt: z.number().int().nonnegative().optional()
   })
   .superRefine((session, context) => {
-    if (session.queue.length > 0) return;
-    if (session.status !== 'complete') {
+    if (session.cursor > session.queue.length) {
       context.addIssue({
         code: 'custom',
-        path: ['queue'],
-        message: 'an empty queue is only valid for a completed session'
+        path: ['cursor'],
+        message: 'the cursor cannot exceed the queue length'
       });
     }
-    if (session.cursor !== 0) {
+    if (session.status === 'active') {
+      if (session.queue.length === 0) {
+        context.addIssue({
+          code: 'custom',
+          path: ['queue'],
+          message: 'an active session needs at least one item'
+        });
+      }
+      if (session.cursor >= session.queue.length && session.queue.length > 0) {
+        context.addIssue({
+          code: 'custom',
+          path: ['cursor'],
+          message: 'an active session cannot sit at the end of its queue'
+        });
+      }
+    } else if (session.queue.length > 0 && session.cursor !== session.queue.length) {
+      context.addIssue({
+        code: 'custom',
+        path: ['cursor'],
+        message: 'a completed session with items must sit at the end of its queue'
+      });
+    }
+    if (session.queue.length === 0 && session.cursor !== 0) {
       context.addIssue({
         code: 'custom',
         path: ['cursor'],
         message: 'a completed session with an empty queue must have cursor 0'
+      });
+    }
+    const seenItems = new Set<string>();
+    for (const item of session.queue) {
+      const key = item.kind === 'review' ? `review:${item.cardId}` : `exercise:${item.exerciseId}`;
+      if (seenItems.has(key)) {
+        context.addIssue({
+          code: 'custom',
+          path: ['queue'],
+          message: 'a session queue cannot contain duplicate items'
+        });
+      }
+      seenItems.add(key);
+      if (session.kind === 'review' && item.kind !== 'review') {
+        context.addIssue({
+          code: 'custom',
+          path: ['queue'],
+          message: 'a review session can only contain review items'
+        });
+      }
+      if (session.kind !== 'review' && item.kind !== 'exercise') {
+        context.addIssue({
+          code: 'custom',
+          path: ['queue'],
+          message: 'a practice or assessment session can only contain exercise items'
+        });
+      }
+    }
+    if (
+      (session.kind === 'review' && session.mode === 'mixed') ||
+      (session.kind !== 'review' && session.mode !== 'mixed')
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['mode'],
+        message: 'the session mode does not match its kind'
       });
     }
   });
@@ -124,14 +199,18 @@ const bookmarkSchema = z.strictObject({
   academyId: z.string().min(1).max(64),
   contentId: z.string().min(1).max(200),
   type: z.string().min(1).max(40),
-  title: z.string().min(1).max(300),
+  title: z.string().min(1).max(MAX_BOOKMARK_TITLE),
   url: z
     .string()
     .min(1)
-    .max(500)
+    .max(MAX_BOOKMARK_URL)
     .refine(
       (value) => !/^[a-z][a-z0-9+.-]*:/i.test(value) && !value.startsWith('//'),
       'bookmark URL must be a relative path'
+    )
+    .refine(
+      (value) => !value.split('/').includes('..') && !value.includes('\\'),
+      'bookmark URL must stay inside the site'
     ),
   createdAt: z.number().int().nonnegative()
 });
@@ -141,7 +220,7 @@ const noteSchema = z.strictObject({
   academyId: z.string().min(1).max(64),
   contentId: z.string().max(200).nullable(),
   kind: z.enum(['note', 'reflection']),
-  text: z.string().min(1).max(12_000),
+  text: z.string().min(1).max(MAX_NOTE_TEXT),
   createdAt: z.number().int().nonnegative(),
   updatedAt: z.number().int().nonnegative()
 });
@@ -150,7 +229,8 @@ const challengeSchema = z.strictObject({
   academyId: z.string().min(1).max(64),
   challengeId: z.string().min(1).max(200),
   status: z.enum(['started', 'done', 'skipped']),
-  reflection: z.string().max(8000),
+  // Import tolerance for legacy rows; new writes use MAX_CHALLENGE_REFLECTION.
+  reflection: z.string().max(MAX_LEGACY_CHALLENGE_REFLECTION),
   updatedAt: z.number().int().nonnegative()
 });
 
@@ -182,9 +262,11 @@ export const backupFileSchema = z.strictObject({
   appId: z.literal('athena'),
   exportedAt: z
     .string()
-    .min(10)
-    .max(40)
-    .refine((value) => !Number.isNaN(Date.parse(value)), 'invalid export timestamp'),
+    .min(20)
+    .max(24)
+    .refine((value) => CANONICAL_INSTANT.test(value), 'invalid export timestamp format')
+    .refine((value) => !Number.isNaN(Date.parse(value)), 'invalid export timestamp')
+    .transform((value) => new Date(value).toISOString()),
   scope: z.enum(['all', 'academy']),
   academies: z.array(academyBackupSchema).min(1).max(12),
   counts: backupCountsSchema
@@ -242,6 +324,12 @@ export function validateBackupShape(
     challenge: new Set<string>()
   };
 
+  const sessionAcademy = new Map<string, string>();
+  for (const academy of backup.academies) {
+    for (const session of academy.sessions)
+      sessionAcademy.set(session.sessionId, academy.academyId);
+  }
+
   for (const academy of backup.academies) {
     if (seenAcademies.has(academy.academyId)) {
       return { ok: false, error: `آکادمی «${academy.academyId}» بیش از یک بار در فایل آمده است.` };
@@ -283,6 +371,13 @@ export function validateBackupShape(
     for (const attempt of academy.attempts) {
       if (attempt.academyId !== academy.academyId) {
         return { ok: false, error: 'تلاش به آکادمی دیگری تعلق دارد.' };
+      }
+      if (
+        attempt.sessionId &&
+        sessionAcademy.has(attempt.sessionId) &&
+        sessionAcademy.get(attempt.sessionId) !== academy.academyId
+      ) {
+        return { ok: false, error: 'تلاش به نشست آکادمی دیگری اشاره می‌کند.' };
       }
       if (seenKeys.attempt.has(attempt.attemptId))
         return { ok: false, error: 'شناسهٔ تلاش تکراری است.' };

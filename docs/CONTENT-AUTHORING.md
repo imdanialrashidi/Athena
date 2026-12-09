@@ -36,6 +36,8 @@ academies/<slug>/
 
 Every entity belongs to exactly one academy. IDs are namespaced with the academy id. Slugs are stable, lowercase Latin, URL-safe, and are used in routes. Titles and display names may change without breaking progress because persistence uses IDs, not slugs.
 
+Markdown collections are discovered recursively, matching Astro's `**/*.md` loaders. A file nested in a subdirectory is validated with the same frontmatter, body, reference and publication rules as a flat one; it must not rely on a layout the build does not enforce. Academy marks (`assets/<logo>.svg`) may contain only simple static vector elements (`svg`, `g`, `path`, `circle`, `rect`, `line`, `polyline`, `polygon`, gradients, title/desc) and presentation attributes. Scripts, event handlers, `style`, `foreignObject`, external `use`/`href` references and similar markup fail content validation and the build.
+
 ## Status lifecycle
 
 `draft` → `reviewed` → `published`.
@@ -113,7 +115,7 @@ Body requirements for public concepts:
 - Required sections: definition, why it matters, example, practical use, common error, deeper layer. Use `##` headings; the validator checks key section words.
 - At least one concrete example or hypothetical clearly framed as hypothetical.
 - At least one blockquote and one list in most concepts.
-- No raw executable HTML (`<script>`, event handlers, `javascript:`). Markdown formatting and code fences are fine.
+- No raw executable HTML (`<script>`, event handlers, `javascript:`). Markdown formatting and code fences are fine. The rule applies to nested Markdown as well.
 - Sources must be listed in `sourceIds` for published concepts. Empty source lists are allowed only for drafts; the schema enforces publication.
 
 ## Flashcards (`flashcards.json`)
@@ -351,7 +353,7 @@ Rules:
 | Debate dossiers           |                         30 |
 | Holdout assessment items  |                          6 |
 
-The validator enforces these on `release: 'public'`. Distinct items only. All renderers and flashcard kinds must appear in the public bank.
+The validator enforces these on `release: 'public'`. Optional-collection minima apply only when the corresponding feature flag is on; universal collections (categories, concepts, flashcards, exercises, paths) remain required. Distinct items only. All renderers and flashcard kinds must appear in the public bank.
 
 ## Adding an academy
 
@@ -368,7 +370,7 @@ The validator enforces these on `release: 'public'`. Distinct items only. All re
 4. Build QA with `pnpm build:qa` and inspect `/studio/` routes, theme, search, and review.
 5. Set `release: 'public'` and publish content only when the editorial and source audit pass. Public builds must contain only approved demo academies.
 
-The engine discovers `academies/*/config.ts` automatically; no route or registry code change is required.
+The engine discovers `academies/*/config.ts` automatically; no route or registry code change is required. `academies/qa-fixture/` is the checked-in synthetic QA academy: it is built only with `PUBLIC_INCLUDE_FIXTURE=true`, covers discovery/routes/catalog/data/offline-manifest behavior, and is asserted absent from the public artifact by `scripts/verify-public-build.mjs`.
 
 ## Validation and negative fixtures
 
@@ -378,9 +380,10 @@ The engine discovers `academies/*/config.ts` automatically; no route or registry
 - missing category/skill/concept/source/exercise references;
 - correct option ids absent, invalid comparison buckets/cells, invalid scenario steps;
 - published paths/cards referencing drafts;
-- raw executable HTML, TODO/placeholders, short bodies, missing sections, future source dates;
+- raw executable HTML, TODO/placeholders, short bodies, missing sections, future source dates, including nested Markdown;
+- unsafe academy-mark SVG elements or attributes;
 - feature-flag/content contradictions;
-- missing demo minimums, renderer/kind coverage, missing featured path, comparisons without a distinction exercise;
+- missing demo minimums for enabled features, renderer/kind coverage, missing featured path, comparisons without a distinction exercise;
 - holdout content leaking into regular references.
 
 Negative fixtures and tests live under `tests/fixtures/invalid-content/` and `tests/integration/content-validation.test.ts`. Run them with `pnpm test`.

@@ -3,7 +3,8 @@ import {
   advanceSession,
   createSession,
   reconcileSessionQueue,
-  sessionStage
+  sessionStage,
+  trimNewItemsForBudget
 } from '../../src/engine/learning/session';
 import type { Attempt, SessionQueueItem, SessionRecord } from '../../src/engine/learning/types';
 
@@ -108,6 +109,35 @@ describe('reconcileSessionQueue', () => {
     expect(result.queue).toEqual([exercise('e2')]);
     expect(result.cursor).toBe(0);
     expect(result.status).toBe('active');
+  });
+});
+
+describe('trimNewItemsForBudget', () => {
+  it('keeps due items and trims only upcoming new cards beyond the remaining budget', () => {
+    const session = reviewSession(
+      [card('a'), { kind: 'review', cardId: 'due', origin: 'due' }, card('b'), card('c')],
+      1
+    );
+    const trimmed = trimNewItemsForBudget(session, 1, 5_000);
+    expect(
+      trimmed.queue.map((item) => (item.kind === 'review' ? `${item.origin}:${item.cardId}` : ''))
+    ).toEqual(['new:a', 'due:due', 'new:b']);
+    expect(trimmed.cursor).toBe(1);
+    expect(trimmed.status).toBe('active');
+    expect(trimmed.updatedAt).toBe(5_000);
+  });
+
+  it('completes the session when no item remains after trimming', () => {
+    const session = reviewSession([card('a'), card('b')], 1);
+    const trimmed = trimNewItemsForBudget(session, 0, 5_000);
+    expect(trimmed.queue).toHaveLength(1);
+    expect(trimmed.cursor).toBe(1);
+    expect(trimmed.status).toBe('complete');
+  });
+
+  it('never touches a free-review queue', () => {
+    const session = { ...reviewSession([card('a')]), mode: 'free' as const };
+    expect(trimNewItemsForBudget(session, 0)).toBe(session);
   });
 });
 

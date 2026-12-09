@@ -232,3 +232,39 @@ describe('backup schema and preview', () => {
     expect(unknown.ok).toBe(false);
   });
 });
+
+describe('backup trust boundaries', () => {
+  it('requires canonical UTC instants and normalizes legacy millisecond-less values', () => {
+    const offset = backupWithReviewState();
+    offset.academies[0]!.reviewStates[0]!.state.dueAt = '2026-11-30T13:30:00+03:30';
+    expect(validateBackupShape(offset).ok).toBe(false);
+
+    const bareDate = backupWithReviewState();
+    bareDate.academies[0]!.reviewStates[0]!.state.dueAt = '2026-11-30';
+    expect(validateBackupShape(bareDate).ok).toBe(false);
+
+    const legacy = backupWithReviewState();
+    legacy.academies[0]!.reviewStates[0]!.state.dueAt = '2026-11-30T10:00:00Z';
+    const normalized = validateBackupShape(legacy);
+    expect(normalized.ok).toBe(true);
+    if (normalized.ok) {
+      expect(normalized.backup.academies[0]!.reviewStates[0]!.state.dueAt).toBe(
+        '2026-11-30T10:00:00.000Z'
+      );
+    }
+  });
+
+  it('rejects bookmark paths that escape the site', () => {
+    const backup = validBackup();
+    backup.academies[0]!.bookmarks.push({
+      academyId: 'logos',
+      contentId: 'logos.concept.one',
+      type: 'concept',
+      title: 'نشانک',
+      url: 'learn/../secret/',
+      createdAt: 1
+    });
+    backup.counts = totalCounts(backup.academies);
+    expect(validateBackupShape(backup).ok).toBe(false);
+  });
+});

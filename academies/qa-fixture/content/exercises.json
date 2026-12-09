@@ -1,0 +1,18 @@
+[
+  {
+    "id": "qa-fixture.exercise.one",
+    "title": "تمرین آزمایشی",
+    "conceptIds": ["qa-fixture.concept.one"],
+    "skillIds": ["qa-fixture.skill.one"],
+    "difficulty": "beginner",
+    "status": "published",
+    "type": "single-choice",
+    "prompt": "این آکادمی در کدام ساخت دیده می‌شود؟",
+    "options": [
+      { "id": "qa", "text": "فقط ساخت آزمون" },
+      { "id": "public", "text": "خروجی عمومی" }
+    ],
+    "correctOptionId": "qa",
+    "explanation": "آکادمی آزمایشی با release برابر qa فقط وقتی PUBLIC_INCLUDE_FIXTURE=true باشد ساخته می‌شود."
+  }
+]

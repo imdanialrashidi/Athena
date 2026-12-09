@@ -1,5 +1,7 @@
-import { execFileSync } from 'node:child_process';
 import { expect, test } from '@playwright/test';
+import { startLiveRelease } from './support/live-release';
+
+test.describe.configure({ timeout: 180_000 });
 
 test.describe('offline contract', () => {
   test('downloads one academy, opens it offline, and serves a clear fallback elsewhere', async ({
@@ -34,20 +36,44 @@ test.describe('offline contract', () => {
   });
 });
 
-test('a failed download never reports the academy as ready', async ({ page, context }) => {
-  // The page can be controlled by the service worker (which claims clients on
-  // activation), so the download request is owned by the worker. Context-level
-  // routing is the documented way to intercept service-worker requests.
-  await context.route('**/athena/logos/learn/**', (route) =>
-    route.fulfill({ status: 500, contentType: 'text/plain', body: 'simulated failure' })
+test('a failed download never reports the academy as ready', async ({ browser, request }) => {
+  // With the worker blocked, the download and its manifest are page requests,
+  // so route interception is deterministic; readiness must still refuse.
+  const context = await browser.newContext({
+    baseURL: process.env.PLAYWRIGHT_BASE_URL ?? 'http://127.0.0.1:4173/athena/',
+    serviceWorkers: 'block'
+  });
+  const page = await context.newPage();
+  const original = await request.get('offline-manifests/logos.json');
+  expect(original.ok()).toBe(true);
+  const manifest = (await original.json()) as {
+    files: Array<{ url: string; bytes: number; sha256: string }>;
+  };
+  // A digest-valid row that the artifact does not contain fails during the
+  // fetch stage regardless of who owns the request (page or service worker).
+  const brokenManifest = {
+    ...manifest,
+    contentHash: 'failed-first-download',
+    files: [
+      ...manifest.files,
+      { url: 'missing-file-for-test.bin', bytes: 1, sha256: 'a'.repeat(64) }
+    ]
+  };
+  await page.route('**/athena/offline-manifests/logos.json', (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify(brokenManifest)
+    })
   );
   await page.goto('logos/settings/');
   const download = page.getByRole('button', { name: 'دانلود آکادمی' });
   await expect(download).toBeEnabled({ timeout: 30_000 });
   await download.click();
   await expect(page.getByText(/دریافت نشد|دانلود کامل نشد/)).toBeVisible({ timeout: 60_000 });
-  await expect(page.getByText('آمادهٔ آفلاین')).toHaveCount(0);
-  await expect(page.getByText('دانلود نشده')).toBeVisible();
+  // The explanatory copy mentions "آمادهٔ آفلاین"; assert the actual badge.
+  await expect(page.locator('.offline-status-row .badge')).toHaveText('دانلود نشده');
+  await context.close();
 });
 
 test('an online 404 passes through instead of showing the offline fallback', async ({ page }) => {
@@ -61,7 +87,7 @@ test('an online 404 passes through instead of showing the offline fallback', asy
   if (!response) {
     throw new Error('the static server aborted the unknown-route navigation');
   }
-  expect([404, 500]).toContain(response.status());
+  expect(response.status()).toBe(404);
   await expect(page.locator('body')).not.toContainText('این صفحه آفلاین در دسترس نیست');
 });
 
@@ -84,14 +110,19 @@ test('a failed update keeps the previous complete version ready', async ({ brows
   const download = page.getByRole('button', { name: 'دانلود آکادمی' });
   await expect(download).toBeEnabled({ timeout: 30_000 });
   await download.click();
-  await expect(page.getByText('این آکادمی برای مطالعهٔ بدون اتصال آماده است.')).toBeVisible({
+  // This context blocks service workers, so a complete pack is explicitly
+  // labelled as downloaded-but-uncontrolled rather than "offline ready".
+  await expect(page.getByText('دانلود شده؛ سرویس‌کار فعال نیست')).toBeVisible({
     timeout: 90_000
   });
 
   const brokenManifest = {
     ...manifest,
     contentHash: 'failed-update-version',
-    files: [...manifest.files, { url: 'does-not-exist-in-build.js', bytes: 1 }]
+    files: [
+      ...manifest.files,
+      { url: 'does-not-exist-in-build.js', bytes: 1, sha256: 'a'.repeat(64) }
+    ]
   };
   await page.route('**/athena/offline-manifests/logos.json', (route) =>
     route.fulfill({
@@ -121,53 +152,85 @@ test('a failed update keeps the previous complete version ready', async ({ brows
   await context.close();
 });
 test('a content update bypasses the old cache while the service worker is active', async ({
-  page,
-  request
+  page
 }) => {
-  const original = await request.get('offline-manifests/logos.json');
-  expect(original.ok()).toBe(true);
-  const manifest = (await original.json()) as {
-    contentHash: string;
-    files: Array<{ url: string; bytes: number }>;
-    base: string;
-  };
-  const contentFile = manifest.files.find((file) => file.url.includes('learn/concept/argument/'));
-  expect(contentFile).toBeTruthy();
-  if (!contentFile) throw new Error('content file missing from offline manifest');
+  const release = await startLiveRelease();
+  try {
+    const original = await fetch(`${release.origin}/athena/offline-manifests/logos.json`);
+    expect(original.ok).toBe(true);
+    const manifest = (await original.json()) as {
+      contentHash: string;
+      files: Array<{ url: string; bytes: number }>;
+      base: string;
+    };
+    const contentFile = manifest.files.find((file) => file.url.includes('learn/concept/argument/'));
+    expect(contentFile).toBeTruthy();
+    if (!contentFile) throw new Error('content file missing from offline manifest');
 
-  await page.goto('logos/settings/');
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
-  await page.reload({ waitUntil: 'networkidle' });
-  await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
-  const download = page.getByRole('button', { name: 'دانلود آکادمی' });
-  await expect(download).toBeEnabled({ timeout: 30_000 });
-  await download.click();
-  await expect(page.getByText('این آکادمی برای مطالعهٔ بدون اتصال آماده است.')).toBeVisible({
-    timeout: 90_000
-  });
-  const first = await readCachedVersion(page, manifest.base, contentFile.url);
-  expect(first.hash).toBe(manifest.contentHash);
-  expect(first.build).not.toBe('offline-cache-v2');
+    await page.goto(`${release.origin}/athena/logos/settings/`);
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+    });
+    await page.reload({ waitUntil: 'networkidle' });
+    await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
+    const download = page.getByRole('button', { name: 'دانلود آکادمی' });
+    await expect(download).toBeEnabled({ timeout: 30_000 });
+    await download.click();
+    await expect(page.getByText('این آکادمی برای مطالعهٔ بدون اتصال آماده است.')).toBeVisible({
+      timeout: 90_000
+    });
+    const first = await readCachedVersion(page, manifest.base, contentFile.url);
+    expect(first.hash).toBe(manifest.contentHash);
+    expect(first.build).not.toBe('e2e-update');
 
-  execFileSync('pnpm', ['build:qa'], {
-    cwd: process.cwd(),
-    env: { ...process.env, ATHENA_BUILD_STAMP: 'offline-cache-v2' },
-    stdio: 'pipe',
-    timeout: 120_000
-  });
+    // Deploy the next release to the same origin without rebuilding dist/.
+    release.switchToV2();
 
-  await page.reload({ waitUntil: 'networkidle' });
-  const update = page.getByRole('button', { name: 'دانلود نسخهٔ تازه' });
-  await expect(update).toBeEnabled({ timeout: 30_000 });
-  await update.click();
-  await expect(page.getByText('این آکادمی برای مطالعهٔ بدون اتصال آماده است.')).toBeVisible({
-    timeout: 90_000
-  });
-  const second = await readCachedVersion(page, manifest.base, contentFile.url);
-  expect(second.build).toBe('offline-cache-v2');
-  expect(second.hash).not.toBe(first.hash);
+    await page.reload({ waitUntil: 'networkidle' });
+    const update = page.getByRole('button', { name: 'دانلود نسخهٔ تازه' });
+    await expect(update).toBeEnabled({ timeout: 30_000 });
+    await update.click();
+    await expect(page.getByText('این آکادمی برای مطالعهٔ بدون اتصال آماده است.')).toBeVisible({
+      timeout: 90_000
+    });
+    const second = await readCachedVersion(page, manifest.base, contentFile.url);
+    expect(second.build).toBe('e2e-update');
+    expect(second.hash).not.toBe(first.hash);
+
+    // The data the online page reads is the new release too, not only the HTML
+    // entry: verify a cached data body against the new manifest digest.
+    const updated = (await (
+      await fetch(`${release.origin}/athena/offline-manifests/logos.json`)
+    ).json()) as {
+      files: Array<{ url: string; sha256: string }>;
+    };
+    const dataRow = updated.files.find((file) => file.url.includes('data/logos/review.json'));
+    expect(dataRow).toBeTruthy();
+    const digestMatches = await page.evaluate(
+      async ({ relative, expected }) => {
+        const records = JSON.parse(
+          localStorage.getItem('athena:offline-downloads:v1') ?? '{}'
+        ) as Record<string, { cacheName: string }>;
+        const record = records.logos;
+        if (!record) return false;
+        const cache = await caches.open(record.cacheName);
+        const response = await cache.match(
+          new URL(relative, new URL('/athena/', location.origin)).toString()
+        );
+        if (!response) return false;
+        const buffer = await response.arrayBuffer();
+        const hash = await crypto.subtle.digest('SHA-256', buffer);
+        const hex = [...new Uint8Array(hash)]
+          .map((byte) => byte.toString(16).padStart(2, '0'))
+          .join('');
+        return hex === expected;
+      },
+      { relative: dataRow!.url, expected: dataRow!.sha256 }
+    );
+    expect(digestMatches).toBe(true);
+  } finally {
+    release.stop();
+  }
 });
 
 async function readCachedVersion(
@@ -210,6 +273,6 @@ test('an evicted content cache is not reported as ready', async ({ page }) => {
     await caches.delete(record.cacheName);
   });
   await page.reload({ waitUntil: 'networkidle' });
-  await expect(page.getByText('دانلود نشده')).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByText('دانلود پیدا نشد')).toBeVisible({ timeout: 20_000 });
   await expect(page.getByText(/دانلود قبلی در حافظهٔ مرورگر پیدا نشد/)).toBeVisible();
 });

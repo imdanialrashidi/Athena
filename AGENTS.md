@@ -21,7 +21,7 @@ Do not create a second source of truth. When a contract changes, update its owne
 ## Non-obvious rules
 
 - One engine, many academies. Academy-specific nouns, routes, labels, colors, and content must come from `academies/<slug>/config.ts` and its content/assets. Do not add `if (academy === 'logos')`-style branches to the engine.
-- Academy discovery is glob-based. v1 ships only `academies/logos/`; do not hard-code that slug in the engine. A `release: 'qa'` academy must stay behind `PUBLIC_INCLUDE_FIXTURE=true`, and a public build must not contain its routes, catalog entries, or offline manifest.
+- Academy discovery is glob-based. The public release ships `academies/logos/` and `academies/midas/`; `academies/qa-fixture/` is the synthetic third academy and must stay behind `PUBLIC_INCLUDE_FIXTURE=true`. Do not hard-code any slug in the engine, and a public build must not contain QA routes, catalog entries, data namespaces, or offline manifests.
 - One public academy means the root route redirects into it and the multi-academy chrome (hub, switcher, all-academy scopes) is hidden by data, never by per-slug branches.
 - Only published content enters the public output. Draft content is allowed for authoring but must not be referenced by published paths/items.
 - Persistence is local-first: IndexedDB via Dexie for personal data, localStorage only for theme and non-authoritative display mirrors. No backend, account, telemetry, runtime AI, or cloud sync.

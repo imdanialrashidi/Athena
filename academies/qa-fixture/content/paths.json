@@ -1,0 +1,12 @@
+[
+  {
+    "id": "qa-fixture.path.one",
+    "slug": "one",
+    "title": "مسیر آزمایشی",
+    "description": "یک مسیر کوتاه برای بررسی صفحهٔ مسیر در ساخت آزمون.",
+    "objectives": ["بررسی ساخت مسیر", "بررسی پیشرفت مسیر"],
+    "conceptIds": ["qa-fixture.concept.one"],
+    "estimatedMinutes": 10,
+    "status": "published"
+  }
+]

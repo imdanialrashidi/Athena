@@ -25,7 +25,7 @@ test('settings persist learning limits and restore a valid backup', async ({ pag
   await expect(page.getByText('تنظیمات جلسه ذخیره شد.')).toBeVisible();
 
   const downloadPromise = page.waitForEvent('download');
-  await page.getByRole('button', { name: 'پشتیبان این آکادمی' }).click();
+  await page.getByRole('button', { name: 'بایگانی این آکادمی' }).click();
   const download = await downloadPromise;
   const backupPath = await download.path();
   expect(backupPath).toBeTruthy();
@@ -40,7 +40,7 @@ test('settings persist learning limits and restore a valid backup', async ({ pag
   expect(backup.scope).toBe('academy');
   expect(backup.counts.notes).toBe(1);
   expect(backup.counts.bookmarks).toBe(1);
-  await expect(page.getByText(/آخرین پشتیبان:/)).toBeVisible();
+  await expect(page.getByText(/آخرین بایگانی:/)).toBeVisible();
 
   await page.getByRole('button', { name: /پاک کردن داده‌های Logos/ }).click();
   await page.getByRole('button', { name: 'بله، پاک کن' }).click();
@@ -57,6 +57,7 @@ test('settings persist learning limits and restore a valid backup', async ({ pag
   const preImportBackup = await autoBackup;
   expect(preImportBackup.suggestedFilename()).toMatch(/^athena-logos-.*\.json$/);
   await expect(page.getByText(/بازیابی کامل شد/)).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole('heading', { name: 'نقطهٔ بازگشت' })).toBeVisible();
 
   await page.reload({ waitUntil: 'networkidle' });
   await page.goto('logos/learn/concept/argument/');

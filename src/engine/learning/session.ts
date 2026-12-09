@@ -100,6 +100,38 @@ export function reconcileSessionQueue(
 }
 
 /**
+ * Removes scheduled *new* items that no longer fit the current local-day
+ * budget. Items before the cursor were already introduced (their events are in
+ * the budget count); only upcoming allocation is trimmed. The deterministic
+ * order of the remaining items is preserved.
+ */
+export function trimNewItemsForBudget(
+  session: SessionRecord,
+  remainingNew: number,
+  now = Date.now()
+): SessionRecord {
+  if (session.mode !== 'scheduled') return session;
+  let keptNew = 0;
+  const queue = session.queue.filter((item, index) => {
+    if (index < session.cursor) return true;
+    if (item.kind !== 'review' || item.origin !== 'new') return true;
+    keptNew += 1;
+    return keptNew <= remainingNew;
+  });
+  if (queue.length === session.queue.length) return session;
+  const keptPrefix = Math.min(session.cursor, queue.length);
+  const complete = session.status === 'complete' || keptPrefix >= queue.length;
+  return {
+    ...session,
+    queue,
+    cursor: keptPrefix,
+    status: complete ? 'complete' : 'active',
+    updatedAt: now,
+    completedAt: complete ? (session.completedAt ?? now) : undefined
+  };
+}
+
+/**
  * Applies one outcome to a session. This is the only place that moves the
  * cursor, updates counts, or marks completion; storage calls it inside the
  * same transaction as the event or attempt write.

@@ -4,7 +4,8 @@ import {
   buildReviewQueue,
   countIntroducedToday,
   interleaveByGroup,
-  localDayKey
+  localDayKey,
+  selectAcrossGroups
 } from '../../src/engine/review/queue';
 
 const NOW = new Date(2026, 5, 10, 12, 0, 0).getTime();
@@ -141,6 +142,33 @@ describe('review queue', () => {
     expect(new Set(result.map((item) => item.id)).size).toBe(cards.length);
     expect(result[0]?.conceptIds[0]).not.toBe(result[1]?.conceptIds[0]);
     expect(result.map((item) => item.id)).toEqual(['a', 'b', 'd', 'c', 'e', 'f']);
+  });
+
+  it('fills new-card slots across groups before concentrating one category', () => {
+    // Sorted ids put every a* card inside one group first; slicing the sorted
+    // list before interleaving would select three cards from the same group.
+    const uneven = [
+      card('a1', 'g1'),
+      card('a2', 'g1'),
+      card('a3', 'g1'),
+      card('a4', 'g1'),
+      card('a5', 'g1'),
+      card('a6', 'g1'),
+      card('z1', 'g2'),
+      card('z2', 'g3')
+    ];
+    const result = buildReviewQueue({
+      cards: uneven,
+      states: [],
+      now: NOW,
+      newCardsPerDay: 3,
+      mode: 'scheduled'
+    });
+    expect(result.newIncluded).toBe(3);
+    expect(new Set(result.items.map((item) => item.cardId.replace(/[0-9]/g, '')))).toEqual(
+      new Set(['a', 'z'])
+    );
+    expect(selectAcrossGroups(uneven, 3).map((item) => item.group)).toEqual(['g1', 'g2', 'g3']);
   });
 
   it('counts only scheduled new cards from the local day', () => {

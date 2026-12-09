@@ -1,14 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import {
-  applyRestore,
-  backupBytes,
-  exportBackup,
-  MAX_BACKUP_BYTES,
-  planRestore,
-  previewBackup,
-  resetLearningData,
-  type PreviewResult
-} from '../engine/storage/backup';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import type { PlanResult, PreviewResult, RestorePointMeta } from '../engine/storage/backup';
+import { MAX_BACKUP_BYTES } from '../schemas/limits';
 import {
   getMeta,
   getPreferences,
@@ -21,17 +13,18 @@ import { clearStudyMirrors, writeStudyMirror } from '../engine/storage/mirror';
 import {
   deleteAcademyDownload,
   downloadAcademy,
-  downloadStatus,
   fetchOfflineManifest,
+  listOfflineReadiness,
   offlineSupported,
-  storedDownloadState,
-  type DownloadRecord,
+  sweepAbandonedDownloads,
   type DownloadStatus,
-  type OfflineManifest
+  type OfflineManifest,
+  type OfflineReadiness
 } from '../engine/offline/manifest';
 import { Icon } from '../components/ui/Icon';
 import { fa, formatDateTime } from '../lib/format';
 import { withBase } from '../lib/url';
+import { SelectionGate } from '../lib/selection-gate';
 
 interface AcademyOption {
   id: string;
@@ -49,6 +42,19 @@ interface Props {
 }
 
 type ThemeChoice = 'light' | 'dark' | 'system';
+type ImportSelection =
+  | { token: number; fileName: string; state: 'reading' }
+  | { token: number; fileName: string; state: 'ready'; preview: PreviewResult; raw: unknown }
+  | { token: number; fileName: string; state: 'error'; error: string };
+
+type BackupModule = typeof import('../engine/storage/backup');
+let backupModulePromise: Promise<BackupModule> | null = null;
+
+function loadBackup(): Promise<BackupModule> {
+  backupModulePromise ??= import('../engine/storage/backup');
+  return backupModulePromise;
+}
+
 const THEME_KEY = 'athena:theme';
 const MINUTE_OPTIONS = [10, 15, 18, 20, 25, 30, 40];
 const CARD_OPTIONS = [3, 5, 8, 10, 15, 20];
@@ -75,6 +81,15 @@ function resolvedTheme(choice: ThemeChoice): 'light' | 'dark' {
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
+function offlineLabel(status: DownloadStatus | undefined, ready: boolean): string {
+  if (!status || status === 'absent') return 'دانلود نشده';
+  if (status === 'ready') return ready ? 'آمادهٔ آفلاین' : 'دانلود شده؛ سرویس‌کار فعال نیست';
+  if (status === 'stale') return 'نسخهٔ تازه‌تر موجود است';
+  if (status === 'evicted') return 'دانلود پیدا نشد';
+  if (status === 'corrupt') return 'دانلود ناقص';
+  return 'وضعیت نامشخص';
+}
+
 export default function SettingsPanel({
   academyId,
   academySlug,
@@ -95,8 +110,8 @@ export default function SettingsPanel({
 
   const [manifest, setManifest] = useState<OfflineManifest | null>(null);
   const [manifestError, setManifestError] = useState('');
-  const [record, setRecord] = useState<DownloadRecord | undefined>(undefined);
-  const [downloadState, setDownloadState] = useState<DownloadStatus>('absent');
+  const [readiness, setReadiness] = useState<OfflineReadiness | null>(null);
+  const [readinessNonce, setReadinessNonce] = useState(0);
   const [offlineProgress, setOfflineProgress] = useState<{
     done: number;
     total: number;
@@ -112,10 +127,14 @@ export default function SettingsPanel({
   const [backupMessage, setBackupMessage] = useState('');
   const [backupError, setBackupError] = useState('');
   const [importTarget, setImportTarget] = useState<'all' | 'current'>('current');
-  const [importPreview, setImportPreview] = useState<PreviewResult | null>(null);
-  const [importRaw, setImportRaw] = useState<unknown>(null);
-  const [importFileName, setImportFileName] = useState('');
+  const [selection, setSelection] = useState<ImportSelection | null>(null);
+  const [plan, setPlan] = useState<PlanResult | null>(null);
+  const selectionGate = useRef(new SelectionGate());
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  const [restorePoints, setRestorePoints] = useState<RestorePointMeta[]>([]);
+  const [restorePointPending, setRestorePointPending] = useState<string | null>(null);
+  const [restorePointBusy, setRestorePointBusy] = useState(false);
 
   const [resetScope, setResetScope] = useState<'current' | 'all' | null>(null);
   const [resetBusy, setResetBusy] = useState(false);
@@ -155,6 +174,10 @@ export default function SettingsPanel({
     getStorageStats(academyId)
       .then(setStats)
       .catch(() => undefined);
+    loadBackup()
+      .then((module) => module.listRestorePoints())
+      .then(setRestorePoints)
+      .catch(() => undefined);
     navigator.storage?.estimate?.().then((estimate) => {
       setStorageEstimate({ usage: estimate.usage ?? 0, quota: estimate.quota ?? 0 });
     });
@@ -170,44 +193,43 @@ export default function SettingsPanel({
       );
   }, [academyId, academySlug]);
 
+  // A service worker that never controls the page cannot serve an offline
+  // pack. The panel re-derives readiness whenever that fact can change.
   useEffect(() => {
     let cancelled = false;
-    storedDownloadState(academySlug)
+    setReadiness(null);
+    void sweepAbandonedDownloads();
+    listOfflineReadiness(academySlug, {
+      base: withBase(),
+      manifest: manifest ?? undefined
+    })
       .then((state) => {
-        if (cancelled) return;
-        setRecord(state.record);
-        setDownloadState(state.status);
-        if (state.status === 'evicted') {
-          setOfflineMessage(
-            'دانلود قبلی در حافظهٔ مرورگر پیدا نشد؛ برای مطالعهٔ آفلاین دوباره دانلود کن.'
-          );
-        }
+        if (!cancelled) setReadiness(state);
       })
-      .catch(() => undefined);
+      .catch(() => {
+        if (!cancelled) {
+          setReadiness({
+            status: 'unknown',
+            worker: offlineSupported() ? 'uncontrolled' : 'unsupported',
+            canServeOffline: false,
+            error: 'وضعیت آفلاین خوانده نشد.'
+          });
+        }
+      });
+    const refresh = () => {
+      if (!cancelled) setReadinessNonce((value) => value + 1);
+    };
+    const container = navigator.serviceWorker;
+    container?.addEventListener('controllerchange', refresh);
+    window.addEventListener('online', refresh);
+    window.addEventListener('offline', refresh);
     return () => {
       cancelled = true;
+      container?.removeEventListener('controllerchange', refresh);
+      window.removeEventListener('online', refresh);
+      window.removeEventListener('offline', refresh);
     };
-  }, [academySlug]);
-
-  useEffect(() => {
-    if (!manifest) return;
-    let cancelled = false;
-    downloadStatus(manifest)
-      .then((state) => {
-        if (cancelled) return;
-        setRecord(state.record);
-        setDownloadState(state.status);
-        if (state.status === 'evicted') {
-          setOfflineMessage(
-            'دانلود قبلی در حافظهٔ مرورگر پیدا نشد؛ برای مطالعهٔ آفلاین دوباره دانلود کن.'
-          );
-        }
-      })
-      .catch(() => undefined);
-    return () => {
-      cancelled = true;
-    };
-  }, [manifest]);
+  }, [academySlug, manifest, readinessNonce]);
 
   useEffect(() => {
     if (theme !== 'system') return;
@@ -261,6 +283,14 @@ export default function SettingsPanel({
     }
   }
 
+  async function refreshReadiness(nextManifest = manifest) {
+    const state = await listOfflineReadiness(academySlug, {
+      base: withBase(),
+      manifest: nextManifest ?? undefined
+    }).catch(() => null);
+    if (state) setReadiness(state);
+  }
+
   async function startDownload() {
     if (!manifest || offlineBusy) return;
     setOfflineBusy(true);
@@ -268,17 +298,17 @@ export default function SettingsPanel({
     const controller = new AbortController();
     abortRef.current = controller;
     try {
-      const next = await downloadAcademy(manifest, {
+      await downloadAcademy(manifest, {
         signal: controller.signal,
         onProgress: (done, total, bytes) => setOfflineProgress({ done, total, bytes })
       });
-      setRecord(next);
-      setDownloadState('ready');
-      setOfflineMessage('آکادمی کامل دانلود و بررسی شد. حالا بدون اتصال هم باز می‌شود.');
+      await refreshReadiness(manifest);
+      setOfflineMessage('آکادمی کامل دانلود، بررسی و منتشر شد. حالا بدون اتصال هم باز می‌شود.');
       setOfflineProgress(null);
     } catch (cause) {
       setOfflineMessage(cause instanceof Error ? cause.message : 'دانلود کامل نشد.');
       setOfflineProgress(null);
+      await refreshReadiness(manifest);
     } finally {
       setOfflineBusy(false);
       abortRef.current = null;
@@ -289,10 +319,9 @@ export default function SettingsPanel({
     setOfflineBusy(true);
     setOfflineMessage('');
     try {
-      await deleteAcademyDownload(academySlug);
-      setRecord(undefined);
-      setDownloadState('absent');
+      await deleteAcademyDownload(academySlug, withBase());
       setConfirmDelete(false);
+      await refreshReadiness(manifest);
       setOfflineMessage('دانلود آفلاین حذف شد. پیشرفت و یادداشت‌های تو حذف نشدند.');
     } catch {
       setOfflineMessage('حذف دانلود کامل نشد.');
@@ -301,12 +330,19 @@ export default function SettingsPanel({
     }
   }
 
-  async function downloadBackup(scope: 'all' | 'academy', announce = true): Promise<boolean> {
+  /**
+   * Writes an archival export. The downloaded file is not the recovery
+   * guarantee (the transactional restore point is); an over-limit file is
+   * labelled as archive-only rather than presented as restorable.
+   */
+  async function downloadBackup(
+    scope: 'all' | 'academy',
+    announce = true
+  ): Promise<{ ok: boolean; withinLimit: boolean; bytes: number }> {
     try {
+      const { exportBackup, backupBytes } = await loadBackup();
       const ids = scope === 'all' ? academies.map((item) => item.id) : [academyId];
       const backup = await exportBackup({ academyIds: ids, scope });
-      // Compact JSON so the downloaded byte size is exactly backupBytes(backup)
-      // — the same measure preview and import enforce.
       const bytes = backupBytes(backup);
       const blob = new Blob([JSON.stringify(backup)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -321,17 +357,18 @@ export default function SettingsPanel({
       const at = Date.now();
       await setMeta('last-backup', { at, scope });
       setLastBackup({ at, scope });
+      const withinLimit = bytes <= MAX_BACKUP_BYTES;
       if (announce) {
         setBackupMessage(
-          bytes > MAX_BACKUP_BYTES
-            ? `پشتیبان ${bytesLabel(bytes)} دانلود شد، اما از حد مجاز بازیابی (${bytesLabel(MAX_BACKUP_BYTES)}) بزرگ‌تر است و در این نسخه قابل بازیابی نیست.`
-            : `پشتیبان ${bytesLabel(bytes)} آماده شد. فایل را جای امن نگه دار.`
+          withinLimit
+            ? `بایگانی ${bytesLabel(bytes)} آماده شد. فایل را جای امن نگه دار.`
+            : `بایگانی ${bytesLabel(bytes)} آماده شد، اما از حد مجاز بازیابی (${bytesLabel(MAX_BACKUP_BYTES)}) بزرگ‌تر است. این فایل فقط برای نگهداری است، نه بازیابی.`
         );
       }
-      return true;
+      return { ok: true, withinLimit, bytes };
     } catch (cause) {
       setBackupError(storageErrorMessage(cause));
-      return false;
+      return { ok: false, withinLimit: false, bytes: 0 };
     }
   }
 
@@ -347,45 +384,100 @@ export default function SettingsPanel({
   async function onImportFile(event: Event) {
     const input = event.target as HTMLInputElement;
     const file = input.files?.[0];
-    setImportPreview(null);
-    setImportRaw(null);
-    setImportFileName('');
     setBackupMessage('');
     setBackupError('');
     if (!file) return;
-    setImportFileName(file.name);
+    // One token owns filename, payload, preview and confirmation target. A
+    // completion that is no longer the current token is ignored.
+    const token = selectionGate.current.begin();
+    setPlan(null);
+    setSelection({ token, fileName: file.name, state: 'reading' });
     try {
       if (file.size > MAX_BACKUP_BYTES) {
-        setBackupError(`حجم فایل بیش از ${bytesLabel(MAX_BACKUP_BYTES)} است.`);
-        input.value = '';
+        if (selectionGate.current.isCurrent(token)) {
+          setSelection({
+            token,
+            fileName: file.name,
+            state: 'error',
+            error: `حجم فایل بیش از ${bytesLabel(MAX_BACKUP_BYTES)} است.`
+          });
+        }
         return;
       }
       const text = await file.text();
+      if (!selectionGate.current.isCurrent(token)) return;
       const parsed = JSON.parse(text) as unknown;
-      const preview = previewBackup(
+      if (!selectionGate.current.isCurrent(token)) return;
+      const module = await loadBackup();
+      if (!selectionGate.current.isCurrent(token)) return;
+      const preview = module.previewBackup(
         parsed,
         academies.map((item) => item.id)
       );
-      setImportPreview(preview);
-      if (preview.ok) setImportRaw(parsed);
+      if (!selectionGate.current.isCurrent(token)) return;
+      setSelection({ token, fileName: file.name, state: 'ready', preview, raw: parsed });
+      await refreshPlan(parsed, token, importTarget);
     } catch {
-      setBackupError('فایل یک JSON معتبر نیست. هیچ داده‌ای تغییر نکرد.');
+      if (selectionGate.current.isCurrent(token)) {
+        setSelection({
+          token,
+          fileName: file.name,
+          state: 'error',
+          error: 'فایل یک JSON معتبر نیست. هیچ داده‌ای تغییر نکرد.'
+        });
+      }
     } finally {
       input.value = '';
     }
   }
 
+  async function refreshPlan(
+    raw: unknown,
+    token: number,
+    target: 'all' | 'current'
+  ): Promise<void> {
+    const module = await loadBackup();
+    if (!selectionGate.current.isCurrent(token)) return;
+    let next = module.planRestore(raw, {
+      target: target === 'all' ? { kind: 'all' } : { kind: 'academy', academyId },
+      allowedAcademyIds: academies.map((item) => item.id)
+    });
+    if (!next.ok && target === 'current') {
+      const legacy = module.planLegacyExtraction(raw, {
+        academyId,
+        allowedAcademyIds: academies.map((item) => item.id)
+      });
+      if (legacy.ok) next = legacy;
+    }
+    if (!selectionGate.current.isCurrent(token)) return;
+    setPlan(next);
+  }
+
+  function changeImportTarget(value: 'all' | 'current') {
+    // The previewed file and the target are one decision; changing either
+    // invalidates the plan and requires an explicit new preview.
+    selectionGate.current.invalidate();
+    setImportTarget(value);
+    setSelection(null);
+    setPlan(null);
+    setBackupMessage('');
+    setBackupError('');
+  }
+
   async function runImport() {
-    if (!restorePlan?.ok || backupBusy) return;
+    if (!effectivePlan?.ok || backupBusy) return;
+    const planned = effectivePlan.plan;
     setBackupBusy('import');
     setBackupError('');
     setBackupMessage('');
     try {
-      const backedUp = await downloadBackup(importTarget === 'all' ? 'all' : 'academy');
-      if (!backedUp) return;
-      await applyRestore(restorePlan.plan);
+      // The archival export is best effort and separate from the recovery
+      // artifact created transactionally inside applyRestore.
+      await downloadBackup(importTarget === 'all' ? 'all' : 'academy', false);
+      const { applyRestore, listRestorePoints } = await loadBackup();
+      await applyRestore(planned);
       clearStudyMirrors(importTarget === 'all' ? undefined : academyId);
-      for (const academy of restorePlan.plan.backup.academies) {
+      for (const academy of planned.backup.academies) {
         for (const bookmark of academy.bookmarks) {
           writeStudyMirror(academy.academyId, bookmark.contentId, { bookmarked: true });
         }
@@ -395,16 +487,43 @@ export default function SettingsPanel({
           }
         }
       }
+      selectionGate.current.invalidate();
+      setSelection(null);
+      setRestorePoints(await listRestorePoints().catch(() => []));
       setBackupMessage(
-        'بازیابی کامل شد. برای دیدن داده‌های بازیابی‌شده، صفحه را دوباره بارگذاری کن.'
+        planned.extractedFrom
+          ? `آکادمی انتخاب‌شده از فایل کامل استخراج و جایگزین شد؛ آکادمی‌های دیگر دست‌نخورده ماندند. نقطهٔ بازگشت ساخته شد.`
+          : 'بازیابی کامل شد. برای دیدن داده‌های بازیابی‌شده، صفحه را دوباره بارگذاری کن. نقطهٔ بازگشت پیش از جایگزینی ساخته شد.'
       );
-      setImportPreview(null);
-      setImportRaw(null);
-      setImportFileName('');
     } catch (cause) {
       setBackupError(cause instanceof Error ? cause.message : storageErrorMessage(cause));
     } finally {
       setBackupBusy(null);
+    }
+  }
+
+  async function confirmRestorePoint(point: RestorePointMeta) {
+    if (restorePointBusy) return;
+    setRestorePointBusy(true);
+    setBackupError('');
+    setBackupMessage('');
+    try {
+      const { restoreFromPoint, listRestorePoints } = await loadBackup();
+      await restoreFromPoint(point.id, {
+        allowedAcademyIds: academies.map((item) => item.id)
+      });
+      clearStudyMirrors();
+      selectionGate.current.invalidate();
+      setSelection(null);
+      setRestorePointPending(null);
+      setRestorePoints(await listRestorePoints().catch(() => []));
+      setBackupMessage(
+        'نقطهٔ بازگشت بازیابی شد. صفحه را دوباره بارگذاری کن تا داده‌های بازیابی‌شده را ببینی.'
+      );
+    } catch (cause) {
+      setBackupError(cause instanceof Error ? cause.message : storageErrorMessage(cause));
+    } finally {
+      setRestorePointBusy(false);
     }
   }
 
@@ -414,6 +533,7 @@ export default function SettingsPanel({
     setResetMessage('');
     setError('');
     try {
+      const { resetLearningData } = await loadBackup();
       const ids = resetScope === 'all' ? academies.map((item) => item.id) : [academyId];
       await resetLearningData({ academyIds: ids });
       for (const id of ids) clearStudyMirrors(id);
@@ -441,30 +561,25 @@ export default function SettingsPanel({
     }
   }
 
-  const allowedAcademyIds = useMemo(() => academies.map((item) => item.id), [academies]);
-  const restorePlan = useMemo(() => {
-    if (!importRaw) return null;
-    return planRestore(importRaw, {
-      target: importTarget === 'all' ? { kind: 'all' } : { kind: 'academy', academyId },
-      allowedAcademyIds
-    });
-  }, [importRaw, importTarget, academyId, allowedAcademyIds]);
-  const compatibility = restorePlan?.ok
+  const effectivePlan = plan?.ok ? plan : null;
+  const compatibility = effectivePlan
     ? {
         ok: true,
         message:
-          importTarget === 'all'
-            ? 'داده‌های همهٔ آکادمی‌های این نسخه با فایل جایگزین می‌شوند.'
-            : `فقط داده‌های ${academyName} با فایل جایگزین می‌شوند.`
+          effectivePlan.plan.extractedFrom === 'full'
+            ? `این فایل کامل از نسخهٔ قدیمی‌تر است. فقط دادهٔ ${academyName} استخراج و جایگزین می‌شود؛ آکادمی‌های دیگر دست‌نخورده می‌مانند.`
+            : importTarget === 'all'
+              ? 'داده‌های همهٔ آکادمی‌های این نسخه با فایل جایگزین می‌شوند.'
+              : `فقط داده‌های ${academyName} با فایل جایگزین می‌شوند.`
       }
-    : { ok: false, message: restorePlan?.error ?? '' };
-  const stale = downloadState === 'stale';
-  const offlineStatus =
-    downloadState === 'ready'
-      ? 'آمادهٔ آفلاین'
-      : downloadState === 'stale'
-        ? 'نسخهٔ تازه‌تر موجود است'
-        : 'دانلود نشده';
+    : { ok: false, message: plan && !plan.ok ? plan.error : '' };
+  const stale = readiness?.status === 'stale';
+  const ready = Boolean(readiness?.canServeOffline);
+  const workerBlocked = readiness?.worker === 'uncontrolled';
+  const workerUnsupported = readiness?.worker === 'unsupported';
+  const checking = readiness === null;
+  const offlineStatus = offlineLabel(readiness?.status, ready);
+  const record = readiness?.record;
   const effectiveTheme = theme;
 
   return (
@@ -568,7 +683,8 @@ export default function SettingsPanel({
           <h2 id="settings-offline">آفلاین</h2>
           <p>
             فقط محتوای همین آکادمی دانلود می‌شود. دانلود ناقص یا خطا هرگز «آماده» علامت نمی‌خورد و
-            نسخهٔ کامل قبلی تا موفقیت نسخهٔ تازه حفظ می‌شود.
+            نسخهٔ کامل قبلی تا موفقیت نسخهٔ تازه حفظ می‌شود. «آمادهٔ آفلاین» فقط وقتی نمایش داده می‌شود
+            که سرویس‌کار همین نشانی را کنترل کند و بستهٔ منتشرشده کامل باشد.
           </p>
         </div>
         {!offlineSupported() ? (
@@ -576,7 +692,9 @@ export default function SettingsPanel({
         ) : (
           <div class="offline-box">
             <div class="offline-status-row">
-              <span class={`badge${record ? ' badge-success' : ''}`}>{offlineStatus}</span>
+              <span class={`badge${ready ? ' badge-success' : ''}`}>
+                {checking ? 'در حال بررسی وضعیت' : offlineStatus}
+              </span>
               <span class="settings-muted">
                 {record
                   ? `${bytesLabel(record.totalBytes)} · ${formatDateTime(record.downloadedAt)}`
@@ -586,6 +704,29 @@ export default function SettingsPanel({
               </span>
             </div>
             {manifestError && <p class="settings-muted">{manifestError}</p>}
+            {workerUnsupported && (
+              <p class="settings-muted">
+                این مرورگر سرویس‌کار را اجرا نمی‌کند؛ دانلود فایل‌ها انجام می‌شود اما مطالعهٔ آفلاین
+                تضمین نمی‌شود. بقیهٔ بخش‌های سایت بدون جاوااسکریپت هم کار می‌کنند.
+              </p>
+            )}
+            {workerBlocked && record && (
+              <p class="settings-muted">
+                دانلود کامل است، اما این صفحه هنوز زیر کنترل سرویس‌کار نیست. یک بار بارگذاری دوباره
+                را امتحان کن؛ تا آن زمان «آمادهٔ آفلاین» اعلام نمی‌شود.
+              </p>
+            )}
+            {readiness?.status === 'corrupt' && (
+              <p class="settings-muted">
+                بستهٔ دانلودشده ناقص است و به‌عنوان نسخهٔ کامل سرو نمی‌شود. دانلود را دوباره شروع کن؛
+                یادداشت‌ها و پیشرفت دست‌نخورده می‌مانند.
+              </p>
+            )}
+            {readiness?.status === 'evicted' && record && (
+              <p class="settings-muted">
+                دانلود قبلی در حافظهٔ مرورگر پیدا نشد؛ برای مطالعهٔ آفلاین دوباره دانلود کن.
+              </p>
+            )}
             {offlineProgress && (
               <div class="offline-progress">
                 <div
@@ -609,7 +750,7 @@ export default function SettingsPanel({
               </div>
             )}
             <div class="settings-actions">
-              {record && !stale ? (
+              {ready ? (
                 <span class="settings-status">این آکادمی برای مطالعهٔ بدون اتصال آماده است.</span>
               ) : (
                 <button
@@ -629,6 +770,9 @@ export default function SettingsPanel({
                 >
                   لغو
                 </button>
+              )}
+              {record && !ready && !stale && (
+                <span class="settings-status">دانلود اعتبارسنجی‌شده در دسترس نیست.</span>
               )}
               {record && !confirmDelete && (
                 <button
@@ -673,12 +817,13 @@ export default function SettingsPanel({
         <div class="settings-head">
           <h2 id="settings-backup">پشتیبان و بازیابی</h2>
           <p>
-            پشتیبان شامل پیشرفت، یادداشت‌ها، نشانک‌ها و تنظیمات است. بازیابی به‌صورت جایگزینی انجام
-            می‌شود و پیش از هر تغییر، یک پشتیبان فعلی دانلود می‌کند. فایل پشتیبان می‌تواند یادداشت
-            شخصی داشته باشد؛ آن را خصوصی نگه دار.
+            پشتیبان شامل پیشرفت، یادداشت‌ها، نشانک‌ها و تنظیمات است. بازیابی جایگزینی است: پیش از هر
+            تغییر، یک نقطهٔ بازگشت تراکنشی در همین مرورگر ساخته می‌شود و می‌توانی از همین صفحه آن را
+            برگردانی. فایل دانلودی یک بایگانی است؛ اگر از حد بازیابی بزرگ‌تر باشد، فقط برای نگهداری
+            است. فایل پشتیبان می‌تواند یادداشت شخصی داشته باشد؛ آن را خصوصی نگه دار.
           </p>
           {lastBackup && (
-            <p class="settings-muted">آخرین پشتیبان: {formatDateTime(lastBackup.at)}</p>
+            <p class="settings-muted">آخرین بایگانی: {formatDateTime(lastBackup.at)}</p>
           )}
         </div>
         <div class="settings-actions">
@@ -689,7 +834,7 @@ export default function SettingsPanel({
             onClick={() => runExport('academy')}
           >
             <Icon name="download" size={15} />
-            پشتیبان این آکادمی
+            بایگانی این آکادمی
           </button>
           {academies.length > 1 && (
             <button
@@ -699,10 +844,61 @@ export default function SettingsPanel({
               onClick={() => runExport('all')}
             >
               <Icon name="download" size={15} />
-              پشتیبان همهٔ آکادمی‌ها
+              بایگانی همهٔ آکادمی‌ها
             </button>
           )}
         </div>
+
+        {restorePoints.length > 0 && (
+          <div class="import-box">
+            <h3>نقطهٔ بازگشت</h3>
+            <p class="settings-muted">
+              این نسخه‌ها پیش از بازیابی‌های قبلی ساخته شده‌اند و در همین مرورگر قابل بازگردانی‌اند.
+            </p>
+            <ul class="restore-point-list">
+              {restorePoints.map((point) => (
+                <li>
+                  <div>
+                    <span>{formatDateTime(point.at)}</span>
+                    <span class="settings-muted">
+                      {' '}
+                      · {point.target.kind === 'all' ? 'همهٔ آکادمی‌ها' : 'تک آکادمی'} ·{' '}
+                      {fa(point.counts.notes)} یادداشت · {fa(point.counts.attempts)} تلاش
+                    </span>
+                  </div>
+                  {restorePointPending === point.id ? (
+                    <span class="inline-confirm">
+                      دادهٔ فعلی جایگزین شود؟
+                      <button
+                        type="button"
+                        class="btn btn-danger btn-sm"
+                        disabled={restorePointBusy}
+                        onClick={() => confirmRestorePoint(point)}
+                      >
+                        {restorePointBusy ? 'در حال بازیابی…' : 'بله، برگردان'}
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-ghost btn-sm"
+                        onClick={() => setRestorePointPending(null)}
+                      >
+                        انصراف
+                      </button>
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      class="btn btn-ghost btn-sm"
+                      onClick={() => setRestorePointPending(point.id)}
+                    >
+                      بازگردانی
+                    </button>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div class="import-box">
           <h3>بازیابی از فایل</h3>
@@ -713,11 +909,9 @@ export default function SettingsPanel({
                 id="import-target"
                 class="select"
                 value={importTarget}
-                onChange={(event) => {
-                  setImportTarget((event.target as HTMLSelectElement).value as 'all' | 'current');
-                  setImportPreview(null);
-                  setImportRaw(null);
-                }}
+                onChange={(event) =>
+                  changeImportTarget((event.target as HTMLSelectElement).value as 'all' | 'current')
+                }
               >
                 <option value="current">فقط {academyName}</option>
                 <option value="all">همهٔ آکادمی‌ها</option>
@@ -741,33 +935,50 @@ export default function SettingsPanel({
             <Icon name="upload" size={15} />
             انتخاب فایل پشتیبان
           </button>
-          {importFileName && <span class="settings-muted">{importFileName}</span>}
+          {selection && <span class="settings-muted">{selection.fileName}</span>}
+          {selection?.state === 'reading' && (
+            <span class="settings-muted" role="status">
+              در حال خواندن فایل…
+            </span>
+          )}
 
-          {importPreview && !importPreview.ok && (
+          {selection?.state === 'error' && (
             <p class="form-error" role="alert">
-              {importPreview.error}
+              {selection.error}
             </p>
           )}
-          {importPreview?.ok && (
+          {selection?.state === 'ready' && !selection.preview.ok && (
+            <p class="form-error" role="alert">
+              {selection.preview.error}
+            </p>
+          )}
+          {selection?.state === 'ready' && selection.preview.ok && (
             <div class="backup-preview">
               <p>
-                {fa(importPreview.summary.academies)} آکادمی ·{' '}
-                {fa(importPreview.summary.reviewStates)} وضعیت مرور ·{' '}
-                {fa(importPreview.summary.attempts)} تلاش · {fa(importPreview.summary.notes)}{' '}
-                یادداشت · {bytesLabel(importPreview.summary.bytes)}
+                {fa(selection.preview.summary.academies)} آکادمی ·{' '}
+                {fa(selection.preview.summary.reviewStates)} وضعیت مرور ·{' '}
+                {fa(selection.preview.summary.attempts)} تلاش ·{' '}
+                {fa(selection.preview.summary.notes)} یادداشت ·{' '}
+                {bytesLabel(selection.preview.summary.bytes)}
               </p>
-              <p>تاریخ فایل: {formatDateTime(importPreview.summary.exportedAt)}</p>
+              <p>تاریخ فایل: {formatDateTime(selection.preview.summary.exportedAt)}</p>
               <p class={`settings-muted${!compatibility.ok ? ' form-error' : ''}`}>
                 {compatibility.message}
               </p>
-              <button
-                type="button"
-                class="btn btn-danger btn-sm"
-                disabled={!compatibility.ok || backupBusy !== null}
-                onClick={runImport}
-              >
-                {backupBusy === 'import' ? 'در حال بازیابی…' : 'بازیابی و جایگزینی'}
-              </button>
+              {compatibility.ok && (
+                <button
+                  type="button"
+                  class="btn btn-danger btn-sm"
+                  disabled={backupBusy !== null}
+                  onClick={runImport}
+                >
+                  {backupBusy === 'import'
+                    ? 'در حال بازیابی…'
+                    : effectivePlan?.plan.extractedFrom
+                      ? `استخراج ${academyName} و جایگزینی`
+                      : 'بازیابی و جایگزینی'}
+                </button>
+              )}
             </div>
           )}
         </div>

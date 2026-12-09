@@ -24,8 +24,19 @@ describe('planPractice', () => {
     expect(planPractice(exercises, { exerciseId: 'missing' })).toEqual([]);
   });
 
-  it('keeps the assessment bank intact', () => {
+  it('keeps the assessment bank intact on a first run', () => {
     expect(planPractice(exercises, { assessment: true })).toEqual(exercises);
+  });
+
+  it('excludes items already exposed in a previous transfer run', () => {
+    expect(
+      planPractice(exercises, { assessment: true, assessedExerciseIds: ['e1', 'e4'] }).map(
+        (item) => item.id
+      )
+    ).toEqual(['e2', 'e3', 'e5']);
+    expect(
+      planPractice(exercises, { assessment: true, assessedExerciseIds: exercises.map((e) => e.id) })
+    ).toEqual([]);
   });
 
   it('filters a focus link to matching exercises', () => {

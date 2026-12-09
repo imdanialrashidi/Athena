@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { fa, faPercent } from '../lib/format';
 import { academyUrl } from '../lib/url';
+import { pathCompletion } from '../engine/progress/path';
 
 type ConceptMeta = {
   id: string;
@@ -49,19 +50,22 @@ export default function PathProgress({
     };
   }, [academyId]);
 
-  const done = useMemo(() => {
-    if (!reviewed) return new Set<string>();
-    return new Set(
-      conceptMeta
-        .filter((concept) =>
-          (cardIdsByConcept[concept.id] ?? []).some((cardId) => reviewed.has(cardId))
-        )
-        .map((concept) => concept.id)
-    );
-  }, [cardIdsByConcept, conceptMeta, reviewed]);
-
-  const ratio = conceptMeta.length === 0 ? 0 : done.size / conceptMeta.length;
-  const next = conceptMeta.find((concept) => !done.has(concept.id));
+  const completion = useMemo(
+    () =>
+      pathCompletion(
+        conceptMeta.map((concept) => ({
+          id: concept.id,
+          slug: concept.slug,
+          title: concept.title,
+          cardIds: cardIdsByConcept[concept.id] ?? []
+        })),
+        reviewed ?? []
+      ),
+    [cardIdsByConcept, conceptMeta, reviewed]
+  );
+  const done = completion.doneIds;
+  const ratio = completion.ratio;
+  const next = completion.next;
 
   useEffect(() => {
     if (!reviewed) return;

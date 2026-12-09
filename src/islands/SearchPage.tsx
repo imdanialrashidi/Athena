@@ -1,9 +1,14 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icon } from '../components/ui/Icon';
-import { normalizeFa } from '../lib/normalize';
 import { fa } from '../lib/format';
 import { exerciseTypeLabels, evidenceTypeLabels } from '../lib/labels';
 import { academyUrl, stripBase, withBase } from '../lib/url';
+import {
+  classifySearchQuery,
+  matchCatalogEntries,
+  mergeSearchResults,
+  type CatalogLookupEntry
+} from '../lib/search';
 
 interface AcademyOption {
   id: string;
@@ -24,9 +29,31 @@ interface Result {
   excerpt: string;
   academyName: string;
   kind: string;
+  /** Offline only: the destination academy has no verified downloaded pack. */
+  offlineUnavailable?: boolean;
 }
 
-type Source = 'pagefind' | 'catalog' | 'none';
+type Source = 'pagefind' | 'catalog' | 'mixed' | 'none';
+type Status = 'idle' | 'short' | 'loading' | 'done' | 'error';
+type CatalogEntry = CatalogLookupEntry & {
+  type: string;
+  academyName: string;
+};
+
+interface PagefindModule {
+  search: (query: string) => Promise<{
+    results: Array<{
+      data: () => Promise<{
+        url: string;
+        excerpt?: string;
+        plain_excerpt?: string;
+        meta?: { title?: string };
+      }>;
+    }>;
+  }>;
+  options: (options: { bundlePath: string }) => Promise<void> | void;
+  init: () => Promise<void> | void;
+}
 
 const TYPE_LABELS: Record<string, string> = {
   concept: 'مفهوم',
@@ -40,6 +67,8 @@ const TYPE_LABELS: Record<string, string> = {
   category: 'دسته'
 };
 
+const SHORT_QUERY_MESSAGE = 'برای جست‌وجو دست‌کم دو نویسه لازم است.';
+
 function toSiteUrl(value: string): string {
   try {
     const url = new URL(value, window.location.origin);
@@ -47,6 +76,11 @@ function toSiteUrl(value: string): string {
   } catch {
     return value;
   }
+}
+
+function academySlugFromUrl(value: string): string {
+  const path = pathWithoutBase(value);
+  return path.split('/').filter(Boolean)[0] ?? '';
 }
 
 function pathWithoutBase(value: string): string {
@@ -63,35 +97,17 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
   const [scope, setScope] = useState<'current' | 'all'>('current');
   const [results, setResults] = useState<Result[]>([]);
   const [source, setSource] = useState<Source>('none');
-  const [status, setStatus] = useState<'idle' | 'loading' | 'done' | 'error'>('idle');
+  const [status, setStatus] = useState<Status>('idle');
   const [message, setMessage] = useState('');
-  const [pagefindReady, setPagefindReady] = useState(false);
-  const pagefindRef = useRef<{
-    search: (query: string) => Promise<{
-      results: Array<{
-        data: () => Promise<{
-          url: string;
-          excerpt?: string;
-          plain_excerpt?: string;
-          meta?: { title?: string };
-        }>;
-      }>;
-    }>;
-    options: (options: { bundlePath: string }) => Promise<void> | void;
-    init: () => Promise<void> | void;
-  } | null>(null);
-  const catalogRef = useRef<Array<{
-    academyId: string;
-    academyName: string;
-    type: string;
-    title: string;
-    titleEn?: string;
-    summary?: string;
-    url: string;
-    aliases?: string[];
-  }> | null>(null);
+  const [pagefindState, setPagefindState] = useState<'idle' | 'loading' | 'ready' | 'failed'>(
+    'idle'
+  );
+  const pagefindRef = useRef<PagefindModule | null>(null);
+  const pagefindPromise = useRef<Promise<PagefindModule | null> | null>(null);
+  const catalogCache = useRef(new Map<string, CatalogEntry[]>());
   const inputRef = useRef<HTMLInputElement | null>(null);
   const requestId = useRef(0);
+  const timerRef = useRef<number | null>(null);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -111,174 +127,230 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
     window.history.replaceState(null, '', next);
   }, [query, scope]);
 
-  async function ensurePagefind() {
+  async function ensurePagefind(): Promise<PagefindModule | null> {
     if (pagefindRef.current) return pagefindRef.current;
-    try {
-      const module = (await import(
-        /* @vite-ignore */ withBase('pagefind/pagefind.js')
-      )) as unknown as {
-        search: (q: string) => Promise<{
-          results: Array<{
-            data: () => Promise<{
-              url: string;
-              excerpt?: string;
-              plain_excerpt?: string;
-              meta?: { title?: string };
-            }>;
-          }>;
-        }>;
-        options: (options: { bundlePath: string }) => Promise<void> | void;
-        init: () => Promise<void> | void;
-      };
-      await module.options({ bundlePath: withBase('pagefind/') });
-      await module.init();
-      pagefindRef.current = module;
-      setPagefindReady(true);
-      return module;
-    } catch {
-      return null;
-    }
+    if (pagefindPromise.current) return pagefindPromise.current;
+    setPagefindState('loading');
+    pagefindPromise.current = (async () => {
+      try {
+        const module = (await import(
+          /* @vite-ignore */ withBase('pagefind/pagefind.js')
+        )) as unknown as PagefindModule;
+        await module.options({ bundlePath: withBase('pagefind/') });
+        await module.init();
+        pagefindRef.current = module;
+        setPagefindState('ready');
+        return module;
+      } catch {
+        setPagefindState('failed');
+        return null;
+      }
+    })();
+    return pagefindPromise.current;
   }
 
-  async function loadCatalog() {
-    if (catalogRef.current) return catalogRef.current;
-    const response = await fetch(withBase('data/catalog.json'));
+  async function loadCatalog(): Promise<CatalogEntry[]> {
+    // The default scope only needs this academy's shard; the global catalog is
+    // fetched only when the user explicitly chooses all academies.
+    const url = scope === 'current' ? `data/${academySlug}/catalog.json` : 'data/catalog.json';
+    const cached = catalogCache.current.get(url);
+    if (cached) return cached;
+    const response = await fetch(withBase(url));
     if (!response.ok) throw new Error('catalog unavailable');
-    const data = (await response.json()) as {
-      entries: Array<{
-        academyId: string;
-        academyName: string;
-        type: string;
-        title: string;
-        titleEn?: string;
-        summary?: string;
-        url: string;
-        aliases?: string[];
-      }>;
-    };
-    catalogRef.current = data.entries;
+    const data = (await response.json()) as { entries: CatalogEntry[] };
+    catalogCache.current.set(url, data.entries);
     return data.entries;
   }
 
+  function clearResults(nextStatus: Status, nextMessage = ''): void {
+    setResults([]);
+    setSource('none');
+    setStatus(nextStatus);
+    setMessage(nextMessage);
+  }
+
   async function runSearch(rawQuery = query) {
+    const classification = classifySearchQuery(rawQuery);
     const id = ++requestId.current;
-    const trimmed = rawQuery.trim();
-    if (!trimmed) {
-      setResults([]);
-      setStatus('idle');
-      setMessage('');
+    if (classification.kind !== 'search') {
+      clearResults(
+        classification.kind === 'short' ? 'short' : 'idle',
+        classification.kind === 'short' ? SHORT_QUERY_MESSAGE : ''
+      );
       return;
     }
+
     setStatus('loading');
+    setResults([]);
+    setSource('none');
     setMessage('');
+
     const pagefind = await ensurePagefind();
     if (requestId.current !== id) return;
+
+    const fullText: Result[] = [];
+    let fullTextFailed = pagefind === null;
     if (pagefind) {
       try {
-        const search = await pagefind.search(trimmed);
-        if (requestId.current !== id) return;
-        const data = await Promise.all(search.results.slice(0, 200).map((result) => result.data()));
-        if (requestId.current !== id) return;
-        const normalized = data
-          .map((item) => {
-            const path = pathWithoutBase(item.url);
-            const slug = path.split('/').filter(Boolean)[0] ?? '';
-            const academy = academies.find((candidate) => candidate.slug === slug);
-            return {
-              url: toSiteUrl(item.url),
-              title: item.meta?.title ?? 'بدون عنوان',
-              excerpt: item.plain_excerpt ?? '',
-              academyName: academy?.name ?? '',
-              kind: ''
-            };
-          })
-          .filter((item) => {
-            if (scope === 'current')
-              return pathWithoutBase(item.url).startsWith(`/${academySlug}/`);
-            return true;
-          })
-          .slice(0, 24);
-        if (normalized.length > 0) {
-          setResults(normalized);
-          setSource('pagefind');
-          setStatus('done');
-          return;
+        const search = await pagefind.search(classification.value);
+        // Filter by scope while walking the ranked results. Nothing is cut at
+        // a global 200-hit window, so a scoped hit below the former cutoff is
+        // still reached; fragments are hydrated only until the display cap.
+        for (const hit of search.results) {
+          if (requestId.current !== id) return;
+          const data = await hit.data();
+          if (requestId.current !== id) return;
+          const path = pathWithoutBase(data.url);
+          if (scope === 'current' && !path.startsWith(`/${academySlug}/`)) continue;
+          const slug = path.split('/').filter(Boolean)[0] ?? '';
+          const academy = academies.find((candidate) => candidate.slug === slug);
+          fullText.push({
+            url: toSiteUrl(data.url),
+            title: data.meta?.title ?? 'بدون عنوان',
+            excerpt: data.plain_excerpt ?? '',
+            academyName: academy?.name ?? '',
+            kind: ''
+          });
+          if (fullText.length >= 24) break;
         }
-        // Pagefind can return nothing for a scope/variant query even when the
-        // local normalized catalog has a relevant entry. Fall through.
       } catch {
-        if (requestId.current !== id) return;
-        /* Fall back to the local catalog. */
+        fullTextFailed = true;
       }
     }
+    if (requestId.current !== id) return;
 
+    let catalogMatches: Result[] = [];
+    let catalogFailed = false;
     try {
       const catalog = await loadCatalog();
       if (requestId.current !== id) return;
-      const normalizedQuery = normalizeFa(trimmed);
-      const mapped = catalog
-        .filter((entry) => {
-          if (scope === 'current' && entry.academyId !== academyId) return false;
-          const haystack = normalizeFa(
-            [entry.title, entry.titleEn ?? '', entry.summary ?? '', ...(entry.aliases ?? [])].join(
-              ' '
-            )
-          );
-          return haystack.includes(normalizedQuery);
-        })
-        .slice(0, 24)
-        .map((entry) => ({
-          url: toSiteUrl(entry.url),
-          title: entry.title,
-          excerpt: entry.summary ?? '',
-          academyName: entry.academyName,
-          kind:
-            TYPE_LABELS[entry.type] ??
-            evidenceTypeLabels[entry.type as keyof typeof evidenceTypeLabels] ??
-            exerciseTypeLabels[entry.type as keyof typeof exerciseTypeLabels] ??
-            ''
-        }));
-      if (requestId.current !== id) return;
-      setResults(mapped);
-      setSource('catalog');
-      setStatus('done');
-      setMessage(
-        'جست‌وجوی تمام‌متن در دسترس نبود؛ نتایج بر اساس عنوان، معادل‌ها و خلاصهٔ کاتالوگ محلی است.'
-      );
+      catalogMatches = matchCatalogEntries(catalog, classification.normalized, {
+        academyId: scope === 'current' ? academyId : undefined
+      }).map((entry) => ({
+        url: toSiteUrl(entry.url),
+        title: entry.title,
+        excerpt: entry.summary ?? '',
+        academyName: entry.academyName,
+        kind:
+          TYPE_LABELS[entry.type] ??
+          evidenceTypeLabels[entry.type as keyof typeof evidenceTypeLabels] ??
+          exerciseTypeLabels[entry.type as keyof typeof exerciseTypeLabels] ??
+          ''
+      }));
     } catch {
-      if (requestId.current !== id) return;
+      catalogFailed = true;
+    }
+    if (requestId.current !== id) return;
+
+    if (fullText.length === 0 && catalogMatches.length === 0 && fullTextFailed && catalogFailed) {
+      setResults([]);
+      setSource('none');
       setStatus('error');
       setMessage('جست‌وجو در دسترس نیست. اگر آفلاین هستی، آکادمی را کامل دانلود کن.');
+      return;
     }
+
+    const merged = mergeSearchResults(fullText, catalogMatches, 24);
+    let items = merged.items;
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      // Offline cross-academy results are explicit: a destination the user has
+      // not downloaded is marked instead of opening a dead route.
+      const { loadDownloadRecords } = await import('../engine/offline/manifest');
+      const downloaded = new Set(Object.keys(loadDownloadRecords()));
+      items = items.map((item) => ({
+        ...item,
+        offlineUnavailable: !downloaded.has(academySlugFromUrl(item.url))
+      }));
+    }
+    setResults(items);
+    setSource(
+      fullText.length === 0
+        ? catalogMatches.length > 0
+          ? 'catalog'
+          : 'none'
+        : merged.addedFallback
+          ? 'mixed'
+          : 'pagefind'
+    );
+    setStatus('done');
+    setMessage(
+      fullTextFailed
+        ? 'جست‌وجوی تمام‌متن در دسترس نیست؛ نتایج بر اساس عنوان، معادل‌ها و خلاصهٔ کاتالوگ محلی است.'
+        : fullText.length === 0
+          ? 'در ایندکس تمام‌متن نتیجهٔ منطبقی برای این محدوده نبود؛ نتایج بر اساس عنوان، معادل‌ها و خلاصهٔ کاتالوگ محلی است.'
+          : merged.addedFallback
+            ? 'نتایج تمام‌متن با معادل‌های عنوان و کاتالوگ ترکیب شد.'
+            : ''
+    );
   }
 
   useEffect(() => {
-    // Any in-flight search is stale as soon as the query or scope changes.
+    const classification = classifySearchQuery(query);
+    // Every query or scope change invalidates the in-flight request at once;
+    // stale results and a stale spinner can never describe the new text.
     requestId.current += 1;
-    const timer = window.setTimeout(() => {
-      if (query.trim().length >= 2) void runSearch(query);
-      else if (!query.trim()) {
-        setResults([]);
-        setStatus('idle');
-        setMessage('');
-      }
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+    if (classification.kind !== 'search') {
+      clearResults(
+        classification.kind === 'short' ? 'short' : 'idle',
+        classification.kind === 'short' ? SHORT_QUERY_MESSAGE : ''
+      );
+      return;
+    }
+    clearResults('loading');
+    timerRef.current = window.setTimeout(() => {
+      timerRef.current = null;
+      void runSearch(query);
     }, 350);
-    return () => window.clearTimeout(timer);
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current);
+        timerRef.current = null;
+      }
+    };
+    // `runSearch` and the state setters are stable for this component's life.
   }, [query, scope]);
 
   function onSubmit(event: Event) {
     event.preventDefault();
+    if (classifySearchQuery(query).kind !== 'search') {
+      clearResults('short', SHORT_QUERY_MESSAGE);
+      return;
+    }
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+    requestId.current += 1;
     void runSearch();
   }
 
   const announcement =
     status === 'loading'
       ? 'در حال جست‌وجو…'
-      : status === 'done'
-        ? `${fa(results.length)} نتیجه`
-        : status === 'error'
-          ? message
-          : '';
+      : status === 'short'
+        ? message
+        : status === 'done'
+          ? `${fa(results.length)} نتیجه`
+          : status === 'error'
+            ? message
+            : '';
+  const sourceLabel =
+    source === 'mixed'
+      ? 'ترکیب تمام‌متن و کاتالوگ'
+      : source === 'pagefind'
+        ? 'جست‌وجوی تمام‌متن'
+        : source === 'catalog'
+          ? 'کاتالوگ محلی'
+          : pagefindState === 'ready'
+            ? 'ایندکس تمام‌متن'
+            : pagefindState === 'failed'
+              ? 'کاتالوگ محلی'
+              : 'جست‌وجوی ترکیبی';
+  const canSubmit = classifySearchQuery(query).kind === 'search';
 
   return (
     <div class="search-page">
@@ -298,19 +370,23 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
             value={query}
             autocomplete="off"
             placeholder="مفهوم، منبع، تاکتیک، پرونده یا نام انگلیسی…"
+            aria-describedby="search-help"
             onInput={(event) => setQuery((event.target as HTMLInputElement).value)}
             onKeyDown={(event) => {
               if (event.key === 'Escape') {
+                requestId.current += 1;
                 setQuery('');
-                setResults([]);
-                setStatus('idle');
+                clearResults('idle');
               }
             }}
           />
-          <button type="submit" class="btn btn-primary btn-sm" disabled={status === 'loading'}>
+          <button type="submit" class="btn btn-primary btn-sm" disabled={!canSubmit}>
             جست‌وجو
           </button>
         </div>
+        <p id="search-help" class="sr-only">
+          حداقل دو نویسه لازم است. تغییر هر عبارت، نتایج قبلی را کنار می‌گذارد.
+        </p>
         <div class="search-scope" role="group" aria-label="محدودهٔ جست‌وجو">
           {academies.length > 1 ? (
             <>
@@ -338,7 +414,7 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
           ) : (
             <span class="search-scope-label">{academyName}</span>
           )}
-          <span class="search-source">{pagefindReady ? 'ایندکس تمام‌متن' : 'کاتالوگ محلی'}</span>
+          <span class="search-source">{sourceLabel}</span>
         </div>
       </form>
 
@@ -357,13 +433,19 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
                 class="chip"
                 onClick={() => {
                   setQuery(suggestion);
-                  void runSearch(suggestion);
                 }}
               >
                 {suggestion}
               </button>
             ))}
           </div>
+        </div>
+      )}
+
+      {status === 'short' && (
+        <div class="search-short">
+          <Icon name="info" size={16} />
+          <p>{message}</p>
         </div>
       )}
 
@@ -393,9 +475,7 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
             <h2 id="results-title">
               {results.length > 0 ? `${fa(results.length)} نتیجه` : 'نتیجه‌ای پیدا نشد'}
             </h2>
-            <span class="search-source">
-              {source === 'pagefind' ? 'جست‌وجوی تمام‌متن' : 'کاتالوگ محلی'}
-            </span>
+            <span class="search-source">{sourceLabel}</span>
           </div>
           {message && <p class="search-message">{message}</p>}
           {results.length === 0 ? (
@@ -427,6 +507,7 @@ export default function SearchPage({ academyId, academySlug, academyName, academ
                     <span class="result-meta">
                       {scope === 'all' && result.academyName && <span>{result.academyName}</span>}
                       {result.kind && <span>{result.kind}</span>}
+                      {result.offlineUnavailable && <span class="badge">آفلاین در دسترس نیست</span>}
                     </span>
                   </a>
                 </li>
